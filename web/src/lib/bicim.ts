@@ -29,6 +29,11 @@ export function maddeEtiketi(anahtar: string | null | undefined): string {
   return `m. ${anahtar}`
 }
 
+/** maddeEtiketi'nin cümle içi biçimi: ek ve geçici maddeler küçük harfle ('EK 3' -> 'ek m. 3'). */
+export function maddeEtiketiCumle(anahtar: string | null | undefined): string {
+  return maddeEtiketi(anahtar).replace(/^(Ek|Geçici) /, (x) => x.toLocaleLowerCase('tr'))
+}
+
 export function baytBicim(n: number): string {
   if (n < 1024) return `${n} B`
   if (n < 1024 * 1024) return `${(n / 1024).toLocaleString('tr-TR', { maximumFractionDigits: 0 })} KB`

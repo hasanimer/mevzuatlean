@@ -4,6 +4,7 @@ import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import { Rotalar } from '../App'
 import { sahteFetch } from './yardimci'
+import { rotaBasligi } from '../bilesenler/Duzen'
 import { kanun657, kanunlar, kayitAyrinti, kayitlar, meta, metin657 } from './ornekler'
 
 function ac(yol: string) {
@@ -165,6 +166,12 @@ describe('yönlendirme', () => {
     await waitFor(() => expect(document.title).toBe('Yöntem ve sınırlılıklar · MevzuatLean'))
     await u.click(screen.getByRole('link', { name: 'Veri indirme' }))
     await waitFor(() => expect(document.title).toBe('Veri indirme · MevzuatLean'))
+  })
+  it('CBK rotalarının sekme başlığı', () => {
+    expect(rotaBasligi('/cbk/1')).toBe('CBK 1 · MevzuatLean')
+    expect(rotaBasligi('/cbk/1/m/4%2FA')).toBe('CBK 1 m. 4/A · MevzuatLean')
+    expect(rotaBasligi('/cbk/1/m/GE%C3%87%C4%B0C%C4%B0%203')).toBe('CBK 1 geçici m. 3 · MevzuatLean')
+    expect(rotaBasligi('/cbk')).toBe('Cumhurbaşkanlığı kararnameleri · MevzuatLean')
   })
   it('tema seçimi doğrudan ve yön tuşlarıyla yapılabilir', async () => {
     sahteFetch(DOSYALAR)

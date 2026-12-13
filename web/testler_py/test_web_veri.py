@@ -233,3 +233,35 @@ def test_cbk_dizini(cikti):
         if x['no'] == '1':
             assert '254' in veri['ilgili']['kky-352545']['dayanak']
             assert any(m['m'] == '254' for m in veri['maddeler'])
+
+
+@pytest.mark.skipif(not os.path.exists(os.path.join(KOK, 'kulliyat_genis/CB_KARARNAME/_liste.json')), reason='CBK dizini yok')
+def test_cbk_ek_alanlar(cikti):
+    """Dizindeki teorem sayısı, ilgili yönetmelik adı, doğrulanmış Lean bağlantısı, dışarıda kalan sayı ve başlık dosyası."""
+    import gzip
+    lean = json.load(open(os.path.join(KOK, 'results', 'cbk', 'lean_teoremleri.json'), encoding='utf-8'))
+    liste = oku(cikti, 'cbk/dizin.json')
+    assert sum(x['teorem'] for x in liste) == len(lean['teoremler'])
+    disarida = 0
+    baglantili = 0
+    for x in liste:
+        with gzip.open(os.path.join(cikti, 'cbk', x['no'] + '.json.gz'), 'rt', encoding='utf-8') as f:
+            veri = json.load(f)
+        assert len(veri['teoremler']) == x['teorem']
+        assert all(r['ad'] for r in veri['ilgili'].values())
+        for t in veri['teoremler']:
+            assert t['url'] is None or re.fullmatch(r'https://github\.com/.+/blob/[^/]+/MevzuatLean/.+\.lean#L\d+', t['url'])
+            if t['url']:
+                assert t['url'].endswith(f"#L{t['satir']}")
+                baglantili += 1
+        assert veri['veri_gunu'] == lean['veri_gunu']
+        disarida += veri['disarida_sayi']
+    assert disarida == len(lean['disarida'])
+    # url=None tek tek kabul edilir; ama Lean dosyaları varken bağlantıların tamamen kaybolması
+    # (teorem adı eşleşmesinin bozulması ya da lean_dizini hatasının yutulması) yakalanmalı.
+    import glob
+    if glob.glob(os.path.join(KOK, 'MevzuatLean', '**', '*.lean'), recursive=True):
+        assert baglantili == len(lean['teoremler'])
+    basliklar = oku(cikti, 'cbk/basliklar.json')
+    assert basliklar and all(len(b) == 3 and b[2] and not re.search(r'\[\d+\]', b[2]) for b in basliklar)
+    assert {b[0] for b in basliklar} <= {x['no'] for x in liste}

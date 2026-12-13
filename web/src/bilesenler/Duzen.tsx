@@ -3,7 +3,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTema } from '../lib/tema'
 import { useVeri } from '../lib/veri'
 import type { Meta } from '../lib/tipler'
-import { maddeEtiketi, zamanBicim } from '../lib/bicim'
+import { maddeEtiketiCumle, zamanBicim } from '../lib/bicim'
 
 const BAGLANTILAR: [string, string][] = [
   ['/', 'Ana sayfa'],
@@ -61,7 +61,7 @@ const SAYFA_BASLIGI: Record<string, string> = {
 }
 
 /**
- * Rotaya göre sekme başlığı. Kanun ve bulgu sayfaları veri yüklenince başlığı kendileri ayrıntılandırır;
+ * Rotaya göre sekme başlığı. Kanun, CBK ve bulgu sayfaları veri yüklenince başlığı kendileri ayrıntılandırır;
  * buradaki değer, yükleme sürerken önceki sayfanın başlığı kalmasın diye konur.
  */
 function cozumle(s: string): string {
@@ -80,8 +80,13 @@ export function rotaBasligi(yol: string): string {
   if (kanun) {
     const madde = kanun[2] ? cozumle(kanun[2]) : null
     // Ek/geçici madde etiketi cümle içinde küçük harfle: "657 sayılı Kanun ek m. 3".
-    const m = madde ? ` ${maddeEtiketi(madde).replace(/^(Ek|Geçici) /, (x) => x.toLocaleLowerCase('tr'))}` : ''
+    const m = madde ? ` ${maddeEtiketiCumle(madde)}` : ''
     return `${kanun[1]} sayılı Kanun${m} · ${SITE}`
+  }
+  const cbk = /^\/cbk\/([^/]+)(?:\/m\/([^/]+))?$/.exec(temiz)
+  if (cbk) {
+    const madde = cbk[2] ? ` ${maddeEtiketiCumle(cozumle(cbk[2]))}` : ''
+    return `CBK ${cozumle(cbk[1])}${madde} · ${SITE}`
   }
   const bulgu = /^\/bulgu\/([^/]+)$/.exec(temiz)
   if (bulgu) return `${cozumle(bulgu[1])} · ${SITE}`

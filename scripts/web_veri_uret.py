@@ -440,9 +440,22 @@ def lean_dizini(commit):
 # Ana üretim
 # ----------------------------------------------------------------------------------------------------------------
 def cbk_verisi(cikti):
+    lean = oku_json('results', 'cbk', 'lean_teoremleri.json') or {}
+    lean_ref = os.environ.get('LEAN_BAGLANTI_REF') or git('rev-parse', 'HEAD')
+    try:
+        tdizin = lean_dizini(lean_ref)
+    except Exception as e:  # noqa: BLE001
+        print(f'uyarı: Lean teorem dizini okunamadı, CBK teoremleri bağlantısız kalacak: {e}', file=sys.stderr)
+        tdizin = {}
     teoremler = defaultdict(list)
-    for t in (oku_json('results', 'cbk', 'lean_teoremleri.json') or {}).get('teoremler', []):
+    for t in lean.get('teoremler', []):
+        # Bağlantı yalnız teorem Lean dosyalarında bulunursa verilir; bulunamazsa arayüz adı düz kod olarak gösterir.
+        d = tdizin.get(t['teorem'])
+        t['url'] = lean_baglantisi(lean_ref, d['dosya'], d['satir']) if d else None
         teoremler[t['cbk']].append(t)
+    disarida = Counter(x['cbk'] for x in lean.get('disarida', []))
+    envanter = oku_json('results', 'yonetmelik', 'envanter.json') or {}
+    adlar = {b['kimlik']: b.get('ad') for b in envanter.get('belgeler', [])}
     dizin = oku_json('kulliyat_genis', 'CB_KARARNAME', '_liste.json')
     if not dizin:
         return
@@ -451,14 +464,15 @@ def cbk_verisi(cikti):
     ilgili = defaultdict(dict)
     for kimlik, belge in atif.get('belge_ozetleri', {}).items():
         for x in belge['giden_cbk']:
-            ilgili[x['hedef']][kimlik] = {'atif': x['sayi'], 'dayanak': []}
+            ilgili[x['hedef']][kimlik] = {'atif': x['sayi'], 'dayanak': [], 'ad': adlar.get(kimlik)}
     for kimlik, belge in dayanak.get('belge_dayanaklari', {}).items():
         for h in belge['hedefler']:
             if h['hedef_tur'] == 'cb_kararname':
-                satir = ilgili[h['hedef_no']].setdefault(kimlik, {'atif': 0, 'dayanak': []})
+                satir = ilgili[h['hedef_no']].setdefault(kimlik, {'atif': 0, 'dayanak': [], 'ad': adlar.get(kimlik)})
                 satir['dayanak'].append(h['hedef_madde'])
 
     liste = []
+    basliklar = []
     os.makedirs(os.path.join(cikti, 'cbk'), exist_ok=True)
     for x in sorted(dizin['liste'], key=lambda x: int(x['no'])):
         no = x['no']
@@ -479,12 +493,15 @@ def cbk_verisi(cikti):
         liste.append({
             'no': no, 'ad': ad, 'tarih': tarih, 'sayi': x['rg_sayi'],
             'url': mevzuat_url(no, x['tertip'], x['tur_id']),
-            'adet': len(maddeler), 'ilgili': len(ilgili[no]),
+            'adet': len(maddeler), 'ilgili': len(ilgili[no]), 'teorem': len(teoremler[no]),
         })
-        veri = {'maddeler': maddeler, 'ilgili': ilgili[no], 'teoremler': teoremler[no]}
+        basliklar.extend([no, m['m'], re.sub(r'\s*\[\d+\]', '', m['b']).strip()] for m in maddeler if m.get('b'))
+        veri = {'maddeler': maddeler, 'ilgili': ilgili[no], 'teoremler': teoremler[no],
+                'disarida_sayi': disarida[no], 'veri_gunu': lean.get('veri_gunu')}
         with open(os.path.join(cikti, 'cbk', no + '.json.gz'), 'wb') as f:
             f.write(gzip.compress(json.dumps(veri, ensure_ascii=False).encode(), mtime=0))
     yaz(cikti, 'cbk/dizin.json', liste)
+    yaz(cikti, 'cbk/basliklar.json', basliklar)
 
 
 def yonetmelik_verisi(cikti):
