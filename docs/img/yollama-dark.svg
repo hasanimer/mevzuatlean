@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" role="img">
+<rect x="0.5" y="0.5" width="879" height="231" rx="12" fill="#151b23" stroke="#30363d"/>
+<text x="24.0" y="36.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">"Yollama bulunamadı" ne kadar sağlam? (112 bulgu)</text>
+<text x="24.0" y="56.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="start">Yollama yok iddiası bir yokluk iddiasıdır; dayanağı kaldıran metnin okunabilmesine bağlı.</text>
+<rect x="24.0" y="80.0" width="652.2" height="30.0" rx="3" fill="#3fb950"/>
+<text x="350.9" y="99.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">88</text>
+<rect x="677.7" y="80.0" width="87.6" height="30.0" rx="3" fill="#4493f8"/>
+<text x="722.3" y="99.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">12</text>
+<rect x="766.9" y="80.0" width="57.9" height="30.0" rx="3" fill="#39c5cf"/>
+<text x="796.6" y="99.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="826.3" y="80.0" width="28.2" height="30.0" rx="3" fill="#db6d28"/>
+<rect x="24.0" y="142.0" width="11.0" height="11.0" rx="2" fill="#3fb950"/>
+<text x="43.0" y="152.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">88 · kaldıran metin okundu, ilgili atıf cümlesi yok</text>
+<rect x="24.0" y="164.0" width="11.0" height="11.0" rx="2" fill="#4493f8"/>
+<text x="43.0" y="174.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">12 · Anayasa Mahkemesi iptali: kanun metni yok, yollama beklenmez</text>
+<rect x="24.0" y="186.0" width="11.0" height="11.0" rx="2" fill="#39c5cf"/>
+<text x="43.0" y="196.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">8 · atıf cümlesi çıktı, elle okundu: yollama değil</text>
+<rect x="24.0" y="208.0" width="11.0" height="11.0" rx="2" fill="#db6d28"/>
+<text x="43.0" y="218.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">4 · kaldıran metin hiçbir kaynaktan alınamadı: arama kaynak kanunla sınırlı</text>
+</svg>

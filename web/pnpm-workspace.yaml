@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - sigma@4.1.0

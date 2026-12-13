@@ -1,0 +1,2005 @@
+{
+  "uretim_zamani": "2026-12-12T19:57:44Z",
+  "veri_gunu": 20261212,
+  "kanit_sinirlari": "Lean 4 teoremleri yalnızca ayrıştırılmış ve veritabanına işlenmiş yapısal veri üzerinde hesaplanan biçimsel sonucu kanıtlar: kaynak normun yönetmelik türünde olduğu, kaynak madde metninden düzenli ifadelerle çıkarılan atıf listesinde hedefin yer aldığı, veri gününde kaynak maddenin yürürlükte olduğu, hedef norm/maddenin durumu ve kayıtlı yollama çözümü. Metnin resmi yayım metniyle birebir uygunluğu, atfın hukuki anlamı, kayıtlı olmayan yollamaların yokluğu (yollamaListesiTam = false) ve hukuki geçersizlik/uygulanabilirlik yorumu kanıt dışıdır.",
+  "veri_butunlugu_teoremleri": [
+    "Mevzuat.Hukuk.Yonetmelik.Teorem.n_kanun_5237_dizin"
+  ],
+  "ozet": {
+    "toplam_kayit": 55,
+    "teoremli_bulgu": 53,
+    "teoremsiz_bulgu": 2,
+    "veri_butunlugu_teoremi": 1,
+    "benzersiz_onerme": 53,
+    "sonuc_dagilimi": {
+      "belgeMulga": 8,
+      "kanunMulga": 25,
+      "maddeIptal": 2,
+      "maddeMulga": 17,
+      "maddeYok": 1
+    },
+    "atif_sonucu_dagilimi": {
+      "kopuk": 24,
+      "yollamaylaCozuldu": 29
+    },
+    "teorem_yok_nedenleri": {
+      "ikinci_okumada_gorus_ayriligi": 2
+    }
+  },
+  "teoremler": [
+    {
+      "kimlik": "ML-Y1",
+      "yonetmelik_kimlik": "cby-116910",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y1",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 374,
+      "onerme_tr": "1426 sayılı CB Yönetmeliği m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 1 sayılı CBK m. 479 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:1426_5",
+        "madde": "2",
+        "yonetmelik_ad": "TÜRK BOĞAZLARI DENİZ TRAFİK DÜZENİ YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "cb_kararname",
+        "kanun": "1",
+        "madde": "479"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y2",
+      "yonetmelik_kimlik": "cby-116946",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y2",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 378,
+      "onerme_tr": "3033 sayılı CB Yönetmeliği m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 4 sayılı CBK m. 39 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:3033_5",
+        "madde": "3",
+        "yonetmelik_ad": "KİMYASAL, BİYOLOJİK, RADYOLOJİK, NÜKLEER TEHDİT VE TEHLİKELERE DAİR GÖREV YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "cb_kararname",
+        "kanun": "4",
+        "madde": "39"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y3",
+      "yonetmelik_kimlik": "kky-223076",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y3",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 382,
+      "onerme_tr": "40734 sayılı Kurum Yönetmeliği m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 4 sayılı CBK m. 117 var; hedef veri gününde iptal edilmiş; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeIptal",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "KKY",
+        "kanun": "KKY:40734_5",
+        "madde": "2",
+        "yonetmelik_ad": "DARPHANE VE DAMGA MATBAASI GENEL MÜDÜRLÜĞÜ DÖNER SERMAYESİNİN İŞLETİLMESİNE İLİŞKİN YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "cb_kararname",
+        "kanun": "4",
+        "madde": "117"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y4",
+      "yonetmelik_kimlik": "kky-223076",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y4",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 386,
+      "onerme_tr": "40734 sayılı Kurum Yönetmeliği m. 4 (yürürlükte yönetmelik maddesi) atıf listesinde 4 sayılı CBK m. 117 var; hedef veri gününde iptal edilmiş; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeIptal",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "KKY",
+        "kanun": "KKY:40734_5",
+        "madde": "4",
+        "yonetmelik_ad": "DARPHANE VE DAMGA MATBAASI GENEL MÜDÜRLÜĞÜ DÖNER SERMAYESİNİN İŞLETİLMESİNE İLİŞKİN YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "cb_kararname",
+        "kanun": "4",
+        "madde": "117"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y5",
+      "yonetmelik_kimlik": "cby-116868",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y5",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 390,
+      "onerme_tr": "74123 sayılı CB Yönetmeliği m. 21 (yürürlükte yönetmelik maddesi) atıf listesinde 74123 sayılı CB Yönetmeliği m. 8 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:74123_5",
+        "madde": "21",
+        "yonetmelik_ad": "AFET SEBEBİYLE YAPILAN VE YAPILACAK OLAN BİNALARIN BORÇLANDIRMA BEDELLERİNDEN YAPILACAK İNDİRİMLER HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "cb_yonetmelik",
+        "kanun": "74123",
+        "madde": "8"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y6",
+      "yonetmelik_kimlik": "bky-103187",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y6",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 394,
+      "onerme_tr": "968396 sayılı Yönetmelik m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 3046 sayılı Kanun m. 37 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:968396_5",
+        "madde": "3",
+        "yonetmelik_ad": "ORMAN HAFTASI VE AĞAÇ BAYRAMI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3046",
+        "madde": "37"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y7",
+      "yonetmelik_kimlik": "bky-103153",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y7",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 398,
+      "onerme_tr": "20047753 sayılı Yönetmelik m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 4857 sayılı Kanun m. 33 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:20047753_5",
+        "madde": "3",
+        "yonetmelik_ad": "İŞSİZLİK SİGORTASI FONU KAYNAKLARININ DEĞERLENDİRİLMESİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "4857",
+        "madde": "33"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y8",
+      "yonetmelik_kimlik": "bky-103130",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y8",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 402,
+      "onerme_tr": "200611103 sayılı Yönetmelik m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 4865 sayılı Kanun m. 12 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:200611103_5",
+        "madde": "3",
+        "yonetmelik_ad": "ULUSAL BOR ARAŞTIRMA ENSTİTÜSÜNDE ÇALIŞTIRILACAK PERSONELİN SÖZLEŞME USUL VE ESASLARI İLE MALİ HAKLARININ BELİRLENMESİNE İLİŞKİN YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "4865",
+        "madde": "12"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y9",
+      "yonetmelik_kimlik": "bky-103130",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y9",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 406,
+      "onerme_tr": "200611103 sayılı Yönetmelik m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 4865 sayılı Kanun m. 13 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:200611103_5",
+        "madde": "3",
+        "yonetmelik_ad": "ULUSAL BOR ARAŞTIRMA ENSTİTÜSÜNDE ÇALIŞTIRILACAK PERSONELİN SÖZLEŞME USUL VE ESASLARI İLE MALİ HAKLARININ BELİRLENMESİNE İLİŞKİN YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "4865",
+        "madde": "13"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y10",
+      "yonetmelik_kimlik": "bky-103157",
+      "teorem_adi": null,
+      "dosya": null,
+      "satir": null,
+      "onerme_tr": null,
+      "sonuc": null,
+      "atif_sonucu": null,
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:20047114_5",
+        "madde": "17",
+        "yonetmelik_ad": "HAZİNEYE, KATMA BÜTÇELİ KURULUŞLARA, BELEDİYELERE VEYA İL ÖZEL İDARELERİNE AİT ARAZİ VEYA ARSALARIN GERÇEK VEYA TÜZEL KİŞİLERE BEDELSİZ DEVRİNE İLİŞKİN YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "5084",
+        "madde": "5"
+      },
+      "varsayimlar": null,
+      "kanit_disi": null,
+      "teorem_yok_nedeni": "ikinci_okumada_gorus_ayriligi"
+    },
+    {
+      "kimlik": "ML-Y11",
+      "yonetmelik_kimlik": "bky-103157",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y11",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 410,
+      "onerme_tr": "20047114 sayılı Yönetmelik m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 5084 sayılı Kanun m. 5 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:20047114_5",
+        "madde": "2",
+        "yonetmelik_ad": "HAZİNEYE, KATMA BÜTÇELİ KURULUŞLARA, BELEDİYELERE VEYA İL ÖZEL İDARELERİNE AİT ARAZİ VEYA ARSALARIN GERÇEK VEYA TÜZEL KİŞİLERE BEDELSİZ DEVRİNE İLİŞKİN YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "5084",
+        "madde": "5"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y12",
+      "yonetmelik_kimlik": "bky-103010",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y12",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 414,
+      "onerme_tr": "85105 sayılı Yönetmelik m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 5434 sayılı Kanun ek m. 5 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:85105_5",
+        "madde": "3",
+        "yonetmelik_ad": "KAMU KURUM VE KURULUŞLARINDA ÇALIŞAN PERSONELİN KILIK VE KIYAFETİNE DAİR YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "5434",
+        "madde": "EK 5"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y13",
+      "yonetmelik_kimlik": "cby-116746",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y13",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 418,
+      "onerme_tr": "20122665 sayılı CB Yönetmeliği m. 1 (yürürlükte yönetmelik maddesi) atıf listesinde 6004 sayılı Kanun geçici m. 6 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:20122665_5",
+        "madde": "1",
+        "yonetmelik_ad": "SÖZLEŞMELİ PERSONELE EK ÖDEME YAPILMASINA DAİR KARAR"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "6004",
+        "madde": "GEÇİCİ 6"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y14",
+      "yonetmelik_kimlik": "bky-103134",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y14",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 422,
+      "onerme_tr": "200611068 sayılı Yönetmelik m. 8 (yürürlükte yönetmelik maddesi) atıf listesinde 6200 sayılı Kanun m. 1 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:200611068_5",
+        "madde": "8",
+        "yonetmelik_ad": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ TARAFINDAN İNŞA EDİLMİŞ, İŞLETMEYE ALINMIŞ VE İŞLETMEYE ALINACAK HİDROELEKTRİK SANTRALLERİNİN ENERJİ ÜRETİMİ İLE İLGİLİ KISIMLARI VE BUNLARIN MÜTEMMİM CÜZLERİ OLAN TAŞINMAZLARIN ELEKTRİK ÜRETİM ANONİM ŞİRKETİNE DEVİR İŞLEMLERİNE AİT USUL VE ESASLAR HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "6200",
+        "madde": "1"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y15",
+      "yonetmelik_kimlik": "kky-227677",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y15",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 426,
+      "onerme_tr": "40819 sayılı Kurum Yönetmeliği m. 32 (yürürlükte yönetmelik maddesi) atıf listesinde 657 sayılı Kanun m. 57 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "KKY",
+        "kanun": "KKY:40819_5",
+        "madde": "32",
+        "yonetmelik_ad": "DİYANET İŞLERİ BAŞKANLIĞI ADAY MEMURLARIN YETİŞTİRİLMELERİNE DAİR YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "657",
+        "madde": "57"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y16",
+      "yonetmelik_kimlik": "bky-103351",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y16",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 430,
+      "onerme_tr": "76913 sayılı Yönetmelik m. 32 (yürürlükte yönetmelik maddesi) atıf listesinde 657 sayılı Kanun m. 207 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:76913_5",
+        "madde": "32",
+        "yonetmelik_ad": "DEVLET MEMURLARININ TEDAVİ YARDIMI VE CENAZE GİDERLERİ YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "657",
+        "madde": "207"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y17",
+      "yonetmelik_kimlik": "bky-103027",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y17",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 434,
+      "onerme_tr": "836620 sayılı Yönetmelik m. 33 (yürürlükte yönetmelik maddesi) atıf listesinde 657 sayılı Kanun m. 209 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:836620_5",
+        "madde": "33",
+        "yonetmelik_ad": "TİCARET VE SANAYİ ODALARI, TİCARET ODALARI, SANAYİ ODALARI, DENİZ TİCARET ODALARI VE TİCARET BORSALARI BİRLİĞİ PERSONEL YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "657",
+        "madde": "209"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y18",
+      "yonetmelik_kimlik": "bky-103096",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y18",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 438,
+      "onerme_tr": "20112512 sayılı Yönetmelik m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 633 sayılı KHK m. 11 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:20112512_5",
+        "madde": "2",
+        "yonetmelik_ad": "GENEL SAĞLIK SİGORTASI KAPSAMINDA GELİR TESPİTİ, TESCİL VE İZLEME SÜRECİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "633",
+        "madde": "11"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y19",
+      "yonetmelik_kimlik": "bky-103351",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y19",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 442,
+      "onerme_tr": "76913 sayılı Yönetmelik m. 45 (yürürlükte yönetmelik maddesi) atıf listesinde 76913 sayılı Yönetmelik m. 5 var; hedef veri gününde mülga; kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:76913_5",
+        "madde": "45",
+        "yonetmelik_ad": "DEVLET MEMURLARININ TEDAVİ YARDIMI VE CENAZE GİDERLERİ YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "yonetmelik",
+        "kanun": "76913",
+        "madde": "5"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y20",
+      "yonetmelik_kimlik": "bky-103105",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y20",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 446,
+      "onerme_tr": "20111688 sayılı Yönetmelik m. 11 (yürürlükte yönetmelik maddesi) atıf listesinde 1086 sayılı Kanun m. 245 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (6100 m. 447/2) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:20111688_5",
+        "madde": "11",
+        "yonetmelik_ad": "BİLGİ TEKNOLOJİLERİ VE İLETİŞİM KURUMU TEŞKİLAT YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "1086",
+        "madde": [
+          "245"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y21",
+      "yonetmelik_kimlik": "bky-103181",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y21",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 450,
+      "onerme_tr": "968792 sayılı Yönetmelik m. 14 (yürürlükte yönetmelik maddesi) atıf listesinde 1111 sayılı Kanun m. 17 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (7179 m. 63/2) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:968792_5",
+        "madde": "14",
+        "yonetmelik_ad": "ASKERLİK ÇAĞINA GİRENLERİN İLK YOKLAMA İŞLEMLERİ HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "1111",
+        "madde": [
+          "17"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y22",
+      "yonetmelik_kimlik": "cby-116750",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y22",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 454,
+      "onerme_tr": "715754 sayılı CB Yönetmeliği m. 13 (yürürlükte yönetmelik maddesi) atıf listesinde 2162 sayılı Kanun m. 6 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama yok (yollama yokluğu kanıtlı değil) ∧ 715754 sayılı CB Yönetmeliği m. 13 (yürürlükte yönetmelik maddesi) atıf listesinde 2162 sayılı Kanun m. 7 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:715754_5",
+        "madde": "13",
+        "yonetmelik_ad": "SÖZLEŞMELİ PERSONEL ÇALIŞTIRILMASINA İLİŞKİN ESASLAR"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "2162",
+        "madde": [
+          "6",
+          "7"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y23",
+      "yonetmelik_kimlik": "bky-103331",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y23",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 459,
+      "onerme_tr": "84821 sayılı Yönetmelik m. 4 (yürürlükte yönetmelik maddesi) atıf listesinde 2499 sayılı Kanun m. 29 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (6362 m. 139) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:84821_5",
+        "madde": "4",
+        "yonetmelik_ad": "SERMAYE PİYASASI KURULU PERSONEL YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "2499",
+        "madde": [
+          "29"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y24",
+      "yonetmelik_kimlik": "bky-103167",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y24",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 463,
+      "onerme_tr": "979637 sayılı Yönetmelik m. 25 (yürürlükte yönetmelik maddesi) atıf listesinde 2924 sayılı Kanun m. 2 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (6292 m. 14/1) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:979637_5",
+        "madde": "25",
+        "yonetmelik_ad": "ORMAN KÖYLÜLERİNİN KALKINMALARININ DESTEKLENMESİ HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "2924",
+        "madde": [
+          "2"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y25",
+      "yonetmelik_kimlik": "bky-103167",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y25",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 467,
+      "onerme_tr": "979637 sayılı Yönetmelik m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 2924 sayılı Kanun m. 21 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (6292 m. 14/1) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:979637_5",
+        "madde": "3",
+        "yonetmelik_ad": "ORMAN KÖYLÜLERİNİN KALKINMALARININ DESTEKLENMESİ HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "2924",
+        "madde": [
+          "21"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y26",
+      "yonetmelik_kimlik": "bky-103167",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y26",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 471,
+      "onerme_tr": "979637 sayılı Yönetmelik m. 52 (yürürlükte yönetmelik maddesi) atıf listesinde 2924 sayılı Kanun m. 2 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (6292 m. 14/1) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:979637_5",
+        "madde": "52",
+        "yonetmelik_ad": "ORMAN KÖYLÜLERİNİN KALKINMALARININ DESTEKLENMESİ HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "2924",
+        "madde": [
+          "2"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y27",
+      "yonetmelik_kimlik": "bky-103167",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y27",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 475,
+      "onerme_tr": "979637 sayılı Yönetmelik m. 67 (yürürlükte yönetmelik maddesi) atıf listesinde 2924 sayılı Kanun m. 20 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (6292 m. 14/1) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:979637_5",
+        "madde": "67",
+        "yonetmelik_ad": "ORMAN KÖYLÜLERİNİN KALKINMALARININ DESTEKLENMESİ HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "2924",
+        "madde": [
+          "20"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y28",
+      "yonetmelik_kimlik": "bky-103007",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y28",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 479,
+      "onerme_tr": "200915169 sayılı Yönetmelik m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 3056 sayılı Kanun m. 2 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama yok (yollama yokluğu kanıtlı değil) ∧ 200915169 sayılı Yönetmelik m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 3056 sayılı Kanun m. 33 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:200915169_5",
+        "madde": "2",
+        "yonetmelik_ad": "KAMU HİZMETLERİNİN SUNUMUNDA UYULACAK USUL VE ESASLARA İLİŞKİN YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3056",
+        "madde": [
+          "2",
+          "33"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y29",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y29",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 484,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 130 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 51 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "130",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "51"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y30",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y30",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 488,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 18 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 5 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "18",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "5"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y31",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y31",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 492,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 34 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 9 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "34",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "9"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y32",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y32",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 496,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 42 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 46 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "42",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "46"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y33",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y33",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 500,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 44 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 4 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "44",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "4"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y34",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y34",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 504,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 44 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 49 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "44",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "49"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y35",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y35",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 508,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 56 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 46 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "56",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "46"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y36",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y36",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 512,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 91 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 4 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "91",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "4"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y37",
+      "yonetmelik_kimlik": "bky-103209",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y37",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 516,
+      "onerme_tr": "8913838 sayılı Yönetmelik m. 91 (yürürlükte yönetmelik maddesi) atıf listesinde 3285 sayılı Kanun m. 41 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5996 m. 48/3) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8913838_5",
+        "madde": "91",
+        "yonetmelik_ad": "HAYVAN SAĞLIĞI VE ZABITASI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "3285",
+        "madde": [
+          "41"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y38",
+      "yonetmelik_kimlik": "cby-116960",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y38",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 520,
+      "onerme_tr": "3584 sayılı CB Yönetmeliği m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 4703 sayılı Kanun m. 14 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (7223 m. 25/2) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:3584_5",
+        "madde": "3",
+        "yonetmelik_ad": "ENERJİ ETİKETLEMESİ ÇERÇEVE YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "4703",
+        "madde": [
+          "14"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y39",
+      "yonetmelik_kimlik": "cby-116746",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y39",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 524,
+      "onerme_tr": "20122665 sayılı CB Yönetmeliği m. 1 (yürürlükte yönetmelik maddesi) atıf listesinde 4954 sayılı Kanun m. 24 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:20122665_5",
+        "madde": "1",
+        "yonetmelik_ad": "SÖZLEŞMELİ PERSONELE EK ÖDEME YAPILMASINA DAİR KARAR"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "4954",
+        "madde": [
+          "24"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y40",
+      "yonetmelik_kimlik": "bky-103257",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y40",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 528,
+      "onerme_tr": "8610942 sayılı Yönetmelik m. 1 (yürürlükte yönetmelik maddesi) atıf listesinde 5422 sayılı Kanun m. 4 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5520 geçici m. 1/5) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:8610942_5",
+        "madde": "1",
+        "yonetmelik_ad": "OKUL;KREŞ,SPOR,YURT VE SAĞLIK TESİSLERİ İLE BİLİMSEL ARAŞTIRMA VE GELİŞTİRME FAALİYETLERİNDE BULUNAN KURUM VE KURULUŞLARA YAPILACAK BAĞIŞ VE YARDIMLAR HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "5422",
+        "madde": [
+          "4"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y41",
+      "yonetmelik_kimlik": "bky-103027",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y41",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 532,
+      "onerme_tr": "836620 sayılı Yönetmelik m. 1 (yürürlükte yönetmelik maddesi) atıf listesinde 5590 sayılı Kanun m. 86 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5174 m. 103) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:836620_5",
+        "madde": "1",
+        "yonetmelik_ad": "TİCARET VE SANAYİ ODALARI, TİCARET ODALARI, SANAYİ ODALARI, DENİZ TİCARET ODALARI VE TİCARET BORSALARI BİRLİĞİ PERSONEL YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "5590",
+        "madde": [
+          "86"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y42",
+      "yonetmelik_kimlik": "bky-103027",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y42",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 536,
+      "onerme_tr": "836620 sayılı Yönetmelik m. 34 (yürürlükte yönetmelik maddesi) atıf listesinde 5590 sayılı Kanun m. 85 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5174 m. 103) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:836620_5",
+        "madde": "34",
+        "yonetmelik_ad": "TİCARET VE SANAYİ ODALARI, TİCARET ODALARI, SANAYİ ODALARI, DENİZ TİCARET ODALARI VE TİCARET BORSALARI BİRLİĞİ PERSONEL YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "5590",
+        "madde": [
+          "85"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y43",
+      "yonetmelik_kimlik": "bky-103199",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y43",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 540,
+      "onerme_tr": "946101 sayılı Yönetmelik m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 5590 sayılı Kanun m. 86 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (5174 m. 103) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:946101_5",
+        "madde": "2",
+        "yonetmelik_ad": "TİCARET VE SANAYİ ODALARI,TİCARET ODALARI,SANAYİ ODALARI,DENİZ TİCARET ODALARI, TİCARET BORSALARI VE TÜRKİYE TİCARET,SANAYİ,DENİZ TİCARET ODALARI VE TİCARET BORSALARI BİRLİĞİ PERSONEL SİCİL YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "5590",
+        "madde": [
+          "86"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y44",
+      "yonetmelik_kimlik": "cby-116820",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y44",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 544,
+      "onerme_tr": "911779 sayılı CB Yönetmeliği m. 8 (yürürlükte yönetmelik maddesi) atıf listesinde 6762 sayılı Kanun m. 1467 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (6103 m. 7) hedefi kapsıyor",
+      "sonuc": "kanunMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:911779_5",
+        "madde": "8",
+        "yonetmelik_ad": "ATEŞLİ SİLAHLAR VE BIÇAKLAR İLE DİĞER ALETLER HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "6762",
+        "madde": [
+          "1467"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y45",
+      "yonetmelik_kimlik": "cby-117057",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y45",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 548,
+      "onerme_tr": "848345 sayılı CB Yönetmeliği m. 35 (yürürlükte yönetmelik maddesi) atıf listesinde 178 sayılı KHK m. 13 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "belgeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:848345_5",
+        "madde": "35",
+        "yonetmelik_ad": "KAMU KONUTLARI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "178",
+        "madde": [
+          "13"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y46",
+      "yonetmelik_kimlik": "cby-117057",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y46",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 552,
+      "onerme_tr": "848345 sayılı CB Yönetmeliği m. 6 (yürürlükte yönetmelik maddesi) atıf listesinde 178 sayılı KHK m. 13 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "belgeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:848345_5",
+        "madde": "6",
+        "yonetmelik_ad": "KAMU KONUTLARI YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "178",
+        "madde": [
+          "13"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y47",
+      "yonetmelik_kimlik": "bky-103259",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y47",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 556,
+      "onerme_tr": "859898 sayılı Yönetmelik m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 189 sayılı KHK m. 15 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama yok (yollama yokluğu kanıtlı değil)",
+      "sonuc": "belgeMulga",
+      "atif_sonucu": "kopuk",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:859898_5",
+        "madde": "2",
+        "yonetmelik_ad": "DİPLOMATİK TEMSİLCİLİKLERDE DİPLOMATİK STATÜYÜ, KONSOLOSLOKLARDA KONSOLOSLUK MEMURU STATÜSÜNÜ HAİZ PERSONEL İLE İLGİLİ PROTOKOL ESASLARI HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "189",
+        "madde": [
+          "15"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y48",
+      "yonetmelik_kimlik": "bky-103284",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y48",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 560,
+      "onerme_tr": "848029 sayılı Yönetmelik m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 190 sayılı KHK m. 6 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (2 sayılı CBK m. 15) hedefi kapsıyor ∧ 848029 sayılı Yönetmelik m. 2 (yürürlükte yönetmelik maddesi) atıf listesinde 190 sayılı KHK m. 8 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (2 sayılı CBK m. 15) hedefi kapsıyor",
+      "sonuc": "belgeMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:848029_5",
+        "madde": "2",
+        "yonetmelik_ad": "KADRO İHDASI, SERBEST BIRAKMA VE KADRO DEĞİŞİKLİĞİ İLE KADROLARIN KULLANIM USUL VE ESASLARI HAKKINDA YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "190",
+        "madde": [
+          "6",
+          "8"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y49",
+      "yonetmelik_kimlik": "cby-116892",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y49",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 565,
+      "onerme_tr": "1025 sayılı CB Yönetmeliği m. 3 (yürürlükte yönetmelik maddesi) atıf listesinde 217 sayılı KHK m. 2 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (375 sayılı KHK geçici m. 30 (703/179 ile eklendi)) hedefi kapsıyor",
+      "sonuc": "belgeMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:1025_5",
+        "madde": "3",
+        "yonetmelik_ad": "KURUMLAR ARASI GEÇİCİ GÖREVLENDİRME YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "217",
+        "madde": [
+          "2"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y50",
+      "yonetmelik_kimlik": "cby-116750",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y50",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 569,
+      "onerme_tr": "715754 sayılı CB Yönetmeliği m. 9 (yürürlükte yönetmelik maddesi) atıf listesinde 217 sayılı KHK m. 2 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (375 sayılı KHK geçici m. 30 (703/179 ile eklendi)) hedefi kapsıyor",
+      "sonuc": "belgeMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:715754_5",
+        "madde": "9",
+        "yonetmelik_ad": "SÖZLEŞMELİ PERSONEL ÇALIŞTIRILMASINA İLİŞKİN ESASLAR"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "217",
+        "madde": [
+          "2"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y51",
+      "yonetmelik_kimlik": "cby-116750",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y51",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 573,
+      "onerme_tr": "715754 sayılı CB Yönetmeliği ek m. 9 (yürürlükte yönetmelik maddesi) atıf listesinde 217 sayılı KHK m. 2 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (375 sayılı KHK geçici m. 30 (703/179 ile eklendi)) hedefi kapsıyor",
+      "sonuc": "belgeMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:715754_5",
+        "madde": "EK 9",
+        "yonetmelik_ad": "SÖZLEŞMELİ PERSONEL ÇALIŞTIRILMASINA İLİŞKİN ESASLAR"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "217",
+        "madde": [
+          "2"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y52",
+      "yonetmelik_kimlik": "kky-328529",
+      "teorem_adi": null,
+      "dosya": null,
+      "satir": null,
+      "onerme_tr": null,
+      "sonuc": null,
+      "atif_sonucu": null,
+      "kaynak": {
+        "tur": "KKY",
+        "kanun": "KKY:40858_5",
+        "madde": "6",
+        "yonetmelik_ad": "TARIM VE ORMAN BAKANLIĞI TAŞRA TEŞKİLATI PERSONELİNİN YER DEĞİŞTİRME YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "217",
+        "madde": [
+          "2"
+        ]
+      },
+      "varsayimlar": null,
+      "kanit_disi": null,
+      "teorem_yok_nedeni": "ikinci_okumada_gorus_ayriligi"
+    },
+    {
+      "kimlik": "ML-Y53",
+      "yonetmelik_kimlik": "bky-103027",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y53",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 577,
+      "onerme_tr": "836620 sayılı Yönetmelik m. 21 (yürürlükte yönetmelik maddesi) atıf listesinde 217 sayılı KHK m. 2 var; hedef veri gününde mülga (norm bütünüyle); kayıtlı yollama (375 sayılı KHK geçici m. 30 (703/179 ile eklendi)) hedefi kapsıyor",
+      "sonuc": "belgeMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:836620_5",
+        "madde": "21",
+        "yonetmelik_ad": "TİCARET VE SANAYİ ODALARI, TİCARET ODALARI, SANAYİ ODALARI, DENİZ TİCARET ODALARI VE TİCARET BORSALARI BİRLİĞİ PERSONEL YÖNETMELİĞİ"
+      },
+      "hedef": {
+        "tur": "khk",
+        "kanun": "217",
+        "madde": [
+          "2"
+        ]
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y54",
+      "yonetmelik_kimlik": "cby-347844",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y54",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 581,
+      "onerme_tr": "85488 sayılı CB Yönetmeliği m. 10 (yürürlükte yönetmelik maddesi) atıf listesinde 506 sayılı Kanun m. 3 var; hedef veri gününde mülga; kayıtlı yollama (5510 m. 104) hedefi kapsıyor",
+      "sonuc": "maddeMulga",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "CB_YONETMELIK",
+        "kanun": "CB_YONETMELIK:85488_5",
+        "madde": "10",
+        "yonetmelik_ad": "TÜRK SOYLU YABANCILARIN TÜRKİYE'DE MESLEK VE SANATLARINI SERBESTÇE YAPABİLMELERİNE, KAMU VEYA ÖZEL KURUM, KURULUŞ VEYA İŞYERLERİNDE ÇALIŞTIRILABİLMELERİNE DAİR KANUNUN UYGULANMASI HAKKINDAKİ YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "506",
+        "madde": "3"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    },
+    {
+      "kimlik": "ML-Y55",
+      "yonetmelik_kimlik": "bky-103371",
+      "teorem_adi": "Mevzuat.Hukuk.Yonetmelik.Teorem.ml_y55",
+      "dosya": "MevzuatLean/Gen/YonetmelikTeoremleri.lean",
+      "satir": 585,
+      "onerme_tr": "72775 sayılı Yönetmelik m. 11 (yürürlükte yönetmelik maddesi) atıf listesinde 5237 sayılı Kanun m. 516 var; hedef veri gününde tam madde dizininde yok; kayıtlı yollama (5252 m. 3/1) hedefi kapsıyor",
+      "sonuc": "maddeYok",
+      "atif_sonucu": "yollamaylaCozuldu",
+      "kaynak": {
+        "tur": "YONETMELIK",
+        "kanun": "YONETMELIK:72775_5",
+        "madde": "11",
+        "yonetmelik_ad": "155 SAYILI KANUNA GÖRE HAZIRLANAN HARİTA VE PLANLARA AİT İŞARETLERİN KORUNMASI HAKKINDAKİ YÖNETMELİK"
+      },
+      "hedef": {
+        "tur": "kanun",
+        "kanun": "5237",
+        "madde": "516"
+      },
+      "varsayimlar": [
+        "Kaynak ve hedef maddelerin durumu güncel metindeki mülga/iptal notlarından (scan.isrep ve yalnız nottan oluşan gövde) okunur; olaylar tarihsiz olarak veri gününden önce gerçekleşmiş sayılır.",
+        "Kaynak hükmün atıf listesi bu betiğin düzenli ifadeleriyle çıkarılır; çıkarım hatası teoremle yakalanmaz.",
+        "tamListe = true olan hedef normda madde dizini HEAD başlık ayrıştırmasından gelir; ayrıştırıcının kaçırdığı başlık varsa yokluk iddiası yanlış olabilir.",
+        "Norm listesi ve yollama listesi tam değildir (normListesiTam = false, yollamaListesiTam = false).",
+        "Bütünüyle mülga kanun/KHK bilgisi hedefin aktif külliyatta bulunmamasına ve kaldıran hükmün külliyatta doğrulanan alıntısına dayanır."
+      ],
+      "kanit_disi": [
+        "Atıf cümlesinin hukuken gerçekten bu hedefi kastettiği (numara çakışması, ad ile atıf, anlam kayması).",
+        "Kayıtlı yollamanın bu yönetmelik atfını hukuken kapsadığı ve yeni karşılığın hangi hüküm olduğu.",
+        "Kayıtlı yollama yoksa hukuken yollama bulunmadığı (yalnız mevcut tarama; kanıtlanmış değil).",
+        "Yönetmelik hükmünün hukuki geçersizliği, uygulanabilirliği veya idari yargı sonucu.",
+        "Fıkra ve bent düzeyi (modelde madde düzeyinde doğrulanır)."
+      ]
+    }
+  ]
+}

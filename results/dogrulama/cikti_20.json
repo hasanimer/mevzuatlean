@@ -1,0 +1,443 @@
+[
+ {
+  "id": 935,
+  "karar": "sahte",
+  "neden": "1319 m. 41 bir yürürlükten kaldırma listesidir (“Aşağıda yazılı kanunlarla ... hükümler 1/3/1972 tarihinden itibaren yürürlükten kaldırılmıştır”); “50, 51, 53, ila 62, 77 ve 78” aralıklı listesi VUK 50-62’nin kaldırılmasının kendisidir. Kaynak kaldırma maddesi ve aralık atfı olduğundan canlı atıf değil.",
+  "alinti_atif": "3. 213 sayılı Vergi Usul Kanununun 50, 51, 53, ila 62, 77 ve 78 inci maddeleri,",
+  "alinti_mulga": "Madde 56 – 62 – (Mülga: 29/7/1970-1319/41 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 936,
+  "karar": "sahte",
+  "neden": "2577 m. 63 kaldırma/geçiş hükmünün kendisidir: VUK 379-412’nin vergi mahkemeleri göreve başlayınca yürürlükten kalkacağını söyler (VUK’ta “Madde 380 – 412” başlığı bu hükme dayanılarak mülga gösterilmiştir). Kaynak kaldırma maddesi ve aralık atfı olduğundan canlı atıf değil.",
+  "alinti_atif": "Vergi Usul Kanununun Vergi uyuşmazlıklarına ilişkin 379 ila 412 nci madde hükümleri, bu Kanunla kurulan vergi mahkemelerinin göreve başladıkları tarihte yürürlükten kalkar.",
+  "alinti_mulga": "Madde 380 – 412 – (6/1/1982 tarihli ve 2577 sayılı Kanunun 63 üncü maddesi gereğince bu Kanuna göre kurulan vergi mahkemelerinin göreve başladıkları tarihten itibaren mülgadır.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 985,
+  "karar": "gercek_yollamali",
+  "neden": "5015 m. 11 (b) “406 sayılı Telgraf ve Telefon Kanununun 11 inci maddesi hükmü uygulanmaz” diyor; 406’nın 5-16. maddeleri 5809/66 ile mülgadır ve 5015’te ibare hâlâ duruyor. 5809 m. 65 genel yollaması (406’ya yapılan atıflar konuları itibariyle 5809’a yapılmış sayılır) var.",
+  "alinti_atif": "İletim hatları ve bunların ayrılmaz parçası olan diğer tesisler hakkında 406 sayılı Telgraf ve Telefon Kanununun 11 inci maddesi hükmü uygulanmaz.",
+  "alinti_mulga": "Madde 5 ilâ 16 – (Mülga: 5/11/2008-5809/66 md.)",
+  "mulga_eden": "5809/66",
+  "yollama": {
+   "hukum": "5809 m. 65",
+   "alinti": "Diğer mevzuatta, hizmet alanları itibariyle, 4/2/1924 tarihli ve 406 sayılı Telgraf ve Telefon Kanunu ve 5/4/1983 tarihli ve 2813 sayılı Telsiz Kanununa yapılan atıflar ile bu kanunların kendi içinde yapılan atıflar, konuları itibariyle bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1000,
+  "karar": "sahte",
+  "neden": "Köy Kanunu m. 74 yürürlüktedir (gönüllü/güvenlik korucusu görevlendirmesi). Ayrıştırıcı başlığı bulamamış: ham metinde “Madde 74 [5] –” biçiminde araya dipnot imi girmiş; hedef madde var ve mülga değil.",
+  "alinti_atif": "442 sayılı Kanunun 74 üncü maddesinin ikinci fıkrası gereğince güvenlik korucusu olarak görevlendirilenler, 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1001,
+  "karar": "sahte",
+  "neden": "Köy Kanunu m. 74 yürürlüktedir (gönüllü/güvenlik korucuları). Ayrıştırıcı başlığı bulamamış: ham metinde “Madde 74 [5] –” biçiminde araya dipnot imi girmiş; hedef madde var ve mülga değil.",
+  "alinti_atif": "442 sayılı Köy Kanununun 74 üncü maddesine göre, mülki amirlerce gönüllü korucu olarak tespit edilen kişiler ile halen geçici köy korucusu olarak görev yapanlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1017,
+  "karar": "sahte",
+  "neden": "“41/H maddesi” 5395’in kendi maddesidir (Çocuk Koruma Kanunu m. 41/H, 7343/46 ile eklenmiş, yürürlükte; uzman ve öğretmenlere ücreti düzenler). 492 sayılı Kanun, cümledeki 3717 sayılı Kanunun uzun adından yanlış çözülmüş; hedef kanun yanlış.",
+  "alinti_atif": "uzman ve öğretmenlere ise 41/H maddesinde belirtilen esaslara göre ücret ödenir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1018,
+  "karar": "sahte",
+  "neden": "“2/A maddesi” 492 sayılı Harçlar Kanununun değil, adında 492’yi anan 3717 sayılı Kanunun maddesidir (3717 m. 2/A, KHK/666 m. 1 ile mülga); üstelik 15/5/2004-15/7/2006 arasında yapılmış ödemelere ilişkin tarihsel atıftır. Hedef kanun yanlış çözülmüş; canlı atıf değil.",
+  "alinti_atif": "3717 sayılı Adli Personel ile Devlet Davalarını Takip Edenlere Yol Gideri ve Tazminat Verilmesi ile 492 sayılı Harçlar Kanununun Bir Maddesinin Yürürlükten Kaldırılması Hakkında Kanunun 2/A maddesi uyarınca 15/5/2004-15/7/2006 tarihleri arasında yapılan ödemeler",
+  "alinti_mulga": "Madde 2/A – (Ek: 18/5/2004-5172/2 md.; Mülga: 11/10/2011-KHK-666/1 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1021,
+  "karar": "sahte",
+  "neden": "Atıf 506’nın “geçici 20 nci maddesi”ne; ayrıştırıcı bunu düz “20” diye aramış. 506 Geçici Madde 20 (banka, sigorta vb. sandıklar) metinde yürürlüktedir, mülga değil (5510 m. 106 bu maddeyi kaldırma kapsamı dışında bırakmış, devir işlemleri bitince kalkacağını öngörmüştür).",
+  "alinti_atif": "Kanunla kurulan emekli sandıkları ile 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesinde belirtilen sandıklar tarafından ödenen emekli, maluliyet, dul ve yetim aylıkları",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1022,
+  "karar": "sahte",
+  "neden": "Atıf 506’nın “geçici 20 nci maddesi”ne; ayrıştırıcı bunu düz “20” diye aramış. 506 Geçici Madde 20 (banka, sigorta vb. sandıklar) metinde yürürlüktedir, mülga değil (5510 m. 106 bu maddeyi kaldırma kapsamı dışında bırakmış, devir işlemleri bitince kalkacağını öngörmüştür).",
+  "alinti_atif": "506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesinde belirtilen sandıklar tarafından ödenen aylıkların toplamı, en yüksek Devlet memuruna çalışılan süreye bağlı olarak ödenen tutardan fazla ise",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1072,
+  "karar": "gercek_yollamali",
+  "neden": "991 Ek 2 işleyen bir hükümdür: emekli aylığı kesilenler hakkında “506 sayılı Sosyal Sigortalar Kanununun 63 üncü maddesine göre işlem yapılır”; 506 m. 63 “Madde 1 ilâ 96” aralığında 5510/106 ile mülgadır ve 991’de güncelleme yoktur. 5510 m. 104 genel yollaması var.",
+  "alinti_atif": "Bu durumda olanlar hakkında 506 sayılı Sosyal Sigortalar Kanununun 63 üncü maddesine göre işlem yapılır.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m. 104",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1019,
+  "karar": "gercek_yollamali",
+  "neden": "1136 m. 190’un son cümlesi (4667/92 ile eklenmiş) “506 sayılı ... Kanununun 140 ıncı maddesi hükmü barolar hakkında uygulanmaz” der; 506 m. 140 “Madde 98 ilâ 140” aralığında 5510/106 ile mülgadır, Avukatlık K. 190 ise 5510/106’nın kaldırdığı Avukatlık Kanunu maddeleri (186-188, 191) arasında değildir. 5510 m. 104 genel yollaması var.",
+  "alinti_atif": "17.7.1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun 140 ıncı maddesi hükmü barolar hakkında uygulanmaz.",
+  "alinti_mulga": "Madde 98 ilâ 140 - (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m. 104",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1020,
+  "karar": "gercek_yollamali",
+  "neden": "1475 m. 14, 5. bent (kıdem tazminatı; 4447/45 ile eklenmiş) “506 Sayılı Kanunun 60 ıncı maddesinin birinci fıkrasının (A) bendinin (a) ve (b) alt bentleri”ne atıf yapar; 506 m. 60 “Madde 1 ilâ 96” aralığında 5510/106 ile mülgadır (aynı bentte anılan Geçici 81 ise yürürlüktedir). 5510 m. 104 genel yollaması var.",
+  "alinti_atif": "506 Sayılı Kanunun 60 ıncı maddesinin birinci fıkrasının (A) bendinin (a) ve (b) alt bentlerinde öngörülen yaşlar dışında kalan diğer şartları",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m. 104",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1023,
+  "karar": "gercek_yollamali",
+  "neden": "3308 m. 25 (6764/45 ile 2016’da değiştirilmiş madde) “506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz” diyor; 506 m. 23 “Madde 1 ilâ 96” aralığında 5510/106 ile mülgadır. 5510 m. 104 genel yollaması var; 3308’de atıf güncellenmemiş.",
+  "alinti_atif": "mesleki ve teknik eğitim okul ve kurumlarında alan eğitimine başlayan öğrenciler hakkında 506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m. 104",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1024,
+  "karar": "gercek_yollamali",
+  "neden": "3308 m. 25 (6764/45 ile 2016’da değiştirilmiş madde) “506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz” diyor; 506 m. 24 “Madde 1 ilâ 96” aralığında 5510/106 ile mülgadır. 5510 m. 104 genel yollaması var; 3308’de atıf güncellenmemiş.",
+  "alinti_atif": "mesleki ve teknik eğitim okul ve kurumlarında alan eğitimine başlayan öğrenciler hakkında 506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m. 104",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1025,
+  "karar": "gercek_yollamali",
+  "neden": "3308 m. 25 (6764/45 ile 2016’da değiştirilmiş madde) “506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz” diyor; 506 m. 35 “Madde 1 ilâ 96” aralığında 5510/106 ile mülgadır. 5510 m. 104 genel yollaması var; 3308’de atıf güncellenmemiş.",
+  "alinti_atif": "mesleki ve teknik eğitim okul ve kurumlarında alan eğitimine başlayan öğrenciler hakkında 506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m. 104",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1026,
+  "karar": "gercek_yollamali",
+  "neden": "3308 m. 25 (6764/45 ile 2016’da değiştirilmiş madde) “506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz” diyor; 506 m. 42 “Madde 1 ilâ 96” aralığında 5510/106 ile mülgadır. 5510 m. 104 genel yollaması var; 3308’de atıf güncellenmemiş.",
+  "alinti_atif": "mesleki ve teknik eğitim okul ve kurumlarında alan eğitimine başlayan öğrenciler hakkında 506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m. 104",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1027,
+  "karar": "sahte",
+  "neden": "“2 nci madde” 506’nın değil 4247’nin kendi 2. maddesidir (kamu kuruluşlarının borçlarını düzenler); cümlede 506’dan yalnızca Ek 24 anılıyor. Ayrıştırıcı iç atfı 506 m. 2 sanmış (yanlış hedef).",
+  "alinti_atif": "506 sayılı Kanunun Ek 24 üncü maddesine göre sosyal yardım zammı borçları bulunan ve 2 nci madde dışında kalan diğer kuruluşlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1028,
+  "karar": "sahte",
+  "neden": "4247 m. 1, 31/12/1996’ya kadar tahakkuk eden prim borçlarını yapılandıran 1997 tarihli süreli bir af hükmüdür; 506 m. 80 “1 Ocak 1997 tarihinden itibaren” diye bilinçli ve tarihsel olarak anılıyor. Bilinçli geçiş/tarihsel atıf olduğundan canlı atıf değil (506 m. 80 sonradan 5510/106 ile mülga olmuştur).",
+  "alinti_atif": "Bu maddede belirtilen esaslar ve süreler içerisinde ödenmeyen primler ile ilgili olarak 1 Ocak 1997 tarihinden itibaren 506 sayılı Sosyal Sigortalar Kanununun 80 inci maddesinin hükümleri uygulanır.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1029,
+  "karar": "gercek_yollamali",
+  "neden": "4572 m. 8 son cümlesi 506 sayılı Kanunun “ek 24 üncü maddesi”ne atıf yapar (aday numarası düz “24” diye ayrıştırılmış; gerçek hedef Ek Madde 24); 506 Ek Madde 24 5510/106 ile mülgadır. 5510 m. 104 genel yollaması var.",
+  "alinti_atif": "17.7.1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun ek 24 üncü maddesi ve bu Kanun kapsamındaki kooperatif ve birliklerin denetim kurulu üyeliklerine Devlet memurları arasından seçilenler için",
+  "alinti_mulga": "Ek Madde 24 – (6/3/1981 - 2422/17 md. ile gelen Ek 5 inci md. hükmü olup, 1/2/1989 tarih ve 3520 sayılı Kanun ile madde numarası teselsül ettirilmiştir.; Mülga: 31/5/2006-5510/106 md. )",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m. 104",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1030,
+  "karar": "sahte",
+  "neden": "Atıf 506’nın “geçici 20 nci maddesi”ne; ayrıştırıcı bunu düz “20” diye aramış. 506 Geçici Madde 20 (banka, sigorta vb. sandıklar) metinde yürürlüktedir, mülga değil (5510 m. 106 bu maddeyi kaldırma kapsamı dışında bırakmış, devir işlemleri bitince kalkacağını öngörmüştür).",
+  "alinti_atif": "17/7/1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi kapsamında kurulmuş olan sandıkların iştirakçisi olarak çalışmaya başlayanlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1031,
+  "karar": "sahte",
+  "neden": "Atıf 506’nın “geçici 20 nci maddesi”ne; ayrıştırıcı bunu düz “20” diye aramış. 506 Geçici Madde 20 (banka, sigorta vb. sandıklar) metinde yürürlüktedir, mülga değil (5510 m. 106 bu maddeyi kaldırma kapsamı dışında bırakmış, devir işlemleri bitince kalkacağını öngörmüştür).",
+  "alinti_atif": "506 sayılı Kanunun geçici 20 nci maddesi kapsamında kurulmuş olan sandıkların iştirakçisi olan çalışanlar için bu çalışanların bağlı bulunduğu sandığa",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1032,
+  "karar": "sahte",
+  "neden": "Atıf 506’nın “geçici 20 nci maddesi”ne; ayrıştırıcı bunu düz “20” diye aramış. 506 Geçici Madde 20 (banka, sigorta vb. sandıklar) metinde yürürlüktedir, mülga değil (5510 m. 106 bu maddeyi kaldırma kapsamı dışında bırakmış, devir işlemleri bitince kalkacağını öngörmüştür).",
+  "alinti_atif": "Bankalar, Sosyal Güvenlik Kurumu, 506 sayılı Kanunun geçici 20 nci maddesi kapsamındaki sandıklar ile bunların ilgili bulundukları kuruluşlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1033,
+  "karar": "sahte",
+  "neden": "4958 m. 57 kaldırma maddesidir: 506’nın anılan hükümleri “yürürlükten kaldırılmıştır/kalkar” diye sayılıyor; kaldıran kanunun kendi maddesi olduğundan canlı atıf değil. Ayrıca “3 üncü maddesinin (I) numaralı fıkrasının (I) ve (L) bendi” gibi fıkra/bent işaretleri madde numarası değil.",
+  "alinti_atif": "506 sayılı Sosyal Sigortalar Kanununun 3 üncü maddesinin (I) numaralı fıkrasının (I) ve (L) bendi ve (II) numaralı fıkrasının (A) ve (D) bentleri",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1034,
+  "karar": "sahte",
+  "neden": "4958 m. 57 kaldırma maddesidir: 506’nın anılan hükümleri “yürürlükten kaldırılmıştır/kalkar” diye sayılıyor; kaldıran kanunun kendi maddesi olduğundan canlı atıf değil.",
+  "alinti_atif": "130 uncu maddesinin ikinci fıkrası, ek 15 inci maddesi ve 4447 sayılı İşsizlik Sigortası Kanununun 59 uncu maddesinin ikinci fıkrası bu Kanunun yürürlüğe girdiği tarihte yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "Madde 98 ilâ 140 - (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1035,
+  "karar": "sahte",
+  "neden": "5073 m. 1, 2004 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 76’ya yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun geçici 76 ncı maddesine göre yapılan telafi edici ödemeler 2004 yılı Ocak ayı ödeme döneminden itibaren % 10 oranında",
+  "alinti_mulga": "Geçici Madde 76 – (Ek: 7/3/1991 - 3702/1 md. ; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1036,
+  "karar": "sahte",
+  "neden": "5073 m. 1, 2004 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 82’ye yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun 55, 61, 67 ve geçici 82 nci maddelerine göre 2004 yılı Ocak ayı itibarıyla hesaplanan aylık tutarları",
+  "alinti_mulga": "Geçici Madde 82 – (25/8/1999 - 4447/17 md. ; Mülga: 31/5/2006-5510/106 md. )",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1037,
+  "karar": "sahte",
+  "neden": "5073 m. 1, 2004 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 ek 38’e yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun ek 38 inci maddesi hükümleri; 2004 yılında malullük veya yaşlılık aylığı bağlanması talebinde bulunan sigortalılar",
+  "alinti_mulga": "Ek Madde 38 – (Ek: 25/8/1999 - 4447/16 md.; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1038,
+  "karar": "sahte",
+  "neden": "5073 m. 1, 2004 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 82’ye yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "ölen sigortalıların hak sahiplerinin 506 sayılı Kanunun geçici 82 nci maddesine göre 2004 yılı Ocak ayı itibarıyla hesaplanan aylıkları",
+  "alinti_mulga": "Geçici Madde 82 – (25/8/1999 - 4447/17 md. ; Mülga: 31/5/2006-5510/106 md. )",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1039,
+  "karar": "sahte",
+  "neden": "5073 m. 1, 2004 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 ek 44’e yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "son takvim ayı 2004 yılına ait olanların gelirlerinin artırılmasında 506 sayılı Kanunun ek 44 üncü maddesi hükümleri uygulanmaz.",
+  "alinti_mulga": "Ek Madde 44 - (Ek:29/7/2003-4958/53 md.; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1040,
+  "karar": "sahte",
+  "neden": "5073 m. 17 kaldırma maddesidir: 506’nın anılan hükümleri “yürürlükten kaldırılmıştır/kalkar” diye sayılıyor; kaldıran kanunun kendi maddesi olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun 60 ıncı maddesinin (C) bendinin son paragrafı, 24.12.2003 tarihli ve 5027 sayılı 2004 Malî Yılı Bütçe Kanununun 49 uncu maddesinin (h) bendinin ikinci, üçüncü ve dördüncü paragrafları ile (r) bendi bu Kanunun yayımı tarihinde",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1041,
+  "karar": "sahte",
+  "neden": "5282 m. 1, 2005 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 76’ya yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun geçici 76 ncı maddesine göre yapılan telafi edici ödemeler, 2004 yılı Aralık ayı ödeme dönemi itibariyle",
+  "alinti_mulga": "Geçici Madde 76 – (Ek: 7/3/1991 - 3702/1 md. ; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1042,
+  "karar": "sahte",
+  "neden": "5282 m. 1, 2005 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 82’ye yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun 55, 61, 67 ve geçici 82 nci maddelerine göre 2005 yılı Ocak ayı itibarıyla hesaplanan aylık tutarları",
+  "alinti_mulga": "Geçici Madde 82 – (25/8/1999 - 4447/17 md. ; Mülga: 31/5/2006-5510/106 md. )",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1043,
+  "karar": "sahte",
+  "neden": "5282 m. 1, 2005 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 ek 38’e yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun ek 38 inci maddesi hükümleri; 2005 yılında malûllük veya yaşlılık aylığı bağlanması talebinde bulunan sigortalılar",
+  "alinti_mulga": "Ek Madde 38 – (Ek: 25/8/1999 - 4447/16 md.; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1044,
+  "karar": "sahte",
+  "neden": "5282 m. 1, 2005 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 82’ye yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "ölen sigortalıların hak sahiplerinin 506 sayılı Kanunun geçici 82 nci maddesine göre 2005 yılı Ocak ayı itibarıyla hesaplanan aylıkları",
+  "alinti_mulga": "Geçici Madde 82 – (25/8/1999 - 4447/17 md. ; Mülga: 31/5/2006-5510/106 md. )",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1045,
+  "karar": "sahte",
+  "neden": "5282 m. 1, 2005 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 ek 44’e yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "son takvim ayı 2005 yılına ait olanların gelirlerinin artırılmasında 506 sayılı Kanunun ek 44 üncü maddesi hükümleri uygulanmaz.",
+  "alinti_mulga": "Ek Madde 44 - (Ek:29/7/2003-4958/53 md.; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1046,
+  "karar": "sahte",
+  "neden": "5283 m. 9’da 506 m. 33 (C) ve m. 123 “hariç” tutularak diğer kurumların sağlık hizmeti hükümleri yürürlükten kaldırılıyor; kaldırma/geçiş maddesi ve 2005 tarihli bilinçli istisna olduğundan canlı atıf değil (ayrıca “33 üncü maddesinin (C) bendi” bent işaretidir).",
+  "alinti_atif": "506 sayılı Sosyal Sigortalar Kanununun 33 üncü maddesinin (C) bendi ile 123 üncü maddesinin ikinci fıkrası ve Sosyal Sigortalar Kurumunun sağlık hizmeti satın almasına ilişkin hükümleri hariç",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1047,
+  "karar": "sahte",
+  "neden": "5283 m. 9’da 506 m. 33 (C) ve m. 123 “hariç” tutularak diğer kurumların sağlık hizmeti hükümleri yürürlükten kaldırılıyor; kaldırma/geçiş maddesi ve 2005 tarihli bilinçli istisna olduğundan canlı atıf değil (ayrıca “123 üncü maddesinin ikinci fıkrası” fıkra işaretidir).",
+  "alinti_atif": "123 üncü maddesinin ikinci fıkrası ve Sosyal Sigortalar Kurumunun sağlık hizmeti satın almasına ilişkin hükümleri hariç, bu Kanun kapsamına giren Bakanlık dışındaki kurum ve kuruluşların mevzuatında yer alan sağlık hizmeti sunumuna ilişkin hükümler yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "Madde 98 ilâ 140 - (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1048,
+  "karar": "sahte",
+  "neden": "5378 m. 50 kaldırma maddesidir (506 ek 37, TTK 668/3 ve BK 14/son “yürürlükten kaldırılmıştır”); Ek Madde 37 de bu madde ile mülga olmuştur. Kaldıran kanunun kendi maddesi olduğundan canlı atıf değil.",
+  "alinti_atif": "17.7.1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun ek 37 nci maddesi, b) 29.6.1956 tarihli ve 6762 sayılı Türk Ticaret Kanununun 668 inci maddesinin üçüncü fıkrası, c) 22.4.1926 tarihli ve 818 sayılı Borçlar Kanununun 14 üncü maddesinin son fıkrası, Yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "Ek Madde 37 – (Ek: 30/5/1997 - KHK - 572/21 md.; Mülga: 1/7/2005 – 5378/50 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1049,
+  "karar": "sahte",
+  "neden": "5454 m. 2, 2006 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 76’ya yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun geçici 76 ncı maddesine göre yapılan telafi edici ödemeler, 2006 yılı Ocak ayı ödeme döneminden itibaren % 3",
+  "alinti_mulga": "Geçici Madde 76 – (Ek: 7/3/1991 - 3702/1 md. ; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1050,
+  "karar": "sahte",
+  "neden": "5454 m. 2, 2006 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 82’ye yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun 55, 61, 67 ve geçici 82 nci maddelerine göre 2006 yılı Ocak ayı itibarıyla hesaplanan aylık tutarları",
+  "alinti_mulga": "Geçici Madde 82 – (25/8/1999 - 4447/17 md. ; Mülga: 31/5/2006-5510/106 md. )",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1051,
+  "karar": "sahte",
+  "neden": "5454 m. 2, 2006 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 ek 38’e yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "506 sayılı Kanunun ek 38 inci maddesi hükümleri; 2006 yılında malûllük veya yaşlılık aylığı bağlanması talebinde bulunan sigortalılar",
+  "alinti_mulga": "Ek Madde 38 – (Ek: 25/8/1999 - 4447/16 md.; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1052,
+  "karar": "sahte",
+  "neden": "5454 m. 2, 2006 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 geçici 82’ye yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "ölen sigortalıların hak sahiplerinin 506 sayılı Kanunun geçici 82 nci maddesine göre 2006 yılı Ocak ayı itibarıyla hesaplanan aylıkları",
+  "alinti_mulga": "Geçici Madde 82 – (25/8/1999 - 4447/17 md. ; Mülga: 31/5/2006-5510/106 md. )",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1053,
+  "karar": "sahte",
+  "neden": "5454 m. 2, 2006 yılı gelir/aylık artışını düzenleyen süreli (belirli ödeme dönemleri arası) bir hükümdür; 506 ek 44’e yapılan atıf o dönemde yürürlükte olan hükme bilinçli, tarihsel atıftır (hedef sonradan 5510/106 ile mülga olmuştur). Süresi dolmuş geçici hüküm olduğundan canlı atıf değil.",
+  "alinti_atif": "son takvim ayı 2006 yılına ait olanların gelirlerinin artırılmasında 506 sayılı Kanunun ek 44 üncü maddesi hükümleri uygulanmaz.",
+  "alinti_mulga": "Ek Madde 44 - (Ek:29/7/2003-4958/53 md.; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1054,
+  "karar": "sahte",
+  "neden": "Atıf 506’nın “geçici 20 nci maddesi”ne; ayrıştırıcı bunu düz “20” diye aramış. 506 Geçici Madde 20 (banka, sigorta vb. sandıklar) metinde yürürlüktedir, mülga değil (5510 m. 106 bu maddeyi kaldırma kapsamı dışında bırakmış, devir işlemleri bitince kalkacağını öngörmüştür).",
+  "alinti_atif": "ile 506 sayılı Kanunun geçici 20 nci maddesinde yer alan sandıklara, sandık iştirakçiliğinin başlama veya sona ermesine ilişkin bildirimi",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1055,
+  "karar": "sahte",
+  "neden": "Atıf 506’nın “geçici 20 nci maddesi”ne; ayrıştırıcı bunu düz “20” diye aramış. 506 Geçici Madde 20 (banka, sigorta vb. sandıklar) metinde yürürlüktedir, mülga değil (5510 m. 106 bu maddeyi kaldırma kapsamı dışında bırakmış, devir işlemleri bitince kalkacağını öngörmüştür).",
+  "alinti_atif": "506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi kapsamındaki sandıklara veya bu Kanuna tâbi olarak malûllük, yaşlılık ve ölüm sigortalarına",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1056,
+  "karar": "sahte",
+  "neden": "Atıf 506’nın “geçici 20 nci maddesi”ne; ayrıştırıcı bunu düz “20” diye aramış. 506 Geçici Madde 20 (banka, sigorta vb. sandıklar) metinde yürürlüktedir, mülga değil (5510 m. 106 bu maddeyi kaldırma kapsamı dışında bırakmış, devir işlemleri bitince kalkacağını öngörmüştür).",
+  "alinti_atif": "17/7/1964 tarihli ve 506 sayılı Kanunun geçici 20 nci maddesine tâbi sandıklara veya bu Kanuna göre ilk defa malûllük, yaşlılık ve ölüm sigortalarına",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ }
+]

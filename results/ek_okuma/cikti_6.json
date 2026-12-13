@@ -1,0 +1,233 @@
+[
+ {
+  "id": "G285",
+  "karar": "gercek_yollamasiz",
+  "neden": "Tüzük süt satış yasağını 1593 m.170'in uygulandığı yerlere bağlıyor; 1593 m.170-172 560 sayılı KHK m.21 ile mülga (5179/37 ile aynen kabul). 5996 m.48/3 yollaması yalnız 5996 ile kaldırılan kanunlara yöneliktir; 1593 m.170 için yollama bulunamadı.",
+  "alinti_atif": "g) 1593 sayılı Umumi Hıfzıssıhha Kanununun 170 inci maddesinin uygulandığı yerlerde çiğ olarak yenilmek üzere satışa çıkarılan pastörize edilmemiş kremalar",
+  "alinti_mulga": "Madde 170 ila 172 - (Mülga: 24/6/1995 - KHK - 560/21 md.; Aynen kabul : 27/5/2004-5179/37 md.)",
+  "mulga_eden": "560 KHK/21 (5179/37)",
+  "yollama": null
+ },
+ {
+  "id": "G286",
+  "karar": "gercek_yollamasiz",
+  "neden": "Tüzük, 1593 m.171'e göre belirlenen koşullara uymayan müesseselerin ürünlerini yasaklıyor; 1593 m.170-172 560 sayılı KHK m.21 ile mülga. Uygulanabilir yollama bulunamadı.",
+  "alinti_atif": "k) 1593 sayılı Umumi Hıfzıssıhha Kanunun 171 inci maddesine göre belirlenen koşullara uymayan müesseselerde hazırlanan süt ve süt ürünleri",
+  "alinti_mulga": "Madde 170 ila 172 - (Mülga: 24/6/1995 - KHK - 560/21 md.; Aynen kabul : 27/5/2004-5179/37 md.)",
+  "mulga_eden": "560 KHK/21 (5179/37)",
+  "yollama": null
+ },
+ {
+  "id": "G287",
+  "karar": "sahte",
+  "neden": "Yanlış hedef: yönetmelik '1593 sayılı Erişme Kontrollu Karayolları Kanunu' diyor; 1593 sayılı Kanun Umumi Hıfzıssıhha Kanunudur, ayrıştırıcı atfı Umumi Hıfzıssıhha m.11'e bağlamış. Kastedilen erişme kontrollü karayolları kanunu külliyatta doğrulanamadı.",
+  "alinti_atif": "1593 sayılı Erişme Kontrollu Karayolları Kanununun 11 inci maddesinde öngörülen duyuru Genel Müdürlükçe yapılır.",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G177",
+  "karar": "gercek_yollamasiz",
+  "neden": "Nizamname m.72, 1918 sayılı Kaçakçılığın Men ve Takibi Kanununun 6. maddesindeki arama yetkisini işletiyor; 1918 sayılı Kanun mülga (5607 geç. m.1 'mülga' diye anıyor). 5607 geç. m.1 yollaması yalnız 'diğer kanunlarda' yapılan atıfları kapsar; tüzükteki atfı kapsamaz. Kaldıran kanunun metni külliyatta yok.",
+  "alinti_atif": "Kaçak mal sürümünün önünü almak için Kaçakçılığın Men ve Takibi hakkındaki Kanunun 6 ncı maddesindeki arama salahiyetinin başta valiler olmak üzere",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun",
+  "mulga_eden": "külliyatta kaldıran metin yok (5607 geç. m.1 mülga sayıyor)",
+  "yollama": null
+ },
+ {
+  "id": "G178",
+  "karar": "gercek_yollamasiz",
+  "neden": "Sahil Güvenlik tüzüğü m.2 idari görev olarak 1918 sayılı Kanunun ek 1. maddesine göre kurulan emniyet bölgelerinde denetim öngörüyor; 1918 sayılı Kanun mülga. 5607 geç. m.1 yollaması yalnız 'diğer kanunlarda'ki atıfları kapsar.",
+  "alinti_atif": "Kaçakçılığın Men ve Takibine Dair Kanunun ek 1 inci maddesi hükmüne göre kurulan emniyet bölgelerinde, bu bölgelerden veya bu bölgelere yapılan deniz taşımalarında",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun",
+  "mulga_eden": "külliyatta kaldıran metin yok (5607 geç. m.1 mülga sayıyor)",
+  "yollama": null
+ },
+ {
+  "id": "G288",
+  "karar": "sahte",
+  "neden": "İç atıf: '20 nci madde' Aile Hekimliği Sözleşme ve Ödeme Yönetmeliğinin kendi 20. maddesidir (Aile hekiminden yapılacak kesintiler); 209 sayılı Kanunun 20. maddesi değil.",
+  "alinti_atif": "brüt tutarından az olamaz (20 nci maddeye göre yapılacak performans kesintisi hariç)",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G289",
+  "karar": "sahte",
+  "neden": "İç atıf: '23 üncü madde' yönetmeliğin kendi 23. maddesidir (Aile sağlığı çalışanından yapılacak kesintiler); 209 sayılı Kanunun 23. maddesi değil.",
+  "alinti_atif": "brüt tutarından az olamaz (23 üncü maddeye göre yapılacak performans kesintisi hariç)",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G14",
+  "karar": "sahte",
+  "neden": "Kaynak madde (663 sayılı KHK m.58) yürürlükten kaldırılan hükümler listesidir; 209 sayılı Kanunun 7, 8, 9 ve 11. maddelerini kaldıran hükmün kendisidir, canlı atıf değil.",
+  "alinti_atif": "g) 4/1/1961 tarihli ve 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanunun 7 nci, 8 inci, 9 uncu ve 11 inci maddeleri",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G15",
+  "karar": "sahte",
+  "neden": "Kaynak madde (663 sayılı KHK m.58) yürürlükten kaldırılan hükümler listesidir; 209 sayılı Kanunun 7, 8, 9 ve 11. maddelerini kaldıran hükmün kendisidir, canlı atıf değil.",
+  "alinti_atif": "g) 4/1/1961 tarihli ve 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanunun 7 nci, 8 inci, 9 uncu ve 11 inci maddeleri",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G16",
+  "karar": "sahte",
+  "neden": "Kaynak madde (663 sayılı KHK m.58) yürürlükten kaldırılan hükümler listesidir; 209 sayılı Kanunun 7, 8, 9 ve 11. maddelerini kaldıran hükmün kendisidir, canlı atıf değil.",
+  "alinti_atif": "g) 4/1/1961 tarihli ve 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanunun 7 nci, 8 inci, 9 uncu ve 11 inci maddeleri",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G17",
+  "karar": "sahte",
+  "neden": "Kaynak madde (663 sayılı KHK m.58) yürürlükten kaldırılan hükümler listesidir; 209 sayılı Kanunun 7, 8, 9 ve 11. maddelerini kaldıran hükmün kendisidir, canlı atıf değil.",
+  "alinti_atif": "g) 4/1/1961 tarihli ve 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanunun 7 nci, 8 inci, 9 uncu ve 11 inci maddeleri",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G179",
+  "karar": "gercek_yollamasiz",
+  "neden": "Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar m.13 sözleşmeli hekimler için 2162 sayılı Kanunun 6 ve 7. maddelerini geçerli kılıyor; 2162 sayılı Kanun 2368 m.6 ile yürürlükten kaldırılmış (metnin kendi dipnotu da bunu belirtiyor). 2368'de yollama bulunamadı.",
+  "alinti_atif": "Sözleşmeli olarak çalıştırılacak hekimler için 2162 sayılı Kanunun 6 ve 7 nci maddeleri hükümleri geçerlidir",
+  "alinti_mulga": "29/6/1978 gün ve 2162 sayılı Kanun ile, 5/1/1961 tarih ve 224 sayılı Kanunun 3 ncü maddesi yürürlükten kaldırılmıştır.",
+  "mulga_eden": "2368/6",
+  "yollama": null
+ },
+ {
+  "id": "G180",
+  "karar": "sahte",
+  "neden": "Kaynak madde değiştirme notudur: KHK 351 m.11 yalnız 2461 sayılı Kanunun 22. maddesinde yaptığı değişikliğin yerine işlendiğini belirtir; canlı atıf değil.",
+  "alinti_atif": "Madde 11 – (13/5/1981 tarih ve 2461 sayılı Kanunun değişik 22 nci maddesinde yapılan değişiklikle ilgili olup, yerine işlenmiştir.)",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G181",
+  "karar": "sahte",
+  "neden": "Yanlış hedef: atıf 2495 sayılı Kanunun 50. maddesine değil, '2495 Sayılı Kanuna ait Yönetmeliğin 50. maddesi'ne yapılmıştır.",
+  "alinti_atif": "Bu denetlemeler, 2495 Sayılı Kanuna ait Yönetmeliğin 50. maddesinde gösterilen \"Denetimde Gözönünde Tutulacak Hususlar\" dikkate alınarak yapılır.",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G183",
+  "karar": "gercek_yollamali",
+  "neden": "Dayanak maddesi: SPK personel yönetmeliği 2499 sayılı Kanunun 29. maddesine dayandığını belirtiyor; 2499 sayılı Kanun 6362 m.139 ile kaldırıldı ve aynı madde atıfları 6362'nin ilgili hükümlerine yönlendiriyor.",
+  "alinti_atif": "Bu Yönetmelik, 28/7/1981 gün ve 2499 sayılı Kanun'un 29 uncu maddesi uyarınca düzenlenmiştir.",
+  "alinti_mulga": "28/7/1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6362/139",
+  "yollama": {
+   "hukum": "6362 m. 139",
+   "alinti": "Mevzuatta 2499 sayılı Kanun hükümlerine yapılan atıflar, bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G18",
+  "karar": "sahte",
+  "neden": "Yanlış hedef: kaynak '30/6/1934 tarihli ve 2548 sayılı Kanun'a (ceza infaz kurumları harç/yiyecek bedeli) atıf yapıyor; külliyattaki 2548 sayılı Kanun 6/11/1981 tarihli Gemi Sağlık Resmi Kanunudur. Ayrıştırıcı farklı tertipteki aynı numarayı eşleştirmiş.",
+  "alinti_atif": "b) 30/6/1934 tarihli ve 2548 sayılı Kanunun 1 inci maddesine göre tahsil edilen harçlar ile 2 nci maddesine göre alınacak yiyecek bedelleri.",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G290",
+  "karar": "sahte",
+  "neden": "Ayrıştırma hatası: atıf 2565 sayılı Kanunun ek 33. maddesine değil, yürürlükteki 33. maddesine (yönetmelik çıkarma yetkisi) yapılmıştır.",
+  "alinti_atif": "6-7-9-10-13-20-21 ve 27 nci maddelerinde belirtilen hususlardaki esasları belirlemek 33 üncü maddesi gereğince bu Kanunun uygulanmasına ilişkin esas ve usulleri belirtmektir.",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G19",
+  "karar": "sahte",
+  "neden": "Kaynak (375 sayılı KHK ek m.12/3) yürürlükten kaldırılan hükümler listesidir; 2690 m.12'nin üçüncü ve dördüncü fıkralarını kaldıran hükmün kendisidir.",
+  "alinti_atif": "c) 9/7/1982 tarihli ve 2690 sayılı Kanunun 12 nci maddesinin üçüncü ve dördüncü fıkraları,",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G20",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak maddesi (tüzüğün yürürlük maddesi): tüzük 2692 sayılı Kanunun 22. maddesine dayandığını belirtiyor; 2692 m.22 668 sayılı KHK m.35 ile mülga (6755/35 ile aynen kabul). 2692'deki atıf yollamaları kurum/personel atıflarına ilişkin; madde atfı için yollama bulunamadı.",
+  "alinti_atif": "9/7/1982 günlü ve 2692 sayılı Sahil Güvenlik Komutanlığı Kanununun 22 nci maddesine dayanılarak hazırlanmış ve Danıştay'ca incelenmiş olan bu Tüzük hükümleri",
+  "alinti_mulga": "Madde 22 – (Mülga: 25/7/2016-KHK-668/35 md.; Aynen kabul: 8/11/2016-6755/35 md.)",
+  "mulga_eden": "668 KHK/35 (6755/35)",
+  "yollama": null
+ },
+ {
+  "id": "G186",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.25, 2924 sayılı Kanunun 2/c bendine atıfla işleyen bir hüküm; 2924 sayılı Kanun 6292 m.13/10 ile kaldırıldı, 6292 m.14/1 atıfları 6292'ye yönlendiriyor.",
+  "alinti_atif": "Orman sınırları dışına çıkarılan ve 2924 sayılı Kanunun 2 nci maddesinin (c) bendi kapsamına giren tarla, bağ, bahçe, zeytinlik",
+  "alinti_mulga": "17/10/1983 tarihli ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanun ile 16/2/1995 tarihli ve 4070 sayılı Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6292/13",
+  "yollama": {
+   "hukum": "6292 m. 14/1",
+   "alinti": "Diğer mevzuatta 2924 sayılı Kanuna ve 4070 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G187",
+  "karar": "gercek_yollamali",
+  "neden": "Dayanak maddesi: yönetmelik 2924 sayılı Kanunun 21. maddesine dayanıyor; 2924 sayılı Kanun 6292 m.13/10 ile kaldırıldı, 6292 m.14/1 genel yollama içeriyor.",
+  "alinti_atif": "Bu Yönetmelik, 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanun'un 21 inci maddesine dayanılarak hazırlanmıştır.",
+  "alinti_mulga": "17/10/1983 tarihli ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanun ile 16/2/1995 tarihli ve 4070 sayılı Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6292/13",
+  "yollama": {
+   "hukum": "6292 m. 14/1",
+   "alinti": "Diğer mevzuatta 2924 sayılı Kanuna ve 4070 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G188",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.52, 2924 sayılı Kanunun 2/d bendine atıfla satış usulünü düzenliyor; 2924 sayılı Kanun 6292 m.13/10 ile kaldırıldı, 6292 m.14/1 genel yollama içeriyor.",
+  "alinti_atif": "Orman sınırları dışına çıkarılan ve 2924 sayılı Kanunun 2 nci maddesinin (d) bendi kapsamına giren köy yapılarının toplu olarak bulunduğu yerleşim sahalarına",
+  "alinti_mulga": "17/10/1983 tarihli ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanun ile 16/2/1995 tarihli ve 4070 sayılı Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6292/13",
+  "yollama": {
+   "hukum": "6292 m. 14/1",
+   "alinti": "Diğer mevzuatta 2924 sayılı Kanuna ve 4070 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G189",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.67 vergi/harç muafiyetini 2924 sayılı Kanunun 20. maddesine dayandırıyor; 2924 sayılı Kanun 6292 m.13/10 ile kaldırıldı, 6292 m.14/1 genel yollama içeriyor.",
+  "alinti_atif": "tapu dairelerinde yapılacak tescil, devir ve kayıt düzeltme işlemleri 2924 sayılı Kanunun 20 nci maddesi gereği her türlü vergi, resim ve harçtan muaftır.",
+  "alinti_mulga": "17/10/1983 tarihli ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanun ile 16/2/1995 tarihli ve 4070 sayılı Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6292/13",
+  "yollama": {
+   "hukum": "6292 m. 14/1",
+   "alinti": "Diğer mevzuatta 2924 sayılı Kanuna ve 4070 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G191",
+  "karar": "sahte",
+  "neden": "Kaynak madde değiştirme notudur: KHK 375 m.30 yalnız 2949 sayılı Kanunun 16. maddesini değiştirdiğini ve yerine işlendiğini belirtir; canlı atıf değil.",
+  "alinti_atif": "Madde 30 – (10/11/1983 tarihli ve 2949 sayılı Kanunun 16 ncı maddesinin değiştirilmesi ile ilgili olup, yerine işlenmiştir.)",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ }
+]

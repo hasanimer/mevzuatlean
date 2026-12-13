@@ -1,0 +1,363 @@
+{
+ "not_": "Kapsam o an diskte olan belgelerle sınırlıdır; indirme (scripts/kaynak_indir.py) sürüyorsa sayılar artar. Adaylar doğrulanmamıştır. \"listede\": Bedesten tür listesindeki toplam; \"gecerli_metin\": dosyası olup 404 sayfası olmayan; \"ayristirilan\": en az 2 madde başlığı bulunan; \"kaydi_henuz_yazilmamis_dosya\": dosyası var ama results/kaynak_kaydi kaydı henüz yazılmamış (indirici kaydı 25 belgede bir yazar).",
+ "uretim_zamani": "2026-12-12T18:57:50Z",
+ "hedef_listeleri": {
+  "khk": 63,
+  "cb_kararname": 56,
+  "cb_yonetmelik": 186,
+  "yonetmelik": 172,
+  "tuzuk": 110,
+  "kky": 4047,
+  "kanun": 903
+ },
+ "mulga_kumeleri": {
+  "kanun": {
+   "sayi": 190,
+   "dayanak": {
+    "bedesten_mulga_listesi": 60,
+    "scan_sabit_listesi": 2,
+    "kulliyatta_kaldirma_cumlesi": 128
+   }
+  },
+  "khk": {
+   "sayi": 21,
+   "dayanak": {
+    "bedesten_mulga_listesi": 21
+   }
+  },
+  "cb_kararname": {
+   "sayi": 2,
+   "dayanak": {
+    "bedesten_mulga_listesi": 2
+   }
+  }
+ },
+ "toplam": {
+  "aday": 2433,
+  "aday_tur": {
+   "hedef mülga": 897,
+   "mülga kanuna atıf": 396,
+   "mülga belgeye atıf": 104,
+   "hedef madde yok": 1036
+  },
+  "politika_sonrasi_kalan": 1536,
+  "hedef_bilinmiyor": 10110,
+  "ayristirilamayan_ya_da_sorunlu": 179
+ },
+ "turler": {
+  "KHK": {
+   "listede": 63,
+   "liste_alinan": 63,
+   "liste_erisim": "2026-12-12T16:52:13Z",
+   "ayristirilan": 57,
+   "cikarilan_atif": 650,
+   "dosya_var": 57,
+   "gecerli_metin": 57,
+   "kayit_bos": 6,
+   "kayit_tamam": 57,
+   "madde": 1996,
+   "ayristirma_yontemi": {
+    "baslik": 57
+   },
+   "atif_hedef_tipi": {
+    "kanun": 347,
+    "kendi": 211,
+    "khk": 66,
+    "bilinmiyor": 26
+   },
+   "hedef_bilinmiyor": {
+    "kanun_yururluk_ve_mulga_listesinde_yok": 17,
+    "numarasiz_belge_adi": 11,
+    "khk_yururluk_ve_mulga_listesinde_yok": 8,
+    "sayili_tur_belirlenemedi": 13,
+    "bu_ifadesi_kaynak_turuyle_uyusmuyor": 2
+   },
+   "degistiren_belge": 18,
+   "aday": {
+    "hedef mülga": 99,
+    "mülga kanuna atıf": 20,
+    "mülga belgeye atıf": 10,
+    "hedef madde yok": 62
+   },
+   "aday_hedef_turu": {
+    "kanun": 84,
+    "khk": 107
+   },
+   "aday_toplam": 191,
+   "politika_sonrasi_kalan": {
+    "hedef mülga": 48,
+    "mülga kanuna atıf": 10,
+    "mülga belgeye atıf": 8,
+    "hedef madde yok": 13
+   }
+  },
+  "CB_KARARNAME": {
+   "listede": 56,
+   "liste_alinan": 56,
+   "liste_erisim": "2026-12-12T16:54:09Z",
+   "ayristirilan": 50,
+   "cikarilan_atif": 399,
+   "dosya_var": 54,
+   "gecerli_metin": 50,
+   "kayit_bos": 6,
+   "kayit_tamam": 50,
+   "madde": 2183,
+   "sayfa_bulunamadi_404": 4,
+   "ayristirma_yontemi": {
+    "baslik": 50
+   },
+   "atif_hedef_tipi": {
+    "bilinmiyor": 9,
+    "kanun": 211,
+    "kendi": 24,
+    "cb_kararname": 10,
+    "khk": 145
+   },
+   "hedef_bilinmiyor": {
+    "numarasiz_belge_adi": 9,
+    "cb_kararname_yururluk_ve_mulga_listesinde_yok": 1
+   },
+   "degistiren_belge": 1,
+   "aday": {
+    "hedef mülga": 4,
+    "hedef madde yok": 2
+   },
+   "aday_hedef_turu": {
+    "kanun": 4,
+    "cb_kararname": 1,
+    "khk": 1
+   },
+   "aday_toplam": 6,
+   "politika_sonrasi_kalan": {
+    "hedef mülga": 1,
+    "hedef madde yok": 1
+   }
+  },
+  "CB_YONETMELIK": {
+   "listede": 186,
+   "liste_alinan": 186,
+   "liste_erisim": "2026-12-12T16:56:01Z",
+   "ayristirilan": 186,
+   "cikarilan_atif": 3037,
+   "dosya_var": 186,
+   "gecerli_metin": 186,
+   "kayit_tamam": 186,
+   "madde": 7574,
+   "ayristirma_yontemi": {
+    "baslik": 185,
+    "numara_nokta": 1
+   },
+   "atif_hedef_tipi": {
+    "kanun": 1180,
+    "kendi": 1103,
+    "cb_kararname": 60,
+    "rg": 11,
+    "khk": 41,
+    "bilinmiyor": 339,
+    "cb_karar": 219,
+    "bkk": 84
+   },
+   "hedef_bilinmiyor": {
+    "numarasiz_belge_adi": 318,
+    "rg_sayisi_listelerde_yok": 3,
+    "bu_ifadesi_kaynak_turuyle_uyusmuyor": 7,
+    "sayili_tur_belirlenemedi": 14,
+    "kanun_yururluk_ve_mulga_listesinde_yok": 14,
+    "bkk_tuzuk_yonetmelik_listesinde_yok": 82,
+    "cb_karari_cb_yonetmelik_listesinde_yok": 218,
+    "rg_sayisi_birden_cok_belgeye_uyuyor": 1
+   },
+   "degistiren_belge": 0,
+   "aday": {
+    "hedef mülga": 28,
+    "mülga kanuna atıf": 5,
+    "mülga belgeye atıf": 6,
+    "hedef madde yok": 32
+   },
+   "aday_hedef_turu": {
+    "cb_kararname": 2,
+    "cb_yonetmelik": 18,
+    "kanun": 37,
+    "khk": 13,
+    "kky": 1
+   },
+   "aday_toplam": 71,
+   "politika_sonrasi_kalan": {
+    "hedef mülga": 10,
+    "mülga kanuna atıf": 5,
+    "mülga belgeye atıf": 6,
+    "hedef madde yok": 18
+   }
+  },
+  "YONETMELIK": {
+   "listede": 172,
+   "liste_alinan": 172,
+   "liste_erisim": "2026-12-12T16:59:58Z",
+   "ayristirilamayan": 5,
+   "ayristirilan": 166,
+   "cikarilan_atif": 1252,
+   "dosya_var": 171,
+   "gecerli_metin": 171,
+   "kayit_bos": 1,
+   "kayit_tamam": 171,
+   "madde": 5395,
+   "ayristirma_yontemi": {
+    "baslik": 165,
+    "numara_tire": 1
+   },
+   "atif_hedef_tipi": {
+    "kanun": 421,
+    "kendi": 589,
+    "bkk": 42,
+    "bilinmiyor": 162,
+    "rg": 3,
+    "khk": 29,
+    "cb_karar": 2,
+    "cb_kararname": 4
+   },
+   "hedef_bilinmiyor": {
+    "bkk_tuzuk_yonetmelik_listesinde_yok": 41,
+    "numarasiz_belge_adi": 159,
+    "rg_sayisi_birden_cok_belgeye_uyuyor": 1,
+    "cb_karari_cb_yonetmelik_listesinde_yok": 2,
+    "rg_sayisi_listelerde_yok": 1,
+    "kanun_yururluk_ve_mulga_listesinde_yok": 25,
+    "sayili_tur_belirlenemedi": 3
+   },
+   "degistiren_belge": 0,
+   "aday": {
+    "hedef mülga": 27,
+    "mülga kanuna atıf": 32,
+    "mülga belgeye atıf": 4,
+    "hedef madde yok": 44
+   },
+   "aday_hedef_turu": {
+    "kanun": 73,
+    "khk": 5,
+    "yonetmelik": 29
+   },
+   "aday_toplam": 107,
+   "politika_sonrasi_kalan": {
+    "hedef mülga": 21,
+    "mülga kanuna atıf": 32,
+    "mülga belgeye atıf": 4,
+    "hedef madde yok": 18
+   }
+  },
+  "TUZUK": {
+   "listede": 110,
+   "liste_alinan": 110,
+   "liste_erisim": "2026-12-12T17:03:31Z",
+   "ayristirilamayan": 1,
+   "ayristirilan": 109,
+   "cikarilan_atif": 1057,
+   "dosya_var": 110,
+   "gecerli_metin": 110,
+   "kayit_tamam": 110,
+   "madde": 4820,
+   "ayristirma_yontemi": {
+    "baslik": 108,
+    "madde_satiri": 1
+   },
+   "atif_hedef_tipi": {
+    "kanun": 194,
+    "bilinmiyor": 210,
+    "kendi": 651,
+    "khk": 2
+   },
+   "hedef_bilinmiyor": {
+    "numarasiz_belge_adi": 205,
+    "kanun_yururluk_ve_mulga_listesinde_yok": 21,
+    "khk_yururluk_ve_mulga_listesinde_yok": 1,
+    "sayili_tur_belirlenemedi": 4,
+    "degistiren_belgeyle_eklenen_madde_asil_belge_yok": 1,
+    "kanun_numarasi_gecersiz": 1
+   },
+   "degistiren_belge": 0,
+   "aday": {
+    "hedef mülga": 14,
+    "mülga kanuna atıf": 22,
+    "mülga belgeye atıf": 1,
+    "hedef madde yok": 31
+   },
+   "aday_hedef_turu": {
+    "kanun": 55,
+    "tuzuk": 12,
+    "khk": 1
+   },
+   "aday_toplam": 68,
+   "politika_sonrasi_kalan": {
+    "hedef mülga": 14,
+    "mülga kanuna atıf": 22,
+    "mülga belgeye atıf": 1,
+    "hedef madde yok": 21
+   }
+  },
+  "KKY": {
+   "listede": 4048,
+   "liste_alinan": 4048,
+   "liste_erisim": "2026-12-12T17:09:57Z",
+   "ayristirilamayan": 138,
+   "ayristirilan": 3888,
+   "cikarilan_atif": 48865,
+   "dosya_var": 4027,
+   "gecerli_metin": 4026,
+   "kayit_bos": 22,
+   "kayit_tamam": 4025,
+   "madde": 123474,
+   "sayfa_bulunamadi_404": 1,
+   "ayristirma_yontemi": {
+    "baslik": 3877,
+    "madde_satiri": 2,
+    "numara_nokta": 6,
+    "numara_tire": 3
+   },
+   "atif_hedef_tipi": {
+    "kanun": 12124,
+    "bilinmiyor": 8247,
+    "kendi": 25627,
+    "cb_kararname": 1197,
+    "rg": 668,
+    "cb_karar": 110,
+    "khk": 720,
+    "bkk": 172
+   },
+   "hedef_bilinmiyor": {
+    "numarasiz_belge_adi": 8035,
+    "cb_karari_cb_yonetmelik_listesinde_yok": 10,
+    "bkk_tuzuk_yonetmelik_listesinde_yok": 163,
+    "khk_yururluk_ve_mulga_listesinde_yok": 63,
+    "sayili_tur_belirlenemedi": 166,
+    "rg_sayisi_listelerde_yok": 184,
+    "bu_ifadesi_kaynak_turuyle_uyusmuyor": 35,
+    "hedef_ayristirilamadi": 6,
+    "kanun_yururluk_ve_mulga_listesinde_yok": 163,
+    "rg_sayisi_birden_cok_belgeye_uyuyor": 83,
+    "cb_kararname_yururluk_ve_mulga_listesinde_yok": 7,
+    "hedef_indirilmedi": 1,
+    "degistiren_belgeyle_eklenen_madde_asil_belge_yok": 11
+   },
+   "degistiren_belge": 5,
+   "aday": {
+    "hedef mülga": 725,
+    "mülga kanuna atıf": 317,
+    "mülga belgeye atıf": 83,
+    "hedef madde yok": 865
+   },
+   "aday_hedef_turu": {
+    "cb_kararname": 27,
+    "kanun": 997,
+    "khk": 245,
+    "kky": 711,
+    "yonetmelik": 10
+   },
+   "aday_toplam": 1990,
+   "politika_sonrasi_kalan": {
+    "hedef mülga": 680,
+    "mülga kanuna atıf": 300,
+    "mülga belgeye atıf": 82,
+    "hedef madde yok": 221
+   }
+  }
+ }
+}

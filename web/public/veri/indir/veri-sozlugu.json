@@ -1,0 +1,23 @@
+{
+ "kimlik": "Kayıt kimliği. ML-A<aday id>: tam külliyat taraması; ML-H<no>: hat öncesi elle bulunan bulgu.",
+ "kume": "tarama ya da hat_oncesi.",
+ "kaynak": "Atfı yapan kanun ve madde. madde anahtarı: \"210\", \"14/A\", \"EK 3\", \"GEÇİCİ 2\".",
+ "hedef": "Atıf yapılan kanun ve madde(ler). Kanun düzeyindeki atıflarda madde listesi boş olabilir.",
+ "tur": "Tarama aday türü: hedef mülga, mülga kanuna atıf, hedef madde yok.",
+ "sonuc": "Lean önermesinin sonucu: kanunMulga, maddeMulga, maddeYok; null ise teorem yok (teorem_yok_nedeni).",
+ "yollama_var": "Genel yollama hükmü (ör. \"atıflar ... yapılmış sayılır\") tespit edildi mi.",
+ "yollama": "Yollama hükmü ve alıntısı (dil modeli okuması; alıntı külliyatta kodla aranmıştır).",
+ "yollama_taramasi": "Yollamasız kayıtlarda kaldıran düzenlemelerin taranması (results/yollama_taramasi.json).",
+ "alinti_atif": "Atıf cümlesi (külliyatta birebir bulunduğu kodla denetlenmiştir).",
+ "alinti_mulga": "Hedefin mülga olduğunu gösteren metin.",
+ "mulga_eden": "Kaldıran düzenleme ve madde (ör. 6495/102).",
+ "yz_okumasi": "Dil modeli ajanının kararı ve gerekçesi. İnsan incelemesi DEĞİLDİR.",
+ "insan_dogrulama": "İnsan inceleme durumu; inceleme/kayitlar.jsonl yoksa \"incelenmedi\".",
+ "teoremler": "Kayda bağlı Lean teoremleri: ad, dosya, satır, önerme, GitHub bağlantısı.",
+ "zaman_cizelgesi": "Kanun künyelerinden ve mülga notlarından çıkarılan tarihler; kaynağı her olayda yazılıdır.",
+ "aym": "Anayasa Mahkemesi iptal okuması (results/aym_iptal_okuma.json).",
+ "oncelik": "İnceleme önceliği: hat öncesi bulgularda proje değeri; taramada bulgu denetimi dosyasından.",
+ "alan": "Kaynak kanunun otomatik hukuk alanı (kural tabanlı; hukuki sınıflandırma değil).",
+ "kenar": "[kaynak, hedef, atıf sayısı, sorunlu kayıt sayısı]; atıflar scripts/scan.py ile çıkarılmıştır.",
+ "denetim": "Bulgu denetimi (results/denetim/bulgu_denetimi.json) kaydı; dosya yoksa null."
+}

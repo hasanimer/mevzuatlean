@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Bu depoyu bir yazıda kullanırsanız lütfen aşağıdaki bilgiyle atıf yapın ve sayıları aldığınız commit'in karmasını (git rev-parse HEAD) ekleyin."
+title: "MevzuatLean: Türk kanunlarında mülga hükümlere kalmış atıfların Lean 4 ile kanıtlı denetimi"
+type: software
+authors:
+  - family-names: "Akın"
+    given-names: "Hasan İmer"
+repository-code: "https://github.com/hasanimer/mevzuatlean"
+version: "0.1.0"
+date-released: "2026-12-11"
+license: MIT
+abstract: >-
+  Türk kanunlarında hedefi sonradan mülga olan, hiç bulunmayan ya da bütünüyle kaldırılmış bir kanuna giden madde atıflarını
+  bulur; bulguların hedefinin külliyatta mülga ya da yok göründüğünü Lean 4 teoremleriyle denetler. Python, kanun metinlerinden atıfları çıkarıp hedefi mülga ya da var olmayan
+  olanları aday yapar; bir dil modeli her adayı kaynak ve hedef metni okuyarak sınıflandırır; kabul edilen bulguların atıf,
+  mülgalık ve yollama alıntıları kodla kanun metninde birebir aranır. Sonuçlar tek bir külliyat anlık görüntüsüne dayanır
+  (results/korpus_manifest.json). Bir deneydir, hukuki görüş değildir; alıntı yapmadan önce Resmî Gazete ya da
+  mevzuat.gov.tr'den doğrulanmalıdır. Kod MIT, veri ve belgeler CC BY 4.0 lisanslıdır (LICENSE-DATA.md).
+keywords:
+  - Türk hukuku
+  - mevzuat
+  - kopuk atıf
+  - mülga hüküm
+  - Lean 4
+  - biçimsel doğrulama
+  - Turkish law
+  - legal informatics
+  - dangling references
+  - formal verification

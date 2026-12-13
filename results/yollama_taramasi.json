@@ -1,0 +1,1613 @@
+{
+ "9": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "681",
+   "7073"
+  ],
+  "okunan": [
+   "681",
+   "7073"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "681": "mevzuat.gov.tr (Word/PDF)",
+   "7073": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "20": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6385"
+  ],
+  "okunan": [
+   "6385"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6385": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "23": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "2595"
+  ],
+  "okunan": [
+   "2595"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "2595": "Resmî Gazete (özgün metin, taranmış PDF; OCR)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "26": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "687",
+   "7076"
+  ],
+  "okunan": [
+   "687",
+   "7076"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "687": "mevzuat.gov.tr (Word/PDF)",
+   "7076": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "28": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "3717"
+  ],
+  "okunan": [
+   "3717"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "3717": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "36": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6111"
+  ],
+  "okunan": [
+   "6111"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6111": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "37": {
+  "durum": "okundu_atif_var",
+  "kaldiran": [
+   "696",
+   "7079"
+  ],
+  "okunan": [
+   "696",
+   "7079"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "696": "Resmî Gazete (özgün metin)",
+   "7079": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 4,
+  "cumleler": [
+   "[696] EK MADDE 2- Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı kadrolarında istihdam edilen personel hakkında bu Kanun hükümlerinin uygulanmasında; bu Kanunda Türk Silahlı Kuvvetlerine yapılan atıflar ilgisine göre Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığına, Genelkurmay Başkanlığına yapılan atıflar ise İçişleri Bakanlığına yapılmış sayılır.” MADDE 40- 28/2/1982 tarihli ve 262",
+   "[696] Tütün ve Alkol Piyasası Düzenleme Kurumuna ve Tütün ve Alkol Piyasası Düzenleme Kuruluna yapılmış olan atıflar ilgisine göre Gıda, Tarım ve Hayvancılık Bakanlığı ile Sağlık Bakanlığına yapılmış sayılır.” MADDE 81- 4733 sayılı Kanuna aşağıdaki geçici maddeler eklenmiştir. “GEÇİCİ MADDE 7 - Tütün ve Alkol Piyasası Düzenleme Kurumu bu maddenin yürürlüğe girdiği tarihte kapatılmıştır.",
+   "[7079] EK MADDE 2- Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı kadrolarında istihdam edilen personel hakkında bu Kanun hükümlerinin uygulanmasında; bu Kanunda Türk Silahlı Kuvvetlerine yapılan atıflar ilgisine göre Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığına, Genelkurmay Başkanlığına yapılan atıflar ise İçişleri Bakanlığına yapılmış sayılır.” MADDE 35- 28/2/1982 tarihli ve 262"
+  ]
+ },
+ "46": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "48": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "444": {
+  "durum": "okundu_atif_var",
+  "kaldiran": [
+   "6413"
+  ],
+  "okunan": [
+   "6413"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6413": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 1,
+  "cumleler": [
+   "[6413] ONUNCU BÖLÜM Çeşitli Hükümler Değiştirilen ve yürürlükten kaldırılan hükümler MADDE 45 – (1) (16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu ile ilgili olup yerine işlenmiştir.) (2) (21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile ilgili olup yerine işlenmiştir.) (3) (22/5/1930 tarihli ve 1632 sayılı Askeri Ceza Kanunu ile ilgili olup yerine işlenmiştir.) (4) "
+  ]
+ },
+ "445": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5217"
+  ],
+  "okunan": [
+   "5217"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5217": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "452": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4655"
+  ],
+  "okunan": [
+   "4655"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4655": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "453": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4655"
+  ],
+  "okunan": [
+   "4655"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4655": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "454": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4655"
+  ],
+  "okunan": [
+   "4655"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4655": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "456": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4505"
+  ],
+  "okunan": [
+   "4505"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4505": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "457": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4505"
+  ],
+  "okunan": [
+   "4505"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4505": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "474": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "477": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "481": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "482": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5728"
+  ],
+  "okunan": [
+   "5728"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5728": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "495": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6487"
+  ],
+  "okunan": [
+   "6487"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6487": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "496": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "560",
+   "5179"
+  ],
+  "okunan": [
+   "560",
+   "5179"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "560": "T.C. Sağlık Bakanlığı sitesi (saglik.gov.tr)",
+   "5179": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "497": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "560",
+   "5179"
+  ],
+  "okunan": [
+   "560",
+   "5179"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "560": "T.C. Sağlık Bakanlığı sitesi (saglik.gov.tr)",
+   "5179": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "498": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4619"
+  ],
+  "okunan": [
+   "4619"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4619": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "499": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4619"
+  ],
+  "okunan": [
+   "4619"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4619": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "514": {
+  "durum": "okundu_atif_var",
+  "kaldiran": [
+   "696",
+   "7079"
+  ],
+  "okunan": [
+   "696",
+   "7079"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "696": "Resmî Gazete (özgün metin)",
+   "7079": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 4,
+  "cumleler": [
+   "[696] EK MADDE 2- Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı kadrolarında istihdam edilen personel hakkında bu Kanun hükümlerinin uygulanmasında; bu Kanunda Türk Silahlı Kuvvetlerine yapılan atıflar ilgisine göre Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığına, Genelkurmay Başkanlığına yapılan atıflar ise İçişleri Bakanlığına yapılmış sayılır.” MADDE 40- 28/2/1982 tarihli ve 262",
+   "[696] Bakanlık tarafından istenilen bilgiler tam ve doğru olarak talep edilen süre dahilinde ilgili kurum ve kuruluşlar tarafından Bakanlığa verilir.” MADDE 71- 4634 sayılı Kanunun 12 nci maddesi aşağıdaki şekilde değiştirilmiştir. “ MADDE 12- Bu Kanunun uygulanmasına ilişkin yönetmelikler Bakanlık tarafından yürürlüğe konulur.” MADDE 72- 4634 sayılı Kanuna aşağıdaki ek madde eklenmiştir. “Atıflar EK MA",
+   "[7079] EK MADDE 2- Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı kadrolarında istihdam edilen personel hakkında bu Kanun hükümlerinin uygulanmasında; bu Kanunda Türk Silahlı Kuvvetlerine yapılan atıflar ilgisine göre Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığına, Genelkurmay Başkanlığına yapılan atıflar ise İçişleri Bakanlığına yapılmış sayılır.” MADDE 35- 28/2/1982 tarihli ve 262"
+  ]
+ },
+ "517": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "522": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5763"
+  ],
+  "okunan": [
+   "5763"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5763": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "544": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6362"
+  ],
+  "okunan": [
+   "6362"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6362": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "569": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "570": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "571": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "572": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "573": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "574": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "576": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "577": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "578": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6458"
+  ],
+  "okunan": [
+   "6458"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6458": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "580": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4630"
+  ],
+  "okunan": [
+   "4630"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4630": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "583": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "584": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "585": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7099"
+  ],
+  "okunan": [
+   "7099"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7099": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "586": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7099"
+  ],
+  "okunan": [
+   "7099"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7099": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "587": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6335"
+  ],
+  "okunan": [
+   "6335"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6335": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "588": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "589": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "239"
+  ],
+  "okunan": [
+   "239"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "239": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "608": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7139"
+  ],
+  "okunan": [
+   "7139"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7139": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "609": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7442"
+  ],
+  "okunan": [
+   "7442"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7442": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "683": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5737"
+  ],
+  "okunan": [
+   "5737"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5737": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "702": {
+  "durum": "okundu_atif_var",
+  "kaldiran": [
+   "5510"
+  ],
+  "okunan": [
+   "5510"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5510": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 3,
+  "cumleler": [
+   "[5510] YEDİNCİ KISIM Yürürlükten Kaldırılan, Değiştirilen, Son ve Geçici Hükümler BİRİNCİ BÖLÜM Değiştirilen ve Yürürlükten Kaldırılan Hükümler Diğer kanunlardaki atıflar MADDE 104- (Değişik birinci fıkra:",
+   "[5510] 17/4/2008-5754/62 md.) Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yüküml",
+   "[5510] 17/4/2008-5754/73 md.) İlgili kanunlarında düzenleme yapılıncaya kadar; a) 8/6/1949 tarihli ve 5434 sayılı Kanunun 56 ncı maddesinin birinci fıkrasında belirtilenlerden bu Kanunla yürürlükten kaldırılan maddeleri dahil 5434 sayılı Kanuna göre vazife veya harp malûlü sayılması gerekenlerin ve Türk Silâhlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı tarafından görevlendirild"
+  ]
+ },
+ "703": {
+  "durum": "okundu_atif_var",
+  "kaldiran": [
+   "5510"
+  ],
+  "okunan": [
+   "5510"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5510": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 3,
+  "cumleler": [
+   "[5510] YEDİNCİ KISIM Yürürlükten Kaldırılan, Değiştirilen, Son ve Geçici Hükümler BİRİNCİ BÖLÜM Değiştirilen ve Yürürlükten Kaldırılan Hükümler Diğer kanunlardaki atıflar MADDE 104- (Değişik birinci fıkra:",
+   "[5510] 17/4/2008-5754/62 md.) Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yüküml",
+   "[5510] 17/4/2008-5754/73 md.) İlgili kanunlarında düzenleme yapılıncaya kadar; a) 8/6/1949 tarihli ve 5434 sayılı Kanunun 56 ncı maddesinin birinci fıkrasında belirtilenlerden bu Kanunla yürürlükten kaldırılan maddeleri dahil 5434 sayılı Kanuna göre vazife veya harp malûlü sayılması gerekenlerin ve Türk Silâhlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı tarafından görevlendirild"
+  ]
+ },
+ "736": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5454"
+  ],
+  "okunan": [
+   "5454"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5454": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "740": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5320"
+  ],
+  "okunan": [
+   "5320"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5320": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "743": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "785": {
+  "durum": "okundu_atif_var",
+  "kaldiran": [
+   "5510"
+  ],
+  "okunan": [
+   "5510"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5510": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 3,
+  "cumleler": [
+   "[5510] YEDİNCİ KISIM Yürürlükten Kaldırılan, Değiştirilen, Son ve Geçici Hükümler BİRİNCİ BÖLÜM Değiştirilen ve Yürürlükten Kaldırılan Hükümler Diğer kanunlardaki atıflar MADDE 104- (Değişik birinci fıkra:",
+   "[5510] 17/4/2008-5754/62 md.) Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yüküml",
+   "[5510] 17/4/2008-5754/73 md.) İlgili kanunlarında düzenleme yapılıncaya kadar; a) 8/6/1949 tarihli ve 5434 sayılı Kanunun 56 ncı maddesinin birinci fıkrasında belirtilenlerden bu Kanunla yürürlükten kaldırılan maddeleri dahil 5434 sayılı Kanuna göre vazife veya harp malûlü sayılması gerekenlerin ve Türk Silâhlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı tarafından görevlendirild"
+  ]
+ },
+ "868": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5187"
+  ],
+  "okunan": [
+   "5187"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5187": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "869": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5187"
+  ],
+  "okunan": [
+   "5187"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5187": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "64": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "86": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5320"
+  ],
+  "okunan": [
+   "5320"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5320": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "90": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7145"
+  ],
+  "okunan": [
+   "7145"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7145": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "93": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "2937"
+  ],
+  "okunan": [
+   "2937"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "2937": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1158": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6771"
+  ],
+  "okunan": [
+   "6771"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6771": "Resmî Gazete (özgün metin)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1157": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6771"
+  ],
+  "okunan": [
+   "6771"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6771": "Resmî Gazete (özgün metin)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1159": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6771"
+  ],
+  "okunan": [
+   "6771"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6771": "Resmî Gazete (özgün metin)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1163": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6771"
+  ],
+  "okunan": [
+   "6771"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6771": "Resmî Gazete (özgün metin)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "117": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "mevzuat.gov.tr (indirme)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1194": {
+  "durum": "aym_iptali",
+  "kaldiran": [],
+  "cumleler": []
+ },
+ "1195": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6455"
+  ],
+  "okunan": [
+   "6455"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6455": "Resmî Gazete (özgün metin)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1196": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6455"
+  ],
+  "okunan": [
+   "6455"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6455": "Resmî Gazete (özgün metin)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1197": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6455"
+  ],
+  "okunan": [
+   "6455"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6455": "Resmî Gazete (özgün metin)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1198": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6455"
+  ],
+  "okunan": [
+   "6455"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6455": "Resmî Gazete (özgün metin)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1202": {
+  "durum": "okunamadi",
+  "kaldiran": [
+   "477",
+   "4551"
+  ],
+  "okunan": [
+   "477"
+  ],
+  "okunamayan": [
+   "4551"
+  ],
+  "kaynaklar": {
+   "477": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1203": {
+  "durum": "okunamadi",
+  "kaldiran": [
+   "477",
+   "4551"
+  ],
+  "okunan": [
+   "477"
+  ],
+  "okunamayan": [
+   "4551"
+  ],
+  "kaynaklar": {
+   "477": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1204": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "477"
+  ],
+  "okunan": [
+   "477"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "477": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1205": {
+  "durum": "okunamadi",
+  "kaldiran": [
+   "4551"
+  ],
+  "okunan": [],
+  "okunamayan": [
+   "4551"
+  ],
+  "kaynaklar": {},
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1208": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1224": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5320"
+  ],
+  "okunan": [
+   "5320"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5320": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1225": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5320"
+  ],
+  "okunan": [
+   "5320"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5320": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1219": {
+  "durum": "okunamadi",
+  "kaldiran": [
+   "7118"
+  ],
+  "okunan": [],
+  "okunamayan": [
+   "7118"
+  ],
+  "kaynaklar": {},
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1220": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "1222": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "703"
+  ],
+  "okunan": [
+   "703"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "703": "KHK dizini (mevzuat.gov.tr ya da Resmî Gazete)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "183": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5809"
+  ],
+  "okunan": [
+   "5809"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5809": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "219": {
+  "durum": "okundu_atif_var",
+  "kaldiran": [
+   "7397",
+   "5684"
+  ],
+  "okunan": [
+   "7397",
+   "5684"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7397": "TBMM özgün metin",
+   "5684": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 1,
+  "cumleler": [
+   "[5684] ONBİRİNCİ BÖLÜM Atıflar, Değiştirilen ve Yürürlükten Kaldırılan Hükümler Atıflar MADDE 37 – (1) Diğer mevzuatta mülga 21/12/1959 tarihli ve 7397 sayılı Sigorta Murakabe Kanununa yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır."
+  ]
+ },
+ "298": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7349"
+  ],
+  "okunan": [
+   "7349"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7349": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "300": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7349"
+  ],
+  "okunan": [
+   "7349"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7349": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "310": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "681"
+  ],
+  "okunan": [
+   "681"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "681": "mevzuat.gov.tr (Word/PDF)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "317": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "2368"
+  ],
+  "okunan": [
+   "2368"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "2368": "mevzuat.gov.tr (indirme)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "359": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7102"
+  ],
+  "okunan": [
+   "7102"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7102": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "360": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5980"
+  ],
+  "okunan": [
+   "5980"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5980": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "361": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5728"
+  ],
+  "okunan": [
+   "5728"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5728": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "362": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "7102"
+  ],
+  "okunan": [
+   "7102"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "7102": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "363": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "5980"
+  ],
+  "okunan": [
+   "5980"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5980": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "509": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "286"
+  ],
+  "okunan": [
+   "286"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "286": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "598": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6111"
+  ],
+  "okunan": [
+   "6111"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6111": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "599": {
+  "durum": "okundu_atif_var",
+  "kaldiran": [
+   "5510"
+  ],
+  "okunan": [
+   "5510"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "5510": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 3,
+  "cumleler": [
+   "[5510] YEDİNCİ KISIM Yürürlükten Kaldırılan, Değiştirilen, Son ve Geçici Hükümler BİRİNCİ BÖLÜM Değiştirilen ve Yürürlükten Kaldırılan Hükümler Diğer kanunlardaki atıflar MADDE 104- (Değişik birinci fıkra:",
+   "[5510] 17/4/2008-5754/62 md.) Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yüküml",
+   "[5510] 17/4/2008-5754/73 md.) İlgili kanunlarında düzenleme yapılıncaya kadar; a) 8/6/1949 tarihli ve 5434 sayılı Kanunun 56 ncı maddesinin birinci fıkrasında belirtilenlerden bu Kanunla yürürlükten kaldırılan maddeleri dahil 5434 sayılı Kanuna göre vazife veya harp malûlü sayılması gerekenlerin ve Türk Silâhlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı tarafından görevlendirild"
+  ]
+ },
+ "611": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4568"
+  ],
+  "okunan": [
+   "4568"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4568": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "612": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4568"
+  ],
+  "okunan": [
+   "4568"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4568": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "613": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4916"
+  ],
+  "okunan": [
+   "4916"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4916": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "618": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4917"
+  ],
+  "okunan": [
+   "4917"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4917": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "248": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4629"
+  ],
+  "okunan": [
+   "4629"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4629": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "253": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6088"
+  ],
+  "okunan": [
+   "6088"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6088": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "254": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6088"
+  ],
+  "okunan": [
+   "6088"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6088": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "255": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6514"
+  ],
+  "okunan": [
+   "6514"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6514": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "256": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6514"
+  ],
+  "okunan": [
+   "6514"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6514": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "257": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6283"
+  ],
+  "okunan": [
+   "6283"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6283": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "272": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "3588"
+  ],
+  "okunan": [
+   "3588"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "3588": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "314": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "6514"
+  ],
+  "okunan": [
+   "6514"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "6514": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "328": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4125"
+  ],
+  "okunan": [
+   "4125"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4125": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "329": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4125"
+  ],
+  "okunan": [
+   "4125"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4125": "mevzuat.gov.tr (külliyat)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "336": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "700"
+  ],
+  "okunan": [
+   "700"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "700": "mevzuat.gov.tr (indirme)"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "343": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "4748"
+  ],
+  "okunan": [
+   "4748"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "4748": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ },
+ "350": {
+  "durum": "okundu_atif_yok",
+  "kaldiran": [
+   "3984"
+  ],
+  "okunan": [
+   "3984"
+  ],
+  "okunamayan": [],
+  "kaynaklar": {
+   "3984": "TBMM özgün metin"
+  },
+  "cumle_sayisi": 0,
+  "cumleler": []
+ }
+}

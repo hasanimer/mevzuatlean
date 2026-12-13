@@ -1,0 +1,23 @@
+name = "MevzuatLean"
+version = "0.1.0"
+defaultTargets = ["MevzuatLean", "MevzuatLeanBulgular", "MevzuatLeanHukuk", "MevzuatLeanYonetmelik"]
+
+[[lean_lib]]
+name = "MevzuatLean"
+
+# Her bulgu için bir teorem (scripts/gen_lean.py üretir, repoda tutulur).
+[[lean_lib]]
+name = "MevzuatLeanBulgular"
+roots = ["MevzuatLean.Bulgular"]
+
+# Genişletilmiş biçimsel model (Mevzuat.Hukuk) ve her bulgu için atıf ilişkisi teoremleri
+# (scripts/gen_hukuk.py üretir, repoda tutulur). Mevcut Model/Zaman/Gen dosyalarına dokunmaz.
+[[lean_lib]]
+name = "MevzuatLeanHukuk"
+roots = ["MevzuatLean.Hukuk", "MevzuatLean.Gen.HukukTeoremleri", "MevzuatLean.Gen.CbkTeoremleri"]
+
+# Yönetmelik atıf doğrulaması (Mevzuat.Hukuk.Yonetmelik) ve üretilen yönetmelik teoremleri
+# (scripts/gen_yonetmelik_lean.py üretir, repoda tutulur). Mevcut hedeflere dokunmaz.
+[[lean_lib]]
+name = "MevzuatLeanYonetmelik"
+roots = ["MevzuatLean.Hukuk.Yonetmelik", "MevzuatLean.Gen.YonetmelikTeoremleri"]

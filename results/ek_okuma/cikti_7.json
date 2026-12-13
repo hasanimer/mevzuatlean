@@ -1,0 +1,245 @@
+[
+ {
+  "id": "G193",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak maddesi (Tüzüğün yürürlük maddesinde): Tüzük 2992 sayılı Kanunun 15. maddesine dayandığını belirtiyor; 2992 sayılı Kanun 703 sayılı KHK m.1 ile bütünüyle kaldırıldı. 703 m.216 yalnız kurum atıflarını yönlendirir, madde atfı için genel yollama bulunamadı. (Tüzükte tarih 29/4/1984 yazılmış, Kanunun kabul tarihi 29/3/1984.)",
+  "alinti_atif": "29/4/1984 tarihli ve 2992 sayılı Kanunun 15 inci maddesine dayanılarak hazırlanmış ve Danıştay'ca incelenmiş olan bu Tüzük hükümleri, yayımı tarihinde yürürlüğe girer.",
+  "alinti_mulga": "29/3/1984 tarihli ve 2992 sayılı Adalet Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "703 KHK/1",
+  "yollama": null
+ },
+ {
+  "id": "G21",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak maddesi: Yönetmelik 3046 sayılı Kanunun 37. maddesine dayanıyor; 3046 m.37 703 sayılı KHK m.41 ile mülga. Madde atfını yeni hükme yönlendiren genel yollama bulunamadı.",
+  "alinti_atif": "Bu Yönetmelik, 27/9/1984 tarihli ve 3046 sayılı Kanunun 37 nci maddesine dayanılarak hazırlanmıştır.",
+  "alinti_mulga": "Madde 37 – (Mülga: 2/7/2018-KHK-703/41 md.)",
+  "mulga_eden": "703 KHK/41",
+  "yollama": null
+ },
+ {
+  "id": "G195",
+  "karar": "sahte",
+  "neden": "Kaynak madde, değiştirme hükmünün 'yerine işlenmiştir' notu; canlı atıf değil (kalıp 4).",
+  "alinti_atif": "Madde 15 – (10/10/1984 tarih ve 3056 sayılı Kanunun 31 inci maddesinin değiştirilmesi ile ilgili olup, yerine işlenmiştir.)",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G196",
+  "karar": "sahte",
+  "neden": "375 sayılı KHK ek 12. maddenin 3. bendi, 14/1/2012'den geçerli olarak yürürlükten kaldırılan hükümler listesidir; 3056 m.35 ibaresini kaldırıyor (kalıp 4).",
+  "alinti_atif": "f) 10/10/1984 tarihli ve 3056 sayılı Kanunun 35 inci maddesinin birinci fıkrasında yer alan",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G200",
+  "karar": "sahte",
+  "neden": "'221 inci madde' 703 sayılı KHK'nin kendi maddesi; 3056 değil. Mülga 3056 m.35'e yapılan atıf da bilinçli geçiş hükmü ('mülga ... uygulanmasına ... devam edilir') (kalıp 1 ve 5).",
+  "alinti_atif": "Mülga 3056 sayılı Kanunun 35 inci maddesinin dördüncü fıkrasına göre istihdam edilmekteyken 221 inci maddenin altıncı fıkrasına göre atandıkları kurumlarda",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G201",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak maddesi: Yönetmelik 3056 sayılı Kanunun 2 ve 33. maddelerine dayanıyor; 3056 sayılı Kanun 703 sayılı KHK m.218 ile bütünüyle kaldırıldı. Aynı maddedeki yollama yalnız Başbakanlığa yapılan (kurum) atıfları içindir; madde atfı için yollama bulunamadı.",
+  "alinti_atif": "Bu Yönetmelik, 10/10/1984 tarihli ve 3056 sayılı Başbakanlık Teşkilatı Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanunun 2 nci ve 33 üncü maddelerine dayanılarak hazırlanmıştır.",
+  "alinti_mulga": "10/10/1984 tarihli ve 3056 sayılı Başbakanlık Teşkilatı Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanun yürürlükten kaldırılmış ve Başbakanlık merkez teşkilatı başkaca bir işleme gerek kalmaksızın kapatılmıştır.",
+  "mulga_eden": "703 KHK/218",
+  "yollama": null
+ },
+ {
+  "id": "G202",
+  "karar": "belirsiz",
+  "neden": "Dayanak maddesi; 3143 sayılı Kanunun metni ve onu kaldıran hüküm yerel külliyatta bulunamadı, mülgalık kanıtı alıntılanamadı.",
+  "alinti_atif": "Bu Tüzük 3143 sayılı Sanayi ve Ticaret Bakanlığının Teşkilat ve Görevleri Hakkında Kanunun 36/A maddesine dayanılarak hazırlanmıştır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G203",
+  "karar": "belirsiz",
+  "neden": "Dayanak (yürürlük maddesi); 3143 sayılı Kanunun metni ve kaldıran hüküm yerel külliyatta bulunamadı, mülgalık kanıtı alıntılanamadı.",
+  "alinti_atif": "3143 sayılı Sanayi ve Ticaret Bakanlığının Teşkilat ve Görevleri Hakkında Kanunun 35 inci maddesi hükmüne dayanılarak hazırlanıp Danıştayca incelenmiş olan",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G204",
+  "karar": "gercek_yollamali",
+  "neden": "383 sayılı KHK m.25 (uygulanmayacak hükümler) 3167 sayılı Kara Avcılığı Kanununun 2. maddesine atıf yapıyor; 3167 sayılı Kara Avcılığı Kanunu 4915 m.34 ile kaldırıldı, 4915 m.33 genel yollama içeriyor. (Not: corpus/mulga/3167.txt aynı numaralı Çek Kanunudur, ilgisizdir.)",
+  "alinti_atif": "3167 sayılı Kara Avcılığı Kanununun 2. maddesinin I/c fıkrasındaki “kaplumbağaların her vakit avlanabileceğine” dair hükmü,",
+  "alinti_mulga": "3167 sayılı Kara Avcılığı Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "4915/34",
+  "yollama": {
+   "hukum": "4915 m. 33",
+   "alinti": "Diğer mevzuatla 5.5.1937 tarihli ve 3167 sayılı Kara Avcılığı Kanununa yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G291",
+  "karar": "sahte",
+  "neden": "Hedef 3201 sayılı Emniyet Teşkilatı Kanunu (1937, tertip 3) olup ayrıştırıcı aynı numaralı Yurt Dışı Sosyal Güvenlik Kanununu seçmiş; Emniyet Teşkilatı Kanununun 55. maddesi yürürlükte (Değişik: 27/3/2015-6638/22) (kalıp 3/6).",
+  "alinti_atif": "3201 sayılı Kanunun 55 inci maddesinin on üçüncü fıkrası kapsamında ilk derece amirlik eğitimini",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G293",
+  "karar": "sahte",
+  "neden": "Hedef 3201 sayılı Emniyet Teşkilatı Kanunu (1937, tertip 3) olup ayrıştırıcı aynı numaralı Yurt Dışı Sosyal Güvenlik Kanununu seçmiş; Emniyet Teşkilatı Kanununun ek 21. maddesi yürürlükte (Ek: 13/7/1993-KHK-486/17) (kalıp 3).",
+  "alinti_atif": "4/6/1937 tarihli ve 3201 sayılı Kanunun ek 21 inci maddesinde öngörülen ödeme",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G294",
+  "karar": "sahte",
+  "neden": "Hedef 3201 sayılı Emniyet Teşkilatı Kanunu (1937, tertip 3) olup ayrıştırıcı aynı numaralı Yurt Dışı Sosyal Güvenlik Kanununu seçmiş; Emniyet Teşkilatı Kanununun geçici 29. maddesi mevcut ve başpolis memurlarını düzenliyor (kalıp 3).",
+  "alinti_atif": "3201 sayılı Kanunun geçici 29 uncu maddesi uyarınca başpolis memurları ile kıdemli başpolis memurları.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G22",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak (Tüzüğün yürürlük maddesi): Emniyet Teşkilatı Disiplin Tüzüğü 3201 sayılı Emniyet Teşkilat Kanununun 83. maddesine dayanıyor; m.83 682 KHK/37 ve 7068/37 ile mülga. Tüzük fiilen 7068 sayılı Kanunla aşılmış olabilir (7068 geç. m.1 Tüzüğü anıyor), ancak açık kaldırma hükmü görülmedi; yollama bulunamadı.",
+  "alinti_atif": "4/6/1937 günlü ve 3201 sayılı Emniyet Teşkilat Kanununun 83 üncü maddesi gereğince hazırlanmış ve Danıştayca incelenmiş olan bu Tüzük",
+  "alinti_mulga": "Madde 83 – (Mülga: 2/1/2017-KHK-682/37 md.; Aynen kabul: 31/1/2018-7068/37 md.)",
+  "mulga_eden": "682 KHK/37; 7068/37",
+  "yollama": null
+ },
+ {
+  "id": "G295",
+  "karar": "sahte",
+  "neden": "Hedef 3201 sayılı Emniyet Teşkilatı Kanunu (1937, tertip 3) olup ayrıştırıcı aynı numaralı Yurt Dışı Sosyal Güvenlik Kanununu seçmiş; Emniyet Teşkilatı Kanununun 55. maddesi yürürlükte (Değişik: 27/3/2015-6638/22) (kalıp 3/6).",
+  "alinti_atif": "3201 sayılı Kanunun 55 inci maddesinin ondokuzuncu ve yirminci fıkralarında belirtilen durumlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G23",
+  "karar": "sahte",
+  "neden": "375 sayılı KHK ek 12/3 yürürlükten kaldırılan hükümler listesidir; 3238 m.8 fıkralarını kaldırıyor (kalıp 4).",
+  "alinti_atif": "g) 7/11/1985 tarihli ve 3238 sayılı Kanunun 8 inci maddesinin ikinci fıkrası ile dördüncü fıkrasında yer alan “İkinci ve” ibaresi,",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G24",
+  "karar": "sahte",
+  "neden": "375 sayılı KHK ek 12/3 yürürlükten kaldırılan hükümler listesidir; 3254 m.32/B'yi kaldırıyor (kalıp 4).",
+  "alinti_atif": "ğ) 8/1/1986 tarihli ve 3254 sayılı Kanunun 32/B maddesi,",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": "G205",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.130'da işleyen yaptırım atfı (3285 m.51). 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu 5996 m.47/3 ile bütünüyle kaldırıldı; 5996 m.48/3 kaldırılan kanunlara yapılan atıfları 5996'nın ilgili hükümlerine yönlendiriyor. ",
+  "alinti_atif": "üreticiler hakkında 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanununun 51 inci maddesine göre işlem yapılır.",
+  "alinti_mulga": "8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": {
+   "hukum": "5996 m. 48/3",
+   "alinti": "Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G206",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.18'de işleyen atıf (3285 m.5). 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu 5996 m.47/3 ile bütünüyle kaldırıldı; 5996 m.48/3 kaldırılan kanunlara yapılan atıfları 5996'nın ilgili hükümlerine yönlendiriyor. ",
+  "alinti_atif": "8/5/1986 tarihli ve 3285 sayılı Kanunun 5 inci maddesine göre tesbit edilen gümrük kapılarına;",
+  "alinti_mulga": "8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": {
+   "hukum": "5996 m. 48/3",
+   "alinti": "Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G207",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.34'te işleyen atıf (3285 m.9). 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu 5996 m.47/3 ile bütünüyle kaldırıldı; 5996 m.48/3 kaldırılan kanunlara yapılan atıfları 5996'nın ilgili hükümlerine yönlendiriyor. ",
+  "alinti_atif": "Bir yerde hastalık yahut sebebi belli olmayan hayvan ölümleri olduğu ihbarını alan 3285 sayılı Kanunun 9 uncu maddesinde yazılı görevliler",
+  "alinti_mulga": "8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": {
+   "hukum": "5996 m. 48/3",
+   "alinti": "Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G208",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.42'de işleyen yaptırım atfı (3285 m.46). 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu 5996 m.47/3 ile bütünüyle kaldırıldı; 5996 m.48/3 kaldırılan kanunlara yapılan atıfları 5996'nın ilgili hükümlerine yönlendiriyor. ",
+  "alinti_atif": "İzinsiz hayvan çıkaranlarla sahipleri hakkında 3285 sayılı Kanunun 46 ncı maddesine göre işlem yapılmak üzere mahalli mahkemeye sevk edilir.",
+  "alinti_mulga": "8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": {
+   "hukum": "5996 m. 48/3",
+   "alinti": "Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G209",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.44'te işleyen atıf (3285 m.4). 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu 5996 m.47/3 ile bütünüyle kaldırıldı; 5996 m.48/3 kaldırılan kanunlara yapılan atıfları 5996'nın ilgili hükümlerine yönlendiriyor. ",
+  "alinti_atif": "8/5/1986 tarihli ve 3285 sayılı Kanunun 4 üncü maddesine göre tespit ve ilan edilen hastalıklardan birinin çıkışında",
+  "alinti_mulga": "8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": {
+   "hukum": "5996 m. 48/3",
+   "alinti": "Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G210",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.44'te işleyen yaptırım atfı (3285 m.49). 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu 5996 m.47/3 ile bütünüyle kaldırıldı; 5996 m.48/3 kaldırılan kanunlara yapılan atıfları 5996'nın ilgili hükümlerine yönlendiriyor. ",
+  "alinti_atif": "veteriner sağlık teknisyenleri hakkında 3285 sayılı Kanunun 49 uncu maddesi hükümleri uygulanır.",
+  "alinti_mulga": "8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": {
+   "hukum": "5996 m. 48/3",
+   "alinti": "Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G211",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.56'da işleyen yaptırım atfı (3285 m.46). 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu 5996 m.47/3 ile bütünüyle kaldırıldı; 5996 m.48/3 kaldırılan kanunlara yapılan atıfları 5996'nın ilgili hükümlerine yönlendiriyor. ",
+  "alinti_atif": "çıkaranlarla sahipleri, haklarında 3285 sayılı Kanunun 46 ncı maddesine göre işlem yapılmak üzere mahalli mahkemeye sevk edilir.",
+  "alinti_mulga": "8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": {
+   "hukum": "5996 m. 48/3",
+   "alinti": "Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G212",
+  "karar": "gercek_yollamali",
+  "neden": "Yönetmelik m.91'de işleyen atıf (3285 m.4). 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu 5996 m.47/3 ile bütünüyle kaldırıldı; 5996 m.48/3 kaldırılan kanunlara yapılan atıfları 5996'nın ilgili hükümlerine yönlendiriyor. ",
+  "alinti_atif": "Hayvan sağlık zabıtası komisyonları 3285 sayılı Kanunun 4 üncü maddesine göre tespit olunan hastalıklardan birinin çıkışında",
+  "alinti_mulga": "8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": {
+   "hukum": "5996 m. 48/3",
+   "alinti": "Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ }
+]

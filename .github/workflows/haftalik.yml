@@ -1,0 +1,35 @@
+name: Haftalık mevzuat değişikliği kontrolü
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # her pazartesi 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      # 1) Bedesten kanun listesi (~46 istek, 1 sn arayla) depodaki son listeyle karşılaştırılır.
+      # 2) Yollamasız bulgulara kaynak ya da hedef olan kanunların güncel metni indirilir (en çok 80 istek)
+      #    ve külliyat manifestindeki sha256 ile karşılaştırılır. Metin farkı, bulgunun giderildiğini göstermez;
+      #    yalnız yeniden okunması gerektiğini gösterir.
+      # Depoya hiçbir şey yazılmaz; sonuç yapıt olarak saklanır.
+      - name: Kanun listesi ve bulgu kanunlarının metni
+        run: |
+          KANUNLAR=$(python3 -c "import json;d=json.load(open('results/birlesik/kayitlar.json'));print(' '.join(sorted({a[t]['no'] for k in d['kayitlar'] if k.get('karar')=='gercek_yollamasiz' for a in k['atiflar'] for t in ('kaynak','hedef') if a[t]['tur'] in ('kanun','anayasa')})))")
+          python3 scripts/degisiklik_kontrol.py --cikti haftalik --metin --sinir 80 --kanun $KANUNLAR
+      - name: Önceki sürümle karşılaştırma ve etkilenen bulgular
+        run: python3 scripts/surum_karsilastir.py --onceki HEAD~1 --degisiklik haftalik/son.json --ozet haftalik/ozet.md
+      - name: Özet
+        run: cat haftalik/ozet.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: haftalik-degisiklik
+          path: haftalik/

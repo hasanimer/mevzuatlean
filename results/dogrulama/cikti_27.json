@@ -1,0 +1,50 @@
+[
+ {
+  "id": 1151,
+  "karar": "gercek_yollamali",
+  "neden": "5520 m. 12/6-ç (örtülü sermaye sayılmayan borçlanmalar), finansal kiralama şirketlerini '3226 sayılı Finansal Kiralama Kanunu kapsamında faaliyet gösteren' diye tanımlıyor; hüküm yürürlüktedir. 3226, 6361 m. 52/1 ile ek ve değişiklikleriyle birlikte bütünüyle kaldırıldı, 5520'deki ifade güncellenmedi. 6361 m. 52/2 ('Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnameye yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır') genel yollamadır; bu yüzden öncelik Orta/Düşük. Atıfta madde numarası yoktur; tarama bu yüzden aday yapmamıştı. Külliyatta hedefli arama (scripts/numarasiz_atif_arama.py) ile bulundu, alıntılar metinden birebir alındı.",
+  "alinti_atif": "ç) 3226 sayılı Finansal Kiralama Kanunu kapsamında faaliyet gösteren finansal kiralama şirketleri, 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname kapsamında faaliyet gösteren finansman ve faktoring şirketleri ile ipotek finansman kuruluşlarının bu faaliyetleriyle ilgili olarak ortak veya ortakla ilişkili kişi sayılan bankalardan yaptıkları borçlanmalar.",
+  "alinti_mulga": "MADDE 52 – (1) 10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanunu ile 30/9/1983 tarihli ve 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname ek ve değişiklikleri ile birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6361/52",
+  "yollama": {
+   "hukum": "6361 m. 52/2",
+   "alinti": "Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnameye yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1152,
+  "karar": "gercek_yollamali",
+  "neden": "5520 m. 12/6-ç, finansman ve faktoring şirketlerini '90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname kapsamında faaliyet gösteren' diye tanımlıyor; hüküm yürürlüktedir. Hedef bir KHK'dir (hedef_tur: khk). KHK 90, 6361 m. 52/1 ile ek ve değişiklikleriyle birlikte bütünüyle kaldırıldı, 5520'deki ifade güncellenmedi. 6361 m. 52/2 ('Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnameye yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır') genel yollamadır; bu yüzden öncelik Orta/Düşük. Atıfta madde numarası yoktur; tarama bu yüzden aday yapmamıştı. Külliyatta hedefli arama (scripts/numarasiz_atif_arama.py) ile bulundu, alıntılar metinden birebir alındı.",
+  "alinti_atif": "ç) 3226 sayılı Finansal Kiralama Kanunu kapsamında faaliyet gösteren finansal kiralama şirketleri, 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname kapsamında faaliyet gösteren finansman ve faktoring şirketleri ile ipotek finansman kuruluşlarının bu faaliyetleriyle ilgili olarak ortak veya ortakla ilişkili kişi sayılan bankalardan yaptıkları borçlanmalar.",
+  "alinti_mulga": "MADDE 52 – (1) 10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanunu ile 30/9/1983 tarihli ve 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname ek ve değişiklikleri ile birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6361/52",
+  "yollama": {
+   "hukum": "6361 m. 52/2",
+   "alinti": "Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnameye yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1153,
+  "karar": "gercek_yollamali",
+  "neden": "6802 m. 28 birinci fıkra (banka ve sigorta muameleleri vergisi; 3297/16 md. ile değişik), 3226 sayılı Finansal Kiralama Kanununa göre yapılan işlemleri verginin dışında tutuyor; hüküm yürürlüktedir. 3226, 6361 m. 52/1 ile ek ve değişiklikleriyle birlikte bütünüyle kaldırıldı, 6802'deki ifade güncellenmedi. 6361 m. 52/2 ('Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnameye yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır') genel yollamadır; bu yüzden öncelik Orta/Düşük. Atıfta madde numarası yoktur; tarama bu yüzden aday yapmamıştı. Külliyatta hedefli arama (scripts/numarasiz_atif_arama.py) ile bulundu, alıntılar metinden birebir alındı.",
+  "alinti_atif": "Banka ve sigorta şirketlerinin 10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanununa göre yaptıkları işlemler hariç olmak üzere, her ne şekilde olursa olsun yapmış oldukları bütün muameleler dolayısıyla kendi lehlerine her ne nam ile olursa olsun nakden veya hesaben aldıkları paralar banka ve sigorta muameleleri vergisine tabidir.",
+  "alinti_mulga": "MADDE 52 – (1) 10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanunu ile 30/9/1983 tarihli ve 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname ek ve değişiklikleri ile birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6361/52",
+  "yollama": {
+   "hukum": "6361 m. 52/2",
+   "alinti": "Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnameye yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1154,
+  "karar": "gercek_yollamali",
+  "neden": "6802 m. 28 üçüncü fıkra (6009/1 md. ile değişik), '90 sayılı Kanun Hükmünde Kararnameye göre ikraz işleriyle uğraşanları' banker sayıyor; hüküm yürürlüktedir. Hedef bir KHK'dir (hedef_tur: khk). KHK 90, 6361 m. 52/1 ile ek ve değişiklikleriyle birlikte bütünüyle kaldırıldı, 6802'deki ifade güncellenmedi. 6361 m. 52/2 ('Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnameye yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır') genel yollamadır; bu yüzden öncelik Orta/Düşük. Atıfta madde numarası yoktur; tarama bu yüzden aday yapmamıştı. Külliyatta hedefli arama (scripts/numarasiz_atif_arama.py) ile bulundu, alıntılar metinden birebir alındı.",
+  "alinti_atif": "90 sayılı Kanun Hükmünde Kararnameye göre ikraz işleriyle uğraşanlarla ikinci fıkrada belirtilen muamele ve hizmetlerden herhangi birini esas iştigal konusu olarak yapanlar bu Kanunun uygulanmasında banker sayılırlar.",
+  "alinti_mulga": "MADDE 52 – (1) 10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanunu ile 30/9/1983 tarihli ve 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname ek ve değişiklikleri ile birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6361/52",
+  "yollama": {
+   "hukum": "6361 m. 52/2",
+   "alinti": "Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnameye yapılan atıflar, bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ }
+]

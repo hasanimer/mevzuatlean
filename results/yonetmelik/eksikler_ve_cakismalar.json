@@ -1,0 +1,1152 @@
+{
+ "uretim_zamani": "2026-12-12T19:44:57Z",
+ "not_": "Eksik/boş kalan belgeler, bu çalıştırmada tamamlanan eksikler, (tur, mevzuat_gov_no, tertip) çakışmaları, aynı (rg_tarih, rg_sayi, ad) kayıtları ve aynı sha256_metin değerine sahip mükerrer içerikler.",
+ "ozet": {
+  "kalan_eksik_sayisi": 5,
+  "tamamlanan_eksik_sayisi": 46,
+  "cakisan_no_tertip_grup_sayisi": 1,
+  "cakisan_rg_ad_grup_sayisi": 8,
+  "mukerrer_metin_grup_sayisi": 1
+ },
+ "eksikler": [
+  {
+   "kimlik": "kky-107139",
+   "tur": "KKY",
+   "mevzuat_id": "107139",
+   "mevzuat_gov_no": "21111",
+   "tertip": 5,
+   "ad": "ORMAN BİTKİSİ VE BİTKİSEL ÜRÜNLERİNE ARIZ OLAN ZARARLI ORGANİZMALAR İLE TEKNİK MÜCADELE YÖNETMELİĞİ",
+   "rg_tarih": "2015-08-28T00:00:00",
+   "rg_sayi": "29459",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=21111&MevzuatTertip=5",
+   "ilk_sorun": "bos",
+   "metin_durumu": "eksik",
+   "erisim_zamani": "2026-12-12T19:39:44Z",
+   "denemeler": [
+    {
+     "kaynak": "bedesten",
+     "sonuc": "stub_veya_yetersiz",
+     "karakter": 402,
+     "stub": false,
+     "hata_sayfasi": null,
+     "onizleme": "ORMAN BİTKİSİ VE BİTKİSEL ÜRÜNLERİNE ARIZ OLAN ZARARLI ORGANİZMALAR İLE TEKNİK MÜCADELE YÖNETMELİĞİ (Danıştay Onuncu Dairesinin 5/10/2020 tarihli ve E:2015/4540-K:2020/3451 sayılı "
+    },
+    {
+     "kaynak": "mevzuat.gov.tr_pdf",
+     "url": "https://www.mevzuat.gov.tr/MevzuatMetin/7.5.21111.pdf",
+     "sonuc": "erisim_yok_veya_gecersiz",
+     "bayt_ham": 64854,
+     "karakter": 0
+    },
+    {
+     "kaynak": "mevzuat.gov.tr",
+     "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=21111&MevzuatTertip=5",
+     "sonuc": "yetersiz",
+     "karakter": 402
+    }
+   ]
+  },
+  {
+   "kimlik": "kky-113066",
+   "tur": "KKY",
+   "mevzuat_id": "113066",
+   "mevzuat_gov_no": "8060",
+   "tertip": 5,
+   "ad": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ HATLARINDA DİĞER ŞAHISLARA AİT TRENLERİN İŞLETİLMESİNE DAİR YÖNETMELİK",
+   "rg_tarih": "2005-04-19T00:00:00",
+   "rg_sayi": "25791",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=8060&MevzuatTertip=5",
+   "ilk_sorun": "bos",
+   "metin_durumu": "eksik",
+   "erisim_zamani": "2026-12-12T19:40:25Z",
+   "denemeler": [
+    {
+     "kaynak": "bedesten",
+     "sonuc": "stub_veya_yetersiz",
+     "karakter": 328,
+     "stub": false,
+     "hata_sayfasi": null,
+     "onizleme": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ HATLARINDA DİĞER ŞAHISLARA AİT TRENLERİN İŞLETİLMESİNE DAİR YÖNETMELİK * * Bu Yönetmelik Danıştay Onuncu Dairesini"
+    },
+    {
+     "kaynak": "mevzuat.gov.tr_pdf",
+     "url": "https://www.mevzuat.gov.tr/MevzuatMetin/7.5.8060.pdf",
+     "sonuc": "erisim_yok_veya_gecersiz",
+     "bayt_ham": 64854,
+     "karakter": 0
+    },
+    {
+     "kaynak": "mevzuat.gov.tr",
+     "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=8060&MevzuatTertip=5",
+     "sonuc": "yetersiz",
+     "karakter": 328
+    }
+   ]
+  },
+  {
+   "kimlik": "kky-111786",
+   "tur": "KKY",
+   "mevzuat_id": "111786",
+   "mevzuat_gov_no": "11114",
+   "tertip": 5,
+   "ad": "MEZUNİYET BELGESİNE SAHİP OLMADAN MESLEKLERİNİ İCRA ETMEKTE OLAN GÖZLÜKÇÜLERE EHLİYET SINAVI İLE GÖZLÜKÇÜ ÜNVANI KAZANDIRILMASINA DAİR YÖNETMELİK",
+   "rg_tarih": "1990-06-01T00:00:00",
+   "rg_sayi": "20535",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=11114&MevzuatTertip=5",
+   "ilk_sorun": "bos",
+   "metin_durumu": "eksik",
+   "erisim_zamani": "2026-12-12T19:40:58Z",
+   "denemeler": [
+    {
+     "kaynak": "bedesten",
+     "sonuc": "stub_veya_yetersiz",
+     "karakter": 0,
+     "stub": false,
+     "hata_sayfasi": null,
+     "onizleme": ""
+    },
+    {
+     "kaynak": "mevzuat.gov.tr_pdf",
+     "url": "https://www.mevzuat.gov.tr/MevzuatMetin/7.5.11114.pdf",
+     "sonuc": "erisim_yok_veya_gecersiz",
+     "bayt_ham": 64854,
+     "karakter": 0
+    },
+    {
+     "kaynak": "mevzuat.gov.tr",
+     "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=11114&MevzuatTertip=5",
+     "sonuc": "yetersiz",
+     "karakter": 0
+    }
+   ]
+  },
+  {
+   "kimlik": "kky-114305",
+   "tur": "KKY",
+   "mevzuat_id": "114305",
+   "mevzuat_gov_no": "4754",
+   "tertip": 5,
+   "ad": "ŞEHİR VE KASABA İÇMESUYU PROJELERİNİN HAZIRLANMASINA AİT YÖNETMELİK",
+   "rg_tarih": "1985-04-22T00:00:00",
+   "rg_sayi": "18733",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=4754&MevzuatTertip=5",
+   "ilk_sorun": "bos",
+   "metin_durumu": "eksik",
+   "erisim_zamani": "2026-12-12T19:41:03Z",
+   "denemeler": [
+    {
+     "kaynak": "bedesten",
+     "sonuc": "stub_veya_yetersiz",
+     "karakter": 1311,
+     "stub": false,
+     "hata_sayfasi": null,
+     "onizleme": "Selçuk Özcan_yeni Selçuk Özcan_yeni 6 63 2013-11-18T10:54:00Z 2013-11-18T11:57:00Z 2 49 282 2 1 330 14.00 Print 80 Clean Clean false 21 false false false TR X-NONE X-NONE Microsoft"
+    },
+    {
+     "kaynak": "mevzuat.gov.tr_pdf",
+     "url": "https://www.mevzuat.gov.tr/MevzuatMetin/7.5.4754.pdf",
+     "sonuc": "erisim_yok_veya_gecersiz",
+     "bayt_ham": 64854,
+     "karakter": 0
+    },
+    {
+     "kaynak": "mevzuat.gov.tr",
+     "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=4754&MevzuatTertip=5",
+     "sonuc": "yetersiz",
+     "karakter": 1311
+    }
+   ]
+  },
+  {
+   "kimlik": "kky-112161",
+   "tur": "KKY",
+   "mevzuat_id": "112161",
+   "mevzuat_gov_no": "10391",
+   "tertip": 5,
+   "ad": "ELEKTRİK İÇ TESİSLERİ YÖNETMELİĞİ",
+   "rg_tarih": "1984-11-04T00:00:00",
+   "rg_sayi": "18565",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=10391&MevzuatTertip=5",
+   "ilk_sorun": "bos",
+   "metin_durumu": "eksik",
+   "erisim_zamani": "2026-12-12T19:41:06Z",
+   "denemeler": [
+    {
+     "kaynak": "bedesten",
+     "sonuc": "stub_veya_yetersiz",
+     "karakter": 132,
+     "stub": false,
+     "hata_sayfasi": null,
+     "onizleme": "ELEKTRİK İÇ T ELEKTRİK İÇ TESİSLERİ YÖNETMELİĞİ Yönetmeliğin metnini görmek için tıklayınız."
+    },
+    {
+     "kaynak": "mevzuat.gov.tr_doc",
+     "url": "https://www.mevzuat.gov.tr/MevzuatMetin/7.5.10391%20metin.doc",
+     "sonuc": "erisim_yok_veya_gecersiz",
+     "bayt_ham": 64854,
+     "karakter": 0
+    },
+    {
+     "kaynak": "mevzuat.gov.tr_pdf",
+     "url": "https://www.mevzuat.gov.tr/MevzuatMetin/7.5.10391.pdf",
+     "sonuc": "erisim_yok_veya_gecersiz",
+     "bayt_ham": 64854,
+     "karakter": 0
+    },
+    {
+     "kaynak": "mevzuat.gov.tr",
+     "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=10391&MevzuatTertip=5",
+     "sonuc": "yetersiz",
+     "karakter": 132
+    }
+   ]
+  }
+ ],
+ "tamamlanan_eksikler": [
+  {
+   "kimlik": "kky-330849",
+   "tur": "KKY",
+   "mevzuat_id": "330849",
+   "mevzuat_gov_no": "40952",
+   "tertip": 5,
+   "ad": "KENTSEL DÖNÜŞÜM BAŞKANLIĞI DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-330849.txt",
+   "bayt_metin": 1684,
+   "erisim_zamani": "2026-12-12T19:39:26Z"
+  },
+  {
+   "kimlik": "kky-328887",
+   "tur": "KKY",
+   "mevzuat_id": "328887",
+   "mevzuat_gov_no": "40871",
+   "tertip": 5,
+   "ad": "TÜRKİYE İNSAN HAKLARI VE EŞİTLİK KURUMU DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-328887.txt",
+   "bayt_metin": 1555,
+   "erisim_zamani": "2026-12-12T19:39:27Z"
+  },
+  {
+   "kimlik": "kky-202597",
+   "tur": "KKY",
+   "mevzuat_id": "202597",
+   "mevzuat_gov_no": "40521",
+   "tertip": 5,
+   "ad": "LİSANSLI YEDİEMİN DEPOLARI YÖNETMELİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-202597.txt",
+   "bayt_metin": 1061,
+   "erisim_zamani": "2026-12-12T19:39:28Z"
+  },
+  {
+   "kimlik": "kky-121961",
+   "tur": "KKY",
+   "mevzuat_id": "121961",
+   "mevzuat_gov_no": "40177",
+   "tertip": 5,
+   "ad": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-121961.txt",
+   "bayt_metin": 1623,
+   "erisim_zamani": "2026-12-12T19:39:29Z"
+  },
+  {
+   "kimlik": "kky-103799",
+   "tur": "KKY",
+   "mevzuat_id": "103799",
+   "mevzuat_gov_no": "39679",
+   "tertip": 5,
+   "ad": "İKLİM DEĞİŞİKLİĞİ BAŞKANLIĞI DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-103799.txt",
+   "bayt_metin": 1629,
+   "erisim_zamani": "2026-12-12T19:39:30Z"
+  },
+  {
+   "kimlik": "kky-103870",
+   "tur": "KKY",
+   "mevzuat_id": "103870",
+   "mevzuat_gov_no": "39615",
+   "tertip": 5,
+   "ad": "HELAL AKREDİTASYON KURUMU DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-103870.txt",
+   "bayt_metin": 1559,
+   "erisim_zamani": "2026-12-12T19:39:31Z"
+  },
+  {
+   "kimlik": "kky-103994",
+   "tur": "KKY",
+   "mevzuat_id": "103994",
+   "mevzuat_gov_no": "39532",
+   "tertip": 5,
+   "ad": "DARPHANE VE DAMGA MATBAASI GENEL MÜDÜRLÜĞÜ DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-103994.txt",
+   "bayt_metin": 1650,
+   "erisim_zamani": "2026-12-12T19:39:32Z"
+  },
+  {
+   "kimlik": "kky-104065",
+   "tur": "KKY",
+   "mevzuat_id": "104065",
+   "mevzuat_gov_no": "39440",
+   "tertip": 5,
+   "ad": "TÜRKİYE UZAY AJANSI DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-104065.txt",
+   "bayt_metin": 1474,
+   "erisim_zamani": "2026-12-12T19:39:33Z"
+  },
+  {
+   "kimlik": "kky-104180",
+   "tur": "KKY",
+   "mevzuat_id": "104180",
+   "mevzuat_gov_no": "39360",
+   "tertip": 5,
+   "ad": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-104180.txt",
+   "bayt_metin": 1621,
+   "erisim_zamani": "2026-12-12T19:39:34Z"
+  },
+  {
+   "kimlik": "kky-104255",
+   "tur": "KKY",
+   "mevzuat_id": "104255",
+   "mevzuat_gov_no": "39275",
+   "tertip": 5,
+   "ad": "KAMU İHALE KURUMU DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-104255.txt",
+   "bayt_metin": 1718,
+   "erisim_zamani": "2026-12-12T19:39:34Z"
+  },
+  {
+   "kimlik": "kky-104377",
+   "tur": "KKY",
+   "mevzuat_id": "104377",
+   "mevzuat_gov_no": "39050",
+   "tertip": 5,
+   "ad": "SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMU DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-104377.txt",
+   "bayt_metin": 1676,
+   "erisim_zamani": "2026-12-12T19:39:35Z"
+  },
+  {
+   "kimlik": "kky-104957",
+   "tur": "KKY",
+   "mevzuat_id": "104957",
+   "mevzuat_gov_no": "34910",
+   "tertip": 5,
+   "ad": "TÜRKİYE KIYI VE LİMAN YAPILARI DEPREM YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-104957.txt",
+   "bayt_metin": 1806,
+   "erisim_zamani": "2026-12-12T19:39:36Z"
+  },
+  {
+   "kimlik": "kky-104954",
+   "tur": "KKY",
+   "mevzuat_id": "104954",
+   "mevzuat_gov_no": "34911",
+   "tertip": 5,
+   "ad": "TÜRKİYE KÖPRÜ DEPREM YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-104954.txt",
+   "bayt_metin": 1625,
+   "erisim_zamani": "2026-12-12T19:39:37Z"
+  },
+  {
+   "kimlik": "kky-104973",
+   "tur": "KKY",
+   "mevzuat_id": "104973",
+   "mevzuat_gov_no": "34908",
+   "tertip": 5,
+   "ad": "TÜRKİYE HAVA MEYDANI YAPILARI DEPREM YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-104973.txt",
+   "bayt_metin": 1601,
+   "erisim_zamani": "2026-12-12T19:39:38Z"
+  },
+  {
+   "kimlik": "kky-106014",
+   "tur": "KKY",
+   "mevzuat_id": "106014",
+   "mevzuat_gov_no": "24468",
+   "tertip": 5,
+   "ad": "TÜRKİYE BİNA DEPREM YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-106014.txt",
+   "bayt_metin": 1635,
+   "erisim_zamani": "2026-12-12T19:39:40Z"
+  },
+  {
+   "kimlik": "kky-107851",
+   "tur": "KKY",
+   "mevzuat_id": "107851",
+   "mevzuat_gov_no": "19927",
+   "tertip": 5,
+   "ad": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI DENETİM HİZMETLERİ BAŞKANLIĞI YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-107851.txt",
+   "bayt_metin": 59374,
+   "erisim_zamani": "2026-12-12T19:39:45Z"
+  },
+  {
+   "kimlik": "kky-110449",
+   "tur": "KKY",
+   "mevzuat_id": "110449",
+   "mevzuat_gov_no": "14043",
+   "tertip": 5,
+   "ad": "İTHALATTA KOTA VE TARİFE KONTENJANI İDARESİ YÖNETMELİĞİNİN YÜRÜRLÜKTEN KALDIRILMASINA DAİR YÖNETMELİK",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-110449.txt",
+   "bayt_metin": 1181,
+   "erisim_zamani": "2026-12-12T19:39:58Z"
+  },
+  {
+   "kimlik": "kky-112862",
+   "tur": "KKY",
+   "mevzuat_id": "112862",
+   "mevzuat_gov_no": "9012",
+   "tertip": 5,
+   "ad": "GENÇLİK VE SPOR GENEL MÜDÜRLÜĞÜ GENÇLİK VE SPOR KULÜPLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-112862.txt",
+   "bayt_metin": 12300,
+   "erisim_zamani": "2026-12-12T19:40:20Z"
+  },
+  {
+   "kimlik": "kky-112881",
+   "tur": "KKY",
+   "mevzuat_id": "112881",
+   "mevzuat_gov_no": "8843",
+   "tertip": 5,
+   "ad": "KORDON KANI BANKACILIĞI YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-112881.txt",
+   "bayt_metin": 36447,
+   "erisim_zamani": "2026-12-12T19:40:21Z"
+  },
+  {
+   "kimlik": "kky-113006",
+   "tur": "KKY",
+   "mevzuat_id": "113006",
+   "mevzuat_gov_no": "8157",
+   "tertip": 5,
+   "ad": "KOZMETİK YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113006.txt",
+   "bayt_metin": 37215,
+   "erisim_zamani": "2026-12-12T19:40:22Z"
+  },
+  {
+   "kimlik": "kky-112878",
+   "tur": "KKY",
+   "mevzuat_id": "112878",
+   "mevzuat_gov_no": "8861",
+   "tertip": 5,
+   "ad": "DEVLET PERSONEL BAŞKANLIĞI GÖREVDE YÜKSELME VE UNVAN DEĞİŞİKLİĞİ YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-112878.txt",
+   "bayt_metin": 34668,
+   "erisim_zamani": "2026-12-12T19:40:25Z"
+  },
+  {
+   "kimlik": "kky-113707",
+   "tur": "KKY",
+   "mevzuat_id": "113707",
+   "mevzuat_gov_no": "5688",
+   "tertip": 5,
+   "ad": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI TARAFINDAN GERÇEKLEŞTİRİLECEK PİYASA GÖZETİMİ VE DENETİMİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113707.txt",
+   "bayt_metin": 31510,
+   "erisim_zamani": "2026-12-12T19:40:26Z"
+  },
+  {
+   "kimlik": "kky-112718",
+   "tur": "KKY",
+   "mevzuat_id": "112718",
+   "mevzuat_gov_no": "9275",
+   "tertip": 5,
+   "ad": "MAKİNA VE KİMYA ENDÜSTRİSİ KURUMU GENEL MÜDÜRLÜĞÜ MERKEZ VE TAŞRA TEŞKİLATI SÖZLEŞMELİ PERSONELİ DİSİPLİN AMİRLERİ HAKKINDA YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-112718.txt",
+   "bayt_metin": 6072,
+   "erisim_zamani": "2026-12-12T19:40:27Z"
+  },
+  {
+   "kimlik": "kky-113155",
+   "tur": "KKY",
+   "mevzuat_id": "113155",
+   "mevzuat_gov_no": "7252",
+   "tertip": 5,
+   "ad": "ÇALIŞMA VE SOSYAL GÜVENLİK EĞİTİM VE ARAŞTIRMA MERKEZİ DÖNER SERMAYE İŞLETMESİ YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113155.txt",
+   "bayt_metin": 31285,
+   "erisim_zamani": "2026-12-12T19:40:28Z"
+  },
+  {
+   "kimlik": "kky-113201",
+   "tur": "KKY",
+   "mevzuat_id": "113201",
+   "mevzuat_gov_no": "7153",
+   "tertip": 5,
+   "ad": "ADLÎ YARGI HÂKİM VE SAVCI ADAYLARI İLE İDARÎ YARGI HÂKİM ADAYLARININ YABANCI DİL EĞİTİMİ İÇİN YURT DIŞINA GÖNDERİLME USUL VE ESASLARINA İLİŞKİN YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113201.txt",
+   "bayt_metin": 6801,
+   "erisim_zamani": "2026-12-12T19:40:30Z"
+  },
+  {
+   "kimlik": "kky-114005",
+   "tur": "KKY",
+   "mevzuat_id": "114005",
+   "mevzuat_gov_no": "5276",
+   "tertip": 5,
+   "ad": "RADYOAKTİF MADDE KULLANIMINDAN OLUŞAN ATIKLARA İLİŞKİN YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114005.txt",
+   "bayt_metin": 15061,
+   "erisim_zamani": "2026-12-12T19:40:31Z"
+  },
+  {
+   "kimlik": "kky-114064",
+   "tur": "KKY",
+   "mevzuat_id": "114064",
+   "mevzuat_gov_no": "5100",
+   "tertip": 5,
+   "ad": "YÜKSEK ÖĞRENİM KREDİ VE YURTLAR KURUMU BURS-KREDİ YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114064.txt",
+   "bayt_metin": 18776,
+   "erisim_zamani": "2026-12-12T19:40:32Z"
+  },
+  {
+   "kimlik": "kky-114698",
+   "tur": "KKY",
+   "mevzuat_id": "114698",
+   "mevzuat_gov_no": "4190",
+   "tertip": 5,
+   "ad": "GENÇLİK VE SPOR GENEL MÜDÜRLÜĞÜ SPORTİF MÜSABAKA VE GÖSTERİ HASILATININ DAĞITIMINA DAİR YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114698.txt",
+   "bayt_metin": 19312,
+   "erisim_zamani": "2026-12-12T19:40:33Z"
+  },
+  {
+   "kimlik": "kky-114122",
+   "tur": "KKY",
+   "mevzuat_id": "114122",
+   "mevzuat_gov_no": "5026",
+   "tertip": 5,
+   "ad": "İDARÎ YARGI HÂKİM ADAYLARININ İL VALİLİKLERİNDE YAPACAKLARI STAJ HAKKINDA YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114122.txt",
+   "bayt_metin": 9000,
+   "erisim_zamani": "2026-12-12T19:40:34Z"
+  },
+  {
+   "kimlik": "kky-113864",
+   "tur": "KKY",
+   "mevzuat_id": "113864",
+   "mevzuat_gov_no": "5437",
+   "tertip": 5,
+   "ad": "ORMAN ÜRÜNLERİNE VERİLECEK TAŞIMA BELGELERİNE AİT YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113864.txt",
+   "bayt_metin": 30492,
+   "erisim_zamani": "2026-12-12T19:40:35Z"
+  },
+  {
+   "kimlik": "kky-114258",
+   "tur": "KKY",
+   "mevzuat_id": "114258",
+   "mevzuat_gov_no": "4854",
+   "tertip": 5,
+   "ad": "ÖZEL HASTANELER YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114258.txt",
+   "bayt_metin": 162623,
+   "erisim_zamani": "2026-12-12T19:40:40Z"
+  },
+  {
+   "kimlik": "kky-114275",
+   "tur": "KKY",
+   "mevzuat_id": "114275",
+   "mevzuat_gov_no": "4808",
+   "tertip": 5,
+   "ad": "MİLLÎ EĞİTİM BAKANLIĞI AÇIK ÖĞRETİM ORTAOKULU YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114275.txt",
+   "bayt_metin": 31324,
+   "erisim_zamani": "2026-12-12T19:40:42Z"
+  },
+  {
+   "kimlik": "kky-114268",
+   "tur": "KKY",
+   "mevzuat_id": "114268",
+   "mevzuat_gov_no": "4845",
+   "tertip": 5,
+   "ad": "MİLLÎ EĞİTİM BAKANLIĞI OKUL KÜTÜPHANELERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114268.txt",
+   "bayt_metin": 15317,
+   "erisim_zamani": "2026-12-12T19:40:43Z"
+  },
+  {
+   "kimlik": "kky-114603",
+   "tur": "KKY",
+   "mevzuat_id": "114603",
+   "mevzuat_gov_no": "4414",
+   "tertip": 5,
+   "ad": "HUZUREVLERİ İLE HUZUREVİ YAŞLI BAKIM VE REHABİLİTASYON MERKEZLERİ YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114603.txt",
+   "bayt_metin": 97115,
+   "erisim_zamani": "2026-12-12T19:40:45Z"
+  },
+  {
+   "kimlik": "kky-113310",
+   "tur": "KKY",
+   "mevzuat_id": "113310",
+   "mevzuat_gov_no": "6393",
+   "tertip": 5,
+   "ad": "TÜRKİYE BİLİMSEL VE TEKNİK ARAŞTIRMA KURUMU MARMARA ARAŞTIRMA MERKEZİ KURULUŞ VE İŞLETME YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113310.txt",
+   "bayt_metin": 38984,
+   "erisim_zamani": "2026-12-12T19:40:46Z"
+  },
+  {
+   "kimlik": "kky-113326",
+   "tur": "KKY",
+   "mevzuat_id": "113326",
+   "mevzuat_gov_no": "6356",
+   "tertip": 5,
+   "ad": "BAŞBAKANLIK DEVLET PERSONEL BAŞKANLIĞI DÖNER SERMAYE İŞLETMESİ YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113326.txt",
+   "bayt_metin": 29878,
+   "erisim_zamani": "2026-12-12T19:40:47Z"
+  },
+  {
+   "kimlik": "kky-113639",
+   "tur": "KKY",
+   "mevzuat_id": "113639",
+   "mevzuat_gov_no": "5757",
+   "tertip": 5,
+   "ad": "TÜRKİYE ESNAF VE SANATKARLARI KONFEDERASYONU ALIM, SATIM VE İHALE YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113639.txt",
+   "bayt_metin": 22513,
+   "erisim_zamani": "2026-12-12T19:40:49Z"
+  },
+  {
+   "kimlik": "kky-113785",
+   "tur": "KKY",
+   "mevzuat_id": "113785",
+   "mevzuat_gov_no": "5526",
+   "tertip": 5,
+   "ad": "TÜRKİYE ESNAF VE SANATKARLARI KONFEDERASYONU YÜKSEK İSTİŞARE KURULU YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113785.txt",
+   "bayt_metin": 4772,
+   "erisim_zamani": "2026-12-12T19:40:49Z"
+  },
+  {
+   "kimlik": "kky-113788",
+   "tur": "KKY",
+   "mevzuat_id": "113788",
+   "mevzuat_gov_no": "5525",
+   "tertip": 5,
+   "ad": "TÜRKİYE ESNAF VE SANATKARLARI KONFEDERASYONU PERSONEL YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113788.txt",
+   "bayt_metin": 23128,
+   "erisim_zamani": "2026-12-12T19:40:50Z"
+  },
+  {
+   "kimlik": "kky-113803",
+   "tur": "KKY",
+   "mevzuat_id": "113803",
+   "mevzuat_gov_no": "5521",
+   "tertip": 5,
+   "ad": "ESNAF VE SANATKARLAR ODALARI BİRLİĞİ DİSİPLİN KURULU YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113803.txt",
+   "bayt_metin": 17062,
+   "erisim_zamani": "2026-12-12T19:40:51Z"
+  },
+  {
+   "kimlik": "kky-113799",
+   "tur": "KKY",
+   "mevzuat_id": "113799",
+   "mevzuat_gov_no": "5522",
+   "tertip": 5,
+   "ad": "TÜRKİYE ESNAF VE SANATKARLARI KONFEDERASYONU İLE FEDERASYONLARI, BİRLİKLERİ, ODALARI DENETİM KURULLARI KURULUŞ VE ÇALIŞMA ESASLARI HAKKINDA YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-113799.txt",
+   "bayt_metin": 22227,
+   "erisim_zamani": "2026-12-12T19:40:51Z"
+  },
+  {
+   "kimlik": "kky-108555",
+   "tur": "KKY",
+   "mevzuat_id": "108555",
+   "mevzuat_gov_no": "18591",
+   "tertip": 5,
+   "ad": "TÜRK SİLAHLI KUVVETLERİ KIYAFET YÖNETMELİĞİ",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-108555.txt",
+   "bayt_metin": 546,
+   "erisim_zamani": "2026-12-12T19:40:59Z"
+  },
+  {
+   "kimlik": "kky-114020",
+   "tur": "KKY",
+   "mevzuat_id": "114020",
+   "mevzuat_gov_no": "5255",
+   "tertip": 5,
+   "ad": "TÜRKİYE ATOM ENERJİSİ KURUMU ATOM ENERJİSİ KOMİSYONU ÇALIŞMA ESASLARI YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-114020.txt",
+   "bayt_metin": 3804,
+   "erisim_zamani": "2026-12-12T19:41:07Z"
+  },
+  {
+   "kimlik": "kky-112782",
+   "tur": "KKY",
+   "mevzuat_id": "112782",
+   "mevzuat_gov_no": "9194",
+   "tertip": 5,
+   "ad": "EMNİYET TEŞKİLATI DİSİPLİN KURULLARININ ÇALIŞMA ESAS VE YÖNTEMLERİNE İLİŞKİN YÖNETMELİK",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-112782.txt",
+   "bayt_metin": 9733,
+   "erisim_zamani": "2026-12-12T19:41:09Z"
+  },
+  {
+   "kimlik": "kky-112741",
+   "tur": "KKY",
+   "mevzuat_id": "112741",
+   "mevzuat_gov_no": "9243",
+   "tertip": 5,
+   "ad": "İLLER BANKASI EKSPERTİZ YÖNETMELİĞİ",
+   "ilk_sorun": "bakim_sayfasi",
+   "yeni_kaynak": "bedesten",
+   "dosya": "KKY/kky-112741.txt",
+   "bayt_metin": 17709,
+   "erisim_zamani": "2026-12-12T19:41:10Z"
+  },
+  {
+   "kimlik": "bky-103442",
+   "tur": "YONETMELIK",
+   "mevzuat_id": "103442",
+   "mevzuat_gov_no": "12073",
+   "tertip": 3,
+   "ad": "ARAP HARFLERİ İLE TEDRİSAT YAPMAK İÇİN GİZLİ VEYA ALENİ DERSHANE AÇANLARA DAİR TALİMATNAME",
+   "ilk_sorun": "bos",
+   "yeni_kaynak": "bedesten",
+   "dosya": "YONETMELIK/bky-103442.txt",
+   "bayt_metin": 1354,
+   "erisim_zamani": "2026-12-12T19:41:14Z"
+  }
+ ],
+ "cakisan_no_tertip": [
+  {
+   "tur": "KKY",
+   "mevzuat_gov_no": "40746",
+   "tertip": 5,
+   "kayit_sayisi": 2,
+   "kayitlar": [
+    {
+     "kimlik": "kky-223577",
+     "mevzuat_id": "223577",
+     "ad": "İL AFET VE ACİL DURUM UZMANLIĞI YÖNETMELİĞİ",
+     "rg_tarih": "2024-04-03T00:00:00",
+     "rg_sayi": "32509",
+     "metin_durumu": "tamam",
+     "dosya": "KKY/40746_5.txt",
+     "kaynak": "mevzuat.gov.tr",
+     "sha256_metin": "71c9734f9d9c36f0556a836dab9638d4ae34d6634be633aff75f1c7669ad47af"
+    },
+    {
+     "kimlik": "kky-223751",
+     "mevzuat_id": "223751",
+     "ad": "İL AFET VE ACİL DURUM UZMANLIĞI YÖNETMELİĞİ",
+     "rg_tarih": "2024-04-03T00:00:00",
+     "rg_sayi": "32509",
+     "metin_durumu": "tamam",
+     "dosya": "KKY/kky-223751.txt",
+     "kaynak": "bedesten",
+     "sha256_metin": "0b9a1588a7ccc26e874c3f48115dce6ec85577636f90f27b7d1171612ebb78e0"
+    }
+   ],
+   "ayrintili_inceleme": {
+    "tur": "KKY",
+    "mevzuat_gov_no": "40746",
+    "tertip": 5,
+    "ad": "İL AFET VE ACİL DURUM UZMANLIĞI YÖNETMELİĞİ",
+    "rg_tarih": "2024-04-03T00:00:00",
+    "rg_sayi": "32509",
+    "kaynak_indir_davranisi": "scripts/kaynak_indir.py kayıt sözlüğünde (no, str(tertip)) anahtarını kullanır. kulliyat_genis/KKY/_liste.json içinde (\"40746\", \"5\") anahtarına sahip iki ayrı mevzuat_id (223577 ve 223751) bulunduğundan, ilk kayıt (223577) mevzuat.gov.tr iframe üzerinden KKY/40746_5.txt dosyasına indirilmiş, ikinci kayıt (223751) aynı anahtarda durum=\"tamam\" ve guncelleme_tarihi=None gördüğü için atlanmıştır. Bu yüzden results/kaynak_kaydi/KKY.json 4048 yerine 4047 kayıt içerir.",
+    "yerel_dosya": "KKY/40746_5.txt",
+    "yerel_bayt": 32392,
+    "yerel_sha256": "ad2b603f7cfb4f1ca2783cef5b48223d5dc8cede95ea6517390998784dcb7144",
+    "bedesten_karsilastirma": {
+     "223577": {
+      "durum": "hata",
+      "hata": "Runtime exception:{0}:Cannot invoke \"tr.gov.adalet.service.yuksekyargi.mevzuat.dto.MevzuatDto.getDssId()\" because the return value of \"tr.gov.adalet.service.yuksekyargi.mevzuat.service.impl.MevzuatServiceImpl.getMevzuatById(String)\" is null"
+     },
+     "223751": {
+      "durum": "tamam",
+      "mime": "text/html",
+      "surum": 1,
+      "bayt_html": 59438,
+      "bayt_metin": 33164,
+      "sha256_metin": "0b9a1588a7ccc26e874c3f48115dce6ec85577636f90f27b7d1171612ebb78e0",
+      "norm_karakter": 28627,
+      "yerel_40746_5_ile_norm_esit": true,
+      "kaydedilen_dosya": "KKY/kky-223751.txt"
+     }
+    },
+    "ozet_sonuc": "Bedesten arama dizininde aynı yönetmelik için iki kayıt (223577 ve 223751) yer almaktadır. Bedesten getDocumentContent ucunda 223577 kimliği null/hata döndürmekte, aktif HTML metni 223751 kimliği altında dönmektedir. 223751 metni ile mevzuat.gov.tr iframe üzerinden indirilen KKY/40746_5.txt metni boşluk normalize edildiğinde birebir aynıdır. Envanterde iki kayıt da kendi benzersiz kimliğiyle (kky-223577 ve kky-223751) ayrı ayrı izlenmektedir."
+   }
+  }
+ ],
+ "cakisan_rg_ad": [
+  {
+   "rg_tarih": "1990-03-03T00:00:00",
+   "rg_sayi": "20450",
+   "ad": "TÜRK KARASULARINDA SPORTİF AMAÇLARLA YAPILACAK ALETLİ DALIŞLARA İLİŞKİN YÖNETMELİK",
+   "kayit_sayisi": 2,
+   "gruplar": [
+    "KKY"
+   ],
+   "kayitlar": [
+    {
+     "kimlik": "kky-113694",
+     "tur": "KKY",
+     "mevzuat_id": "113694",
+     "mevzuat_gov_no": "5696",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/5696_5.txt",
+     "sha256_metin": "4715bd4658d3708ff7451b5c4c15ed0dd46dce73f3e166f066af2aa904f10307"
+    },
+    {
+     "kimlik": "kky-113906",
+     "tur": "KKY",
+     "mevzuat_id": "113906",
+     "mevzuat_gov_no": "5379",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/5379_5.txt",
+     "sha256_metin": "10f77b0a1ab855f11d3285ae9dfe5a7f04d6084dcbcf075789670cfa926a4c15"
+    }
+   ]
+  },
+  {
+   "rg_tarih": "2005-06-21T00:00:00",
+   "rg_sayi": "25852",
+   "ad": "MADENCİLİK FAALİYETLERİ İZİN YÖNETMELİĞİ",
+   "kayit_sayisi": 2,
+   "gruplar": [
+    "CB_YONETMELIK",
+    "YONETMELIK"
+   ],
+   "kayitlar": [
+    {
+     "kimlik": "cby-153535",
+     "tur": "CB_YONETMELIK",
+     "mevzuat_id": "153535",
+     "mevzuat_gov_no": "20059013",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "CB_YONETMELIK/20059013_5.txt",
+     "sha256_metin": "effd61a445551b421f63ba8a55eabf242d1803205d417645892d3e5b1882f846"
+    },
+    {
+     "kimlik": "bky-103149",
+     "tur": "YONETMELIK",
+     "mevzuat_id": "103149",
+     "mevzuat_gov_no": "20059013",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "YONETMELIK/20059013_5.txt",
+     "sha256_metin": "1ef5fc013116fe53f3e3ab02839f7a6e68c8ea0d7de5ad4a904ecb68b5efa5b6"
+    }
+   ]
+  },
+  {
+   "rg_tarih": "2014-04-17T00:00:00",
+   "rg_sayi": "28975",
+   "ad": "SAĞLIK BAKANLIĞI PERSONELİ GÖREVDE YÜKSELME VE UNVAN DEĞİŞİKLİĞİ YÖNETMELİĞİ",
+   "kayit_sayisi": 2,
+   "gruplar": [
+    "KKY"
+   ],
+   "kayitlar": [
+    {
+     "kimlik": "kky-108081",
+     "tur": "KKY",
+     "mevzuat_id": "108081",
+     "mevzuat_gov_no": "19581",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/19581_5.txt",
+     "sha256_metin": "60640c6aab835fa05307ab7d10b12678f9bf6a62c2ec88855aa4a6eeca133480"
+    },
+    {
+     "kimlik": "kky-200464",
+     "tur": "KKY",
+     "mevzuat_id": "200464",
+     "mevzuat_gov_no": "40492",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/40492_5.txt",
+     "sha256_metin": "8339826edda4dde36c858ae152bad3fb16f0186ef68afd6efb51bb285f8d0304"
+    }
+   ]
+  },
+  {
+   "rg_tarih": "2016-11-12T00:00:00",
+   "rg_sayi": "29886",
+   "ad": "ŞEHİTLİK YÖNETMELİĞİ",
+   "kayit_sayisi": 2,
+   "gruplar": [
+    "CB_YONETMELIK",
+    "YONETMELIK"
+   ],
+   "kayitlar": [
+    {
+     "kimlik": "cby-328783",
+     "tur": "CB_YONETMELIK",
+     "mevzuat_id": "328783",
+     "mevzuat_gov_no": "20169430",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "CB_YONETMELIK/20169430_5.txt",
+     "sha256_metin": "6997f55e3ae6df193898ccf2a348ab87d872527df6ccfcc6a9435fa2bb63c751"
+    },
+    {
+     "kimlik": "bky-103061",
+     "tur": "YONETMELIK",
+     "mevzuat_id": "103061",
+     "mevzuat_gov_no": "20169430",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "YONETMELIK/20169430_5.txt",
+     "sha256_metin": "e84b4d111b7fbaa25a5dfb5db6a4b95f544ae3dec5015aac961e8f7ab5a5829f"
+    }
+   ]
+  },
+  {
+   "rg_tarih": "2016-11-25T00:00:00",
+   "rg_sayi": "29899",
+   "ad": "MİLLÎ EĞİTİM BAKANLIĞINA BAĞLI RESMİ OKULLARDA YATILILIK, BURSLULUK, SOSYAL YARDIMLAR VE OKUL PANSİYONLARI YÖNETMELİĞİ",
+   "kayit_sayisi": 2,
+   "gruplar": [
+    "CB_YONETMELIK",
+    "YONETMELIK"
+   ],
+   "kayitlar": [
+    {
+     "kimlik": "cby-328137",
+     "tur": "CB_YONETMELIK",
+     "mevzuat_id": "328137",
+     "mevzuat_gov_no": "20169487",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "CB_YONETMELIK/20169487_5.txt",
+     "sha256_metin": "61430d0a3d3578856f6bb15eecbadd60c3f1a6d4e84b1c8146f564e7ffaff298"
+    },
+    {
+     "kimlik": "bky-103059",
+     "tur": "YONETMELIK",
+     "mevzuat_id": "103059",
+     "mevzuat_gov_no": "20169487",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "YONETMELIK/20169487_5.txt",
+     "sha256_metin": "d8e640ca4cd3d0731440fafdcd78c230219e441017abf57b940712cca359ca07"
+    }
+   ]
+  },
+  {
+   "rg_tarih": "2023-12-21T00:00:00",
+   "rg_sayi": "32406",
+   "ad": "LİSANSLI YEDİEMİN DEPOLARI YÖNETMELİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK",
+   "kayit_sayisi": 2,
+   "gruplar": [
+    "KKY"
+   ],
+   "kayitlar": [
+    {
+     "kimlik": "kky-202597",
+     "tur": "KKY",
+     "mevzuat_id": "202597",
+     "mevzuat_gov_no": "40521",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/kky-202597.txt",
+     "sha256_metin": "0097f4c02f36850cc9bc5008310e2c1649e608885fe6c57a83de9b0c18bfcb9f"
+    },
+    {
+     "kimlik": "kky-202601",
+     "tur": "KKY",
+     "mevzuat_id": "202601",
+     "mevzuat_gov_no": "40516",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/40516_5.txt",
+     "sha256_metin": "9cb8881768794b21169c3419bbe4aa36ff9410c6e06878eda2482123820f3b2a"
+    }
+   ]
+  },
+  {
+   "rg_tarih": "2024-03-12T00:00:00",
+   "rg_sayi": "32487",
+   "ad": "DENİZDE ÇATIŞMAYI ÖNLEME YÖNETMELİĞİ",
+   "kayit_sayisi": 2,
+   "gruplar": [
+    "CB_YONETMELIK",
+    "KKY"
+   ],
+   "kayitlar": [
+    {
+     "kimlik": "kky-222295",
+     "tur": "KKY",
+     "mevzuat_id": "222295",
+     "mevzuat_gov_no": "40721",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/40721_5.txt",
+     "sha256_metin": "40e1717bac2fc68d50fdd5df84ac8a64e53af4e9cd9aa910f1ddcde4b6972d6d"
+    },
+    {
+     "kimlik": "cby-222328",
+     "tur": "CB_YONETMELIK",
+     "mevzuat_id": "222328",
+     "mevzuat_gov_no": "8258",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "CB_YONETMELIK/8258_5.txt",
+     "sha256_metin": "713e5f568e1bb66ba8af533bc1897975165524e4de0940bf621801e101057830"
+    }
+   ]
+  },
+  {
+   "rg_tarih": "2024-04-03T00:00:00",
+   "rg_sayi": "32509",
+   "ad": "İL AFET VE ACİL DURUM UZMANLIĞI YÖNETMELİĞİ",
+   "kayit_sayisi": 2,
+   "gruplar": [
+    "KKY"
+   ],
+   "kayitlar": [
+    {
+     "kimlik": "kky-223577",
+     "tur": "KKY",
+     "mevzuat_id": "223577",
+     "mevzuat_gov_no": "40746",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/40746_5.txt",
+     "sha256_metin": "71c9734f9d9c36f0556a836dab9638d4ae34d6634be633aff75f1c7669ad47af"
+    },
+    {
+     "kimlik": "kky-223751",
+     "tur": "KKY",
+     "mevzuat_id": "223751",
+     "mevzuat_gov_no": "40746",
+     "tertip": 5,
+     "metin_durumu": "tamam",
+     "dosya": "KKY/kky-223751.txt",
+     "sha256_metin": "0b9a1588a7ccc26e874c3f48115dce6ec85577636f90f27b7d1171612ebb78e0"
+    }
+   ]
+  }
+ ],
+ "mukerrer_metinler": [
+  {
+   "sha256_metin": "58fd9a748f393b386f463f612d9a390a1147074d34c717a4002d9acb06d34b44",
+   "bayt_metin": 24198,
+   "kayit_sayisi": 2,
+   "kayitlar": [
+    {
+     "kimlik": "kky-352522",
+     "tur": "KKY",
+     "mevzuat_id": "352522",
+     "mevzuat_gov_no": "45142",
+     "tertip": 5,
+     "ad": "Gemi Acenteleri Yönetmeliği",
+     "rg_tarih": "2012-03-05T12:01:00",
+     "rg_sayi": "28224",
+     "dosya": "KKY/45142_5.txt"
+    },
+    {
+     "kimlik": "kky-109449",
+     "tur": "KKY",
+     "mevzuat_id": "109449",
+     "mevzuat_gov_no": "15931",
+     "tertip": 5,
+     "ad": "GEMİ ACENTELERİ YÖNETMELİĞİ",
+     "rg_tarih": "2012-03-05T09:38:00",
+     "rg_sayi": "28224",
+     "dosya": "KKY/15931_5.txt"
+    }
+   ]
+  }
+ ]
+}

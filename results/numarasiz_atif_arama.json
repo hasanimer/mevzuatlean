@@ -1,0 +1,177 @@
+{
+ "aciklama": "Madde numarası verilmeyen atıflar için hedefli arama. Tarama bunları aday yapmaz; bu dosya aramanın tüm eşleşmelerini ve her birinin kararını gösterir.",
+ "kapsam": "Külliyattaki kanun metinleri (911 dosya). KHK, Cumhurbaşkanlığı kararnamesi ve yönetmelik metinleri külliyatta yoktur.",
+ "kaldiran_hukum": "6361 m. 52/1 (ikisini ek ve değişiklikleriyle birlikte kaldırır); yollama: 6361 m. 52/2",
+ "hedefler": {
+  "3226": {
+   "ad": "Finansal Kiralama Kanunu",
+   "tur": "kanun",
+   "yer": 10,
+   "bulgu": 2,
+   "kayitlar": [
+    {
+     "kanun": "2809",
+     "madde": "geçici 1",
+     "sonuc": "bulgu değil",
+     "gerekce": "Rastlantı: \"2012/3226 sayılı Bakanlar Kurulu Kararı\"; kanun atfı değil.",
+     "baglam": "urulu Kararı ile Rektörlüğe bağlı olarak Sağlık Bilimleri Enstitüsü kurulmuştur. c) 14/5/2012 tarihli ve 2012/3226 sayılı Bakanlar Kurulu Kararı ile Rektörlük bünyesinde bulunan Mühendislik-Mimarlık Fakültesinin kapatılmış ve adı geçen Rektörlüğe bağlı olarak M"
+    },
+    {
+     "kanun": "4842",
+     "madde": "31",
+     "sonuc": "bulgu değil",
+     "gerekce": "Kaldırma listesi notu (\"ile ilgili olup yerine işlenmiştir\").",
+     "baglam": " 2978 sayılı Vergi İadesi Hakkında Kanun ile ilgili olup yerine işlenmiştir.) Madde 31- (10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanunu ile ilgili olup yerine işlenmiştir.) Madde 32-35- (17/7/1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanunu ile il"
+    },
+    {
+     "kanun": "4842",
+     "madde": "geçici 2",
+     "sonuc": "bulgu değil",
+     "gerekce": "Tarihsel atıf: \"bu Kanun ile değiştirilmeden önceki 28 inci madde\" (aday 758, sahte).",
+     "baglam": "Kanunun yayımı tarihinden önce yapılan finansal kiralama sözleşmeleri ile ilgili olarak, 10.6.1985 tarihli ve 3226 sayılı Finansal Kiralama Kanununun bu Kanun ile değiştirilmeden önceki 28 inci maddesi hükümleri uygulanır. Geçici Madde 3- 15.11.2000 tarihli ve "
+    },
+    {
+     "kanun": "5411",
+     "madde": "168",
+     "sonuc": "bulgu değil",
+     "gerekce": "Kaldırma listesi notu (\"ile ilgili olup yerine işlenmiştir\").",
+     "baglam": "nda Kanunda yer alan görev ve yetkilere ilişkin hükümler yürürlükten kaldırılmıştır. C) (10.6.1985 tarihli ve 3226 sayılı Finansal Kiralama Kanunu ile ilgili olup yerine işlenmiştir.) D) (30.9.1983 tarihli ve 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hük"
+    },
+    {
+     "kanun": "5411",
+     "madde": "geçici 9",
+     "sonuc": "bulgu değil",
+     "gerekce": "Tek seferlik geçici madde: yürürlük tarihindeki personelin devri.",
+     "baglam": "klarından aynen yararlanırlar. Geçici Madde 9 — Bu Kanunun yürürlüğe girdiği tarihteki Hazine Müsteşarlığının 3226 sayılı Finansal Kiralama Kanunu hükümleri ile 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararnamenin ikrazatçılık dışındaki hüküml"
+    },
+    {
+     "kanun": "5520",
+     "madde": "12",
+     "sonuc": "bulgu",
+     "gerekce": "Aday 1151: m. 12/6-ç, 3226 kapsamındaki finansal kiralama şirketlerini sayar.",
+     "baglam": "alar. c) 5411 sayılı Bankacılık Kanununa göre faaliyette bulunan bankalar tarafından yapılan borçlanmalar. ç) 3226 sayılı Finansal Kiralama Kanunu kapsamında faaliyet gösteren finansal kiralama şirketleri, 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmün"
+    },
+    {
+     "kanun": "6361",
+     "madde": "52",
+     "sonuc": "bulgu değil",
+     "gerekce": "Kaldıran hüküm (m. 52/1) ve yollama (m. 52/2).",
+     "baglam": "Cumhuriyet Merkez Bankasına devredebilir. Yürürlükten kaldırılan hükümler MADDE 52 – (1) 10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanunu ile 30/9/1983 tarihli ve 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname ek ve değişiklikleri "
+    },
+    {
+     "kanun": "6361",
+     "madde": "geçici 3",
+     "sonuc": "bulgu değil",
+     "gerekce": "Kaldıran kanunun kendi geçici maddesi: geçiş hükmü.",
+     "baglam": "nde 22 nci madde uyarınca tescile ilişkin usul ve esaslar belirlenene kadar bu Kanunla yürürlükten kaldırılan 3226 sayılı Kanunun tescile ilişkin hükümlerinin uygulanmasına devam olunur. (4) Birlik kuruluncaya kadar 21 inci madde uyarınca yapılacak finansal kir"
+    },
+    {
+     "kanun": "6361",
+     "madde": "geçici 4",
+     "sonuc": "bulgu değil",
+     "gerekce": "Kaldıran kanunun kendi geçici maddesi: geçiş hükmü.",
+     "baglam": "ürlüğe girdiği tarihten önce düzenlenen finansal kiralama sözleşmeleri için bu Kanunla yürürlükten kaldırılan 3226 sayılı Kanunun süreye ilişkin hükümlerinin uygulanmasına devam olunur. İkrazatçılarla ilgili hükümler GEÇİCİ MADDE 5 – (1) 90 sayılı Kanun Hükmünd"
+    },
+    {
+     "kanun": "6802",
+     "madde": "28",
+     "sonuc": "bulgu",
+     "gerekce": "Aday 1153: birinci fıkra, 3226 kapsamındaki işlemleri hariç tutar.",
+     "baglam": "adde 28 – (Değişik birinci fıkra: 3/6/1986 - 3297/16 md.) Banka ve sigorta şirketlerinin 10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanununa göre yaptıkları işlemler hariç olmak üzere, her ne şekilde olursa olsun yapmış oldukları bütün muameleler dolayı"
+    }
+   ]
+  },
+  "KHK 90": {
+   "ad": "Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname",
+   "tur": "khk",
+   "yer": 12,
+   "bulgu": 2,
+   "kayitlar": [
+    {
+     "kanun": "4004",
+     "madde": "2",
+     "sonuc": "bulgu değil",
+     "gerekce": "1994 tarihli yetki kanunu: atıf, çıkarılacak KHK'nin kapsamını tarif eder (tarihsel).",
+     "baglam": "k 2, ve ek 3 üncü maddeleri, aynı Kanun Hükmünde Kararnamenin 9 ve 10 uncu maddelerinde, 30.9.1983 tarihli ve 90 Sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararnamenin 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 ve 14 üncü maddelerinde yapılacak değişikliklere ve bunlara ilişkin geçici hükümlerle bu düzen"
+    },
+    {
+     "kanun": "4004",
+     "madde": "başlık",
+     "sonuc": "bulgu değil",
+     "gerekce": "1994 tarihli yetki kanunu: atıf, çıkarılacak KHK'nin kapsamını tarif eder (tarihsel).",
+     "baglam": "Sİ KANUNU İLE 13 ARALIK 1983 TARİHLİ VE 178 SAYILI, 2 TEMMUZ 1993 TARİHLİ VE 485 SAYILI, 30.9.1983 TARİHLİ VE 90 SAYILI KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA İLİŞKİN KANUN HÜKMÜNDE KARARNAMELER ÇIKARILMASI AMACIYLA YETKİ VERİLMESİNE DAİR KANUN Kanun Numarası : 4004 Kab"
+    },
+    {
+     "kanun": "4059",
+     "madde": "11",
+     "sonuc": "bulgu değil",
+     "gerekce": "Numarasız genel ifade (\"ödünç para verme işleri\"); KHK 90 anılmıyor.",
+     "baglam": "ilere ilişkin hükümleri, söz konusu Kanunun 25 inci maddesiyle yürürlükten kaldırılmıştır. İkrazatçılık hariç ödünç para verme işlerine ve finansal kiralama faaliyetlerine ilişkin olarak bu Kanunda yer alan görev ve yetkilere ilişkin hükümler 1/1/2006 tarihinden geçerli ol"
+    },
+    {
+     "kanun": "5411",
+     "madde": "168",
+     "sonuc": "bulgu değil",
+     "gerekce": "Kaldırma listesi notu (\"ile ilgili olup yerine işlenmiştir\").",
+     "baglam": "hli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır. B) İkrazatçılık hariç ödünç para verme işlerine ve finansal kiralama faaliyetlerine ilişkin olarak 9.12.1994 tarihli ve 4059 sayılı Hazine Müsteşarlığı ile Dış Ticaret Müsteşarlığı Teşk"
+    },
+    {
+     "kanun": "5411",
+     "madde": "8",
+     "sonuc": "bulgu değil",
+     "gerekce": "Numarasız genel ifade (\"ödünç para verme işleri hakkında mevzuat\"); KHK 90 anılmıyor.",
+     "baglam": "ürürlükten kaldırılan 4389 sayılı Bankalar Kanununun, bu Kanunun ve 2499 sayılı Sermaye Piyasası Kanununun ve ödünç para verme işleri hakkında mevzuatın hapis cezası gerektiren hükümlerine muhalefet yahut mülga 765 sayılı Türk Ceza Kanunu, 5237 sayılı Türk Ceza Kanunu veya"
+    },
+    {
+     "kanun": "5411",
+     "madde": "geçici 9",
+     "sonuc": "bulgu değil",
+     "gerekce": "Tek seferlik geçici madde: yürürlük tarihindeki personelin devri.",
+     "baglam": "Kanunun yürürlüğe girdiği tarihteki Hazine Müsteşarlığının 3226 sayılı Finansal Kiralama Kanunu hükümleri ile 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararnamenin ikrazatçılık dışındaki hükümlerinin uygulanmasıyla ilgili personeli, muvafakatları alınmak kaydıyla ve 1.1.2006 tarihine kadar talep etm"
+    },
+    {
+     "kanun": "5520",
+     "madde": "12",
+     "sonuc": "bulgu",
+     "gerekce": "Aday 1152: m. 12/6-ç, KHK 90 kapsamındaki finansman ve faktoring şirketlerini sayar.",
+     "baglam": "çlanmalar. ç) 3226 sayılı Finansal Kiralama Kanunu kapsamında faaliyet gösteren finansal kiralama şirketleri, 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname kapsamında faaliyet gösteren finansman ve faktoring şirketleri ile ipotek finansman kuruluşlarının bu faaliyetleriyle ilgili olarak ortak v"
+    },
+    {
+     "kanun": "6102",
+     "madde": "4",
+     "sonuc": "bulgu değil",
+     "gerekce": "Numarasız genel ifade (\"ödünç para verme işlerine ilişkin düzenlemeler\"); KHK 90 anılmıyor.",
+     "baglam": "te özgü diğer yerlere ilişkin özel hükümlerde, f) Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde, öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ticari dava ve ticari nitelikte çekişmesiz "
+    },
+    {
+     "kanun": "6361",
+     "madde": "52",
+     "sonuc": "bulgu değil",
+     "gerekce": "Kaldıran hüküm (m. 52/1) ve yollama (m. 52/2).",
+     "baglam": "an hükümler MADDE 52 – (1) 10/6/1985 tarihli ve 3226 sayılı Finansal Kiralama Kanunu ile 30/9/1983 tarihli ve 90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname ek ve değişiklikleri ile birlikte yürürlükten kaldırılmıştır. (2) Diğer kanunlarda, 3226 sayılı Kanun ile 90 sayılı Kanun Hükmünde Kararnam"
+    },
+    {
+     "kanun": "6361",
+     "madde": "6",
+     "sonuc": "bulgu değil",
+     "gerekce": "Numarasız genel ifade (\"ödünç para verme işleri hakkında mevzuat\"); KHK 90 anılmıyor.",
+     "baglam": " Kanununun, bu Kanunun, 5411 sayılı Kanunun ve 28/7/1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanununun ve ödünç para verme işleri hakkında mevzuatın hapis cezası gerektiren hükümlerine muhalefetten yahut mülga 765 sayılı Kanun, 5237 sayılı Kanun veya diğer kanunlar uya"
+    },
+    {
+     "kanun": "6361",
+     "madde": "geçici 5",
+     "sonuc": "bulgu değil",
+     "gerekce": "Kaldıran kanunun kendi geçici maddesi: geçiş hükmü.",
+     "baglam": "n süreye ilişkin hükümlerinin uygulanmasına devam olunur. İkrazatçılarla ilgili hükümler GEÇİCİ MADDE 5 – (1) 90 sayılı Kanun Hükmünde Kararnameden aldıkları yetkiye istinaden ikrazatçılık faaliyetinde bulunanlar bu Kanunun yürürlüğe girdiği tarihten itibaren altı ay içinde bu Kanund"
+    },
+    {
+     "kanun": "6802",
+     "madde": "28",
+     "sonuc": "bulgu",
+     "gerekce": "Aday 1154: üçüncü fıkra, KHK 90'a göre ikraz işiyle uğraşanları banker sayar.",
+     "baglam": "aldıkları paralar dahil) da banka muameleleri vergisine tabidir. (Değişik üçüncü fıkra: 23/7/2010-6009/1 md.) 90 sayılı Kanun Hükmünde Kararnameye göre ikraz işleriyle uğraşanlarla ikinci fıkrada belirtilen muamele ve hizmetlerden herhangi birini esas iştigal konusu olarak yapanlar b"
+    }
+   ]
+  }
+ }
+}

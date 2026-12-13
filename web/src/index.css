@@ -1,0 +1,262 @@
+@import "tailwindcss";
+
+/* Renk belirteçleri: açık tema varsayılan; koyu tema sistem tercihiyle ya da düğmeyle. */
+:root {
+  --zemin: #f7f5f0;
+  --yuzey: #fffdf9;
+  --yuzey-2: #efebe2;
+  --metin: #23262b;
+  --soluk: #565c66;
+  --cizgi: #d8d2c4;
+  --cizgi-guclu: #b9b1a0;
+  --lacivert: #1b2a4a;
+  --lacivert-acik: #2f4775;
+  --bordo: #7d1f2c;
+  --bordo-zemin: #f5e6e3;
+  --uyari-zemin: #f3eedd;
+  --odak: #2f4775;
+  --vurgu: #f1dcb8;
+  color-scheme: light;
+}
+
+html[data-tema='koyu'] {
+  --zemin: #0f141c;
+  --yuzey: #161d29;
+  --yuzey-2: #1d2634;
+  --metin: #e7e4dd;
+  --soluk: #a7adb7;
+  --cizgi: #2d3747;
+  --cizgi-guclu: #445168;
+  --lacivert: #b9c9ea;
+  --lacivert-acik: #9fb4df;
+  --bordo: #f0a0a8;
+  --bordo-zemin: #3a1f25;
+  --uyari-zemin: #2a2618;
+  --odak: #c7d6f5;
+  --vurgu: #5b4520;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-tema='sistem'] {
+    --zemin: #0f141c;
+    --yuzey: #161d29;
+    --yuzey-2: #1d2634;
+    --metin: #e7e4dd;
+    --soluk: #a7adb7;
+    --cizgi: #2d3747;
+    --cizgi-guclu: #445168;
+    --lacivert: #b9c9ea;
+    --lacivert-acik: #9fb4df;
+    --bordo: #f0a0a8;
+    --bordo-zemin: #3a1f25;
+    --uyari-zemin: #2a2618;
+    --odak: #c7d6f5;
+    --vurgu: #5b4520;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-zemin: var(--zemin);
+  --color-yuzey: var(--yuzey);
+  --color-yuzey-2: var(--yuzey-2);
+  --color-metin: var(--metin);
+  --color-soluk: var(--soluk);
+  --color-cizgi: var(--cizgi);
+  --color-cizgi-guclu: var(--cizgi-guclu);
+  --color-lacivert: var(--lacivert);
+  --color-lacivert-acik: var(--lacivert-acik);
+  --color-bordo: var(--bordo);
+  --color-bordo-zemin: var(--bordo-zemin);
+  --color-uyari-zemin: var(--uyari-zemin);
+  --color-vurgu: var(--vurgu);
+  --font-serif: "Iowan Old Style", "Charter", "Source Serif 4", "Source Serif Pro", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+html {
+  background: var(--zemin);
+  color: var(--metin);
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  line-height: 1.55;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.25;
+}
+
+a {
+  color: var(--lacivert-acik);
+  text-underline-offset: 2px;
+}
+a:hover {
+  color: var(--bordo);
+}
+
+:focus-visible {
+  outline: 2px solid var(--odak);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.sayi {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.hukum-metni p {
+  margin: 0 0 0.6em 0;
+}
+
+mark.atif-vurgu {
+  background: var(--vurgu);
+  color: inherit;
+  padding: 0 2px;
+  border-bottom: 2px solid var(--bordo);
+}
+
+/* Seçili madde: nötr zemin ve lacivert çerçeve (bordo "mülga" izlenimi vermesin). */
+.madde-hedef {
+  outline: 2px solid var(--lacivert-acik);
+  outline-offset: 4px;
+  background: var(--yuzey);
+}
+
+.gecis-atla {
+  position: absolute;
+  left: -9999px;
+}
+.gecis-atla:focus {
+  left: 1rem;
+  top: 0.5rem;
+  z-index: 50;
+  background: var(--yuzey);
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--cizgi-guclu);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header nav, .yazdirma-gizle {
+    display: none !important;
+  }
+}
+
+/* Sayfa geçişinde odak ana içeriğe programla taşınır (ekran okuyucu için); bu odak görsel çerçeve çizmesin. */
+#ana-icerik:focus,
+#ana-icerik:focus-visible {
+  outline: none;
+}
+
+/* Dar ekranda geniş tablolar sayfayı taşırmasın: tablo kendi içinde yatay kaydırılır. */
+@media (max-width: 640px) {
+  main table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
+/*
+ * Satır kırma: düz metinde uzun sözcük yalnız taşacaksa bölünür (break-word); tablolarda sözcükler bölünmez,
+ * dar ekranda tablo kendi içinde kaydırılır. Boşluksuz uzun dizgeler (teorem adları, dosya yolları, adresler)
+ * yalnız ilgili öğelerde her noktadan kırılabilir.
+ */
+main {
+  overflow-wrap: break-word;
+}
+main table,
+main th,
+main td {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+main code,
+main .font-mono,
+main .kirilabilir,
+main a[href^='http'] {
+  overflow-wrap: anywhere;
+}
+main table code,
+main table .font-mono {
+  overflow-wrap: normal;
+}
+main dl > *,
+main .grid > * {
+  min-width: 0;
+}
+
+/* Atıf yönleri her iki temada da aynı renk ve metinle belirtilir. */
+:root {
+  --gelen: light-dark(#075d9f, #8bcaff);
+  --giden: light-dark(#00675c, #69dfc6);
+  --inceleme: light-dark(#67439b, #ceb1ff);
+}
+.renkli-bolum {
+  border-inline-start: 4px solid var(--aksan);
+  background: linear-gradient(110deg, color-mix(in srgb, var(--aksan) 10%, var(--yuzey)), var(--yuzey));
+  padding: clamp(1rem, 2vw, 1.6rem);
+}
+.renkli-bolum h1, .renkli-bolum h2 a { color: var(--aksan); }
+.renkli-bolum h2 { margin-bottom: .5rem; }
+.atif-yonu {
+  display: inline-block;
+  color: var(--aksan);
+  background: color-mix(in srgb, var(--aksan) 9%, var(--yuzey));
+  padding: .2rem .55rem;
+  border-radius: .25rem;
+  font-weight: 600;
+}
+.atif-sutunu {
+  border-top: 3px solid var(--aksan);
+  background: color-mix(in srgb, var(--aksan) 5%, var(--yuzey));
+}
+.atif-sutunu h3 { color: var(--aksan); margin: 0; padding: .75rem .5rem; }
+.atif-sutunu button:hover { background: color-mix(in srgb, var(--aksan) 12%, var(--yuzey)); }
+nav[aria-label="Harita görünümü"] a {
+  color: var(--aksan);
+  padding: .45rem .7rem;
+  border-bottom: 2px solid transparent;
+}
+nav[aria-label="Harita görünümü"] a[aria-current] {
+  border-color: currentColor;
+  background: color-mix(in srgb, var(--aksan) 10%, var(--yuzey));
+  text-decoration: none;
+}
+
+.menu-baglantisi {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  padding: .5rem .7rem;
+  border-radius: .5rem;
+  text-decoration: none;
+  font-weight: 500;
+  color: var(--metin);
+}
+.menu-baglantisi svg { color: var(--soluk); }
+.menu-baglantisi:hover { background: var(--yuzey-2); }
+.menu-baglantisi[aria-current] {
+  background: var(--bordo-zemin);
+  color: var(--bordo);
+  font-weight: 650;
+}
+.menu-baglantisi[aria-current] svg, .menu-baglantisi:hover svg { color: inherit; }

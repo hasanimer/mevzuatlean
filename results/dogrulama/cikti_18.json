@@ -1,0 +1,455 @@
+[
+ {
+  "id": 795,
+  "karar": "gercek_yollamali",
+  "neden": "5627 m. 10/6, 6. maddenin (c)(1) bendindeki yayın yükümlülüğünü yerine getirmeyenlere '3984 sayılı Kanun hükümleri'ni uyguluyor; atıf kanunun bütününedir (adaydaki hedef_madde 6, '6 ncı maddenin' ifadesinden gelen ayrıştırma hatasıdır). 3984, 6112 m. 48/1 ile bütünüyle kalktı ama 5627 güncellenmemiş; 6112 Geçici m. 6 genel yollama içeriyor (6112 m. 48/2 ayrıca 4207 hariç diğer kanunlardaki zorunlu yayın yükümlülüklerini uygulanmaz kılıyor; bu, atfın güncel olmadığı gerçeğini değiştirmez).",
+  "alinti_atif": "6 ncı maddenin birinci fıkrasının (c) bendinin (1) numaralı alt bendinde yer alan yayın yükümlülüğünü yerine getirmeyenler hakkında 3984 sayılı Kanun hükümleri uygulanır.",
+  "alinti_mulga": "13/4/1994 tarihli ve 3984 sayılı Radyo ve Televizyonların Kuruluş ve Yayınları Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6112/48",
+  "yollama": {
+   "hukum": "6112 Geçici m. 6",
+   "alinti": "Mevzuatta 3984 sayılı Kanuna yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 796,
+  "karar": "gercek_yollamali",
+  "neden": "5627 m. 6/(c)(1), yayıncıların enerji verimliliği programlarını '3984 sayılı Kanunun 31 inci maddesi gereğince' bilinçlendirme programları kapsamında yayınlamasını öngörüyor; 3984, 6112 m. 48/1 ile bütünüyle kalktı ve metin güncellenmemiş. 6112 Geçici m. 6 genel yollama içeriyor (6112 m. 48/2 ayrıca 4207 hariç diğer kanunlardaki zorunlu yayın yükümlülüklerini uygulanmaz kılıyor; bu hükmün işleyişini sınırlayabilir ama atfı güncel yapmaz).",
+  "alinti_atif": "13/4/1994 tarihli ve 3984 sayılı Radyo ve Televizyonların Kuruluş ve Yayınları Hakkında Kanunun 31 inci maddesi gereğince bilinçlendirme ve bilgilendirme amaçlı eğitim programları kapsamında",
+  "alinti_mulga": "13/4/1994 tarihli ve 3984 sayılı Radyo ve Televizyonların Kuruluş ve Yayınları Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6112/48",
+  "yollama": {
+   "hukum": "6112 Geçici m. 6",
+   "alinti": "Mevzuatta 3984 sayılı Kanuna yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 797,
+  "karar": "sahte",
+  "neden": "6112 Geçici m. 4, kaldıran kanunun kendi geçiş hükmüdür: 3984 geçici 6'ya göre yayında olan karasal yayıncıların lisans ihalesine kadar yayına devamını bilerek düzenliyor (bilinçli/tarihsel atıf; 'geçici 6' ayrıca düz '6' diye ayrıştırılmış). 3984, 6112 m. 48/1 ile kalktı.",
+  "alinti_atif": "sadece 3984 sayılı Radyo ve Televizyonların Kuruluş ve Yayınları Hakkında Kanunun geçici 6 ncı maddesi uyarınca karasal ortamda yayında olan radyo ve televizyon kuruluşları",
+  "alinti_mulga": "13/4/1994 tarihli ve 3984 sayılı Radyo ve Televizyonların Kuruluş ve Yayınları Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6112/48",
+  "yollama": null
+ },
+ {
+  "id": 800,
+  "karar": "sahte",
+  "neden": "4306 Geçici m. 1/D, kanunun çıkarıldığı sırada 'halen birikmiş' tutarların (4077 m. 29 gereğince Rekabet Kurumu adına elde edilen gelirler dahil) Milli Eğitim Bakanlığı bütçesine aktarılmasını düzenleyen tek seferlik geçiş hükmüdür; 4077 kalkmasaydı da bu aktarım bugün işlemezdi, atıf tarihseldir (metinde açık süre yok, değerlendirme okumaya dayanıyor; aynı fıkrada 3984 m. 12 atfı için de aynı değerlendirme yapıldı). 4077, 6502 m. 86 ile kalktı.",
+  "alinti_atif": "23.2.1995 tarihli ve 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 29 uncu maddesi gereğince Rekabet Kurumu adına elde edilen gelirler",
+  "alinti_mulga": "23/2/1995 tarihli ve 4077 sayılı Tüketicinin Korunması Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6502/86",
+  "yollama": null
+ },
+ {
+  "id": 801,
+  "karar": "gercek_yollamali",
+  "neden": "4603 m. 3/4, bankalar için süre sınırı olmayan bir istisna koyarak '4077 sayılı Kanunun 29 uncu maddesi ... hükümleri uygulanmaz' diyor; 4077, 6502 m. 86 ile bütünüyle kalktı ve 4603 güncellenmemiş. 6502 m. 86 genel yollama içeriyor.",
+  "alinti_atif": "Bankalar hakkında 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 29 uncu maddesi, 3572 sayılı İşyeri Açma ve Çalışma Ruhsatlarına Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabulüne Dair Kanunun 3 üncü maddesi",
+  "alinti_mulga": "23/2/1995 tarihli ve 4077 sayılı Tüketicinin Korunması Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6502/86",
+  "yollama": {
+   "hukum": "6502 m. 86",
+   "alinti": "Diğer mevzuatta Tüketicinin Korunması Hakkında Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 802,
+  "karar": "sahte",
+  "neden": "5230, Pamukbank'ın Halkbank'a tek seferlik devrini düzenleyen kanundur (m. 1); m. 4 yalnızca 'devir ile ilgili yapılacak işlemler' bakımından 4077 m. 29 vb. hükümleri uygulanmaz kılıyor. 4077 kalkmasaydı da bu devir hükmü bugün işlemezdi (uygulaması tükenmiş tarihsel geçiş hükmü). 4077, 6502 m. 86 ile kalktı.",
+  "alinti_atif": "Devir ile ilgili yapılacak işlemler hakkında 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 29 uncu maddesi, 3572 sayılı İşyeri Açma ve Çalışma Ruhsatlarına Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabulüne Dair Kanunun 3 üncü maddesi",
+  "alinti_mulga": "23/2/1995 tarihli ve 4077 sayılı Tüketicinin Korunması Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6502/86",
+  "yollama": null
+ },
+ {
+  "id": 803,
+  "karar": "gercek_yollamali",
+  "neden": "5464 m. 26 son fıkrası, '4077 sayılı Kanunun 10 uncu maddesinin ikinci fıkrasının (f) bendi (gecikme faizi sınırı) kredi kartları için uygulanmaz' diyor; 4077, 6502 m. 86 ile bütünüyle kalktı, atıf güncellenmemiş (aynı maddenin bir fıkrası 2020'de 7222/20 ile değişmiş). 6502 m. 86 genel yollama içeriyor.",
+  "alinti_atif": "4077 sayılı Tüketicinin Korunması Hakkında Kanunun 10 uncu maddesinin ikinci fıkrasının (f) bendi kredi kartları için uygulanmaz.",
+  "alinti_mulga": "23/2/1995 tarihli ve 4077 sayılı Tüketicinin Korunması Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6502/86",
+  "yollama": {
+   "hukum": "6502 m. 86",
+   "alinti": "Diğer mevzuatta Tüketicinin Korunması Hakkında Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 804,
+  "karar": "gercek_yollamali",
+  "neden": "5684 m. 23/9, '4077 sayılı Kanunun 4/A maddesinin üçüncü fıkrası hükmü sigorta acenteleri için sadece acentelik faaliyeti dolayısıyla sunulan hizmetlerde uygulanır' diyor; 4077 (ayıplı hizmet m. 4/A), 6502 m. 86 ile bütünüyle kalktı, atıf güncellenmemiş. 6502 m. 86 genel yollama içeriyor.",
+  "alinti_atif": "23/2/1995 tarihli ve 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 4/A maddesinin üçüncü fıkrası hükmü sigorta acenteleri için sadece acentelik faaliyeti dolayısıyla sunulan hizmetlerde uygulanır.",
+  "alinti_mulga": "23/2/1995 tarihli ve 4077 sayılı Tüketicinin Korunması Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6502/86",
+  "yollama": {
+   "hukum": "6502 m. 86",
+   "alinti": "Diğer mevzuatta Tüketicinin Korunması Hakkında Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 805,
+  "karar": "sahte",
+  "neden": "4787 m. 9/1 ('Değiştirilen ve yürürlükten kaldırılan hükümler'), 4320 m. 1/1'deki 'Sulh Hâkimi' ibaresini 'Aile Mahkemesi Hâkimi' olarak değiştiren, kaynak kanunun kendi değiştirme cümlesidir; canlı atıf değildir (4320 sonradan 6284 m. 23 ile kalktı).",
+  "alinti_atif": "14.1.1998 tarihli ve 4320 sayılı Ailenin Korunmasına Dair Kanunun 1 inci maddesinin birinci fıkrasındaki “Sulh Hâkimi” ibaresi “Aile Mahkemesi Hâkimi” olarak değiştirilmiştir.",
+  "alinti_mulga": "14/1/1998 tarihli ve 4320 sayılı Ailenin Korunmasına Dair Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6284/23",
+  "yollama": null
+ },
+ {
+  "id": 806,
+  "karar": "gercek_yollamali",
+  "neden": "4603 m. 1/4 (4684/1 ile değişik fıkra), bankaların yıllık bilançolarının '4389 sayılı Bankalar Kanununun 13 üncü maddesinin (2) numaralı fıkrasında belirtilen bağımsız denetim kuruluşlarınca' onaylanmasını şart koşuyor; 4389, 5411 m. 168/A ile bütünüyle kalktı (13. madde, 5411 Geçici m. 11'in saklı tuttuğu maddeler arasında değil) ve 4603 güncellenmemiş. 5411 m. 169 genel yollama içeriyor.",
+  "alinti_atif": "4389 sayılı Bankalar Kanununun 13 üncü maddesinin (2) numaralı fıkrasında belirtilen bağımsız denetim kuruluşlarınca onaylanması şarttır.",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": {
+   "hukum": "5411 m. 169",
+   "alinti": "Diğer kanunlarda mülga 3182 sayılı Bankalar Kanunu ve bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununa yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 807,
+  "karar": "sahte",
+  "neden": "5230 m. 3, Pamukbank'ın Halkbank'a tek seferlik devrinde '4389 sayılı Kanunun 18 inci maddesinin (1) numaralı fıkrası hükümleri'nin uygulanacağını söylüyor; 4389 kalkmasaydı da bu devir hükmü bugün işlemezdi (tarihsel geçiş hükmü; 5411 Geçici m. 11 ayrıca 4389 m. 18'in Fona intikal eden bankalar için uygulanmasını saklı tutuyor). 4389, 5411 m. 168/A ile kalktı.",
+  "alinti_atif": "Devir işlemlerinde, 4389 sayılı Bankalar Kanununun 18 inci maddesinin (1) numaralı fıkrası hükümleri uygulanır.",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 808,
+  "karar": "gercek_yollamali",
+  "neden": "5271 (CMK) m. 100/3-(c), tutuklama nedeni sayılabilecek katalog suçlar arasında '4389 sayılı Bankalar Kanununun 22 nci maddesinin (3) ve (4) numaralı fıkralarında tanımlanan zimmet suçu'nu sayıyor; 4389, 5411 m. 168/A ile kalktı (zimmet suçu artık 5411 m. 160'ta), CMK metni güncellenmemiş. 5411 m. 169 genel yollama içeriyor.",
+  "alinti_atif": "18.6.1999 tarihli ve 4389 sayılı Bankalar Kanununun 22 nci maddesinin (3) ve (4) numaralı fıkralarında tanımlanan zimmet suçu.",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": {
+   "hukum": "5411 m. 169",
+   "alinti": "Diğer kanunlarda mülga 3182 sayılı Bankalar Kanunu ve bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununa yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 809,
+  "karar": "sahte",
+  "neden": "5411 m. 127, kaldıran kanunun kendi hükmüdür ve 'bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 14 üncü maddesi' diyerek bilerek atıf yapıyor (5411 Geçici m. 11 bu madde için 4389 m. 14'ün uygulanmasına devam ediyor); bilinçli/tarihsel atıf, canlı yollama ihtiyacı yok.",
+  "alinti_atif": "Mülga 3182 sayılı Bankalar Kanununun 64 ve 65 inci maddeleri ile bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 14 üncü maddesi ve bu Kanun uyarınca işlem yapılan bankalarla ilgili olarak",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 810,
+  "karar": "sahte",
+  "neden": "5411 m. 127, 'bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 15 inci maddesinin (7) numaralı fıkrasının (a) bendine istinaden' atanan üyeleri anıyor; kaldıran kanunun kendi hükmünde bilinçli/tarihsel atıf (5411 Geçici m. 11 m. 15'in uygulanmasına devam ediyor).",
+  "alinti_atif": "Fon tarafından bu Kanunun 134 üncü maddesi hükümlerine ve/veya bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 15 inci maddesinin (7) numaralı fıkrasının (a) bendine istinaden atanan yönetim ve denetim kurulu üyeleri",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 811,
+  "karar": "sahte",
+  "neden": "5411 m. 134'e 2006'da (5472/1) eklenen fıkra, 'bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 15 inci maddesinin (7) numaralı fıkrası' kapsamındaki şirketlerin tasfiyesini düzenliyor; kaldıran kanunun kendi hükmünde bilinçli atıf (5411 Geçici m. 11 m. 15'in uygulanmasına devam ediyor).",
+  "alinti_atif": "Bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 15 inci maddesinin (7) numaralı fıkrası ile bu madde kapsamında olan şirketler",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 812,
+  "karar": "sahte",
+  "neden": "5411 m. 139, 'bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 15 inci maddesinin (7) numaralı fıkrası kapsamında' devralınan şirketleri anıyor; kaldıran kanunun kendi hükmünde bilinçli atıf.",
+  "alinti_atif": "bu Kanunun 134 üncü maddesi ve bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 15 inci maddesinin (7) numaralı fıkrası kapsamında yönetim ve denetimini devraldığı şirketler",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 813,
+  "karar": "sahte",
+  "neden": "5411 m. 152 ceza hükmü, 'bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 14 üncü maddesine göre' istenen önlemleri de kapsıyor; kaldıran kanunun kendi hükmünde bilinçli atıf (5411 Geçici m. 11 4389 m. 14'ün uygulanmasına devam ediyor).",
+  "alinti_atif": "Bu Kanunun 68, 69 ve 70 inci maddelerine ve bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 14 üncü maddesine göre, Kurul veya Kurumca alınması istenen önlemleri almayan bankaların",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 814,
+  "karar": "sahte",
+  "neden": "5411 Geçici m. 11, 4389'un 14, 15, 15/a, 16, 17, 17/a ve 18. maddelerinin Fona intikal eden bankalar için uygulanmasına devamı bilerek düzenleyen saklı tutma hükmüdür; kaldıran kanunun kendi geçiş hükmü, ayrıca liste ayrıştırıcıda sahte numara üretmiş (14, 15, 15, 16, 17, 17, 18).",
+  "alinti_atif": "bu Kanunla yürürlükten kaldırılan 4389 sayılı Kanunun 14, 15, 15/a, 16, 17, 17/a ve 18 inci maddeleri, ek 1, 2, 3, 4, 5 ve 6 ncı maddeleri ile geçici 4 üncü maddesi hükümlerinin uygulanmasına devam edilir.",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 815,
+  "karar": "sahte",
+  "neden": "Aynı 5411 Geçici m. 11 cümlesinde '4389'un ek 1, 2, 3, 4, 5 ve 6 ncı maddeleri' (ek maddeler) düz 1-6 diye ayrıştırılmış; bilinçli saklı tutma hükmü, canlı atıf değil.",
+  "alinti_atif": "bu Kanunla yürürlükten kaldırılan 4389 sayılı Kanunun 14, 15, 15/a, 16, 17, 17/a ve 18 inci maddeleri, ek 1, 2, 3, 4, 5 ve 6 ncı maddeleri ile geçici 4 üncü maddesi hükümlerinin uygulanmasına devam edilir.",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 816,
+  "karar": "sahte",
+  "neden": "Aynı 5411 Geçici m. 11 cümlesinde '4389 geçici 4 üncü maddesi' düz '4' diye ayrıştırılmış; kaldıran kanunun bilinçli saklı tutma hükmü, canlı atıf değil.",
+  "alinti_atif": "bu Kanunla yürürlükten kaldırılan 4389 sayılı Kanunun 14, 15, 15/a, 16, 17, 17/a ve 18 inci maddeleri, ek 1, 2, 3, 4, 5 ve 6 ncı maddeleri ile geçici 4 üncü maddesi hükümlerinin uygulanmasına devam edilir.",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 817,
+  "karar": "sahte",
+  "neden": "5411 Geçici m. 11 son cümlesi, '4389 sayılı Bankalar Kanununun 14 üncü maddesi uyarınca işlem yapılan bankalar' hakkında eski hükmün uygulanmasına devam edildiğini söyleyen bilinçli geçiş hükmüdür.",
+  "alinti_atif": "bu Kanunla yürürlükten kaldırılan 4389 sayılı Bankalar Kanununun 14 üncü maddesi uyarınca işlem yapılan bankalar ile tasfiyeye tâbi tutulan veya tasfiye işlemi başlatılan bankalar hakkında",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 818,
+  "karar": "sahte",
+  "neden": "5411 Geçici m. 11 son cümlesi: 4389 m. 14'ün (5) ve (6) numaralı fıkralarının uygulanmasına devam edilir; kaldıran kanunun bilinçli saklı tutma hükmü, canlı atıf değil.",
+  "alinti_atif": "bu Kanunla yürürlükten kaldırılan 4389 sayılı Kanunun 14 üncü maddesinin (5) ve (6) numaralı fıkraları hükümlerinin uygulanmasına devam edilir.",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 819,
+  "karar": "sahte",
+  "neden": "5411 Geçici m. 14, '4389 sayılı Kanunun 15/a maddesi ve 22 nci maddesinin (4) numaralı fıkrasında sayılan' davaların ivedilikle yürütülmesini 'bu Kanunla yürürlükten kaldırılan' kaydıyla bilerek anıyor; kaldıran kanunun kendi geçiş hükmü (15/a ayrıca 15 diye ayrıştırılmış).",
+  "alinti_atif": "bu Kanunla yürürlükten kaldırılan 4389 sayılı Kanunun 15/a maddesi ve 22 nci maddesinin (4) numaralı fıkrasında sayılan ceza ve hukuk davalarını",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 820,
+  "karar": "sahte",
+  "neden": "5411 Geçici m. 14, 4389 m. 22/(4)'ü 'bu Kanunla yürürlükten kaldırılan' kaydıyla bilerek anıyor; kaldıran kanunun kendi geçiş hükmü, bilinçli atıf.",
+  "alinti_atif": "bu Kanunla yürürlükten kaldırılan 4389 sayılı Kanunun 15/a maddesi ve 22 nci maddesinin (4) numaralı fıkrasında sayılan ceza ve hukuk davalarını",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 821,
+  "karar": "sahte",
+  "neden": "5667 m. 1, Türkiye İmar Bankası'nın iznini kaldıran kararın dayanağı olarak 'Mülga ... 4389 sayılı Bankalar Kanununun 14 üncü maddesinin (3) numaralı fıkrası'nı 'Mülga' kaydıyla anıyor; bilinçli tarihsel atıf, işleyen bir yollama ihtiyacı yok.",
+  "alinti_atif": "Mülga 18/6/1999 tarihli ve 4389 sayılı Bankalar Kanununun 14 üncü maddesinin (3) numaralı fıkrası uyarınca Bankacılık Düzenleme ve Denetleme Kurulunun 3/7/2003 tarihli ve 1085 sayılı Kararı ile bankacılık işlemleri yapma ve mevduat kabul etme izni kaldırılan",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 822,
+  "karar": "sahte",
+  "neden": "5736 m. 3/1, 'Mülga ... 4389 sayılı Bankalar Kanununun geçici 4 üncü maddesinin (13) numaralı fıkrası uyarınca' kaydedilen zararlara ilişkin geçmiş uyuşmazlıkları anıyor; 'Mülga' kaydıyla bilinçli tarihsel atıf ('geçici 4' ayrıca düz '4' diye ayrıştırılmış).",
+  "alinti_atif": "Mülga 18/6/1999 tarihli ve 4389 sayılı Bankalar Kanununun geçici 4 üncü maddesinin (13) numaralı fıkrası uyarınca kanuni ve ihtiyari yedek akçeler ile sermayenin azaltılmasına konu edilen zararların",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 823,
+  "karar": "sahte",
+  "neden": "5736 m. 3/4, 'mülga 4389 sayılı Kanunun geçici 4 üncü maddesinin (13) numaralı fıkrasının uygulamasına yönelik' dava açılamayacağını söylüyor; 'mülga' kaydıyla bilinçli tarihsel atıf ('geçici 4' düz '4' diye ayrıştırılmış).",
+  "alinti_atif": "Madde hükmünden yararlanmak üzere başvuruda bulunan bankalarca mülga 4389 sayılı Kanunun geçici 4 üncü maddesinin (13) numaralı fıkrasının uygulamasına yönelik olarak herhangi bir dava açılamaz.",
+  "alinti_mulga": "Bu Kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere, 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5411/168",
+  "yollama": null
+ },
+ {
+  "id": 824,
+  "karar": "sahte",
+  "neden": "7147 Geçici m. 1/2, 'Bu Kanun ile yürürlükten kaldırılan 4456 sayılı Kanunun geçici 2 nci maddesi kapsamında' istihdam edilenlerin nakline ilişkin, kaldıran kanunun kendi geçiş hükmüdür; bilinçli atıf ('geçici 2' düz '2' diye ayrıştırılmış).",
+  "alinti_atif": "Bu Kanun ile yürürlükten kaldırılan 4456 sayılı Kanunun geçici 2 nci maddesi kapsamında istihdam edilen personelden bu madde uyarınca nakledileceklere kıdem ve ihbar tazminatı ödenmez",
+  "alinti_mulga": "14/10/1999 tarihli ve 4456 sayılı Türkiye Kalkınma Bankası Anonim Şirketinin Kuruluşu Hakkında Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7147/8",
+  "yollama": null
+ },
+ {
+  "id": 825,
+  "karar": "sahte",
+  "neden": "969 m. 14 bir kaldırma hükmüdür ('4486 sayılı Kanunun 18 inci maddesi ... kaldırılmıştır'); kaynak kaldırma maddesi, canlı atıf değil. 4486 (1943) sonradan 5450 m. 8 ile bütünüyle kalktı.",
+  "alinti_atif": "549,2654 sayılı Kanunlarla 4486 sayılı Kanunun 18 inci maddesi ve 6968 sayılı Kanunun 29 uncu maddesinin son fıkrası kaldırılmıştır.",
+  "alinti_mulga": "19/7/1943 tarihli ve 4486 sayılı Teknik Ziraat ve Teknik Bahçıvanlık Okulları Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5450/8",
+  "yollama": null
+ },
+ {
+  "id": 826,
+  "karar": "sahte",
+  "neden": "969 m. 2/a, döner sermayenin başlangıç kaynağı olarak '549 ve 2654 sayılı Kanunlarla 4486 sayılı Kanunun 18 inci maddesine bağlı işletmelerin' varlıklarını sayıyor; aynı kanunun m. 14'ü 4486 m. 18'i kaldırmıştır, yani atıf bilinçli ve tarihsel kaynak tanımıdır. 4486, 5450 m. 8 ile bütünüyle kalktı.",
+  "alinti_atif": "a) 549 ve 2654 sayılı Kanunlarla 4486 sayılı Kanunun 18 inci maddesine bağlı işletmelerin döner sermaye varlıkları",
+  "alinti_mulga": "19/7/1943 tarihli ve 4486 sayılı Teknik Ziraat ve Teknik Bahçıvanlık Okulları Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5450/8",
+  "yollama": null
+ },
+ {
+  "id": 827,
+  "karar": "sahte",
+  "neden": "7223 Geçici m. 1/1, kaldıran kanunun kendi geçiş hükmüdür; 24. madde düzenlemeleri çıkana dek '4703 sayılı Kanunun 14 üncü maddesinde belirtilen uygulama mevzuatı'nın uygulanmasına bilerek devam ediyor (bilinçli atıf). 4703, 7223 m. 25 ile kalktı (yollama 7223 m. 25/2).",
+  "alinti_atif": "24 üncü maddede belirtilen düzenlemeler yürürlüğe konuluncaya kadar, 4703 sayılı Kanunun 14 üncü maddesinde belirtilen uygulama mevzuatı ile 4703 sayılı Kanuna dayanılarak yürürlüğe konulan teknik düzenlemelerin bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam edilir.",
+  "alinti_mulga": "29/6/2001 tarihli ve 4703 sayılı Ürünlere İlişkin Teknik Mevzuatın Hazırlanması ve Uygulanmasına Dair Kanun yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7223/25",
+  "yollama": null
+ },
+ {
+  "id": 828,
+  "karar": "sahte",
+  "neden": "6107 Geçici m. 1, kaldıran kanunun kendi geçiş hükmüdür; '4759 sayılı Kanunun 19 uncu maddesinin (c) bendi'nin 2010 yılı kârı dağıtımı için 31/12/2011'e kadar uygulanmasına devam eder. Süreli, bilinçli atıf; 4759 (1945), 6107 m. 14 ile kalktı.",
+  "alinti_atif": "4759 sayılı Kanunun 19 uncu maddesinin (c) bendi hükmünün uygulanmasına 2010 yılı kârı dağıtımı için 31/12/2011 tarihine kadar devam olunur.",
+  "alinti_mulga": "13/6/1945 tarihli ve 4759 sayılı İller Bankası Kanunu ile 8/12/1987 tarihli ve 298 sayılı 190 sayılı Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararnamenin Eki Cetvellerde Değişiklik Yapılmasına Dair Kanun Hükmünde Kararname yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6107/14",
+  "yollama": null
+ },
+ {
+  "id": 829,
+  "karar": "sahte",
+  "neden": "5941 m. 9, 'yürürlükten kaldırılan mevzuat' maddesidir ve 4814'ün 'geçici 1 ilâ geçici 5' maddelerini kaldırıyor ('geçici 5' düz '5' diye ayrıştırılmış); kaynak kaldırma hükmü, canlı atıf değil. Ayrıca 4814 değiştirici kanundur ve bütünüyle mülga değildir (yalnız geçici 1-5 kaldırıldı).",
+  "alinti_atif": "26/2/2003 tarihli ve 4814 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanunda Değişiklik Yapılmasına İlişkin Kanunun geçici 1 ilâ geçici 5 inci maddeleri yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 830,
+  "karar": "sahte",
+  "neden": "4046 Geçici m. 22 (5398/29 ile ek), '4971 sayılı Kanunun geçici 2 nci maddesi uyarınca' saklı tutulan hakların 14.8.2006'da sona ereceğini söyleyen süreli geçiş hükmüdür; süre dolmuş, atıf tarihseldir ('geçici 2' düz '2' diye ayrıştırılmış). Ayrıca 4971 değiştirici kanundur; bütünüyle kaldırıldığına dair hüküm bulunamadı (külliyatta yalnız bazı maddelerinin değiştirme/kaldırma dipnotları var).",
+  "alinti_atif": "1.8.2003 tarihli ve 4971 sayılı Kanunun geçici 2 nci maddesi uyarınca şahsa bağlı hakları 15.8.2003 tarihinden itibaren üç yıl süreyle saklı tutulan personelin şahsa bağlı hakları 14.8.2006 tarihinde sona erer.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 831,
+  "karar": "sahte",
+  "neden": "5073 m. 17, bazı hükümlerin yürürlükten kalkacağını bildiren bir kaldırma maddesidir (5027 sayılı 2004 Bütçe Kanunu m. 49'un bazı bentlerini kaldırıyor); kaynak kaldırma maddesi, canlı atıf değil. 5027'nin bütünüyle kaldırıldığına dair hüküm bulunamadı (külliyatta yalnız bazı maddelerinin kaldırıldığı görülüyor).",
+  "alinti_atif": "24.12.2003 tarihli ve 5027 sayılı 2004 Malî Yılı Bütçe Kanununun 49 uncu maddesinin (h) bendinin ikinci, üçüncü ve dördüncü paragrafları ile (r) bendi bu Kanunun yayımı tarihinde, 2926 sayılı Kanunun bu Kanunla yeniden düzenlenen 33, 34 ve 35 inci maddeleri 1.1.2005 tarihinde yürürlükten kalkar.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 832,
+  "karar": "sahte",
+  "neden": "5230 m. 6 değiştirme hükmüdür ('5027 sayılı ... Bütçe Kanununun 25 inci maddesinin (e) fıkrasında yer alan ibare ... olarak değiştirilmiştir'); kaynak değiştirme cümlesi, canlı atıf değil. 5027'nin bütünüyle kaldırıldığına dair hüküm bulunamadı.",
+  "alinti_atif": "24.12.2003 tarihli ve 5027 sayılı 2004 Malî Yılı Bütçe Kanununun 25 inci maddesinin (e) fıkrasında yer alan \"% 1'ine\" ibaresi \"% 3'üne\" olarak değiştirilmiştir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 837,
+  "karar": "sahte",
+  "neden": "5686 Geçici m. 1/1-g, 'bu Kanunun yürürlük tarihinden önce' verilmiş hakların intibakını düzenleyen geçiş hükmüdür; 5177'nin 'geçici 5' maddesine göre uzatılan ruhsatlar bilinçli/tarihsel atıftır ('geçici 5' düz '5' diye ayrıştırılmış). 5177 değiştirici kanundur; bütünüyle kaldırıldığına dair hüküm bulunamadı.",
+  "alinti_atif": "5177 sayılı Kanunun geçici 5 inci maddesine göre temdit talebinde bulunulan ve süresi uzatılan içmece, maden suları, ılıca ve kaplıcalar ilgili hak sahibi adına",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 838,
+  "karar": "sahte",
+  "neden": "Aynı 5686 Geçici m. 1 geçiş hükmünün 4. fıkrası: '5177 sayılı Kanunun geçici 4 üncü maddesine göre' yapılan müracaatlar; bilinçli tarihsel atıf ('geçici 4' düz '4' diye ayrıştırılmış). 5177 bütünüyle kaldırılmış değil.",
+  "alinti_atif": "5177 sayılı Kanunun geçici 4 üncü maddesine göre ruhsat almak üzere yapılan yeni müracaatlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 839,
+  "karar": "sahte",
+  "neden": "Aynı fıkradaki 'müracaat tarihinde yürürlükte olan 5177 sayılı Kanunun geçici 4 üncü maddesi' ifadesi atfın tarihsel ve bilinçli olduğunu açıkça gösteriyor ('geçici 4' düz '4' diye ayrıştırılmış).",
+  "alinti_atif": "il özel idarelerince müracaat tarihinde yürürlükte olan 5177 sayılı Kanunun geçici 4 üncü maddesi ve 927 sayılı Kanuna göre sonuçlandırılarak",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 840,
+  "karar": "sahte",
+  "neden": "5393 Geçici m. 3, 5272'yi kaldıran kanunun (5393 m. 85/f) kendi geçiş hükmüdür; '5272 sayılı Belediye Kanununun geçici 4 üncü maddesine göre yapılan işlemler bu maddeye göre yapılmış sayılır' diyerek eski işlemleri bilerek anıyor ('geçici 4' düz '4' diye ayrıştırılmış).",
+  "alinti_atif": "5272 sayılı Belediye Kanununun geçici 4 üncü maddesine göre yapılan işlemler bu maddeye göre yapılmış sayılır.",
+  "alinti_mulga": "7.12.2004 tarihli ve 5272 sayılı Belediye Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5393/85",
+  "yollama": null
+ },
+ {
+  "id": 841,
+  "karar": "sahte",
+  "neden": "5458 m. 1, 'mülga 5272 sayılı Belediye Kanununun geçici 7 nci maddesi ... istinaden' uzlaşma komisyonuna başvuranları kapsam dışı bırakıyor; 'mülga' ve 'istinaden' ifadeleriyle bilinçli tarihsel atıf ('geçici 7' düz '7' diye ayrıştırılmış).",
+  "alinti_atif": "mülga 7/12/2004 tarihli ve 5272 sayılı Belediye Kanununun geçici 7 nci maddesi ile 3/7/2005 tarihli ve 5393 sayılı Belediye Kanununun geçici 5 inci maddesine istinaden Sosyal Sigortalar Kurumuna olan borçları için",
+  "alinti_mulga": "7.12.2004 tarihli ve 5272 sayılı Belediye Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5393/85",
+  "yollama": null
+ },
+ {
+  "id": 842,
+  "karar": "sahte",
+  "neden": "5510 Geçici m. 24, 'mülga 5272 sayılı Belediye Kanununun geçici 7 nci maddesi ... istinaden' karara bağlanan borçları kapsam dışı bırakıyor; 'mülga' ve 'istinaden' ifadeleriyle bilinçli tarihsel atıf ('geçici 7' düz '7' diye ayrıştırılmış).",
+  "alinti_atif": "mülga 7/12/2004 tarihli ve 5272 sayılı Belediye Kanununun geçici 7 nci maddesi ve 3/7/2005 tarihli ve 5393 sayılı Belediye Kanununun geçici 5 inci maddesine istinaden Uzlaşma Komisyonunca karara bağlanan",
+  "alinti_mulga": "7.12.2004 tarihli ve 5272 sayılı Belediye Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5393/85",
+  "yollama": null
+ },
+ {
+  "id": 843,
+  "karar": "sahte",
+  "neden": "3065 Geçici m. 10, eski KVK'nın geçici 28 ve geçici 29/1-(6),(7) maddeleri kapsamındaki teslimleri KDV'den müstesna tutan geçiş hükmüdür; atıf edilen iki geçici madde de süreli rejimdir (GİB mevzuat sayfasındaki 5422 metni: geçici 28 '1.1.1999 - 31.12.2004 tarihleri arasında uygulanmak üzere', geçici 29 '31.12.2004 tarihine kadar uygulanmak üzere'), 5422 kalkmasaydı da yeni teslim doğmazdı; atıf tarihseldir ('geçici 28' ayrıca düz '28' diye ayrıştırılmış). 5422, 5520 m. 36 ile kalktı (yollama 5520 Geçici m. 1/5).",
+  "alinti_atif": "5422 sayılı Kurumlar Vergisi Kanununun geçici 28 inci maddesi ile geçici 29 uncu maddesinin birinci fıkrasının (6) ve (7) numaralı bentleri kapsamındaki teslimler vergiden müstesnadır.",
+  "alinti_mulga": "3/6/1949 tarihli ve 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5520/36",
+  "yollama": null
+ },
+ {
+  "id": 844,
+  "karar": "sahte",
+  "neden": "3065 Geçici m. 6, yalnızca '1987, 1988 ve 1989 yıllarında' 5422 geçici 10 kapsamındaki gayrimenkul teslimlerini KDV'den müstesna tutan süreli geçiş hükmüdür; süre dolmuş, atıf tarihsel ('Geçici 10' ayrıca düz '10' diye ayrıştırılmış). 5422, 5520 m. 36 ile kalktı.",
+  "alinti_atif": "Tam mükellefiyete tabi kurumların 1987, 1988 ve 1989 yıllarında 5422 sayılı Kurumlar Vergisi Kanununun Geçici 10 uncu maddesi kapsamındaki Gayrimenkul teslimleri vergiden müstesnadır.",
+  "alinti_mulga": "3/6/1949 tarihli ve 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5520/36",
+  "yollama": null
+ },
+ {
+  "id": 845,
+  "karar": "sahte",
+  "neden": "3332 m. 11, '5422 sayılı Kanunun 7 nci maddesinin değişikliği ile ilgili olup yerine işlenmiştir' notudur; ana kanuna işlenmiş değiştirme maddesinin kabuğu, canlı atıf değil (5422, 5520 m. 36 ile kalktı).",
+  "alinti_atif": "3/6/1919 tarih ve 5422 sayılı kanunun 7 nci maddesinin değişikliği ile ilgili olup yerine işlenmiştir.",
+  "alinti_mulga": "3/6/1949 tarihli ve 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5520/36",
+  "yollama": null
+ },
+ {
+  "id": 846,
+  "karar": "sahte",
+  "neden": "3332 m. 12, '5422 sayılı Kanunun 8 inci maddesine bir fıkra eklemekte olup yerine işlenmiştir' notudur; ana kanuna işlenmiş değiştirme maddesinin kabuğu, canlı atıf değil.",
+  "alinti_atif": "3/6/1949 tarih ve 5422 sayılı Kanunun 8 inci maddesine bir fıkra eklemekte olup yerine işlenmiştir.",
+  "alinti_mulga": "3/6/1949 tarihli ve 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5520/36",
+  "yollama": null
+ },
+ {
+  "id": 847,
+  "karar": "sahte",
+  "neden": "3332 m. 13, '5422 sayılı Kanunun 25 inci maddesinde fıkra değişikliği ile ilgili olup yerine işlenmiştir' notudur; ana kanuna işlenmiş değiştirme maddesinin kabuğu, canlı atıf değil.",
+  "alinti_atif": "3/6/1949 tarih ve 5422 sayılı Kanunun 25 inci maddesinde fıkra değişikliği ile ilgili olup yerine işlenmiştir.",
+  "alinti_mulga": "3/6/1949 tarihli ve 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5520/36",
+  "yollama": null
+ },
+ {
+  "id": 848,
+  "karar": "sahte",
+  "neden": "3332 m. 14, '5422 sayılı Kanunun 10 uncu maddesinin birinci fıkrası ile ilgili olup yerine işlenmiştir' notudur; ana kanuna işlenmiş değiştirme maddesinin kabuğu, canlı atıf değil.",
+  "alinti_atif": "3/6/1949 tarih ve 5422 sayılı Kanunun 10 uncu maddesinin birinci fıkrası ile ilgili olup yerine işlenmiştir.",
+  "alinti_mulga": "3/6/1949 tarihli ve 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5520/36",
+  "yollama": null
+ }
+]

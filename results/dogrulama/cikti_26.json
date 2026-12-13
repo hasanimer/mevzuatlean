@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1144,
+  "karar": "sahte",
+  "neden": "EK MADDE 17 başlığındaki tarihçe notu ('2696/1 md. ile gelen Ek 14 üncü madde hükmü olup madde numarası teselsül ettirilmiştir'); atıf değil, madde numarası kayması notudur. (Kaynak: 3201 sayılı eski seri Emniyet Teşkilat Kanunu, 1937.)",
+  "alinti_atif": "",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1145,
+  "karar": "sahte",
+  "neden": "3201 (1937, eski seri) Geçici m.17, 1992'de (3814/2) eklenmiş kapalı grup (o tarihte 'Dernek Denetçisi' unvanıyla çalışan personel) için tek seferlik geçiş hükmüdür; atıf yapılan Ek m.19 4970/6 ile 2003'te mülga (metinden doğrulandı). Kapsam kararı (kalıp 5): geçiş hükmü sahte sayıldı; kural dar okunursa bulgu olabilir. Ayrıca tarayıcı 'ek 19'u 'madde 19' sanmıştır.",
+  "alinti_atif": "ek 19 uncu maddenin ikinci fıkrasında belirtilen özel şartları taşımasalar dahi",
+  "alinti_mulga": "",
+  "mulga_eden": "4970/6",
+  "yollama": null
+ },
+ {
+  "id": 1146,
+  "karar": "sahte",
+  "neden": "Geçici m.25'in 'ek 24 üncü maddenin altıncı fıkrası' atfı Ek m.24'e gider ve Ek m.24 yürürlüktedir (polis meslek eğitim merkezleri); tarayıcı 'ek 24'ü 'madde 24' sanmıştır.",
+  "alinti_atif": "",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1147,
+  "karar": "sahte",
+  "neden": "1146 ile aynı cümle: 'ek 24 üncü maddenin altıncı fıkrası' Ek m.24'e gider; tarayıcı 'ek 24'ü 'madde 24' sanmıştır.",
+  "alinti_atif": "",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1148,
+  "karar": "sahte",
+  "neden": "Atıf 1937 tarihli (eski seri) 3201 Emniyet Teşkilat Kanununun kendi 23. maddesine; tarayıcı numarayı yeni seriye çözmüş (3201: yurt dışı sürelerin borçlandırılması). Madde 23 eski 3201 metninde mevcuttur (metinden doğrulandı): numara çakışması.",
+  "alinti_atif": "",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1149,
+  "karar": "sahte",
+  "neden": "Atıf eski seri 3201 Emniyet Teşkilat Kanununun 86. maddesine; tarayıcı yeni seriye çözmüş. Madde 86 eski 3201 metninde mevcuttur (metinden doğrulandı): numara çakışması.",
+  "alinti_atif": "",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1150,
+  "karar": "sahte",
+  "neden": "Atıf eski seri 3201 Emniyet Teşkilat Kanununun 23. maddesine; tarayıcı yeni seriye çözmüş. Madde 23 eski 3201 metninde mevcuttur (metinden doğrulandı): numara çakışması.",
+  "alinti_atif": "",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ }
+]

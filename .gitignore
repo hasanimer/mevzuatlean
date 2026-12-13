@@ -1,0 +1,10 @@
+/.lake
+__pycache__/
+.venv/
+txt/
+corpus/
+results/adaylar_ham.json
+.DS_Store
+kulliyat_genis/
+web/dist/
+web/node_modules/

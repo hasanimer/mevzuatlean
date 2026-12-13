@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1212,
+  "kaynak_kanun": "831",
+  "kaynak_madde": "EK 4",
+  "hedef_kanun": "2659",
+  "hedef_madde": "4",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "(23/12/1934- 2659 sayılı ek Kanunun 4 üncü maddesi hükmü olup, ek madde haline getirilmiştir.) Ortaklama idare",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1213,
+  "kaynak_kanun": "831",
+  "kaynak_madde": "EK 5",
+  "hedef_kanun": "2659",
+  "hedef_madde": "5",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "(23/12/1934- 2659 sayılı ek Kanunun 5 inci maddesi hükmü olup, ek madde haline getirilmiştir.) Bu kanunda göst",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1214,
+  "kaynak_kanun": "831",
+  "kaynak_madde": "EK 6",
+  "hedef_kanun": "2659",
+  "hedef_madde": "6",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "(23/12/1934- 2659 sayılı ek Kanunun 6 ncı maddesi hükmü olup, ek madde haline getirilmiştir.) Teamül tesbit o",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1215,
+  "kaynak_kanun": "831",
+  "kaynak_madde": "EK 7",
+  "hedef_kanun": "2659",
+  "hedef_madde": "7",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "(23/12/1934- 2659 sayılı ek Kanunun 7 nci maddesi hükmü olup, ek madde haline getirilmiştir.) İçme suları kay",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1216,
+  "kaynak_kanun": "831",
+  "kaynak_madde": "EK 8",
+  "hedef_kanun": "2659",
+  "hedef_madde": "8",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "(23/12/1934- 2659 sayılı ek Kanunun 8 inci maddesi hükmü olup, ek madde haline getirilmiştir.) Kaynağı belediy",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1217,
+  "kaynak_kanun": "831",
+  "kaynak_madde": "EK 9",
+  "hedef_kanun": "2659",
+  "hedef_madde": "9",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "(23/12/1934- 2659 sayılı ek Kanunun 9 uncu maddesi hükmü olup, ek madde haline getirilmiştir.) Masrafa iştirak",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1224,
+  "kaynak_kanun": "1593",
+  "kaynak_madde": "EK 3",
+  "hedef_kanun": "3005",
+  "hedef_madde": [
+   "1"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " umumun sıhhatine (…) 32 ilişkin davalara, mahkemelerce, 3005 sayılı Meşhud Suçların Muhakeme Usulü Kanununun 1 inci maddesindeki yer ve 4 üncü maddesindeki zaman kaydına bakılmaksızın suçü",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1225,
+  "kaynak_kanun": "1593",
+  "kaynak_madde": "EK 3",
+  "hedef_kanun": "3005",
+  "hedef_madde": [
+   "4"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "işkin davalara, mahkemelerce, 3005 sayılı Meşhud Suçların Muhakeme Usulü Kanununun 1 inci maddesindeki yer ve 4 üncü maddesindeki zaman kaydına bakılmaksızın suçüstü hükümlerine göre bakılı",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1218,
+  "kaynak_kanun": "4629",
+  "kaynak_madde": "1",
+  "hedef_kanun": "3083",
+  "hedef_madde": "20",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "ası, h) 22.11.1984 tarihli ve 3083 sayılı Sulama Alanlarında Arazi Düzenlemesine Dair Tarım Reformu Kanununun 20, 21, 22 ve 23 üncü maddeleri, ı) 26.2.1985 tarihli ve 3155 sayılı Tarım Reformu Genel Mü",
+  "etiketler": []
+ },
+ {
+  "id": 1219,
+  "kaynak_kanun": "4357",
+  "kaynak_madde": "14",
+  "hedef_kanun": "4357",
+  "hedef_madde": "12",
+  "tur": "hedef mülga",
+  "atif_biçimi": "internal",
+  "baglam": "11 ve 12 nci maddelerde yazılı sandıkların mevcutları ve alacakları Devlet malların",
+  "etiketler": [
+   "ayni_kanun"
+  ]
+ },
+ {
+  "id": 1220,
+  "kaynak_kanun": "4734",
+  "kaynak_madde": "22",
+  "hedef_kanun": "4904",
+  "hedef_madde": "3",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "amak için gerçekleştirilen hizmet alımları. ı) Türkiye İş Kurumunun, 25/6/2003 tarihli ve 4904 sayılı Kanunun 3 üncü maddesinin (b) ve (c) bentlerinde sayılan görevlerine ilişkin hizmet a",
+  "etiketler": []
+ },
+ {
+  "id": 1227,
+  "kaynak_kanun": "1593",
+  "kaynak_madde": "EK 3",
+  "hedef_kanun": "5237",
+  "hedef_madde": "402",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "ad",
+  "baglam": "nci maddelerinde sayılan yasaklara aykırı fiilleri sebebiyle mahküm edilenler hakkında da Türk Ceza Kanununun 402 nci maddesinin ikinci fıkrası hükmü uygulanır. Bu Kanun kapsamına giren ve",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1228,
+  "kaynak_kanun": "1632",
+  "kaynak_madde": "146",
+  "hedef_kanun": "5237",
+  "hedef_madde": "455",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "ad",
+  "baglam": "ra riayetsizlik dolayısıyla başkasının yaralanmasına veya ölmesine sebep olanlar hakkında Türk Ceza Kanununun 455 ve 459 uncu maddelerine göre ceza verilir. ",
+  "etiketler": []
+ },
+ {
+  "id": 1229,
+  "kaynak_kanun": "1632",
+  "kaynak_madde": "146",
+  "hedef_kanun": "5237",
+  "hedef_madde": "459",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "ad",
+  "baglam": "ra riayetsizlik dolayısıyla başkasının yaralanmasına veya ölmesine sebep olanlar hakkında Türk Ceza Kanununun 455 ve 459 uncu maddelerine göre ceza verilir. ",
+  "etiketler": []
+ },
+ {
+  "id": 1221,
+  "kaynak_kanun": "5434",
+  "kaynak_madde": "EK 85",
+  "hedef_kanun": "5434",
+  "hedef_madde": "81",
+  "tur": "hedef mülga",
+  "atif_biçimi": "internal",
+  "baglam": "ları ile birlikte 1.200 TL tutarında ilave ödeme yapılır. Bu fıkra kapsamında ilave ödemeden yararlananlar ek 81 inci madde hükümlerine göre ayrıca ek ödemeden yararlanamazlar. Bu Kan",
+  "etiketler": [
+   "ayni_kanun",
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1222,
+  "kaynak_kanun": "1053",
+  "kaynak_madde": "1",
+  "hedef_kanun": "6200",
+  "hedef_madde": "37",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "Ankara ve İstanbul şehirlerinin içme, kullanma ve endüstri suyunu temin etmek için 6200 sayılı Kanunun 37 nci maddesindeki limitler dahilinde gelecek yıllara sari taahhütlere girişme",
+  "etiketler": []
+ },
+ {
+  "id": 1223,
+  "kaynak_kanun": "2946",
+  "kaynak_madde": "12",
+  "hedef_kanun": "6200",
+  "hedef_madde": "52",
+  "tur": "hedef mülga",
+  "atif_biçimi": "sayılı",
+  "baglam": "anun, 25/12/1953 tarih ve 6200 sayılı Devlet Su İşleri Umum Müdürlüğü Teşkilat ve Vazifeleri Hakkında Kanunun 52 nci maddesi, 29/12/1960 tarihli ve 190 sayılı Milli Savunma Bakanlığına",
+  "etiketler": []
+ },
+ {
+  "id": 1226,
+  "kaynak_kanun": "2942",
+  "kaynak_madde": "GEÇICI 15",
+  "hedef_kanun": "6830",
+  "hedef_madde": [
+   "16",
+   "17"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " eden davalar ile icra takipleri, ek 2 nci madde hükmü uygulanarak sonuçlandırılır. Mülga 6830 sayılı Kanunun 16 ncı ve 17 nci maddeleri ile bu Kanunun mülga 16 ncı ve 17 nci maddeleri uyarınca ke",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ }
+]

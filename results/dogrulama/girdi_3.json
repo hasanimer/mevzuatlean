@@ -1,0 +1,577 @@
+[
+ {
+  "kaynak_kanun": "4688",
+  "kaynak_madde": "16",
+  "hedef_kanun": "2821",
+  "hedef_madde": [
+   "24"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "nemin sonuna kadar devam eder. Üyeliğin devamı ve askıya alınması hallerinde 2821 sayılı Sendikalar Kanununun 24 üncü maddesinde yer alan hükümler uygulanır. ",
+  "dogrulandi": false,
+  "id": 99
+ },
+ {
+  "kaynak_kanun": "4688",
+  "kaynak_madde": "40",
+  "hedef_kanun": "2821",
+  "hedef_madde": [
+   "46"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " Fesih, infisah ve kapatma hallerinde, mal varlıkları 2821 sayılı Sendikalar Kanununun 46 ncı maddesindeki hükümler çerçevesinde tasfiye edilir. Ancak, tasfiye sonucu",
+  "dogrulandi": false,
+  "id": 100
+ },
+ {
+  "kaynak_kanun": "6458",
+  "kaynak_madde": "27",
+  "hedef_kanun": "4817",
+  "hedef_madde": [
+   "10"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " (1) Geçerli çalışma izni ile 27/2/2003 tarihli ve 4817 sayılı Yabancıların Çalışma İzinleri Hakkında Kanunun 10 uncu maddesine istinaden verilen Çalışma İzni Muafiyet Teyit Belgesi, ikam",
+  "dogrulandi": false,
+  "id": 101
+ },
+ {
+  "kaynak_kanun": "6458",
+  "kaynak_madde": "60",
+  "hedef_kanun": "4817",
+  "hedef_madde": [
+   "21"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " vekillerinin, yabancının sınır dışı edilme işlemleri konusundaki yükümlülükleri hakkında 4817 sayılı Kanunun 21 inci maddesinin üçüncü fıkrası hükmü uygulanır. ",
+  "dogrulandi": false,
+  "id": 102
+ },
+ {
+  "kaynak_kanun": "2797",
+  "kaynak_madde": "14",
+  "hedef_kanun": "1086",
+  "hedef_madde": [
+   "186"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "n durumlarda açılan tazminat davaları ile 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 186 ncı maddesi hükmünden yararlanılmak suretiyle tazminata dönüştürülen da",
+  "dogrulandi": false,
+  "id": 103
+ },
+ {
+  "kaynak_kanun": "6306",
+  "kaynak_madde": "24",
+  "hedef_kanun": "644",
+  "hedef_madde": [
+   "2"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " (1) Bu Kanunun; a) 19 uncu maddesinin (a) bendi ile değiştirilen 644 sayılı Kanun Hükmünde Kararnamenin 2 nci maddesinin birinci fıkrasının (e) bendi ile 23 üncü maddesi yayımı tar",
+  "dogrulandi": false,
+  "id": 104
+ },
+ {
+  "kaynak_kanun": "6306",
+  "kaynak_madde": "24",
+  "hedef_kanun": "644",
+  "hedef_madde": [
+   "23"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "ndi ile değiştirilen 644 sayılı Kanun Hükmünde Kararnamenin 2 nci maddesinin birinci fıkrasının (e) bendi ile 23 üncü maddesi yayımı tarihinden onbir yıl sonra, [34] b) Diğer hükümleri ",
+  "dogrulandi": false,
+  "id": 105
+ },
+ {
+  "kaynak_kanun": "3516",
+  "kaynak_madde": "GEÇICI 2",
+  "hedef_kanun": "647",
+  "hedef_madde": [
+   "4"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "lecek para cezasından aynı suçtan dolayı tutuklu kalınan süreler 647 sayılı Cezaların İnfazı Hakkında Kanunun 4 üncü maddesinin birinci fıkrasının (1) numaralı bendinde kabahatlar için gö",
+  "dogrulandi": false,
+  "id": 106
+ },
+ {
+  "kaynak_kanun": "3516",
+  "kaynak_madde": "GEÇICI 2",
+  "hedef_kanun": "647",
+  "hedef_madde": [
+   "4"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "ezasından, aynı suçtan dolayı tutuklu ve hükümlü kalınan süreler 647 sayılı Cezaların İnfazı Hakkında Kanunun 4 üncü maddesinin birinci fıkrasının (1) numaralı bendinde kabahatlar için gö",
+  "dogrulandi": false,
+  "id": 107
+ },
+ {
+  "kaynak_kanun": "5627",
+  "kaynak_madde": "10",
+  "hedef_kanun": "6762",
+  "hedef_madde": [
+   "65"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": ") İdarî para cezalarında tüzel kişilerin sorumluluğu, 29/6/1956 tarihli ve 6762 sayılı Türk Ticaret Kanununun 65 inci maddesine göre tayin olunur. ",
+  "dogrulandi": false,
+  "id": 108
+ },
+ {
+  "kaynak_kanun": "6102",
+  "kaynak_madde": "332",
+  "hedef_kanun": "2499",
+  "hedef_madde": [
+   "12"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " Bakanlık tarafından sistemden çıkartılırlar. (4) 28/7/1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanununun 12 nci maddesi hükmü saklıdır. ",
+  "dogrulandi": false,
+  "id": 109
+ },
+ {
+  "kaynak_kanun": "6292",
+  "kaynak_madde": "14",
+  "hedef_kanun": "4070",
+  "hedef_madde": [
+   "5",
+   "6",
+   "7"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "verilecek taşınmazların tapudaki devir ve tescil işlemleri karşılıklı olarak yapılır. (4) 4070 sayılı Kanunun 5, 6 ve 7 nci maddelerine göre süresi içerisinde idareye başvuruda bulunanlardan hak ",
+  "dogrulandi": false,
+  "id": 110
+ },
+ {
+  "kaynak_kanun": "6292",
+  "kaynak_madde": "14",
+  "hedef_kanun": "4070",
+  "hedef_madde": [
+   "12"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "maddelerine göre süresi içerisinde idareye başvuruda bulunanlardan hak sahibi olduğu anlaşılanlar, bu Kanunun 12 nci maddesine göre hak sahibi sayılır ve işlemleri aynı maddeye göre sonu",
+  "dogrulandi": false,
+  "id": 111
+ },
+ {
+  "kaynak_kanun": "3568",
+  "kaynak_madde": "6",
+  "hedef_kanun": "2499",
+  "hedef_madde": [
+   "1"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "aye Piyasası Kurulunda denetime yetkili olarak çalışanların bu hizmetlerde geçen süreleri ile aynı Kanunun ek 1 inci maddesine göre kurulan Türkiye Muhasebe Standartları Kurulu uzmanları",
+  "dogrulandi": false,
+  "id": 112
+ },
+ {
+  "kaynak_kanun": "195",
+  "kaynak_madde": "31",
+  "hedef_kanun": "6762",
+  "hedef_madde": [
+   "37"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "ınlarlar. Haklı bir sebep olmadıkça bu ilanları almaktan imtina edemezler. 6762 sayılı Türk Ticaret Kanununun 37 nci maddesi hükmü saklıdır. ",
+  "dogrulandi": false,
+  "id": 113
+ },
+ {
+  "kaynak_kanun": "4646",
+  "kaynak_madde": "4",
+  "hedef_kanun": "6762",
+  "hedef_madde": [
+   "275"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "r yönetim kurulu üyeliğine hak kazanılmayacak oranda hisse alması halinde, 6762 sayılı Türk Ticaret Kanununun 275 inci maddesine göre belediyeye şirket yönetim ve denetim kurullarında tems",
+  "dogrulandi": false,
+  "id": 114
+ },
+ {
+  "kaynak_kanun": "5684",
+  "kaynak_madde": "22",
+  "hedef_kanun": "1086",
+  "hedef_madde": [
+   "245"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "emli nedenler veya taraflardan birisi ile 18/6/1927 tarihli ve 1086 sayılı Hukuk Usûlü Muhakemeleri Kanununun 245 inci maddesinin (1), (2) ve (3) numaralı bentlerinde yazılı derecelerde akr",
+  "dogrulandi": false,
+  "id": 115
+ },
+ {
+  "kaynak_kanun": "926",
+  "kaynak_madde": "205",
+  "hedef_kanun": "7163",
+  "hedef_madde": [
+   "15"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " 7163 sayılı Türkiye ve Orta-Doğu Amme İdaresi Enstitüsü Teşkilat Kanununun 15 inci maddesi gereğince enstitüde öğrenim yapan asker kişilere kıdem veri",
+  "dogrulandi": false,
+  "id": 116
+ },
+ {
+  "kaynak_kanun": "6245",
+  "kaynak_madde": "50",
+  "hedef_kanun": "1738",
+  "hedef_madde": [
+   "3"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " Genel Müdürlüğü ve Orman Genel Müdürlüğü personeli ile, 1738 sayılı Seyir ve Hidrografi Hizmetleri Kanununun 3 üncü maddesinde yazılı seyir ve hidrografi işlerini denizler, göller, diğer",
+  "dogrulandi": false,
+  "id": 117
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "68",
+  "hedef_kanun": "217",
+  "hedef_madde": [
+   "2"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "lere iki yıl ilave edilir. Bu sürelerin hesabında; 8/6/1984 tarihli ve 217 sayılı Kanun Hükmünde Kararnamenin 2 nci maddesi kapsamına dâhil kurumlarda fiilen çalışılan süreler ile Yas",
+  "dogrulandi": false,
+  "id": 118
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "GEÇICI 35",
+  "hedef_kanun": "178",
+  "hedef_madde": [
+   "27"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " Kurumu Genel Müdürlüğünde hukuk müşaviri olarak görev yapanlar ile 178 sayılı Kanun Hükmünde Kararnamenin ek 27 nci maddesiyle anılan genel müdürlükler adına ihdas edilen hukuk müşaviri ",
+  "dogrulandi": false,
+  "id": 119
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "GEÇICI 39",
+  "hedef_kanun": "190",
+  "hedef_madde": [
+   "152"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "i bölümüne eklenmiş sayılır. [316] 190 sayılı Kanun Hükmünde Kararnamenin eki Cetvellerde yer alan kurumların 152 nci maddenin “II- Tazminatlar” kısmının “(A) Özel Hizmet Tazminatı” bölü",
+  "dogrulandi": false,
+  "id": 120
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "GEÇICI 41",
+  "hedef_kanun": "2945",
+  "hedef_madde": [
+   "17"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " 9/11/1983 tarihli ve 2945 sayılı Milli Güvenlik Kurulu ve Milli Güvenlik Kurulu Genel Sekreterliği Kanununun 17 nci maddesi, 4) 2/3/1984 tarihli ve 2985 sayılı Toplu Konut Kanununun e",
+  "dogrulandi": false,
+  "id": 121
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "GEÇICI 41",
+  "hedef_kanun": "3056",
+  "hedef_madde": [
+   "35"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "3056 sayılı Başbakanlık Teşkilatı Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanunun 35 inci maddesi, 6) 7/11/1985 tarihli ve 3238 sayılı Kanunun 8 inci maddesi",
+  "dogrulandi": false,
+  "id": 122
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "GEÇICI 41",
+  "hedef_kanun": "4954",
+  "hedef_madde": [
+   "24"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " Değişiklik Yapılması Hakkında Kanun, 10) 23/7/2003 tarihli ve 4954 sayılı Türkiye Adalet Akademisi Kanununun 24 üncü maddesi, 11) 6/11/2003 tarihli ve 5000 sayılı Türk Patent ve Marka ",
+  "dogrulandi": false,
+  "id": 123
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "GEÇICI 41",
+  "hedef_kanun": "5952",
+  "hedef_madde": [
+   "10"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "2/2010 tarihli ve 5952 sayılı Kamu Düzeni ve Güvenliği Müsteşarlığının Teşkilat ve Görevleri Hakkında Kanunun 10 uncu maddesinin birinci fıkrasının (c) bendi ile 13 üncü maddesi, 16) 24/4/",
+  "dogrulandi": false,
+  "id": 124
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "GEÇICI 41",
+  "hedef_kanun": "5952",
+  "hedef_madde": [
+   "13"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "ği Müsteşarlığının Teşkilat ve Görevleri Hakkında Kanunun 10 uncu maddesinin birinci fıkrasının (c) bendi ile 13 üncü maddesi, 16) 24/4/2010 tarihli ve 5978 sayılı Yurtdışı Türkler ve A",
+  "dogrulandi": false,
+  "id": 125
+ },
+ {
+  "kaynak_kanun": "657",
+  "kaynak_madde": "GEÇICI 41",
+  "hedef_kanun": "644",
+  "hedef_madde": [
+   "36/A"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "hli ve 644 sayılı Çevre ve Şehircilik Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 36/A maddesi, 24) 24/11/2011 tarihli ve 656 sayılı Türk İşbirliği ve Koo",
+  "dogrulandi": false,
+  "id": 126
+ },
+ {
+  "kaynak_kanun": "5809",
+  "kaynak_madde": "60",
+  "hedef_kanun": "4703",
+  "hedef_madde": [
+   "12"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "da verilebilir. (6) Bu Kanunun 53 üncü maddesinin birinci fıkrasına aykırılık hallerinde, 4703 sayılı Kanunun 12 nci maddesinde dağıtıcı, üretici ve onaylanmış kuruluşlar bakımından öngör",
+  "dogrulandi": false,
+  "id": 127
+ },
+ {
+  "kaynak_kanun": "5520",
+  "kaynak_madde": "5/B",
+  "hedef_kanun": "551",
+  "hedef_madde": [
+   "2"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "elgesi alınması, b) İstisna uygulamasından yararlanabilecek kişilerin, 551 sayılı Kanun Hükmünde Kararnamenin 2 nci maddesinde veya 6769 sayılı Kanunun 3 üncü maddesinde belirtilen nitel",
+  "dogrulandi": false,
+  "id": 128
+ },
+ {
+  "kaynak_kanun": "2004",
+  "kaynak_madde": "45",
+  "hedef_kanun": "2499",
+  "hedef_madde": [
+   "38/A"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "ezse alacaklı kalan alacağını iflas veya haciz yoliyle takip edebilir. 2499 sayılı Sermaye Piyasası Kanununun 38/A maddesinin birinci fıkrasında tanımlanan konut finansmanından kaynakla",
+  "dogrulandi": false,
+  "id": 129
+ },
+ {
+  "kaynak_kanun": "2004",
+  "kaynak_madde": "128",
+  "hedef_kanun": "2499",
+  "hedef_madde": [
+   "38/A"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " mevcut adresleri esas alınmak sureti ile tebliğ edilir. İcra dairesi, 2499 sayılı Sermaye Piyasası Kanununun 38/A maddesinin birinci fıkrasında tanımlanan konut finansmanından kaynakla",
+  "dogrulandi": false,
+  "id": 130
+ },
+ {
+  "kaynak_kanun": "2004",
+  "kaynak_madde": "134",
+  "hedef_kanun": "2499",
+  "hedef_madde": [
+   "38/A"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "i istenen ihale bedelinin yüzde onuna kadar para cezasına mahkûm eder. 2499 sayılı Sermaye Piyasası Kanununun 38/A maddesinin birinci fıkrasında tanımlanan konut finansmanından kaynakla",
+  "dogrulandi": false,
+  "id": 131
+ },
+ {
+  "kaynak_kanun": "2802",
+  "kaynak_madde": "GEÇICI 10",
+  "hedef_kanun": "357",
+  "hedef_madde": [
+   "15"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "i tarihten önce mesleğe girmiş ve halen görevde bulunan askeri hakimler, 357 sayılı Askeri Hakimler Kanununun 15 inci maddesinde belirtilen diğer koşulları taşımak kaydıyla askeri hakimlik",
+  "dogrulandi": false,
+  "id": 132
+ },
+ {
+  "kaynak_kanun": "2659",
+  "kaynak_madde": "GEÇICI 5",
+  "hedef_kanun": "217",
+  "hedef_madde": [
+   "2"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "84 tarihli ve 217 sayılı Devlet Personel Başkanlığı Kuruluş ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 2 nci maddesinde sayılan kamu kurum ve kuruluşlarında çalışanlar, bilişim al",
+  "dogrulandi": false,
+  "id": 133
+ },
+ {
+  "kaynak_kanun": "2942",
+  "kaynak_madde": "33",
+  "hedef_kanun": "765",
+  "hedef_madde": [
+   "2"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "la cezalandırılırlar. Bu maddedeki para cezaları her yıl 1/3/1926 tarihli ve 765 sayılı TürkCeza Kanununun ek 2 nci maddesi hükümleri uyarınca artırılır. ",
+  "dogrulandi": false,
+  "id": 134
+ },
+ {
+  "kaynak_kanun": "5510",
+  "kaynak_madde": "3",
+  "hedef_kanun": "818",
+  "hedef_madde": [
+   "4"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "anununda tanımlanan hizmet akdini ve iş mevzuatında tanımlanan iş sözleşmesini veya hizmet akdini, 12) Ücret: 4 üncü maddenin birinci fıkrasının (a) ve (c) bendi kapsamında sigortalı sa",
+  "dogrulandi": false,
+  "id": 135
+ },
+ {
+  "kaynak_kanun": "5326",
+  "kaynak_madde": "32",
+  "hedef_kanun": "765",
+  "hedef_madde": [
+   "526"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "i kanunda açıkça hüküm bulunan hallerde uygulanabilir. (3) 1.3.1926 tarihli ve 765 sayılı Türk Ceza Kanununun 526 ncı maddesine diğer kanunlarda yapılan yollamalar, bu maddeye yapılmış sa",
+  "dogrulandi": false,
+  "id": 136
+ },
+ {
+  "kaynak_kanun": "3065",
+  "kaynak_madde": "GEÇICI 5",
+  "hedef_kanun": "832",
+  "hedef_madde": [
+   "30",
+   "37"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "arcamalar, 1050 ve 2886 sayılı Kanunlara, 121 sayılı Kanun Hükmünde Kararname ve eklerine, 832 sayılı Kanunun 30-37 nci maddelerinde yer alan vize hükümlerine tabi olmadan yapılır. 3. Fonun ku",
+  "dogrulandi": false,
+  "id": 137
+ },
+ {
+  "kaynak_kanun": "1173",
+  "kaynak_madde": "1",
+  "hedef_kanun": "5952",
+  "hedef_madde": [
+   "2"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "ına giren işlerle ilgili olarak yazışma yetkisine sahiptirler. 13 Haziran 1952 tarihli ve 5952 sayılı Kanunun 2 nci maddesiyle 14 Kanunusani 1938 tarihli ve 3312 sayılı Hariciye Vekaleti",
+  "dogrulandi": false,
+  "id": 138
+ },
+ {
+  "kaynak_kanun": "1164",
+  "kaynak_madde": "6",
+  "hedef_kanun": "832",
+  "hedef_madde": [
+   "40"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": "en itibaren iki ay içinde Arsa Ofisi Genel Müdürlüğünce bir bilanço düzenlenir. 832 sayılı Sayıştay Kanununun 40 ıncı maddesi uyarınca hazırlanan bilanço ve eki cetveller ile belgeler S",
+  "dogrulandi": false,
+  "id": 139
+ },
+ {
+  "kaynak_kanun": "7201",
+  "kaynak_madde": "62",
+  "hedef_kanun": "1086",
+  "hedef_madde": [
+   "81"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " ile bu kanuna ek 4347, 4574, 4856 ve 5045 sayılı kanunlar, 2. 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 81 inci maddesinin ikinci fıkrası ile 10 ncu faslının birinci kısmı, 3. Ceza M",
+  "dogrulandi": false,
+  "id": 140
+ },
+ {
+  "kaynak_kanun": "3468",
+  "kaynak_madde": "7",
+  "hedef_kanun": "1324",
+  "hedef_madde": [
+   "5"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " 23/5/1928 tarih ve 1324 sayılı Damga Resmi Kanununun 5 inci maddesi ve aynı kanunun 44 üncü maddesinin 5 ve 7 sayılı fıkraları ",
+  "dogrulandi": false,
+  "id": 141
+ },
+ {
+  "kaynak_kanun": "3007",
+  "kaynak_madde": "14",
+  "hedef_kanun": "1702",
+  "hedef_madde": [
+   "6"
+  ],
+  "tur": "mülga kanuna atıf",
+  "atif_biçimi": "sayılı",
+  "baglam": " 1702 sayılı kanunun 6 ncı maddesi lağvedilmiştir. ",
+  "dogrulandi": false,
+  "id": 142
+ }
+]

@@ -1,0 +1,166 @@
+{
+ "aciklama": "Karar alanı, git geçmişindeki ilk kayıttan sonra değişen cikti_*.json kayıtları. Her satır: kimlik, eski ve yeni karar, commit, değiştiren, zaman, kanıt, yazar onayı, gerekçe özeti. \"ara kopya\": commit 3345f08 (02:10) ajanlar çalışırken alındı; ajanlar 02:12-02:16 arasında bitti. Bu yüzden 782, 792, 1077 ve 1078 için \"eski karar\" ajanın kendi ilk değil ara kararıdır. Kaynak: git geçmişi, Hermes oturum veritabanı, ajan dökümleri. Kayıtta olmayan bilgi (ör. 790 için yazar onayı) \"kayıtlı değil\" yazılmıştır.",
+ "ozet": {
+  "karar_degisikligi": 7,
+  "karar_degisen_kayit": 6,
+  "metin_degisen_kayit": 118,
+  "metin_degisen_ana_oturum_ayrilan": 5
+ },
+ "karar_degisiklikleri": [
+  {
+   "id": 581,
+   "dosya": "cikti_13.json",
+   "eski_karar": "gercek_yollamasiz",
+   "yeni_karar": "belirsiz",
+   "commit": "09a4e8a",
+   "commit_zamani": "2026-12-11 15:51:02",
+   "degistiren": "ana oturum, yazarın seçimiyle",
+   "zaman": "2026-12-11 15:48:12 (mesaj 16330)",
+   "eski_karar_kaynagi": "commit d5acc2e",
+   "yazar_onayi": "evet: seçenek yazara soruldu ve yazar seçti",
+   "kanit": "Hermes ana oturumu: AYM E.2021/125, K.2023/213 kararı bulundu (anayasa_ara, 15:06); yazar \"Belirsiz işaretle\" seçeneğini seçti; yama_581.py cikti_13.json içinde yalnız kimlik 581'in karar ve gerekçe alanını değiştirdi.",
+   "alt_ajan": null,
+   "neden": "5977 m.15(8), ceza hükmünde '9 uncu maddenin sekizinci fıkrası hükmüne uymayanlar' diyerek m.9'a atıf yapıyor. Külliyatta m.9 '(Mülga: 2/7/2018-KHK-703/206 md.)' notuyla duruyor; ancak Anayasa Mahkemesinin 7/12/2023 tarihli ve E.2021/125, K.2023/213 sayılı kararı (RG 5/6/2024-32567), 703 sayılı KHK m.206(a) bendiyle 5977 m.8/1(a), m.9 ve m.10'un yürürlükten kaldırılmasını oybirliğiyle iptal etti. Hükümde on iki aylık…",
+   "neden_not": "yeni karar kaydındaki gerekçenin ilk 420 karakteri; tamamı ilgili commit sürümünde ve cikti dosyasında"
+  },
+  {
+   "id": 782,
+   "dosya": "cikti_17.json",
+   "eski_karar": "sahte",
+   "yeni_karar": "belirsiz",
+   "commit": "cb4f7b3",
+   "commit_zamani": "2026-12-11 02:28:47",
+   "degistiren": "alt ajan",
+   "zaman": "2026-12-11 02:14:50 (ajan dökümünde \"belirsiz\" görünür)",
+   "eski_karar_kaynagi": "ajanlar çalışırken (02:10) alınmış ara kopya; commit 3345f08",
+   "yazar_onayi": "gerekmedi: ajanın kendi son kararı",
+   "kanit": "Ajan dökümü (deleg_1b9b2661/task-1.log, 02:14:50): kimlik 782 \"belirsiz\". Ana oturum kaydında cikti_17.json dosyasına yazan çağrı yok.",
+   "alt_ajan": "sa-1-efd067f7",
+   "neden": "6940 m.15 (yürürlükte) '3656 sayılı kanunun 18 inci maddesi'ni uygulatıyor. 3656'nın mülgalığı külliyatta yalnız 657 m.237/b'de ('yürürlükten kalkar', Devlet memurları bakımından) var; 657 Ek Geçici 14 ise 6940 personeli için '6940 Sayılı Kanun hükümleri ile bu Kanunun atıf yaptığı kanun hükümlerinin uygulanmasına devam olunur' diyor. Okuma 1: saklı tutma yollaması (217 m.2 → 375 Geç.30 gibi) → gercek_yollamali; okum…",
+   "neden_not": "yeni karar kaydındaki gerekçenin ilk 420 karakteri; tamamı ilgili commit sürümünde ve cikti dosyasında"
+  },
+  {
+   "id": 790,
+   "dosya": "cikti_17.json",
+   "eski_karar": "gercek_yollamali",
+   "yeni_karar": "gercek_yollamasiz",
+   "commit": "cb4f7b3",
+   "commit_zamani": "2026-12-11 02:28:47",
+   "degistiren": "alt ajan",
+   "zaman": "02:10 ile 02:28 arası (tam an kayıtlı değil)",
+   "eski_karar_kaynagi": "ajanlar çalışırken (02:10) alınmış ara kopya; commit 3345f08",
+   "yazar_onayi": "gerekmedi: ajanın kendi son kararı",
+   "kanit": "Ana oturum kaydında 02:10-02:28 arasında cikti_17.json dosyasına yazan çağrı yok; ajanın son raporu 4 yollamasız, 2 yollamalı sayıyor. 790'a özgü döküm satırı bulunamadı.",
+   "alt_ajan": "sa-1-efd067f7",
+   "neden": "2918 m.125 (4199/41 ile eklenmiş, yürürlükte) yayıncılara '3984 sayılı ... Kanunun 4 üncü maddesinin birinci fıkrasının (p) bendi gereğince' haftalık eğitim programı yükümlülüğü getiriyor; 3984 sayılı Kanun 6112 m.48 ile yürürlükten kaldırılmış. 6112 Geçici 6 ('Mevzuatta 3984 sayılı Kanuna yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır') yalnız kanun adı yollamasıdır; m.4/1-p gibi madde atfını belirli…",
+   "neden_not": "yeni karar kaydındaki gerekçenin ilk 420 karakteri; tamamı ilgili commit sürümünde ve cikti dosyasında"
+  },
+  {
+   "id": 790,
+   "dosya": "cikti_17.json",
+   "eski_karar": "gercek_yollamasiz",
+   "yeni_karar": "gercek_yollamali",
+   "commit": "91bd7c3",
+   "commit_zamani": "2026-12-11 02:38:43",
+   "degistiren": "ana oturum",
+   "zaman": "2026-12-11 02:37:58",
+   "eski_karar_kaynagi": "commit cb4f7b3",
+   "yazar_onayi": "kayıtlı değil",
+   "kanit": "Hermes ana oturumu, mesaj 14912: cikti_17.json içinde 790 yeniden yazıldı; gerekçeye \"[Ana oturum düzeltmesi: ...]\" notu eklendi.",
+   "alt_ajan": null,
+   "neden": "2918 m.125 (4199/41 ile eklenmiş, yürürlükte) yayıncılara '3984 sayılı ... Kanunun 4 üncü maddesinin birinci fıkrasının (p) bendi gereğince' haftalık eğitim programı yükümlülüğü getiriyor; 3984 sayılı Kanun 6112 m.48 ile yürürlükten kaldırılmış. 6112 Geçici 6 ('Mevzuatta 3984 sayılı Kanuna yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır') yalnız kanun adı yollamasıdır; m.4/1-p gibi madde atfını belirli…",
+   "neden_not": "yeni karar kaydındaki gerekçenin ilk 420 karakteri; tamamı ilgili commit sürümünde ve cikti dosyasında"
+  },
+  {
+   "id": 792,
+   "dosya": "cikti_17.json",
+   "eski_karar": "sahte",
+   "yeni_karar": "belirsiz",
+   "commit": "cb4f7b3",
+   "commit_zamani": "2026-12-11 02:28:47",
+   "degistiren": "alt ajan",
+   "zaman": "2026-12-11 02:15:47 (ajan dökümü)",
+   "eski_karar_kaynagi": "ajanlar çalışırken (02:10) alınmış ara kopya; commit 3345f08",
+   "yazar_onayi": "gerekmedi: ajanın kendi son kararı",
+   "kanit": "Ajan dökümü (deleg_1b9b2661/task-1.log, 02:15:47): ajan kendi decisions dosyasında add(792, 'belirsiz', ...) ile değiştirdi.",
+   "alt_ajan": "sa-1-efd067f7",
+   "neden": "4306 Geçici 1 (D) fıkrası, '3984 sayılı ... Kanunun 12 nci maddesinde belirtilen ... Üst Kurulun gelirleri' ile diğer fonlardan 'halen birikmiş tutarlar'ın Başbakanca belirlenecek kısmının eğitim bütçesine özel gelir/ödenek kaydedilmesini düzenliyor; 3984 sayılı Kanun 6112 m.48 ile mülga, 6112 Geçici 6 yalnız kanun adı yollaması. Okuma 1: 1997'de tek seferlik aktarım (aynı maddede (A) 31.12.2010/2015'e kadar, (E) bir…",
+   "neden_not": "yeni karar kaydındaki gerekçenin ilk 420 karakteri; tamamı ilgili commit sürümünde ve cikti dosyasında"
+  },
+  {
+   "id": 1077,
+   "dosya": "cikti_23.json",
+   "eski_karar": "sahte",
+   "yeni_karar": "gercek_yollamali",
+   "commit": "cb4f7b3",
+   "commit_zamani": "2026-12-11 02:28:47",
+   "degistiren": "alt ajan",
+   "zaman": "2026-12-11 02:14:19 (ajan dökümünde \"gercek_yollamali\" görünür)",
+   "eski_karar_kaynagi": "ajanlar çalışırken (02:10) alınmış ara kopya; commit 3345f08",
+   "yazar_onayi": "gerekmedi: ajanın kendi son kararı",
+   "kanit": "Ajan dökümü (deleg_1b9b2661/task-7.log, 02:13:23-02:14:19): karar dağılımı 32 sahte, 13 yollamalı; kimlik 1077 \"gercek_yollamali\". Ana oturum kaydında cikti_23.json dosyasına yazan çağrı yok.",
+   "alt_ajan": "sa-7-61815b79",
+   "neden": "Hedef yanlış çözülmüş: 'aynı Kanunun 72 nci ve 73 üncü maddeleri' 5378'e değil, farklı bir kanun olan 506 sayılı SSK'ya gider (5378 yalnız 52 maddedir, m. 72 yok). 506 m. 72, 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' başlığında mülga; fıkra 2008'de (5763/2) yazılmış, güncellenmemiş. 5510 m. 104/1 genel yollaması var (karşılık madde belirtilmiyor). Aynı cümledeki m. 78 atfı cikti_12.json'da id 521 ile kayıtlı…",
+   "neden_not": "yeni karar kaydındaki gerekçenin ilk 420 karakteri; tamamı ilgili commit sürümünde ve cikti dosyasında"
+  },
+  {
+   "id": 1078,
+   "dosya": "cikti_23.json",
+   "eski_karar": "sahte",
+   "yeni_karar": "gercek_yollamali",
+   "commit": "cb4f7b3",
+   "commit_zamani": "2026-12-11 02:28:47",
+   "degistiren": "alt ajan",
+   "zaman": "2026-12-11 02:14:19 (ajan dökümü)",
+   "eski_karar_kaynagi": "ajanlar çalışırken (02:10) alınmış ara kopya; commit 3345f08",
+   "yazar_onayi": "gerekmedi: ajanın kendi son kararı",
+   "kanit": "1077 ile aynı ajan ve aynı döküm (deleg_1b9b2661/task-7.log).",
+   "alt_ajan": "sa-7-61815b79",
+   "neden": "Hedef yanlış çözülmüş: 'aynı Kanunun 72 nci ve 73 üncü maddeleri' 5378'e değil, farklı bir kanun olan 506 sayılı SSK'ya gider (5378 yalnız 52 maddedir, m. 73 yok). 506 m. 73, 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' başlığında mülga; fıkra 2008'de (5763/2) yazılmış, güncellenmemiş. 5510 m. 104/1 genel yollaması var (karşılık madde belirtilmiyor). Aynı cümledeki m. 78 atfı cikti_12.json'da id 521 ile kayıtlı…",
+   "neden_not": "yeni karar kaydındaki gerekçenin ilk 420 karakteri; tamamı ilgili commit sürümünde ve cikti dosyasında"
+  }
+ ],
+ "metin_degisiklikleri": [
+  {
+   "commit": "3345f08",
+   "commit_zamani": "2026-12-11 02:10:00",
+   "kayit": 62,
+   "degistiren": "ayrılamadı: ajan ara kopyası ile ana oturum yamaları karışık, kayıtta ayrım yok",
+   "kimlik_ornegi": [
+    298,
+    336,
+    350,
+    507,
+    508,
+    510
+   ]
+  },
+  {
+   "commit": "cb4f7b3",
+   "commit_zamani": "2026-12-11 02:28:47",
+   "kayit": 51,
+   "degistiren": "ayrılamadı: ajan ara kopyası ile ana oturum yamaları karışık, kayıtta ayrım yok",
+   "kimlik_ornegi": [
+    468,
+    469,
+    474,
+    477,
+    481,
+    482
+   ]
+  },
+  {
+   "commit": "d5acc2e",
+   "commit_zamani": "2026-12-11 13:58:19",
+   "kayit": 5,
+   "degistiren": "ana oturum (cikti_11.json, 12:47:50 ve 12:48:19, mesaj 15820 ve 15826)",
+   "kimlik_ornegi": [
+    495,
+    496,
+    497,
+    498,
+    499
+   ]
+  }
+ ]
+}

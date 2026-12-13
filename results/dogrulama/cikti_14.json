@@ -1,0 +1,464 @@
+[
+ {
+  "id": 664,
+  "karar": "sahte",
+  "neden": "Alıntıdaki '7 nci madde', 178 sayılı KHK'nin değil, adında 'Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanun' geçen değiştirici kanunun maddesidir; 178 yalnızca o kanunun adındaki KHK numarasıdır. Cümle ayrıca 4616 m.1'de bu madde hükümlerinin uygulanmayacağı suçların sayıldığı dışlama listesidir (yanlış hedef kanun, #3).",
+  "alinti_atif": "178 Sayılı Maliye Bakanlığının Teşkilât ve Görevleri Hakkında Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanunun 7 nci maddesinde",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 665,
+  "karar": "sahte",
+  "neden": "Kaynak madde 5602 m.11, 'yürürlükten kaldırılan hükümler' listesidir (#4); alıntıdaki '61 inci madde' de 178 sayılı KHK'nin değil, 5228 sayılı değiştirici kanunun maddesidir (#3).",
+  "alinti_atif": "16/7/2004 tarihli ve 5228 sayılı Bazı Kanunlarda ve 178 Sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılması Hakkında Kanunun 61 inci maddesinin birinci fıkrasının (8) numaralı bendi, yürürlükten kaldırılmıştır",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 666,
+  "karar": "sahte",
+  "neden": "6001 geçici m.1(3), geçmişte 178 sayılı KHK ek 28'e dayanılarak Hazine avukatı atanmış ve kanunun yayımı tarihinde görevde bulunan belirli kişileri anan bir defalık geçiş hükmüdür; bilinçli tarihsel atıf (#5). 'ek 28' de düz '28' diye aranmış (#1).",
+  "alinti_atif": "13/12/1983 tarihli ve 178 sayılı Maliye Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin ek 28 inci maddesine dayanılarak Hazine avukatı olarak atananlardan bu Kanunun yayımı tarihinde görevde bulunanlar",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 670,
+  "karar": "sahte",
+  "neden": "633 geçici m.13 (6002/20 ile 2010'da eklendi), 'üç yıl süreyle' kadro değişikliklerinin 190 sayılı KHK m.9/4 uygulanmaksızın yapılmasına ilişkin süreli geçiş hükmüdür; süre 2013'te dolmuş (#5).",
+  "alinti_atif": "üç yıl süreyle ihtiyaç duyulan kadro değişiklikleri, 13/12/1983 tarihli ve 190 sayılı Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararnamenin 9 uncu maddesinin dördüncü fıkrası hükmü uygulanmaksızın",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 667,
+  "karar": "belirsiz",
+  "neden": "GERÇEK bulgu (karşılığı: gercek_yollamali), ancak yollama alıntısı külliyatta olmadığı için belirsiz bırakıldı: 2985 ek m.6 süresiz işleyen hükümde 190 sayılı KHK m.8/3'e atıf yapıyor; 190 sayılı KHK, 703 sayılı KHK geçici m.9 ile kaldırıldı (corpus/khk/703.txt'te doğrulandı). Yollama yalnızca 2 sayılı Cumhurbaşkanlığı Kararnamesi m.15(1)'de (mevzuat.gov.tr'den okundu, külliyatta yok; 703 m.216 yalnız kurum/kuruluşlara yapılan atıfları kapsar); bu yüzden gercek_yollamali kapıdan geçmez, gercek_yollamasiz demek de yanlış olur.",
+  "alinti_atif": "hangi kadroların bu birimlere tahsis edileceği 190 sayılı Kanun Hükmünde Kararnamenin 8 inci maddesinin üçüncü fıkrasındaki usule tâbidir",
+  "alinti_mulga": "GEÇİCİ MADDE 9- (1) 13/12/1983 tarihli ve 190 sayılı Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararname yürürlükten kaldırılmıştır.",
+  "mulga_eden": "KHK-703/geçici 9",
+  "yollama": {
+   "hukum": "2 sayılı CBK m. 15(1) (külliyat dışı: mevzuat.gov.tr)",
+   "alinti": "Diğer mevzuatta 13/12/1983 tarihli ve 190 sayılı Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararname, 2/9/1983 tarihli ve 78 sayılı Yükseköğretim Kurumları Öğretim Elemanlarının Kadroları Hakkında Kanun Hükmünde Kararname ve 18/5/1929 tarihli ve 1453 sayılı Zabitan ve Askeri Memurların Maaşatı Hakkında Kanuna yapılmış olan atıflar bu Cumhurbaşkanlığı Kararnamesine yapılmış sayılır"
+  }
+ },
+ {
+  "id": 668,
+  "karar": "sahte",
+  "neden": "5996 geçici m.1(3), kanunun yürürlüğünden itibaren 'bir yıl süreyle' geçerli geçici yetkiyi düzenler; süre 2011'de dolmuş, atıf o tarihte yürürlükte olan 190 sayılı KHK'ya bilinçli yapılmış süreli geçiş hükmüdür (#5).",
+  "alinti_atif": "bir yıl süreyle bu Kanunla Bakanlığa verilen görevlerin yerine getirilmesinde, sağlık hizmetleri ve yardımcı sağlık hizmetleri sınıfı ile teknik hizmetler sınıfında uygun unvan ve derece bulunmaması hâlinde, 13/12/1983 tarihli ve 190 sayılı",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 669,
+  "karar": "sahte",
+  "neden": "6216 geçici m.1(3), kanunun yürürlüğünden itibaren 'en geç altı ay' içinde teşkilat/kadro uyumunu düzenleyen süreli geçiş hükmüdür; süre 2011'de dolmuş, atıf o tarihte yürürlükte olan 190 sayılı KHK'ya bilinçli yapılmıştır (#5).",
+  "alinti_atif": "Başkanlık, teşkilatını ve kadrolarını en geç altı ay içinde bu Kanuna uygun hâle getirir. Bu çerçevede kadro değişiklikleri 190 sayılı Kanun Hükmünde Kararnamenin 9 uncu maddesinin son fıkrası hükmü uygulanmaksızın",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 671,
+  "karar": "sahte",
+  "neden": "7062 geçici m.1(10), kanunun yayımından (12/12/2017, RG 30268) itibaren 'üç yıl süreyle' atama sınırlamalarından muafiyet veren süreli geçiş hükmüdür; süre dolmuş (#5). 'ek 7' de düz '7' diye aranmış (#1).",
+  "alinti_atif": "Yüksek Seçim Kuruluna ait kadrolara, bu Kanunun yayımlandığı tarihten itibaren üç yıl süreyle 190 sayılı Kanun Hükmünde Kararnamenin ek 7 nci maddesi ile yılı merkezî yönetim bütçe kanunundaki atama sınırlamalarına tabi olmaksızın atama yapılabilir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 679,
+  "karar": "sahte",
+  "neden": "Kaynak madde 3225 m.16 'yürürlükten kaldırılan hükümler' maddesidir (#4); ayrıca yalnızca 203 sayılı Kanunun 3. maddesini kaldırdığı için 203 sayılı Kanunun bütünüyle mülga olduğu da bu metinden çıkmıyor.",
+  "alinti_atif": "2 Ocak 1961 tarihli ve 203 sayılı Kanunun 3 üncü maddesi ve 30 Mayıs 1973 tarihli ve 1738 sayılı Seyir ve Hidrografi Hizmetleri Kanununun 7 nci maddesi yürürlükten kaldırılmıştır",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 680,
+  "karar": "sahte",
+  "neden": "3225 geçici m.1, kaldırılan 7356/203/1738 sayılı kanun maddeleri 'gereğince tahsis edilmiş' döner sermayelerin devrini düzenleyen, kaldıran kanunun kendi geçiş hükmüdür; hedef bilerek anılıyor (#5).",
+  "alinti_atif": "12 Haziran 1959 tarihli ve 7356 sayılı Kanun ile 2 Ocak 1961 tarihli ve 203 sayılı Kanunun 3 üncü maddesi ve 30 Mayıs 1973 tarihli ve 1738 sayılı Kanunun 7 nci maddesi gereğince tahsis edilmiş döner sermayeler, bu Kanun uyarınca döner sermaye verilen kurumlara aynen devredilir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 681,
+  "karar": "gercek_yollamali",
+  "neden": "5651 ek m.1(5) süresiz işleyen hükümde 217 sayılı KHK m.2'ye atıf yapıyor; 217 sayılı KHK, 703 sayılı KHK m.123 ile tümüyle kaldırıldı. 375 sayılı KHK geçici m.30 (703/179 ile eklendi) atıflar bakımından mülga 217 m.2'nin uygulanmasına devam olunacağını söylüyor; 5651 metni güncellenmemiş.",
+  "alinti_atif": "8/6/1984 tarihli ve 217 sayılı Devlet Personel Başkanlığı Kuruluş ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 2 nci maddesinde sayılan kamu kurum ve kuruluşlarında çalışanlar",
+  "alinti_mulga": "MADDE 123- 8/6/1984 tarihli ve 217 sayılı Devlet Personel Başkanlığı Kuruluş ve Görevleri Hakkında Kanun Hükmünde Kararname yürürlükten kaldırılmıştır.",
+  "mulga_eden": "KHK-703/123",
+  "yollama": {
+   "hukum": "375 sayılı KHK geçici m. 30",
+   "alinti": "Mevzuatta yapılan atıflar bakımından mülga 08/06/1984 tarihli ve 217 sayılı Devlet Personel Başkanlığı Kuruluş ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 2 nci maddesinin uygulanmasına devam olunur."
+  }
+ },
+ {
+  "id": 683,
+  "karar": "gercek_yollamasiz",
+  "neden": "5653 m.3(3) süresiz işleyen hükümde 227 sayılı KHK'nin ek 3. maddesine atıf yapıyor; 227 sayılı KHK 5737 m.80 ile ek ve değişiklikleriyle birlikte kaldırıldı (5737, 5653'ten sonra çıktı) ve külliyatta bu atfı yeni hükme yönlendiren yollama hükmü bulunamadı (5737'de atıf/yollama maddesi yok).",
+  "alinti_atif": "Vakfın yurt dışındaki ilişkileri bakımından 8/6/1984 tarihli ve 227 sayılı Vakıflar Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin ek 3 üncü maddesi uyarınca Dışişleri Bakanlığının uygun görüşü yeterli sayılır, İçişleri Bakanlığının izni aranmaz",
+  "alinti_mulga": "8/6/1984 tarihli ve 227 sayılı Vakıflar Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname ve bu kanunların ek ve değişiklikleri ile 22/11/2001 tarihli ve 4721 sayılı Türk Medenî Kanununun 111 inci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır",
+  "mulga_eden": "5737/80",
+  "yollama": null
+ },
+ {
+  "id": 745,
+  "karar": "sahte",
+  "neden": "4854 m.1, çeşitli kanunlardaki ağır para cezalarını idarî para cezasına çeviren 'şeklinde değiştirilmiştir' maddesidir; değiştiren kanunun kendi hükmü, canlı atıf değil (#4).",
+  "alinti_atif": "25) 21.8.1963 tarihli ve 308 sayılı Tohumlukların Tescil, Kontrol ve Sertifikasyonu Hakkında Kanunun; 13 üncü maddesinin birinci fıkrasında yer alan",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 746,
+  "karar": "sahte",
+  "neden": "5042 m.74 'Yürürlükten kaldırılan mevzuat' maddesinin kendisidir (308 m.5 bentleri ve m.6/3'ü kaldırır); kaynak kaldırma maddesi (#4).",
+  "alinti_atif": "308 sayılı Kanunun 5 inci maddesinin (ş), (t) ve (u) bentleri ile 6 ncı maddesinin üçüncü fıkrası yürürlükten kaldırılmıştır",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 747,
+  "karar": "sahte",
+  "neden": "5042 geçici m.1, 26.2.1994 itibarıyla 308 sayılı Kanun m.6/3'ten 'yararlanan' çeşit sahiplerine bir defalık başvuru hakkı veren geçiş hükmüdür; kaldıran kanunun kendi geçici maddesi hedefi bilerek anıyor (#5).",
+  "alinti_atif": "26.2.1994 tarihi itibarıyla yeni, farklı, yeknesak ve durulmuş olduğu tespit edilen bir çeşit için 308 sayılı Kanunun 6 ncı maddesinin üçüncü fıkrasından yararlanan çeşitlerin sahipleri",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 753,
+  "karar": "sahte",
+  "neden": "320 sayılı Milli Piyango KHK bütünüyle mülga değil: mevzuat.gov.tr güncel metninde Madde 35 'Talih Oyunları İşletmelerinin Denetimi' yürürlükte (denetleme görevlilerinin yetkilerini sayan ikinci fıkra dahil; yalnız 3-5. fıkralar 703/80 ile mülga). Hedef madde yürürlükte olduğundan aday sahte (#6/#8).",
+  "alinti_atif": "Talih oyunları işletmelerini denetlemek üzere Maliye Bakanlığı ve Milli Piyango İdaresi Genel Müdürlüğü tarafından görevlendirilen personel, 320 Sayılı Kanun Hükmünde Kararnamenin 35 inci maddesinde belirtilen denetleme elemanlarının yetkilerine sahiptir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 754,
+  "karar": "sahte",
+  "neden": "320 sayılı Milli Piyango KHK bütünüyle mülga değil; mevzuat.gov.tr güncel metninde Madde 37 'Uyarma Cezası' yürürlükte. Hedef madde yürürlükte olduğundan aday sahte (#6/#8).",
+  "alinti_atif": "a) 320 Sayılı Kanun Hükmünde Kararnamenin 37 nci maddesine göre verilen uyarma cezasına rağmen gerekli düzeltmenin yapılmaması, istenilen bilgi veya belgelerin süresi içinde verilmemesi veya yanıltıcı bilgi verilmesi",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 755,
+  "karar": "sahte",
+  "neden": "5602 m.11 'yürürlükten kaldırılan hükümler' maddesinin kendisidir (320 KHK m.48'i kaldırır); kaynak kaldırma maddesi (#4). 320 sayılı KHK bütünüyle mülga da değil.",
+  "alinti_atif": "4/4/1988 tarihli ve 320 sayılı Milli Piyango İdaresi Genel Müdürlüğü Kuruluş ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 48 inci maddesi",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 756,
+  "karar": "sahte",
+  "neden": "'ek 2' düz '2' diye aranmış (#1); 320 sayılı KHK'nin Ek Madde 2'si (49 yıllık lisansın Türkiye Varlık Fonuna verilmesi) mevzuat.gov.tr güncel metninde yürürlükte ve KHK bütünüyle mülga değil (#6).",
+  "alinti_atif": "6132 sayılı Kanunun ek 2 nci ve 320 sayılı Kanun Hükmünde Kararnamenin ek 2 nci maddeleriyle 49 yıllığına Türkiye Varlık Fonuna devredilen lisanslarla ilgili olarak",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 757,
+  "karar": "sahte",
+  "neden": "'ek 2' düz '2' diye aranmış (#1); 320 sayılı KHK Ek Madde 2 yürürlükte ve KHK bütünüyle mülga değil (#6).",
+  "alinti_atif": "320 sayılı Kanun Hükmünde Kararnamenin ek 2 nci maddesi kapsamında lisansı devredilen şans oyunlarına isabet eden kamu payının",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 777,
+  "karar": "sahte",
+  "neden": "926 geçici m.45, 'mülga 357 sayılı Kanunun 29 uncu maddesi uyarınca teşkil edilen Komisyon'un 'uygulanmaya devam olunur' diyerek eski hükmü bilerek yaşatan geçiş hükmüdür; bilinçli atıf (#5).",
+  "alinti_atif": "Bu halde mülga 357 sayılı Kanunun 29 uncu maddesi uyarınca teşkil edilen Komisyonca gerekli inceleme yapılarak karar verilir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 778,
+  "karar": "sahte",
+  "neden": "926 geçici m.45, 'mülga 357 sayılı Kanunun 18 inci ve geçici 9 uncu maddeleri hükümlerinin uygulanmasına devam olunur' diyen bilinçli geçiş hükmüdür (#5); 'geçici 9' da düz '9' diye aranmış (#1).",
+  "alinti_atif": "emeklilik hakları bakımından mülga 357 sayılı Kanunun 18 inci ve geçici 9 uncu maddeleri hükümlerinin uygulanmasına devam olunur",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 798,
+  "karar": "sahte",
+  "neden": "3713 geçici m.5, kanunun yürürlüğünden (1991) itibaren iki yıllık süreli, 403 sayılı Kanun m.25(g) 'gereğince' vatandaşlığı kaybettirilmiş kişilere ilişkin tarihsel geçiş hükmüdür (#5).",
+  "alinti_atif": "403 sayılı Türk Vatandaşlığı Kanununun 25 inci maddesinin (g) bendi gereğince Türk vatandaşlığı kaybettirilenlerin bu Kanunun geçici maddeler hükümlerinden istifade edebilmeleri için bu Kanunun yürürlüğe girdiği tarihten itibaren iki yıl içinde",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 799,
+  "karar": "sahte",
+  "neden": "5901 m.43, kaldırılan kanuna 'Mülga 403 sayılı ... Kanununun 25 inci maddesinin ... bentleri uyarınca' vatandaşlığı kaybetmiş kişileri bilerek anan, kaldıran kanunun kendi hükmüdür (#5).",
+  "alinti_atif": "Mülga 403 sayılı Türk Vatandaşlığı Kanununun 25 inci maddesinin (a), (ç), (d) ve (e) bentleri uyarınca Türk vatandaşlığını kaybetmiş olan kişiler, başvurmaları halinde",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 833,
+  "karar": "gercek_yollamali",
+  "neden": "4857 m.4(ı) süresiz işleyen dışlama hükmünde 507 sayılı Esnaf ve Sanatkârlar Kanunu m.2'ye atıf yapıyor; 507, 5362 m.76 ile kaldırıldı ve aynı maddede genel yollama var ('Diğer kanunlarda, 507 sayılı ... Kanununa yapılmış olan atıflar bu Kanuna yapılmış sayılır').",
+  "alinti_atif": "ı) 507 sayılı Esnaf ve Sanatkârlar Kanununun 2 nci maddesinin tarifine uygun üç kişinin çalıştığı işyerlerinde",
+  "alinti_mulga": "17.7.1964 tarihli ve 507 sayılı Esnaf ve Sanatkârlar Kanunu yürürlükten kaldırılmıştır",
+  "mulga_eden": "5362/76",
+  "yollama": {
+   "hukum": "5362 m. 76",
+   "alinti": "Diğer kanunlarda, 507 sayılı Esnaf ve Sanatkârlar Kanununa yapılmış olan atıflar bu Kanuna yapılmış sayılır"
+  }
+ },
+ {
+  "id": 834,
+  "karar": "gercek_yollamali",
+  "neden": "Aday hedef maddeleri (4, 5) ayrıştırma hatasıdır: '4 üncü ve 5 inci maddeler' 5147'nin kendi maddeleridir. Ancak aynı cümledeki '507 sayılı Kanuna tâbi kuruluşlar' ifadesi, 5362 m.76 ile kaldırılan 507'ye kanun düzeyinde canlı atıftır ve aynı maddede genel yollama bulunur; bu nedenle kanun-düzeyi bulgu olarak gerçek (madde-düzeyi değil).",
+  "alinti_atif": "tüketici dernekleri, 8.3.1950 tarihli ve 5590 sayılı Kanun ile 17.7.1964 tarihli ve 507 sayılı Kanuna tâbi kuruluşlar ve diğer menfaati olan kişilerin talebi üzerine mahkemece karar verilir",
+  "alinti_mulga": "17.7.1964 tarihli ve 507 sayılı Esnaf ve Sanatkârlar Kanunu yürürlükten kaldırılmıştır",
+  "mulga_eden": "5362/76",
+  "yollama": {
+   "hukum": "5362 m. 76",
+   "alinti": "Diğer kanunlarda, 507 sayılı Esnaf ve Sanatkârlar Kanununa yapılmış olan atıflar bu Kanuna yapılmış sayılır"
+  }
+ },
+ {
+  "id": 835,
+  "karar": "gercek_yollamali",
+  "neden": "5174 m.12(ı) süresiz işleyen görev hükmünde 507 sayılı Kanunun 125. maddesine atıf yapıyor; 507, 5362 m.76 ile bütünüyle kaldırıldı ve 5362 m.76'da genel yollama mevcut.",
+  "alinti_atif": "Gerektiğinde 507 sayılı Esnaf ve Küçük Sanatkârlar Kanununun 125 inci maddesinde sayılan mal ve hizmetlerin azamî fiyat tarifelerini, kendi üyeleri için, Bakanlıkça çıkarılacak yönetmeliğe uygun olarak tespit etmek ve onaylamak",
+  "alinti_mulga": "17.7.1964 tarihli ve 507 sayılı Esnaf ve Sanatkârlar Kanunu yürürlükten kaldırılmıştır",
+  "mulga_eden": "5362/76",
+  "yollama": {
+   "hukum": "5362 m. 76",
+   "alinti": "Diğer kanunlarda, 507 sayılı Esnaf ve Sanatkârlar Kanununa yapılmış olan atıflar bu Kanuna yapılmış sayılır"
+  }
+ },
+ {
+  "id": 836,
+  "karar": "sahte",
+  "neden": "'15 inci madde' 5362'nin kendi maddesidir (#3: 507 m.15 değil); 507'ye atıf ise kaldıran kanunun kendi geçici m.7'sinde 'bu Kanunla yürürlükten kaldırılan 507 sayılı Kanuna göre tesis edilmiş' ajanlıkları bilerek anan geçiş hükmüdür (#5).",
+  "alinti_atif": "Bu Kanunun yürürlüğe girdiği tarihte bu Kanunla yürürlükten kaldırılan 507 sayılı Kanuna göre tesis edilmiş bulunan ajanlıklar kendiliğinden lâğvolur ve haklarında bu Kanunun 15 inci maddesinin son fıkrasındaki fesih ile ilgili hüküm uygulanır",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 861,
+  "karar": "sahte",
+  "neden": "6769 geçici m.1(3), 'Mülga 551 sayılı KHK'nin geçici 4 üncü maddesi kapsamındaki patentler hakkında aynı maddenin uygulanmasına devam edilir' diyen bilinçli geçiş hükmüdür (#5); 'geçici 4' de düz '4' diye aranmış (#1).",
+  "alinti_atif": "Mülga 551 sayılı Kanun Hükmünde Kararnamenin geçici 4 üncü maddesi kapsamındaki patentler hakkında aynı maddenin uygulanmasına devam edilir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 865,
+  "karar": "sahte",
+  "neden": "'156 ncı madde' 6769'un kendi maddesidir (#3: 556 m.156 değil); 556 sayılı KHK m.71 ise kaldıran kanunun geçici m.6'sında, kurulmuş ihtisas mahkemelerinin devamı için bilerek anılıyor (#5).",
+  "alinti_atif": "556 sayılı Kanun Hükmünde Kararnamenin 71 inci, maddeleri uyarınca kurulmuş ihtisas mahkemeleri, bu Kanunun 156 ncı maddesinin birinci fıkrası uyarınca kurulan mahkemeler olarak kabul edilir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 870,
+  "karar": "sahte",
+  "neden": "6305 geçici m.1(2), 'Bu Kanunla mülga 587 sayılı KHK'nin 7 nci maddesine göre' atanan üyelerin görev sürelerinin sonuna kadar devamını düzenleyen, kaldıran kanunun kendi geçiş hükmüdür; bilinçli atıf (#5).",
+  "alinti_atif": "Bu Kanunla mülga 587 sayılı Kanun Hükmünde Kararnamenin 7 nci maddesine göre Yönetim Kuruluna atanan üyelerden, aynı maddenin (a) bendine göre atanan hariç diğer üyeler görev sürelerinin sonuna kadar görevlerine devam eder",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 879,
+  "karar": "sahte",
+  "neden": "3713 geçici m.1, '8/4/1991 tarihine kadar işlenen suçlar' için bir defalık şartla salıverilme düzenleyen, tarihe bağlı geçici (affa benzer) hükümdür; o tarihte yürürlükte olan 647 sayılı Kanun m.19'a bilinçli tarihsel atıf (#5).",
+  "alinti_atif": "8/4/1991 tarihine kadar işlenen suçlar sebebiyle; a) Verilen ölüm cezaları yerine getirilmez. Bu durumda olanlar 647 sayılı Cezaların İnfazı Hakkında Kanunun 19 uncu maddesi hükmüne göre çekmeleri gereken cezalarının on yılını",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 880,
+  "karar": "sahte",
+  "neden": "3713 geçici m.1 (8/4/1991'e kadar işlenen suçlara ilişkin tarihe bağlı geçici hüküm) o tarihte yürürlükteki 647 sayılı Kanunun Ek 2. maddesindeki indirimlerin uygulanmayacağını bilerek söyler (#5); 'Ek 2' de düz '2' diye aranmış (#1).",
+  "alinti_atif": "Bu hükümlüler hakkında 647 sayılı Cezaların İnfazı Hakkında Kanunun Ek 2 nci maddesindeki indirim hükümleri uygulanmaz",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 881,
+  "karar": "sahte",
+  "neden": "3713 geçici m.4 (8/4/1991'e kadar işlenen suçlara ilişkin tarihe bağlı geçici hüküm) 647 sayılı Kanunun Ek 2. maddesindeki indirimlerin uygulanmayacağını bilerek söyler (#5); 'Ek 2' de düz '2' diye aranmış (#1).",
+  "alinti_atif": "Bu hükümlüler hakkında 647 sayılı Cezaların İnfazı Hakkında Kanunun Ek 2 nci maddesindeki indirim hükümleri uygulanmaz",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 882,
+  "karar": "sahte",
+  "neden": "6831 geçici m.5 metni, değiştiren 3493 sayılı Kanunun (3/11/1988) kendi geçici maddesini olduğu gibi içerir: kanun değişikliği öncesi davalara ilişkin bir defalık geçiş hükmü, 647 sayılı Kanun m.4'e bilinçli tarihsel atıf (#4/#5).",
+  "alinti_atif": "Verilecek para cezasından, aynı suçtan dolayı tutuklu kılınan süreler 647 sayılı Cezaların İnfazı Hakkında Kanunun 4 üncü maddesinin birinci fıkrasının birinci bendinde kabahatler için gösterilen asgari hadde göre hesap edilerek mahsup edilir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 904,
+  "karar": "sahte",
+  "neden": "2827 m.13 'Yürürlükten kaldırılan kanun ve hükümler' maddesinin kendisidir (765 TCK m.472/2'yi kaldırır); kaynak kaldırma maddesi (#4).",
+  "alinti_atif": "1/4/1965 tarih ve 557 sayılı Nüfus Planlaması Hakkında Kanun ile 1/3/1926 tarih ve 765 sayılı Türk Ceza Kanununun 472 nci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 905,
+  "karar": "sahte",
+  "neden": "2827 m.9'daki alıntı, 'maddeler 765 sayılı TCK'nın ... 468, 470 ve 471 inci maddelerinin değiştirilmesi ile ilgili olup mezkür kanundaki yerlerine işlenmişlerdir' diyen derleme notudur; değiştirici madde, canlı atıf değil (#4).",
+  "alinti_atif": "Bu maddeler 1/3/1926 tarih ve 765 sayılı Türk Ceza Kanununun ikinci kitabının dokuzuncu babının dördüncü faslının başlığı ile 468, 470 ve 471 inci maddeleri ile 469 uncu maddesinin birinci fıkrasının değiştirilmesi ile ilgili olup mezkür kanundaki yerlerine işlenmişlerdir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 906,
+  "karar": "sahte",
+  "neden": "2827 m.9'daki alıntı, 'maddeler 765 sayılı TCK'nın ... 469 uncu maddesinin birinci fıkrasının değiştirilmesi ile ilgili olup mezkür kanundaki yerlerine işlenmişlerdir' diyen derleme notudur; değiştirici madde, canlı atıf değil (#4).",
+  "alinti_atif": "Bu maddeler 1/3/1926 tarih ve 765 sayılı Türk Ceza Kanununun ikinci kitabının dokuzuncu babının dördüncü faslının başlığı ile 468, 470 ve 471 inci maddeleri ile 469 uncu maddesinin birinci fıkrasının değiştirilmesi ile ilgili olup mezkür kanundaki yerlerine işlenmişlerdir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 907,
+  "karar": "sahte",
+  "neden": "3713 m.23 'Yürürlükten kaldırılan hükümler' maddesinin kendisidir (765 TCK m.140, 141, 142, 163'ü kaldırır); kaynak kaldırma maddesi (#4).",
+  "alinti_atif": "c) 765 sayılı Türk Ceza Kanununun 140, 141, 142 ve 163 üncü maddeleri, d) 2908 sayılı Dernekler Kanununun 5 inci maddesinin 7 ve 8 numaralı bentleri ile 6 ncı maddesinin 2 numaralı bendi",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 908,
+  "karar": "gercek_yollamali",
+  "neden": "4483 m.2 son fıkrası (4778/33 ile eklenen) süresiz işleyen hükümde mülga 765 sayılı TCK m.243 ve 245'e (ve mülga 1412 sayılı CMUK m.154/4'e) atıf yapıyor; 765, 5252 m.12 ile kaldırıldı ve 5252 m.3(1) mevzuattaki yollamaları 5237'nin karşılık maddelerine yönlendiren genel yollama içeriyor.",
+  "alinti_atif": "765 sayılı Türk Ceza Kanununun 243 ve 245 inci maddeleri ile 1412 sayılı Ceza Muhakemeleri Usulü Kanununun 154 üncü maddesinin dördüncü fıkrası kapsamında açılacak soruşturma ve kovuşturmalarda bu Kanun hükümleri uygulanmaz",
+  "alinti_mulga": "1.3.1926 tarihli ve 765 sayılı Türk Ceza Kanunu bütün ek ve değişiklikleri ile birlikte, Yürürlükten kaldırılmıştır",
+  "mulga_eden": "5252/12",
+  "yollama": {
+   "hukum": "5252 m. 3(1)",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan Türk Ceza Kanununa yapılan yollamalar, 5237 sayılı Türk Ceza Kanununda bu hükümlerin karşılığını oluşturan maddelere yapılmış sayılır"
+  }
+ },
+ {
+  "id": 909,
+  "karar": "sahte",
+  "neden": "5378 m.50 'Yürürlükten kaldırılan hükümler' maddesinin kendisidir (818 BK m.14 son fıkrayı kaldırır); kaynak kaldırma maddesi (#4).",
+  "alinti_atif": "c) 22.4.1926 tarihli ve 818 sayılı Borçlar Kanununun 14 üncü maddesinin son fıkrası, Yürürlükten kaldırılmıştır",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 910,
+  "karar": "sahte",
+  "neden": "5235 m.54 'Yürürlükten kaldırılan hükümler' maddesinin kendisidir (825 sayılı Kanunun 25-29. maddelerini kaldırır); kaynak kaldırma maddesi (#4).",
+  "alinti_atif": "26.4.1926 tarihli ve 825 sayılı Ceza Kanununun Mevkii Mer'iyete Vaz'ına Müteallik Kanunun 25, 26, 27, 28 ve 29 uncu maddeleri yürürlükten kaldırılmıştır",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 911,
+  "karar": "gercek_yollamali",
+  "neden": "4306 geçici m.1 (A-G) işleyen muafiyet cümlesinde 832 sayılı Sayıştay Kanunu m.30-37'ye atıf yapıyor; 832 sayılı Kanun 6085 m.82 ile (geçici 11 hariç) kaldırıldı ve 6085 geçici m.3(5) genel yollama içeriyor. Uyarı: geçici madde olup katkı payı tahsil süreleri 2010/2015'te bitiyor; ancak muafiyet cümlesinin kendi süresi yok ve atıf güncel metinde duruyor.",
+  "alinti_atif": "832 sayılı Sayıştıy Kanununun 30-37 nci maddelerinde yer alan vize ve tescil hükümleri ile 180 sayılı Bayındırlık ve İskan Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 32 nci maddesi uygulanmaz",
+  "alinti_mulga": "Geçici 11 inci maddesi hariç, 21/2/1967 tarihli ve 832 sayılı Sayıştay Kanunu ile ek ve değişiklikleri, b) 24/6/1983 tarihli ve 72 sayılı Başbakanlık Yüksek Denetleme Kurulu Hakkında Kanun Hükmünde Kararname ile ek ve değişiklikleri, c) Diğer kanunların Sayıştay denetiminden istisna veya muafiyet tanıyan hükümleri ile bu Kanuna aykırı hükümleri, yürürlükten kaldırılmıştır",
+  "mulga_eden": "6085/82",
+  "yollama": {
+   "hukum": "6085 geçici m. 3(5)",
+   "alinti": "Diğer kanunlarda 832 sayılı Kanuna yapılan atıflar, bu Kanuna yapılmış sayılır"
+  }
+ },
+ {
+  "id": 912,
+  "karar": "sahte",
+  "neden": "5018 m.81 'Yürürlükten kaldırılan hükümler' maddesinin kendisidir (832 m.30, 32, 33, 36, 37'yi kaldırır); kaynak kaldırma maddesi (#4).",
+  "alinti_atif": "b) 832 sayılı Sayıştay Kanununun 30, 32, 33, 36, 37 nci maddeleri ile diğer maddelerinin bu Kanuna aykırı hükümleri",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 633,
+  "karar": "gercek_yollamali",
+  "neden": "492 m.30 süresiz işleyen hükümde mülga 1086 sayılı HUMK m.409'a (dosyanın muameleye konulması süresi) atıf yapıyor; 1086, 6100 m.450 ile tümüyle kaldırıldı ve 6100 m.447(2) HUMK'a yapılan yollamaları HMK'nın karşılık maddelerine yönlendiriyor.",
+  "alinti_atif": "Hukuk Usulü Muhakemeleri Kanununun 409 uncu maddesinde gösterilen süre içinde dosyanın muameleye konulması, noksan olan harcın ödenmesine bağlıdır",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447(2)",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır"
+  }
+ },
+ {
+  "id": 625,
+  "karar": "sahte",
+  "neden": "1136 m.194 metni, 'Bu madde 1086 sayılı Kanunun 61 inci maddesinin değiştirilmesi ile ilgili olup mezkûr kanundaki yerine işlenmiştir' diyen derleme notudur; değiştirici madde, canlı atıf değil (#4).",
+  "alinti_atif": "Bu madde 18/6/1927 tarih ve 1086 sayılı Kanunun 61 inci maddesinin değiştirilmesi ile ilgili olup mezkûr kanundaki yerine işlenmiştir",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": 626,
+  "karar": "gercek_yollamali",
+  "neden": "1211 m.21 işleyen hükümde mülga 1086 sayılı HUMK m.245/3'e (şahitlikten çekinme derecelerine) atıf yapıyor; 1086, 6100 m.450 ile tümüyle kaldırıldı ve 6100 m.447(2) HUMK'a yapılan yollamaları HMK'nın karşılık maddelerine yönlendiriyor.",
+  "alinti_atif": "Banka Meclisi üyeleri, kendileriyle, Hukuk Usulü Muhakemeleri Kanununun 245 inci maddesinin 3 üncü bendinde gösterilen derecelerde akrabalık veyahut menfaat bağı bulunan kişilere ilişkin kredi konularına dair müzakerelere iştirak edemezler ve oylamaya katılamazlar",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447(2)",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır"
+  }
+ },
+ {
+  "id": 627,
+  "karar": "gercek_yollamali",
+  "neden": "2004 (İİK) m.159 işleyen hükümde mülga 1086 sayılı HUMK m.96'ya (teminat) atıf yapıyor; 1086, 6100 m.450 ile tümüyle kaldırıldı ve 6100 m.447(2) HUMK'a yapılan yollamaları HMK'nın karşılık maddelerine yönlendiriyor.",
+  "alinti_atif": "ileride haksız çıktığı takdirde borçlunun ve üçüncü şahsın bu yüzden uğruyabilecekleri zararları karşılamak üzere, Hukuk Usulü Muhakemeleri Kanununun 96 ncı maddesinde yazılı bir teminat alınmasını isteyebilir",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447(2)",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır"
+  }
+ }
+]

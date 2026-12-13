@@ -1,0 +1,2131 @@
+{
+ "uretim": {
+  "denetim_sha256": "509c6da5b6df89d79fffcce1f8d5c8a3c96bde5c82d5f0a83427672d4c30d02e",
+  "tarih": "2026-12-13"
+ },
+ "uzunluk": 303,
+ "yollamasiz_ilk_sira": 96,
+ "sira": [
+  {
+   "sira": 1,
+   "kimlik": "ML-A736",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 2,
+   "kimlik": "ML-A740",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 3,
+   "kimlik": "ML-A868",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 4,
+   "kimlik": "ML-A1163",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 5,
+   "kimlik": "ML-A1202",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 6,
+   "kimlik": "ML-A1203",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 7,
+   "kimlik": "ML-A1204",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 8,
+   "kimlik": "ML-A1205",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 9,
+   "kimlik": "ML-A1224",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 10,
+   "kimlik": "ML-A1225",
+   "oncelik": "Kritik",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 11,
+   "kimlik": "ML-A9",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 12,
+   "kimlik": "ML-A20",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 13,
+   "kimlik": "ML-A23",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 14,
+   "kimlik": "ML-A26",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 15,
+   "kimlik": "ML-A28",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 16,
+   "kimlik": "ML-A36",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 17,
+   "kimlik": "ML-A37",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 18,
+   "kimlik": "ML-A46",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 19,
+   "kimlik": "ML-A48",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 20,
+   "kimlik": "ML-A64",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 21,
+   "kimlik": "ML-A86",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 22,
+   "kimlik": "ML-A90",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 23,
+   "kimlik": "ML-A93",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 24,
+   "kimlik": "ML-A117",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 25,
+   "kimlik": "ML-A248",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 26,
+   "kimlik": "ML-A272",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 27,
+   "kimlik": "ML-A310",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 28,
+   "kimlik": "ML-A314",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 29,
+   "kimlik": "ML-A317",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 30,
+   "kimlik": "ML-A328",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 31,
+   "kimlik": "ML-A329",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 32,
+   "kimlik": "ML-A336",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 33,
+   "kimlik": "ML-A343",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 34,
+   "kimlik": "ML-A350",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 35,
+   "kimlik": "ML-A359",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 36,
+   "kimlik": "ML-A360",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 37,
+   "kimlik": "ML-A361",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 38,
+   "kimlik": "ML-A362",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 39,
+   "kimlik": "ML-A363",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 40,
+   "kimlik": "ML-A444",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 41,
+   "kimlik": "ML-A445",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 42,
+   "kimlik": "ML-A452",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 43,
+   "kimlik": "ML-A453",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 44,
+   "kimlik": "ML-A454",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 45,
+   "kimlik": "ML-A456",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 46,
+   "kimlik": "ML-A457",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 47,
+   "kimlik": "ML-A474",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 48,
+   "kimlik": "ML-A477",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 49,
+   "kimlik": "ML-A481",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 50,
+   "kimlik": "ML-A482",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 51,
+   "kimlik": "ML-A509",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 52,
+   "kimlik": "ML-A517",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 53,
+   "kimlik": "ML-A522",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 54,
+   "kimlik": "ML-A544",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 55,
+   "kimlik": "ML-A569",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 56,
+   "kimlik": "ML-A570",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 57,
+   "kimlik": "ML-A571",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 58,
+   "kimlik": "ML-A572",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 59,
+   "kimlik": "ML-A573",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 60,
+   "kimlik": "ML-A574",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 61,
+   "kimlik": "ML-A576",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 62,
+   "kimlik": "ML-A578",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 63,
+   "kimlik": "ML-A580",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 64,
+   "kimlik": "ML-A585",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 65,
+   "kimlik": "ML-A586",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 66,
+   "kimlik": "ML-A587",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 67,
+   "kimlik": "ML-A598",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 68,
+   "kimlik": "ML-A599",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 69,
+   "kimlik": "ML-A609",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 70,
+   "kimlik": "ML-A611",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 71,
+   "kimlik": "ML-A612",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 72,
+   "kimlik": "ML-A613",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 73,
+   "kimlik": "ML-A618",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 74,
+   "kimlik": "ML-A683",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 75,
+   "kimlik": "ML-A702",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 76,
+   "kimlik": "ML-A703",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 77,
+   "kimlik": "ML-A743",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 78,
+   "kimlik": "ML-A869",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 79,
+   "kimlik": "ML-A1157",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 80,
+   "kimlik": "ML-A1158",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 81,
+   "kimlik": "ML-A1159",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 82,
+   "kimlik": "ML-A1194",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 83,
+   "kimlik": "ML-A1195",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 84,
+   "kimlik": "ML-A1196",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 85,
+   "kimlik": "ML-A1197",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 86,
+   "kimlik": "ML-A1198",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 87,
+   "kimlik": "ML-A1208",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 88,
+   "kimlik": "ML-A1219",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 89,
+   "kimlik": "ML-A1220",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 90,
+   "kimlik": "ML-A1222",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 91,
+   "kimlik": "ML-A183",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 92,
+   "kimlik": "ML-A298",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 93,
+   "kimlik": "ML-A300",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 94,
+   "kimlik": "ML-A514",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 95,
+   "kimlik": "ML-A584",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 96,
+   "kimlik": "ML-A785",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": true
+  },
+  {
+   "sira": 97,
+   "kimlik": "ML-H4",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 98,
+   "kimlik": "ML-H11",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 99,
+   "kimlik": "ML-H12",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 100,
+   "kimlik": "ML-H13",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 101,
+   "kimlik": "ML-H14",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 102,
+   "kimlik": "ML-H15",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 103,
+   "kimlik": "ML-H20",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 104,
+   "kimlik": "ML-H21",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 105,
+   "kimlik": "ML-H22",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 106,
+   "kimlik": "ML-H23",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 107,
+   "kimlik": "ML-H24",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 108,
+   "kimlik": "ML-H25",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 109,
+   "kimlik": "ML-H26",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 110,
+   "kimlik": "ML-H27",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 111,
+   "kimlik": "ML-H29",
+   "oncelik": "Yüksek",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 112,
+   "kimlik": "ML-H28",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 113,
+   "kimlik": "ML-A116",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 114,
+   "kimlik": "ML-A201",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 115,
+   "kimlik": "ML-A202",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 116,
+   "kimlik": "ML-A205",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 117,
+   "kimlik": "ML-A216",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 118,
+   "kimlik": "ML-A244",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 119,
+   "kimlik": "ML-A245",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 120,
+   "kimlik": "ML-A246",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 121,
+   "kimlik": "ML-A247",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 122,
+   "kimlik": "ML-A262",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 123,
+   "kimlik": "ML-A278",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 124,
+   "kimlik": "ML-A433",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 125,
+   "kimlik": "ML-A458",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 126,
+   "kimlik": "ML-A581",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 127,
+   "kimlik": "ML-A600",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 128,
+   "kimlik": "ML-A667",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 129,
+   "kimlik": "ML-A782",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 130,
+   "kimlik": "ML-A792",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 131,
+   "kimlik": "ML-A887",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 132,
+   "kimlik": "ML-A1168",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 133,
+   "kimlik": "ML-A1169",
+   "oncelik": "Belirsiz",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 134,
+   "kimlik": "ML-A1",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 135,
+   "kimlik": "ML-A112",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 136,
+   "kimlik": "ML-A672",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 137,
+   "kimlik": "ML-A673",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 138,
+   "kimlik": "ML-A674",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 139,
+   "kimlik": "ML-A675",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 140,
+   "kimlik": "ML-A790",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 141,
+   "kimlik": "ML-H10",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 142,
+   "kimlik": "ML-H17",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 143,
+   "kimlik": "ML-H18",
+   "oncelik": "Orta",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 144,
+   "kimlik": "ML-A47",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 145,
+   "kimlik": "ML-A364",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 146,
+   "kimlik": "ML-A911",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 147,
+   "kimlik": "ML-A1089",
+   "oncelik": "Tarihsel/geçiş hükmü",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 148,
+   "kimlik": "ML-A2",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 149,
+   "kimlik": "ML-A14",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 150,
+   "kimlik": "ML-A29",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 151,
+   "kimlik": "ML-A55",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 152,
+   "kimlik": "ML-A56",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 153,
+   "kimlik": "ML-A57",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 154,
+   "kimlik": "ML-A58",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 155,
+   "kimlik": "ML-A60",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 156,
+   "kimlik": "ML-A62",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 157,
+   "kimlik": "ML-A63",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 158,
+   "kimlik": "ML-A79",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 159,
+   "kimlik": "ML-A80",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 160,
+   "kimlik": "ML-A81",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 161,
+   "kimlik": "ML-A82",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 162,
+   "kimlik": "ML-A83",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 163,
+   "kimlik": "ML-A88",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 164,
+   "kimlik": "ML-A92",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 165,
+   "kimlik": "ML-A97",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 166,
+   "kimlik": "ML-A98",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 167,
+   "kimlik": "ML-A99",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 168,
+   "kimlik": "ML-A100",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 169,
+   "kimlik": "ML-A101",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 170,
+   "kimlik": "ML-A102",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 171,
+   "kimlik": "ML-A103",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 172,
+   "kimlik": "ML-A109",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 173,
+   "kimlik": "ML-A113",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 174,
+   "kimlik": "ML-A114",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 175,
+   "kimlik": "ML-A115",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 176,
+   "kimlik": "ML-A118",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 177,
+   "kimlik": "ML-A129",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 178,
+   "kimlik": "ML-A130",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 179,
+   "kimlik": "ML-A131",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 180,
+   "kimlik": "ML-A134",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 181,
+   "kimlik": "ML-A135",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 182,
+   "kimlik": "ML-A139",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 183,
+   "kimlik": "ML-A148",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 184,
+   "kimlik": "ML-A149",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 185,
+   "kimlik": "ML-A150",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 186,
+   "kimlik": "ML-A151",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 187,
+   "kimlik": "ML-A153",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 188,
+   "kimlik": "ML-A154",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 189,
+   "kimlik": "ML-A159",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 190,
+   "kimlik": "ML-A160",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 191,
+   "kimlik": "ML-A162",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 192,
+   "kimlik": "ML-A163",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 193,
+   "kimlik": "ML-A173",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 194,
+   "kimlik": "ML-A174",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 195,
+   "kimlik": "ML-A181",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 196,
+   "kimlik": "ML-A227",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 197,
+   "kimlik": "ML-A230",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 198,
+   "kimlik": "ML-A233",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 199,
+   "kimlik": "ML-A238",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 200,
+   "kimlik": "ML-A241",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 201,
+   "kimlik": "ML-A242",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 202,
+   "kimlik": "ML-A243",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 203,
+   "kimlik": "ML-A521",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 204,
+   "kimlik": "ML-A547",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 205,
+   "kimlik": "ML-A549",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 206,
+   "kimlik": "ML-A626",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 207,
+   "kimlik": "ML-A627",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 208,
+   "kimlik": "ML-A628",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 209,
+   "kimlik": "ML-A629",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 210,
+   "kimlik": "ML-A630",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 211,
+   "kimlik": "ML-A631",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 212,
+   "kimlik": "ML-A633",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 213,
+   "kimlik": "ML-A634",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 214,
+   "kimlik": "ML-A635",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 215,
+   "kimlik": "ML-A636",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 216,
+   "kimlik": "ML-A638",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 217,
+   "kimlik": "ML-A639",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 218,
+   "kimlik": "ML-A641",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 219,
+   "kimlik": "ML-A642",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 220,
+   "kimlik": "ML-A643",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 221,
+   "kimlik": "ML-A644",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 222,
+   "kimlik": "ML-A645",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 223,
+   "kimlik": "ML-A649",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 224,
+   "kimlik": "ML-A650",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 225,
+   "kimlik": "ML-A651",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 226,
+   "kimlik": "ML-A653",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 227,
+   "kimlik": "ML-A681",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 228,
+   "kimlik": "ML-A695",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 229,
+   "kimlik": "ML-A697",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 230,
+   "kimlik": "ML-A699",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 231,
+   "kimlik": "ML-A712",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 232,
+   "kimlik": "ML-A714",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 233,
+   "kimlik": "ML-A715",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 234,
+   "kimlik": "ML-A793",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 235,
+   "kimlik": "ML-A794",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 236,
+   "kimlik": "ML-A795",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 237,
+   "kimlik": "ML-A796",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 238,
+   "kimlik": "ML-A801",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 239,
+   "kimlik": "ML-A803",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 240,
+   "kimlik": "ML-A804",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 241,
+   "kimlik": "ML-A806",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 242,
+   "kimlik": "ML-A808",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 243,
+   "kimlik": "ML-A833",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 244,
+   "kimlik": "ML-A834",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 245,
+   "kimlik": "ML-A835",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 246,
+   "kimlik": "ML-A859",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 247,
+   "kimlik": "ML-A860",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 248,
+   "kimlik": "ML-A862",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 249,
+   "kimlik": "ML-A884",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 250,
+   "kimlik": "ML-A885",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 251,
+   "kimlik": "ML-A886",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 252,
+   "kimlik": "ML-A889",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 253,
+   "kimlik": "ML-A890",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 254,
+   "kimlik": "ML-A895",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 255,
+   "kimlik": "ML-A896",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 256,
+   "kimlik": "ML-A898",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 257,
+   "kimlik": "ML-A908",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 258,
+   "kimlik": "ML-A916",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 259,
+   "kimlik": "ML-A985",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 260,
+   "kimlik": "ML-A1019",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 261,
+   "kimlik": "ML-A1020",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 262,
+   "kimlik": "ML-A1023",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 263,
+   "kimlik": "ML-A1024",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 264,
+   "kimlik": "ML-A1025",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 265,
+   "kimlik": "ML-A1026",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 266,
+   "kimlik": "ML-A1029",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 267,
+   "kimlik": "ML-A1072",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 268,
+   "kimlik": "ML-A1074",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 269,
+   "kimlik": "ML-A1075",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 270,
+   "kimlik": "ML-A1076",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 271,
+   "kimlik": "ML-A1077",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 272,
+   "kimlik": "ML-A1078",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 273,
+   "kimlik": "ML-A1079",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 274,
+   "kimlik": "ML-A1084",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 275,
+   "kimlik": "ML-A1085",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 276,
+   "kimlik": "ML-A1086",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 277,
+   "kimlik": "ML-A1087",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 278,
+   "kimlik": "ML-A1088",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 279,
+   "kimlik": "ML-A1090",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 280,
+   "kimlik": "ML-A1093",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 281,
+   "kimlik": "ML-A1094",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 282,
+   "kimlik": "ML-A1095",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 283,
+   "kimlik": "ML-A1096",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 284,
+   "kimlik": "ML-A1106",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 285,
+   "kimlik": "ML-A1107",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 286,
+   "kimlik": "ML-A1151",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 287,
+   "kimlik": "ML-A1152",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 288,
+   "kimlik": "ML-A1153",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 289,
+   "kimlik": "ML-A1154",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 290,
+   "kimlik": "ML-A1180",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 291,
+   "kimlik": "ML-A1227",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 292,
+   "kimlik": "ML-A1228",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 293,
+   "kimlik": "ML-A1229",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 294,
+   "kimlik": "ML-H1",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 295,
+   "kimlik": "ML-H2",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 296,
+   "kimlik": "ML-H3",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 297,
+   "kimlik": "ML-H5",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 298,
+   "kimlik": "ML-H6",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 299,
+   "kimlik": "ML-H7",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 300,
+   "kimlik": "ML-H8",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 301,
+   "kimlik": "ML-H9",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 302,
+   "kimlik": "ML-H16",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  },
+  {
+   "sira": 303,
+   "kimlik": "ML-H19",
+   "oncelik": "Düşük",
+   "durum": "İncelenmedi",
+   "yollamasiz": false
+  }
+ ]
+}

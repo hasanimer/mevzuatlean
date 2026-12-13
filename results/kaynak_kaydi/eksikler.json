@@ -1,0 +1,356 @@
+{
+ "not_": "İndirilemeyen ya da boş gelen belgeler. Bunlar hiçbir denetimde mülga ya da yok sayılmaz.",
+ "sayi": 35,
+ "belgeler": [
+  {
+   "tur": "CB_KARARNAME",
+   "no": "62",
+   "tertip": 5,
+   "ad": "TÜRKİYE CUMHURİYET MERKEZ BANKASI MECLİSİ ÜYELİĞİ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 62)",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=19&MevzuatNo=62&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:23:31Z",
+   "hata": null
+  },
+  {
+   "tur": "CB_KARARNAME",
+   "no": "124",
+   "tertip": 5,
+   "ad": "OLAĞANÜSTÜ HAL KAPSAMINDA BANKALAR VE KONSOLİDE DENETİME TÂBİ KURULUŞLARCA YAPILACAK BAĞIŞ VE YARDIMLARA İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 124)",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=19&MevzuatNo=124&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:23:22Z",
+   "hata": null
+  },
+  {
+   "tur": "CB_KARARNAME",
+   "no": "133",
+   "tertip": 5,
+   "ad": "OLAĞANÜSTÜ HAL KAPSAMINDA DEPREM SEBEBİYLE YERLEŞİM YERİNİ DEĞİŞTİREN KİŞİLERİN HAKLARININ KORUNMASINA DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 133)",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=19&MevzuatNo=133&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:23:05Z",
+   "hata": null
+  },
+  {
+   "tur": "CB_KARARNAME",
+   "no": "143",
+   "tertip": 5,
+   "ad": "OLAĞANÜSTÜ HAL KAPSAMINDA YENİLENEBİLİR ENERJİ KAYNAK ALANLARI YATIRIMLARINA DAİR CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 143)",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=19&MevzuatNo=143&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:44Z",
+   "hata": null
+  },
+  {
+   "tur": "CB_KARARNAME",
+   "no": "148",
+   "tertip": 5,
+   "ad": "TÜRKİYE OKUL SPORLARI FEDERASYONUNUN KAPATILMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 148)",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=19&MevzuatNo=148&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:39Z",
+   "hata": null
+  },
+  {
+   "tur": "CB_KARARNAME",
+   "no": "159",
+   "tertip": 5,
+   "ad": "BAZI KAMU KURUM VE KURULUŞLARINA KADRO İHDAS EDİLMESİNE İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ (KARARNAME NUMARASI: 159)",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=19&MevzuatNo=159&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:37Z",
+   "hata": null
+  },
+  {
+   "tur": "KHK",
+   "no": "8",
+   "tertip": 5,
+   "ad": "657 SAYILI DEVLET MEMURLARI KANUNU İLE BU KANUNUN 1327 SAYILI KANUNLA DEĞİŞİK BAZI MADDELERİNİN DEĞİŞTİRİLMESİNE DAİR KANUN HÜKMÜNDE KARARNAME",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=4&MevzuatNo=8&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:35Z",
+   "hata": null
+  },
+  {
+   "tur": "KHK",
+   "no": "258",
+   "tertip": 5,
+   "ad": "MALİYE VE GÜMRÜK BAKANLIĞI PERSONELİNE ÖDENECEK EK ÜCRETE DAİR KANUN HÜKMÜNDE KARARNAME",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=4&MevzuatNo=258&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:32Z",
+   "hata": null
+  },
+  {
+   "tur": "KHK",
+   "no": "294",
+   "tertip": 5,
+   "ad": "17/7/1963 TARİHLİ VE 278 SAYILI TÜRKİYE BİLİMSEL VE TEKNİK ARAŞTIRMA KURUMU KANUNUNUN BAZI MADDELERİNİN DEĞİŞTİRİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=4&MevzuatNo=294&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:30Z",
+   "hata": null
+  },
+  {
+   "tur": "KHK",
+   "no": "366",
+   "tertip": 5,
+   "ad": "657 SAYILI DEVLET MEMURLARI KANUNU, 926 SAYILI TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU VE 3466 SAYILI UZMAN JANDARMA KANUNUNDA YER ALAN AYLIK GÖSTERGE RAKAMLA- RININ DEĞİŞTİRİLMESİ HAKKINDA KANUN HÜKMÜNDE KARARNAME",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=4&MevzuatNo=366&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:28Z",
+   "hata": null
+  },
+  {
+   "tur": "KHK",
+   "no": "471",
+   "tertip": 5,
+   "ad": "190 SAYILI GENEL KADRO VE USULÜ HAKKINDA KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN HÜKMÜNDE KARARNAME",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=4&MevzuatNo=471&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:26Z",
+   "hata": null
+  },
+  {
+   "tur": "KHK",
+   "no": "483",
+   "tertip": 5,
+   "ad": "SİLAHLI ÇETE MENSUBU OLMAYIP HERHANGİ BİR NEDENLE ÇETE İÇİNDE BULUNANLARDAN SUÇ İŞLEMEYENLER HAKKINDA TAKİBAT YAPILMAYACAĞINA İLİŞKİN KANUN HÜKMÜNDE KARARNAME",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=4&MevzuatNo=483&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T17:22:23Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "4754",
+   "tertip": 5,
+   "ad": "ŞEHİR VE KASABA İÇMESUYU PROJELERİNİN HAZIRLANMASINA AİT YÖNETMELİK",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=4754&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:57:06Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "8060",
+   "tertip": 5,
+   "ad": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ HATLARINDA DİĞER ŞAHISLARA AİT TRENLERİN İŞLETİLMESİNE DAİR YÖNETMELİK",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=8060&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:56:14Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "10391",
+   "tertip": 5,
+   "ad": "ELEKTRİK İÇ TESİSLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=10391&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:57:09Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "11114",
+   "tertip": 5,
+   "ad": "MEZUNİYET BELGESİNE SAHİP OLMADAN MESLEKLERİNİ İCRA ETMEKTE OLAN GÖZLÜKÇÜLERE EHLİYET SINAVI İLE GÖZLÜKÇÜ ÜNVANI KAZANDIRILMASINA DAİR YÖNETMELİK",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=11114&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:57:00Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "14043",
+   "tertip": 5,
+   "ad": "İTHALATTA KOTA VE TARİFE KONTENJANI İDARESİ YÖNETMELİĞİNİN YÜRÜRLÜKTEN KALDIRILMASINA DAİR YÖNETMELİK",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=14043&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:56:10Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "18591",
+   "tertip": 5,
+   "ad": "TÜRK SİLAHLI KUVVETLERİ KIYAFET YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=18591&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:57:04Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "21111",
+   "tertip": 5,
+   "ad": "ORMAN BİTKİSİ VE BİTKİSEL ÜRÜNLERİNE ARIZ OLAN ZARARLI ORGANİZMALAR İLE TEKNİK MÜCADELE YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=21111&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:56:07Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "24468",
+   "tertip": 5,
+   "ad": "TÜRKİYE BİNA DEPREM YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=24468&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:56:05Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "34908",
+   "tertip": 5,
+   "ad": "TÜRKİYE HAVA MEYDANI YAPILARI DEPREM YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=34908&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:56:03Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "34910",
+   "tertip": 5,
+   "ad": "TÜRKİYE KIYI VE LİMAN YAPILARI DEPREM YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=34910&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:58Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "34911",
+   "tertip": 5,
+   "ad": "TÜRKİYE KÖPRÜ DEPREM YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=34911&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:56:00Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "39050",
+   "tertip": 5,
+   "ad": "SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMU DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39050&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:56Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "39275",
+   "tertip": 5,
+   "ad": "KAMU İHALE KURUMU DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39275&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:54Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "39360",
+   "tertip": 5,
+   "ad": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39360&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:51Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "39440",
+   "tertip": 5,
+   "ad": "TÜRKİYE UZAY AJANSI DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39440&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:49Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "39532",
+   "tertip": 5,
+   "ad": "DARPHANE VE DAMGA MATBAASI GENEL MÜDÜRLÜĞÜ DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39532&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:47Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "39615",
+   "tertip": 5,
+   "ad": "HELAL AKREDİTASYON KURUMU DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39615&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:45Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "39679",
+   "tertip": 5,
+   "ad": "İKLİM DEĞİŞİKLİĞİ BAŞKANLIĞI DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=39679&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:42Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "40177",
+   "tertip": 5,
+   "ad": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=40177&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:40Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "40521",
+   "tertip": 5,
+   "ad": "LİSANSLI YEDİEMİN DEPOLARI YÖNETMELİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=40521&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:38Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "40871",
+   "tertip": 5,
+   "ad": "TÜRKİYE İNSAN HAKLARI VE EŞİTLİK KURUMU DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=40871&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:35Z",
+   "hata": null
+  },
+  {
+   "tur": "KKY",
+   "no": "40952",
+   "tertip": 5,
+   "ad": "KENTSEL DÖNÜŞÜM BAŞKANLIĞI DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=40952&MevzuatTertip=5",
+   "erisim_zamani": "2026-12-12T18:55:33Z",
+   "hata": null
+  },
+  {
+   "tur": "YONETMELIK",
+   "no": "12073",
+   "tertip": 3,
+   "ad": "ARAP HARFLERİ İLE TEDRİSAT YAPMAK İÇİN GİZLİ VEYA ALENİ DERSHANE AÇANLARA DAİR TALİMATNAME",
+   "durum": "bos",
+   "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=3&MevzuatNo=12073&MevzuatTertip=3",
+   "erisim_zamani": "2026-12-12T17:24:53Z",
+   "hata": null
+  }
+ ]
+}

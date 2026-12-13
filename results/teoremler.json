@@ -1,0 +1,234 @@
+[
+ {
+  "bulgu": 4,
+  "teorem": "Mevzuat.Bulgular.b04_3005_k",
+  "kanun": "3005",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "CMK m. 331/3 mülga 3005 sayılı Kanuna gönderiyor"
+ },
+ {
+  "bulgu": 5,
+  "teorem": "Mevzuat.Bulgular.b05_4389_k",
+  "kanun": "4389",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "CMK m. 100, 128, 133, 135, 248 mülga 4389 sayılı Kanuna gönderiyor"
+ },
+ {
+  "bulgu": 6,
+  "teorem": "Mevzuat.Bulgular.b06_4926_k",
+  "kanun": "4926",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "CMK katalogları ve 3713 m. 4 mülga 4926 sayılı Kanuna gönderiyor"
+ },
+ {
+  "bulgu": 7,
+  "teorem": "Mevzuat.Bulgular.b07_4389_k",
+  "kanun": "4389",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "3628 m. 17 mülga 4389 sayılı Kanuna gönderiyor"
+ },
+ {
+  "bulgu": 8,
+  "teorem": "Mevzuat.Bulgular.b08_1918_k",
+  "kanun": "1918",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "6136 m. 16 mülga 1918 sayılı Kanuna gönderiyor"
+ },
+ {
+  "bulgu": 9,
+  "teorem": "Mevzuat.Bulgular.b09_765_k",
+  "kanun": "765",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "4483 m. 2 mülga 765 sayılı TCK m. 243 ve 245'e gönderiyor"
+ },
+ {
+  "bulgu": 9,
+  "teorem": "Mevzuat.Bulgular.b09_1412_k",
+  "kanun": "1412",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "4483 m. 2 mülga 1412 sayılı CMUK m. 154/4'e gönderiyor"
+ },
+ {
+  "bulgu": 10,
+  "teorem": "Mevzuat.Bulgular.b10_765_k",
+  "kanun": "765",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "2559 m. 14 mülga 765 sayılı TCK m. 546'ya gönderiyor"
+ },
+ {
+  "bulgu": 11,
+  "teorem": "Mevzuat.Bulgular.b11_5651_9",
+  "kanun": "5651",
+  "madde": 9,
+  "sonuc": "maddeMulga",
+  "aciklama": "5651 m. 5/2, Ek m. 4/9 ve 5395 m. 41/G, AYM kararıyla iptal edilen m. 9'a gönderiyor"
+ },
+ {
+  "bulgu": 12,
+  "teorem": "Mevzuat.Bulgular.b12_5549_19",
+  "kanun": "5549",
+  "madde": 19,
+  "sonuc": "maddeMulga",
+  "aciklama": "5549 m. 27 mülga m. 19'a gönderiyor"
+ },
+ {
+  "bulgu": 12,
+  "teorem": "Mevzuat.Bulgular.b12_5549_20",
+  "kanun": "5549",
+  "madde": 20,
+  "sonuc": "maddeMulga",
+  "aciklama": "5549 m. 27 mülga m. 20'ye gönderiyor"
+ },
+ {
+  "bulgu": 13,
+  "teorem": "Mevzuat.Bulgular.b13_5846_39",
+  "kanun": "5846",
+  "madde": 39,
+  "sonuc": "maddeMulga",
+  "aciklama": "5846 m. 67 mülga m. 39'a gönderiyor"
+ },
+ {
+  "bulgu": 14,
+  "teorem": "Mevzuat.Bulgular.b14_2911_21",
+  "kanun": "2911",
+  "madde": 21,
+  "sonuc": "maddeMulga",
+  "aciklama": "2911 m. 23/k mülga m. 21'e gönderiyor"
+ },
+ {
+  "bulgu": 15,
+  "teorem": "Mevzuat.Bulgular.b15_5680_k",
+  "kanun": "5680",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "5846 m. 7, 36, 83 mülga 5680 sayılı Basın Kanununa gönderiyor"
+ },
+ {
+  "bulgu": 16,
+  "teorem": "Mevzuat.Bulgular.b16_2253_k",
+  "kanun": "2253",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği m. 3 mülga 2253 sayılı Kanunu dayanak sayıyor"
+ },
+ {
+  "bulgu": 17,
+  "teorem": "Mevzuat.Bulgular.b17_5237_522",
+  "kanun": "5237",
+  "madde": 522,
+  "sonuc": "maddeYok",
+  "aciklama": "İİK m. 311 \"TCK m. 522\"ye gönderiyor; 5237'de m. 522 yok (765 TCK m. 522 kastedilmiş)"
+ },
+ {
+  "bulgu": 18,
+  "teorem": "Mevzuat.Bulgular.b18_5237_565",
+  "kanun": "5237",
+  "madde": 565,
+  "sonuc": "maddeYok",
+  "aciklama": "2918 m. 83 \"TCK m. 565\"e gönderiyor; 5237'de m. 565 yok (765 TCK m. 565 kastedilmiş)"
+ },
+ {
+  "bulgu": 19,
+  "teorem": "Mevzuat.Bulgular.b19_1086_k",
+  "kanun": "1086",
+  "madde": null,
+  "sonuc": "kanunMulga",
+  "aciklama": "İİK m. 50 mülga 1086 sayılı HUMK m. 25'e gönderiyor"
+ },
+ {
+  "bulgu": 20,
+  "teorem": "Mevzuat.Bulgular.b20_6102_428",
+  "kanun": "6102",
+  "madde": 428,
+  "sonuc": "maddeMulga",
+  "aciklama": "6362 m. 30/4 mülga TTK m. 428'e gönderiyor"
+ },
+ {
+  "bulgu": 21,
+  "teorem": "Mevzuat.Bulgular.b21_6102_341",
+  "kanun": "6102",
+  "madde": 341,
+  "sonuc": "maddeMulga",
+  "aciklama": "6362 m. 86 mülga TTK m. 341'e gönderiyor"
+ },
+ {
+  "bulgu": 22,
+  "teorem": "Mevzuat.Bulgular.b22_5411_72",
+  "kanun": "5411",
+  "madde": 72,
+  "sonuc": "maddeMulga",
+  "aciklama": "5411 m. 78 listesi mülga m. 72'yi sayıyor"
+ },
+ {
+  "bulgu": 23,
+  "teorem": "Mevzuat.Bulgular.b23_6831_73",
+  "kanun": "6831",
+  "madde": 73,
+  "sonuc": "maddeMulga",
+  "aciklama": "6831 m. 106 mülga m. 73'e gönderiyor"
+ },
+ {
+  "bulgu": 24,
+  "teorem": "Mevzuat.Bulgular.b24_6831_71",
+  "kanun": "6831",
+  "madde": 71,
+  "sonuc": "maddeMulga",
+  "aciklama": "6831 m. 69 mülga m. 71'e gönderiyor"
+ },
+ {
+  "bulgu": 25,
+  "teorem": "Mevzuat.Bulgular.b25_657_123",
+  "kanun": "657",
+  "madde": 123,
+  "sonuc": "maddeMulga",
+  "aciklama": "657 m. 147 mülga m. 123'e gönderiyor"
+ },
+ {
+  "bulgu": 25,
+  "teorem": "Mevzuat.Bulgular.b25_657_136",
+  "kanun": "657",
+  "madde": 136,
+  "sonuc": "maddeMulga",
+  "aciklama": "657 m. 233 mülga m. 136'ya gönderiyor"
+ },
+ {
+  "bulgu": 26,
+  "teorem": "Mevzuat.Bulgular.b26_4857_65",
+  "kanun": "4857",
+  "madde": 65,
+  "sonuc": "maddeMulga",
+  "aciklama": "4857 m. 55 mülga m. 65'e gönderiyor"
+ },
+ {
+  "bulgu": 27,
+  "teorem": "Mevzuat.Bulgular.b27_2820_38",
+  "kanun": "2820",
+  "madde": 38,
+  "sonuc": "maddeMulga",
+  "aciklama": "2820 m. 48 ve 51 mülga m. 38'e gönderiyor"
+ },
+ {
+  "bulgu": 29,
+  "teorem": "Mevzuat.Bulgular.b29_2863_53",
+  "kanun": "2863",
+  "madde": 53,
+  "sonuc": "maddeMulga",
+  "aciklama": "2863 m. 54 mülga m. 53'e gönderiyor"
+ },
+ {
+  "bulgu": null,
+  "teorem": "Mevzuat.Bulgular.kontrol_5271_250",
+  "kanun": "5271",
+  "madde": 250,
+  "sonuc": "tamam",
+  "aciklama": "CMK m. 250 yürürlükte (yeniden düzenlendi); Lean 3713 m. 20, CMK m. 85 ve 2803 Ek m. 5'teki anlam kaymasını yakalayamaz"
+ }
+]

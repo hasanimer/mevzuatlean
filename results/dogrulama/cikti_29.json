@@ -1,0 +1,129 @@
+[
+ {
+  "id": 1170,
+  "karar": "sahte",
+  "neden": "7078 m. 189/(1), sayılı kanunlardaki maddeleri ve ibareleri yürürlükten kaldıran bir kaldırma listesidir (4566 m. 13 bu listede); metnin sonunda Sağlık Bakanlığına yapılan genel yollama da ayrı bir hükümdür. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1171,
+  "karar": "sahte",
+  "neden": "7078 m. 189/(1), sayılı kanunlardaki maddeleri ve ibareleri yürürlükten kaldıran bir kaldırma listesidir (4566 m. 14 bu listede); metnin sonunda Sağlık Bakanlığına yapılan genel yollama da ayrı bir hükümdür. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1172,
+  "karar": "sahte",
+  "neden": "7078 m. 189/(1), sayılı kanunlardaki maddeleri ve ibareleri yürürlükten kaldıran bir kaldırma listesidir (4566 m. 16 bu listede); metnin sonunda Sağlık Bakanlığına yapılan genel yollama da ayrı bir hükümdür. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1173,
+  "karar": "sahte",
+  "neden": "7078 m. 189/(1), sayılı kanunlardaki maddeleri ve ibareleri yürürlükten kaldıran bir kaldırma listesidir (4566 m. 39 bu listede); metnin sonunda Sağlık Bakanlığına yapılan genel yollama da ayrı bir hükümdür. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1174,
+  "karar": "sahte",
+  "neden": "7078 m. 189/(1), sayılı kanunlardaki maddeleri ve ibareleri yürürlükten kaldıran bir kaldırma listesidir (4752 m. 11 bu listede); metnin sonunda Sağlık Bakanlığına yapılan genel yollama da ayrı bir hükümdür. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1175,
+  "karar": "sahte",
+  "neden": "7078 m. 189/(1), sayılı kanunlardaki maddeleri ve ibareleri yürürlükten kaldıran bir kaldırma listesidir (4752 m. 13 bu listede); metnin sonunda Sağlık Bakanlığına yapılan genel yollama da ayrı bir hükümdür. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1176,
+  "karar": "sahte",
+  "neden": "7068 m. 37/(2), 5442 sayılı İl İdaresi Kanununun 19 uncu maddesini yürürlükten kaldıran bir kaldırma hükmüdür. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1177,
+  "karar": "sahte",
+  "neden": "7075 Geçici m. 4/(1), 'Pasaport Kanununun ek 7 nci maddesi hükmü saklıdır' diyor. Tarama 'ek 7'yi 'madde 7' sanmış; 5682 m. 7 mülga (6458/124), ama atıf yapılan ek m. 7 yürürlükte (Ek: 17/10/2019-7188/2 md.). Yanlış çözülmüş adaydır."
+ },
+ {
+  "id": 1178,
+  "karar": "sahte",
+  "neden": "7098 ek m. 1, 7081 sayılı Kanunun 10 uncu maddesiyle eklenen hükümlerin yürürlükten kaldırıldığını bildiren bir kaldırma listesidir (m. 10'a atıf, kaldırılan hükümleri tanımlamak içindir). Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1179,
+  "karar": "sahte",
+  "neden": "7082 m. 18, kanunun kendi m. 13'ünün yürürlük tarihini düzenleyen yürürlük hükmüdür (aynı kanun içi, yürürlük bağlamı); atıf değildir."
+ },
+ {
+  "id": 1180,
+  "karar": "gercek_yollamali",
+  "neden": "4539 m. 3 (yürürlükte), doğal afete maruz kaldığını beyan edenler bakımından '1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 465 ve 468 inci maddelerindeki delil gösterme ve şahadetname verme şartları' aranmayacağını söylüyor. 1086'nın m. 465 ve 468'i adli müzaheret (adli yardım) hükümleridir (kaldırılan kanunun metninde var: 'Müzahereti adliye …'); 1086, 6100 m. 450 ile ek ve değişiklikleriyle birlikte tümüyle kaldırıldı. 6100 m. 447/2 genel yollama içerir; bu yüzden öncelik Orta/Düşük. Hükmün HMK'daki karşılığı doğrulanmadı. 4539, KHK'yi kabul eden bir kanundur: metni KHK'nin özgün hükümleridir. Süzgeç, adında 'Kanun Hükmünde Kararname' geçtiği için bu kanunu 'değiştiren kanun' sayıp elemişti (süzgeç düzeltildi: scripts/tarama_v2.py degistiren_mi).",
+  "alinti_atif": "Ancak, doğal afete maruz kaldığını beyan edenler bakımından 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 465 ve 468 inci maddelerindeki delil gösterme ve şahadetname verme şartları aranmaz.",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100 m. 450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 1181,
+  "karar": "sahte",
+  "neden": "7078 m. 188/(3), yayımından itibaren iki yıl süreyle 190 sayılı KHK m. 9'daki sınırlamadan muafiyet tanıyan, süreli ve bu maddeyle ihdas edilen kadrolara ilişkin tek seferlik bir hükümdür; süre dolmuştur (kabul tarihi 1/2/2018). Süreli/tarihî geçiş hükmü kapsam dışı sayıldı."
+ },
+ {
+  "id": 1182,
+  "karar": "sahte",
+  "neden": "7078 m. 189/(1)-(d), 2992 sayılı Kanunun 13/A maddesinin ikinci fıkrasını yürürlükten kaldıran kaldırma listesidir. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz."
+ },
+ {
+  "id": 1183,
+  "karar": "sahte",
+  "neden": "7082 m. 7, yayımından önce 667 sayılı KHK m. 3 uyarınca meslekten çıkarılanların ve 357 sayılı Kanunun ek m. 14'ü uyarınca görevine son verilen askerî hâkim adaylarının rütbelerinin alınmış sayıldığını söyleyen, geçmiş işlemlere bakan tek seferlik bir hükümdür; atıf tarihî bir olguyadır. Ayrıca 'ek 14' ek maddedir, modelde ifade edilemez."
+ },
+ {
+  "id": 1184,
+  "karar": "sahte",
+  "neden": "7084 m. 6/(6), 678 sayılı KHK m. 37'nin ikinci fıkrasında 'alacaklıdan' ibaresini 'borçludan' şeklinde değiştiren bir değiştirme komutudur; değiştirme komutu atıf değildir."
+ },
+ {
+  "id": 1185,
+  "karar": "sahte",
+  "neden": "7068 m. 37/(1), 3201 sayılı Emniyet Teşkilat Kanununun (1937) m. 82'sinin bazı fıkralarını ve ek maddeleri yürürlükten kaldıran bir kaldırma hükmüdür. Kaldırma hükmü, bir hükmü kaldırır; atıf yapmaz. Ayrıca külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması), hedef yanlış çözülmüştür."
+ },
+ {
+  "id": 1186,
+  "karar": "sahte",
+  "neden": "7082 m. 2, '4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanununun 55 inci maddesinin ondokuzuncu ve yirminci fıkraları ile geçici 27 nci maddesi uyarınca' resen emekliye sevk edilenlere ilişkindir. Hedef yanlış çözülmüştür: külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması); atıf 1937 tarihli Emniyet Teşkilat Kanununa gider ve o kanunun (3201t3) m. 55'i ile geçici m. 27'si yürürlüktedir. Teorem yanlış kanun hakkında olurdu."
+ },
+ {
+  "id": 1187,
+  "karar": "sahte",
+  "neden": "7082 m. 2, '4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanununun 55 inci maddesinin ondokuzuncu ve yirminci fıkraları ile geçici 27 nci maddesi uyarınca' resen emekliye sevk edilenlere ilişkindir. Hedef yanlış çözülmüştür: külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması); atıf 1937 tarihli Emniyet Teşkilat Kanununa gider ve o kanunun (3201t3) m. 55'i ile geçici m. 27'si yürürlüktedir. Atıf 'geçici 27 nci maddesi'ne yapılıyor ('geçici 27' 'madde 27' sanılmış); Teorem yanlış kanun hakkında olurdu."
+ },
+ {
+  "id": 1188,
+  "karar": "sahte",
+  "neden": "7084 m. 2, '4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanununun 55 inci maddesinin ondokuzuncu ve yirminci fıkraları ile geçici 27 nci maddesi uyarınca' resen emekliye sevk edilenlere ilişkindir. Hedef yanlış çözülmüştür: külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması); atıf 1937 tarihli Emniyet Teşkilat Kanununa gider ve o kanunun (3201t3) m. 55'i ile geçici m. 27'si yürürlüktedir. Teorem yanlış kanun hakkında olurdu."
+ },
+ {
+  "id": 1189,
+  "karar": "sahte",
+  "neden": "7084 m. 2, '4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanununun 55 inci maddesinin ondokuzuncu ve yirminci fıkraları ile geçici 27 nci maddesi uyarınca' resen emekliye sevk edilenlere ilişkindir. Hedef yanlış çözülmüştür: külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması); atıf 1937 tarihli Emniyet Teşkilat Kanununa gider ve o kanunun (3201t3) m. 55'i ile geçici m. 27'si yürürlüktedir. Atıf 'geçici 27 nci maddesi'ne yapılıyor ('geçici 27' 'madde 27' sanılmış); Teorem yanlış kanun hakkında olurdu."
+ },
+ {
+  "id": 1190,
+  "karar": "sahte",
+  "neden": "7086 m. 3, '4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanununun 55 inci maddesinin ondokuzuncu ve yirminci fıkraları ile geçici 27 nci maddesi uyarınca' resen emekliye sevk edilenlere ilişkindir. Hedef yanlış çözülmüştür: külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması); atıf 1937 tarihli Emniyet Teşkilat Kanununa gider ve o kanunun (3201t3) m. 55'i ile geçici m. 27'si yürürlüktedir. Teorem yanlış kanun hakkında olurdu."
+ },
+ {
+  "id": 1191,
+  "karar": "sahte",
+  "neden": "7086 m. 3, '4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanununun 55 inci maddesinin ondokuzuncu ve yirminci fıkraları ile geçici 27 nci maddesi uyarınca' resen emekliye sevk edilenlere ilişkindir. Hedef yanlış çözülmüştür: külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması); atıf 1937 tarihli Emniyet Teşkilat Kanununa gider ve o kanunun (3201t3) m. 55'i ile geçici m. 27'si yürürlüktedir. Atıf 'geçici 27 nci maddesi'ne yapılıyor ('geçici 27' 'madde 27' sanılmış); Teorem yanlış kanun hakkında olurdu."
+ },
+ {
+  "id": 1192,
+  "karar": "sahte",
+  "neden": "7150 m. 4, '4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanununun 55 inci maddesinin ondokuzuncu ve yirminci fıkraları ile geçici 27 nci maddesi uyarınca' resen emekliye sevk edilenlere ilişkindir. Hedef yanlış çözülmüştür: külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması); atıf 1937 tarihli Emniyet Teşkilat Kanununa gider ve o kanunun (3201t3) m. 55'i ile geçici m. 27'si yürürlüktedir. Teorem yanlış kanun hakkında olurdu."
+ },
+ {
+  "id": 1193,
+  "karar": "sahte",
+  "neden": "7150 m. 4, '4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanununun 55 inci maddesinin ondokuzuncu ve yirminci fıkraları ile geçici 27 nci maddesi uyarınca' resen emekliye sevk edilenlere ilişkindir. Hedef yanlış çözülmüştür: külliyattaki '3201' 1985 tarihli yurt dışı süreler kanunudur (numara çakışması); atıf 1937 tarihli Emniyet Teşkilat Kanununa gider ve o kanunun (3201t3) m. 55'i ile geçici m. 27'si yürürlüktedir. Atıf 'geçici 27 nci maddesi'ne yapılıyor ('geçici 27' 'madde 27' sanılmış); Teorem yanlış kanun hakkında olurdu."
+ }
+]

@@ -1,0 +1,1486 @@
+{
+ "aciklama": "Hedef maddesi (Mülga: ...) notlu kabul edilmiş bulguların ve hat öncesi bulguların, kaldırılmanın AYM iptali dipnotuyla çelişip çelişmediği taraması. Sinyaller A (dipnot), B (hedefte iptal+kaldıran numarası), C (kaldıran metinde iptal+hedef numarası). Karar vermez; işaretli kayıtlar elle okunur.",
+ "ozet": {
+  "kabul": 277,
+  "isaretli": 42,
+  "sinyal": {
+   "A": 5,
+   "B": 40,
+   "C": 2
+  },
+  "hat_oncesi": 29,
+  "hat_oncesi_isaretli": 5,
+  "dipnotlu_dosya": 37,
+  "kararlar": [
+   "E.2014/88, K.2015/68",
+   "E.2018/117, K.2023/212",
+   "E.2021/125, K.2023/213"
+  ]
+ },
+ "kayitlar": [
+  {
+   "kume": "hat_oncesi",
+   "id": 9,
+   "kaynak_kanun": "4483",
+   "kaynak_madde": "2",
+   "hedef_kanun": "765",
+   "hedef_madde": "243",
+   "mulga_eden": "765/1",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/mulga/765.txt",
+     "kunye": "",
+     "metin": "yılı Kanunun hükmüdür.) Sahte olarak yapılmış olan kıymetli evrak veya pulları kullanan veya satan veyahut bir suretle süren kimse bir seneden üç seneye kadar hapse ve yirmi beş liraya kadar ağır cezayı nakdiye mahküm olur. Madde 334 – (1/3/1926 tarih ve 765 sayılı Kanunun hükmüdür.) Kullanılmış ve iptal edilmiş olan pulları evrak ve eşya ve mektuplar üzerine bilerek yapıştırıp tekrar kullanan kimse elli liraya kadar ağır cezayı nakdiye mahküm olur. Madde 335 – (1/3/1926 tarih ve 765 sayılı Kanunun hükmüdür.) Geçen maddelerde beyan olunan cürümlerden birinde cürme ortaklığı olmayıpta böyle sahte mühür ve"
+    }
+   ]
+  },
+  {
+   "kume": "hat_oncesi",
+   "id": 12,
+   "kaynak_kanun": "5549",
+   "kaynak_madde": "27",
+   "hedef_kanun": "5549",
+   "hedef_madde": "19",
+   "mulga_eden": "KHK 703/1",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5549.txt",
+     "kunye": "",
+     "metin": "et, vakıf ve dernek kurulması, birleştirilmesi ile bunların idaresi, devredilmesi ve tasfiyesi işlerine ilişkin finansal işlemlerin gerçekleştirilmesi, banka, menkul kıymet ve her türlü hesaplar ile bu hesaplarda yer alan varlıkların idaresi işleriyle sınırlı olmak üzere serbest avukatlar…” ibaresi iptal edilmiştir. [2] 2/7/2018 tarihli ve 703 sayılı KHK’nin 15 inci maddesiyle, bu bentte yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir. [3] 27/12/2020 tarihli ve 7262 sayılı Kanunun 20 nci maddesiyle bu bende “spor kulüpleri” ibaresinden sonra gelmek üzere “, savunma hakk"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5549.txt",
+     "kunye": "",
+     "metin": "olar için 18/10/2006 tarihli ve 26323 sayılı Resmi Gazete’ye bakınız. [14] 11/10/2011 tarihli ve 666 sayılı KHK ile bu maddede yapılan düzenlemeler; 10/10/2013 tarihli ve 28791 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesi’nin 27/12/2012 tarihli ve E.: 2011/139, K.: 2012/205 sayılı Kararı ile iptal edilmiştir. [15] 2/7/2018 tarihli ve 703 sayılı KHK’nin 15 inci maddesiyle, bu maddede yer alan “Bakanlar Kurulunca, Kanunun yayımı tarihini izleyen altı ay içinde çıkarılacak” ibaresi “Cumhurbaşkanınca çıkarılan” şeklinde değiştirilmiştir."
+    }
+   ]
+  },
+  {
+   "kume": "hat_oncesi",
+   "id": 21,
+   "kaynak_kanun": "6362",
+   "kaynak_madde": "86",
+   "hedef_kanun": "6102",
+   "hedef_madde": "341",
+   "mulga_eden": "6102/1; 6335/1",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/6102.txt",
+     "kunye": "",
+     "metin": " fıkrasında yer alan “bir tüzükle” ibaresi “Gümrük ve Ticaret Bakanlığınca hazırlanan ve Bakanlar Kurulunca çıkarılacak yönetmelikte” şeklinde değiştirilmiştir. [13] Anayasa Mahkemesinin 3/6/2025 tarihli ve E.: 2024/208, K.: 2025/122 sayılı Kararı ile bu maddede yer alan “…disiplin işleri…” ibaresi iptal edilmiştir. [14] 2/7/2018 tarihli ve 700 sayılı Kanun Hükmünde Kararnamenin 192 nci maddesiyle bu fıkrada yer alan “Gümrük ve Ticaret Bakanlığınca hazırlanan ve Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir. [15] 26/6/2012 tarihli ve 6335 sayılı Kanunun 40 ıncı maddesiyle, bu f"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/6102.txt",
+     "kunye": "",
+     "metin": "6/6/2012 tarihli ve 6335 sayılı Kanunun 41 inci maddesiyle, bu bentte yer alan “işlem denetçileri de dâhil olmak üzere,” ibaresi madde metninden çıkarılmıştır. [92] Anayasa Mahkemesinin 25/12/2025 tarihli ve E: 2025/128, K: 2025/273 sayılı Kararı ile bu bent “iki ortaklı limited şirketler” yönünden iptal edilmiştir. [93] Anayasa Mahkemesinin 25/12/2025 tarihli ve E: 2025/128, K: 2025/273 sayılı Kararı ile bu bentte yer alan “Bir ortağın haklı sebepler dolayısıyla şirketten çıkarılması için mahkemeye başvurulması…” ibaresi “iki ortaklı limited şirketler” yönünden iptal edilmiştir. [94] Bu maddenin “II - İ"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/6102.txt",
+     "kunye": "",
+     "metin": "2020 tarihli ve 31248 sayılı Resmî Gazete’de yayımlanan 2948 sayılı Cumhurbaşkanı Kararı ile bu fıkrada belirtilen sürenin üç ay uzatılmasına karar verilmiştir. [116] Anayasa Mahkemesinin 1/6/2023 Tarihli ve E: 2020/56, K: 2023/108 Sayılı Kararı ile bu fıkrada yer alan \"… istisnalar ile...\" ibaresi iptal edilmiştir. [117] 26/6/2012 tarihli ve 6335 sayılı Kanunun 39 uncu maddesiyle, bu maddenin birinci fıkrasında yer alan “; geçici 2 nci ve geçici 3 üncü maddeler ise bu Kanunun yayımı ile birlikte” ibaresi ile üçüncü fıkrasında yer alan “Küçük ve orta ölçekli sermaye şirketleri ile” ibaresi madde metninde"
+    }
+   ]
+  },
+  {
+   "kume": "hat_oncesi",
+   "id": 25,
+   "kaynak_kanun": "657",
+   "kaynak_madde": "147",
+   "hedef_kanun": "657",
+   "hedef_madde": "123",
+   "mulga_eden": "6111/1",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/657.txt",
+     "kunye": "",
+     "metin": "aranmıyacağı 27/6/1989 tarihli ve 375 sayılı KHK’nin geçici 5 inci maddesi ile hükme bağlanmıştır. [113] Anayasa Mahkemesinin 25/2/2010 tarihli ve E.: 2008/17, K.: 2010/44 sayılı Kararı ile bu alt bentte yer alan “… milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, …” ibaresi iptal edilmiştir. [114] 21/4/2005 tarihli ve 5335 sayılı Kanunun 29 uncu maddesiyle bu bentte yer alan “…vücut veya…” ile “…veya vücut sakatlığı ile özürlü…” ibareleri yürürlükten kaldırılmıştır. [115] 13/2/2011 tarihli ve 6111 sayılı Kanunun 99 uncu maddesiyle bu madde başlığı \"Özürlülerin devlet memurluğuna "
+    }
+   ]
+  },
+  {
+   "kume": "hat_oncesi",
+   "id": 28,
+   "kaynak_kanun": "1136",
+   "kaynak_madde": "121",
+   "hedef_kanun": "1136",
+   "hedef_madde": "31",
+   "mulga_eden": "5558/1",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1136.txt",
+     "kunye": "",
+     "metin": "siyle, bu fıkraya (d) bendi eklenmiş, mevcut (d) ve (e) bentleri, sırasıyla (e) ve (f) bentleri olarak teselsül ettirilmiştir. [2] 28/11/2006 tarihli ve 5558 sayılı Kanunun 1 inci maddesiyle düzenlenen bu hüküm, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir. [3] Anayasa Mahkemesi’nin 25/2/2010 tarihli ve E.: 2008/17, K.: 2010/44 sayılı Kararı ile bu maddenin birinci fıkrasının (a) bendinde yer alan “…milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk,…” ibaresi iptal edilmiştir. [4] 24/11/2021 tarihli ve 7343 sayılı Kanunun 2"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1136.txt",
+     "kunye": "",
+     "metin": "klinde değiştirilmiştir. [5] 28/11/2006 tarihli ve 5558 sayılı Kanunun 1 inci maddesiyle bu fıkrada yer alan “Avukatlık sınavını başarmış olanlar veya” ibaresi madde metninden çıkarılmıştır. Daha sonra bu hüküm, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir. [6] 11/7/2020 tarihli ve 7249 sayılı Kanunun 1 inci maddesiyle, bu fıkrada alan “yer barosu” ibaresi “baro” şeklinde değiştirilmiştir. [7] 7/6/2012 tarihli ve 6325 sayılı Kanunun 35 inci maddesiyle, bu bentte yer alan “Hakemlik” ibaresinden sonra gelmek üzere “arabuluculuk,” ibaresi eklenmişt"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1136.txt",
+     "kunye": "",
+     "metin": " Kanunun 15 inci maddesiyle bu madde başlığı; “Stajiyerlerin vekâlet alması:” iken, metne işlendiği şekilde değiştirilmiştir. [13] 28/11/2006 tarihli ve 5558 sayılı Kanunun 1 inci maddesiyle düzenlenen bu hüküm, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir. [14] 11/7/2020 tarihli ve 7249 sayılı Kanunun 5 inci maddesiyle, bu fıkraya “gelmesi hallerinde,” ibaresinden sonra gelmek üzere “avukatın kayıtlı olduğu” ibaresi ve “yürütmek için” ibaresinden sonra gelmek üzere “kendi barosuna kayıtlı” ibaresi eklenmiştir. [15] 2/5/2001 tarihli ve 4667 sayı"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1136.txt",
+     "kunye": "",
+     "metin": "i ve mesleki kanun tasarıları” ibaresi madde metninden çıkarılmıştır. [38] Bu hükmün uygulanmasında ek 2 nci maddeye bakınız. [39] 28/11/2006 tarihli ve 5558 sayılı Kanunun 1 inci maddesiyle düzenlenen bu hüküm, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir. [40] 2/5/2001 tarih ve 4667 sayılı Kanunun 72 nci maddesiyle bu fıkrada yer alan “tutuklama müzekkeresi çıkarılan ve” ibaresi madde metinden çıkarılmıştır. [41] Anayasa Mahkemesinin 1/3/1985 tarih ve E. 1984/12, K. 1985/6 sayılı Kararı ile bu fıkrada yer alan \"... veya Devletin şahsiyetine ka"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1136.txt",
+     "kunye": "",
+     "metin": "hakkına sahip” ibaresi madde metninden çıkartılmıştır. [63] 28/11/2006 tarihli ve 5558 sayılı Kanunun 1 inci maddesiyle bu fıkrada yer alan \" ve sınav\" ibaresi madde metninden çıkarılmıştır. Daha sonra bu hüküm, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir. [64] 28/11/2006 tarihli ve 5558 sayılı Kanunun 1 inci maddesiyle düzenlenen bu hüküm, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir. [65] 28/11/2006 tarihli ve 5558 sayılı Kanunun 1 inci maddesiyle düzenlenen bu hüküm, Anayasa Mahkeme"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1136.txt",
+     "kunye": "",
+     "metin": "üzenlenen bu hüküm, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir. [65] 28/11/2006 tarihli ve 5558 sayılı Kanunun 1 inci maddesiyle düzenlenen bu hüküm, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir. [66] 28/11/2006 tarihli ve 5558 sayılı Kanunun yürürlüğünü düzenleyen 2 nci maddesi, Anayasa Mahkemesi’nin 15/10/2009 tarihli ve E.: 2007/16, K.: 2009/147 sayılı Kararı ile iptal edilmiştir."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 2,
+   "kaynak_kanun": "5710",
+   "kaynak_madde": "9",
+   "hedef_kanun": "4628",
+   "hedef_madde": "11",
+   "mulga_eden": "6446/30",
+   "sinyaller": [
+    "A",
+    "B"
+   ],
+   "A_madde": "genel",
+   "dipnotlar": [
+    {
+     "sinyal": "A",
+     "dosya": "corpus/4628.txt",
+     "kunye": "E.2018/117, K.2023/212",
+     "metin": "Anayasa Mahkemesinin 7/12/2023 tarihli ve E.:2018/117; K.:2023/212 sayılı Kararı ile bu fıkraların yürürlükten kaldırılması iptal edilmiştir."
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4628.txt",
+     "kunye": "",
+     "metin": " boş kadrolarına atanırlar. Birinci fıkra uyarınca ataması yapılanların, daha önceki 657 sayılı Devlet Memurları Kanununa tabi olmayan hizmet süreleri kazanılmış hak aylık derece ve kademelerinin tespitinde değerlendirilir. Atama sebebiyle boşalacak yerli ve yabancı uzman pozisyonları kendiliğinden iptal edilmiş sayılır. (Ek:14/3/2013-6446) [22] KADRO UNVANI SAYISI Başkan Yardımcısı 2 Elektrik Piyasası Dairesi Başkanı 1 Doğal Gaz Piyasası Dairesi Başkanı 1 Petrol Piyasası Dairesi Başkanı 1 Sıvılaştırılmış Petrol Gazları Piyasası Dairesi Başkanı 1 Tarifeler Dairesi Başkanı 1 Denetim Dairesi Başkanı 1 Kamu"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 29,
+   "kaynak_kanun": "657",
+   "kaynak_madde": "93",
+   "hedef_kanun": "5434",
+   "hedef_madde": "104",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 36,
+   "kaynak_kanun": "2575",
+   "kaynak_madde": "54",
+   "hedef_kanun": "657",
+   "hedef_madde": "226",
+   "mulga_eden": "6111/117",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/657.txt",
+     "kunye": "",
+     "metin": "aranmıyacağı 27/6/1989 tarihli ve 375 sayılı KHK’nin geçici 5 inci maddesi ile hükme bağlanmıştır. [113] Anayasa Mahkemesinin 25/2/2010 tarihli ve E.: 2008/17, K.: 2010/44 sayılı Kararı ile bu alt bentte yer alan “… milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, …” ibaresi iptal edilmiştir. [114] 21/4/2005 tarihli ve 5335 sayılı Kanunun 29 uncu maddesiyle bu bentte yer alan “…vücut veya…” ile “…veya vücut sakatlığı ile özürlü…” ibareleri yürürlükten kaldırılmıştır. [115] 13/2/2011 tarihli ve 6111 sayılı Kanunun 99 uncu maddesiyle bu madde başlığı \"Özürlülerin devlet memurluğuna "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 37,
+   "kaynak_kanun": "4760",
+   "kaynak_madde": "17",
+   "hedef_kanun": "4733",
+   "hedef_madde": "5",
+   "mulga_eden": "KHK 696/82 (7079/77 ile aynen kabul)",
+   "sinyaller": [
+    "B",
+    "C"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4733.txt",
+     "kunye": "",
+     "metin": "752/5 md.; Mülga: 20/11/2017-KHK-696/82 md.; Aynen kabul: 1/2/2018-7079/77 md.) Geçici Madde 7- (Ek: 20/11/2017-KHK-696/81 md.; Aynen kabul: 1/2/2018-7079/76 md.) Tütün ve Alkol Piyasası Düzenleme Kurumu bu maddenin yürürlüğe girdiği tarihte kapatılmıştır. Kapatılan Kurumun kullanılmayan ödenekleri iptal edilmiş sayılır. Kapatılan Kurumun gerekli her türlü bütçe ve muhasebe işlemleri ile ilgili tereddütleri gidermeye Maliye Bakanlığı yetkilidir. Kapatılan Kurumca yapılan işlemler, ilgili idarelerce yeni bir işlem yapılıncaya kadar geçerliliğini korur. Bu maddenin yürürlüğe girdiği tarihte kapatılan Kurum"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4733.txt",
+     "kunye": "",
+     "metin": "n “(f), (g), (h), (ı), (j), (n), (o), (p), (r) ve (s) bentlerinde” ibaresi “(f), (g), (ı), (j), (n), (o), (p), (r), (s) ve (ş) bentlerinde” şeklinde değiştirilmiştir. [29] Anayasa Mahkemesinin 8/10/2025 tarihli ve E.: 2024/218, K.: 2025/202 sayılı Kararı ile bu fıkrada yer alan ”iadesi ile” ibaresi iptal edilmiştir. [30] 28/11/2017 tarihli ve 7061 sayılı Kanunun 64 üncü maddesi ile bu bentte yer alan “sigara fabrikalarının” ibaresi “tütün mamulleri, makaron ve yaprak sigara kâğıdı üretim tesislerinin” şeklinde değiştirilmiştir. [31] 20/11/2017 tarihli ve 696 sayılı KHK’nin 82 nci maddesiyle, bu bentte ye"
+    },
+    {
+     "sinyal": "C",
+     "dosya": "corpus/khk/696.txt",
+     "kunye": "",
+     "metin": "da, Tarım ve Hayvancılık Bakanlığı ile Sağlık Bakanlığına yapılmış sayılır.” MADDE 81- 4733 sayılı Kanuna aşağıdaki geçici maddeler eklenmiştir. “GEÇİCİ MADDE 7 - Tütün ve Alkol Piyasası Düzenleme Kurumu bu maddenin yürürlüğe girdiği tarihte kapatılmıştır. Kapatılan Kurumun kullanılmayan ödenekleri iptal edilmiş sayılır. Kapatılan Kurumun gerekli her türlü bütçe ve muhasebe işlemleri ile ilgili tereddütleri gidermeye Maliye Bakanlığı yetkilidir. Kapatılan Kurumca yapılan işlemler, ilgili idarelerce yeni bir işlem yapılıncaya kadar geçerliliğini korur. Bu maddenin yürürlüğe girdiği tarihte kapatılan Kurum"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 48,
+   "kaynak_kanun": "298",
+   "kaynak_madde": "55/A",
+   "hedef_kanun": "2954",
+   "hedef_madde": "31",
+   "mulga_eden": "KHK 703/95",
+   "sinyaller": [
+    "A",
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "A",
+     "dosya": "corpus/2954.txt",
+     "kunye": "E.2018/117, K.2023/212",
+     "metin": "Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile bu bendin yürürlükten kaldırılması iptal edilmiştir."
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/2954.txt",
+     "kunye": "",
+     "metin": " “Kurumuna” şeklinde değiştirilmiştir. [3] Bu bentte geçen \"verici istasyonlarının kurulması, işletilmesi\", ibaresi 12/1/1989 tarih ve 3517 sayılı Kanunun 7 nci maddesi ile yürürlükten kaldırılmış daha sonra mezkur madde Anayasa Mahkemesi’nin 18/5/1990 tarih ve E. 1989/9, K. 1990/8 sayılı Kararıyla iptal edilmiştir. [4] 2/7/2018 tarihli ve 703 sayılı KHK’nin 95 inci maddesi ile bu fıkrada yer alan “Bakanlar Kurulu kararnamesi ile” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir. [5] 2/7/2018 tarihli ve 703 sayılı KHK’nin 95 inci maddesi ile madde başlığında ve metninde yer alan “Hükümet” ibareleri “"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/2954.txt",
+     "kunye": "",
+     "metin": "linde değiştirilmiştir. [11] 2/7/2018 tarihli ve 703 sayılı KHK’nin 95 inci maddesi ile bu fıkrada yer alan “Başbakanın” ibaresi “Cumhurbaşkanının” şeklinde değiştirilmiştir. [12] Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile bu bendin yürürlükten kaldırılması iptal edilmiştir. [13] 2/7/2018 tarihli ve 703 sayılı KHK’nin 95 inci maddesi ile bu fıkrada yer alan “sözleşmeli” ibaresi “özel hukuk hükümlerine tabi” şeklinde değiştirilmiştir. [14] 21/5/2025 tarihli ve 7548 sayılı Kanunun 8 inci maddesiyle bu fıkrada yer alan “veya özel hukuk hükümlerine tabi” ibaresi “vey"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/2954.txt",
+     "kunye": "",
+     "metin": "er alan “veya özel hukuk hükümlerine tabi” ibaresi “veya özel hukuk hükümlerine tabi” şeklinde değiştirilmiştir. [15] Bu fıkrada yer alan “… disiplin cezaları…” ibaresi, Anayasa Mahkemesinin 29/6/2017 tarihli Resmî Gazete’de yayımlanan 14/6/2016 tarihli ve E: 2016/182, K: 2017/111 sayılı Kararı ile iptal edilmiş olup, söz konusu karar Resmî Gazete’de yayımından başlayarak bir yıl sonra yürürlüğe girmiştir. [16] 2/7/2018 tarihli ve 703 sayılı KHK’nin 95 inci maddesi ile bu maddenin başlığı “Kamulaştırma” iken metne işlendiği şekilde değiştirilmiştir."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 253,
+   "kaynak_kanun": "1219",
+   "kaynak_madde": "44",
+   "hedef_kanun": "1219",
+   "hedef_madde": "33",
+   "mulga_eden": "6088/2",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1219.txt",
+     "kunye": "",
+     "metin": "me” ibaresi “yönetmelik” şeklinde değiştirilmiştir. [10] Anayasa Mahkemesi’nin 25/2/2010 tarihli ve E.: 2008/17, K.: 2010/44 sayılı Kararı ile bu maddenin birinci fıkrasında yer alan “…milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, kamunun sağlığına karşı suçlar,…” ibaresi iptal edilmiştir. [11] 11/12/2010 tarihli ve 6088 sayılı Kanunun 1 inci maddesiyle, bu fasıl başlığında yer alan “ve dişçiler” ibaresi çıkarılmıştır. [12] 21/2/2024 tarihli ve 7496 sayılı Kanunun 1 inci maddesiyle bu fıkrada yer alan “tabibi veya dişçinin” ibaresi “tabibinin” şeklinde değiştirilmiştir. [13] An"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 254,
+   "kaynak_kanun": "1219",
+   "kaynak_madde": "44",
+   "hedef_kanun": "1219",
+   "hedef_madde": "37",
+   "mulga_eden": "6088/2",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1219.txt",
+     "kunye": "",
+     "metin": "me” ibaresi “yönetmelik” şeklinde değiştirilmiştir. [10] Anayasa Mahkemesi’nin 25/2/2010 tarihli ve E.: 2008/17, K.: 2010/44 sayılı Kararı ile bu maddenin birinci fıkrasında yer alan “…milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, kamunun sağlığına karşı suçlar,…” ibaresi iptal edilmiştir. [11] 11/12/2010 tarihli ve 6088 sayılı Kanunun 1 inci maddesiyle, bu fasıl başlığında yer alan “ve dişçiler” ibaresi çıkarılmıştır. [12] 21/2/2024 tarihli ve 7496 sayılı Kanunun 1 inci maddesiyle bu fıkrada yer alan “tabibi veya dişçinin” ibaresi “tabibinin” şeklinde değiştirilmiştir. [13] An"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 255,
+   "kaynak_kanun": "1219",
+   "kaynak_madde": "55",
+   "hedef_kanun": "1219",
+   "hedef_madde": "49",
+   "mulga_eden": "6514/26",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1219.txt",
+     "kunye": "",
+     "metin": "in” ibaresi “tabibinin” şeklinde değiştirilmiştir. [13] Anayasa Mahkemesi’nin 25/2/2010 tarihli ve E.: 2008/17, K.: 2010/44 sayılı Kararı ile bu maddenin birinci fıkrasında yer alan “… milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, kamunun sağlığına karşı suçlar,…” ibaresi iptal edilmiştir. [14] 21/2/2024 tarihli ve 7496 sayılı Kanunun 2 nci maddesiyle bu fıkranın ikinci cümlesinde yer alan “hususlar ile” ibaresinden sonra gelmek üzere “ebelerin,” ibaresi eklenmiştir. [15] 2/1/2014 tarihli ve 6514 sayılı Kanunun 23 üncü maddesiyle bu maddede yer alan “diş protez teknisyenleri” i"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 256,
+   "kaynak_kanun": "1219",
+   "kaynak_madde": "55",
+   "hedef_kanun": "1219",
+   "hedef_madde": "53",
+   "mulga_eden": "6514/26",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/1219.txt",
+     "kunye": "",
+     "metin": "in” ibaresi “tabibinin” şeklinde değiştirilmiştir. [13] Anayasa Mahkemesi’nin 25/2/2010 tarihli ve E.: 2008/17, K.: 2010/44 sayılı Kararı ile bu maddenin birinci fıkrasında yer alan “… milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, kamunun sağlığına karşı suçlar,…” ibaresi iptal edilmiştir. [14] 21/2/2024 tarihli ve 7496 sayılı Kanunun 2 nci maddesiyle bu fıkranın ikinci cümlesinde yer alan “hususlar ile” ibaresinden sonra gelmek üzere “ebelerin,” ibaresi eklenmiştir. [15] 2/1/2014 tarihli ve 6514 sayılı Kanunun 23 üncü maddesiyle bu maddede yer alan “diş protez teknisyenleri” i"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 350,
+   "kaynak_kanun": "2954",
+   "kaynak_madde": "62",
+   "hedef_kanun": "2954",
+   "hedef_madde": "6",
+   "mulga_eden": "3984/36",
+   "sinyaller": [
+    "A"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "A",
+     "dosya": "corpus/2954.txt",
+     "kunye": "E.2018/117, K.2023/212",
+     "metin": "Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile bu bendin yürürlükten kaldırılması iptal edilmiştir."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 360,
+   "kaynak_kanun": "298",
+   "kaynak_madde": "109",
+   "hedef_kanun": "298",
+   "hedef_madde": "84",
+   "mulga_eden": "5980/32",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/298.txt",
+     "kunye": "",
+     "metin": "eğiştirilmiştir. [19] Bu madde başlığı, “Seçmen kütüğünün saklanması” iken 29/11/2000 tarihli ve 4609 sayılı Kanunla metne işlendiği şekilde değiştirilmiştir. [20] Bu fıkradaki \"2 nci fıkranın (d) bendi dışında\" ibaresi Anayasa Mahkemesinin 22/5/1987 tarih ve E. 1987/3, K. 1987/13 sayılı kararı ile iptal edilmiştir. [21] Bu madde başlığı \"Özel Radyo ve Televizyonlarla Yayın:\" iken, 15/7/2003 tarihli ve 4928 sayılı Kanunun 3 üncü maddesiyle metne işlendiği şekilde değiştirilmiştir. [22] Bu maddeye, 8/4/2010 tarihli ve 5980 sayılı Kanunun 4 üncü maddesiyle ikinci fıkra olarak bir fıkra eklenmiş ve sonraki "
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/298.txt",
+     "kunye": "",
+     "metin": "i, milletvekilleri ile milletvekili adaylarının oy vermesi:” iken, 8/4/2010 tarihli ve 5980 sayılı Kanunun 18 inci maddesiyle metne işlendiği şekilde değiştirilmiştir. [51] 94/B maddesi mektupla oy kullanma yönünden, Anayasa Mahkemesinin 29/5/2008 tarihli, E.: 2008/33, K.: 2008/113 sayılı Kararıyla iptal edilmiştir. [52] 25/4/2018 tarihli ve 7140 sayılı Kanunun 1 inci maddesiyle, bu maddenin birinci fıkrasının birinci cümlesinde yer alan “yedinci” ibaresi “üçüncü” şeklinde değiştirilmiştir. [53] 9/5/2012 tarihli ve 6304 sayılı Kanunun 7 nci maddesiyle, bu maddenin birinci fıkrasında yer alan “yetmişbeş g"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 363,
+   "kaynak_kanun": "298",
+   "kaynak_madde": "85/A",
+   "hedef_kanun": "298",
+   "hedef_madde": "84",
+   "mulga_eden": "5980/32",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/298.txt",
+     "kunye": "",
+     "metin": "eğiştirilmiştir. [19] Bu madde başlığı, “Seçmen kütüğünün saklanması” iken 29/11/2000 tarihli ve 4609 sayılı Kanunla metne işlendiği şekilde değiştirilmiştir. [20] Bu fıkradaki \"2 nci fıkranın (d) bendi dışında\" ibaresi Anayasa Mahkemesinin 22/5/1987 tarih ve E. 1987/3, K. 1987/13 sayılı kararı ile iptal edilmiştir. [21] Bu madde başlığı \"Özel Radyo ve Televizyonlarla Yayın:\" iken, 15/7/2003 tarihli ve 4928 sayılı Kanunun 3 üncü maddesiyle metne işlendiği şekilde değiştirilmiştir. [22] Bu maddeye, 8/4/2010 tarihli ve 5980 sayılı Kanunun 4 üncü maddesiyle ikinci fıkra olarak bir fıkra eklenmiş ve sonraki "
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/298.txt",
+     "kunye": "",
+     "metin": "i, milletvekilleri ile milletvekili adaylarının oy vermesi:” iken, 8/4/2010 tarihli ve 5980 sayılı Kanunun 18 inci maddesiyle metne işlendiği şekilde değiştirilmiştir. [51] 94/B maddesi mektupla oy kullanma yönünden, Anayasa Mahkemesinin 29/5/2008 tarihli, E.: 2008/33, K.: 2008/113 sayılı Kararıyla iptal edilmiştir. [52] 25/4/2018 tarihli ve 7140 sayılı Kanunun 1 inci maddesiyle, bu maddenin birinci fıkrasının birinci cümlesinde yer alan “yedinci” ibaresi “üçüncü” şeklinde değiştirilmiştir. [53] 9/5/2012 tarihli ve 6304 sayılı Kanunun 7 nci maddesiyle, bu maddenin birinci fıkrasında yer alan “yetmişbeş g"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 474,
+   "kaynak_kanun": "4046",
+   "kaynak_madde": "18",
+   "hedef_kanun": "4046",
+   "hedef_madde": "4",
+   "mulga_eden": "KHK-703/85",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4046.txt",
+     "kunye": "",
+     "metin": "nlıkların başkanı ve bakanlık genel müdürleri” şeklinde değiştirilmiştir. [6] 11/10/2011 tarihli ve 666 sayılı KHK ile bu fıkrada yapılan düzenleme; 10/10/2013 tarihli ve 28791 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesi’nin 27/12/2012 tarihli ve E.: 2011/139, K.: 2012/205 sayılı Kararı ile iptal edilmiştir. [7] 2/7/2018 tarihli ve 703 sayılı KHK’nin 85 inci maddesiyle, bu fıkrada yer alan “ile Özelleştirme Yüksek Kurulu Başkan ve üyeleri” ibaresi ile “Özelleştirme Yüksek Kurulu Başkan ve Üyeleri ile,” ibaresi madde metninden çıkarılmıştır. [8] Bu maddenin uygulanması ile ilgili olarak 10/12/2003"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 477,
+   "kaynak_kanun": "4603",
+   "kaynak_madde": "2",
+   "hedef_kanun": "4046",
+   "hedef_madde": "4",
+   "mulga_eden": "KHK-703/85",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4046.txt",
+     "kunye": "",
+     "metin": "nlıkların başkanı ve bakanlık genel müdürleri” şeklinde değiştirilmiştir. [6] 11/10/2011 tarihli ve 666 sayılı KHK ile bu fıkrada yapılan düzenleme; 10/10/2013 tarihli ve 28791 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesi’nin 27/12/2012 tarihli ve E.: 2011/139, K.: 2012/205 sayılı Kararı ile iptal edilmiştir. [7] 2/7/2018 tarihli ve 703 sayılı KHK’nin 85 inci maddesiyle, bu fıkrada yer alan “ile Özelleştirme Yüksek Kurulu Başkan ve üyeleri” ibaresi ile “Özelleştirme Yüksek Kurulu Başkan ve Üyeleri ile,” ibaresi madde metninden çıkarılmıştır. [8] Bu maddenin uygulanması ile ilgili olarak 10/12/2003"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 481,
+   "kaynak_kanun": "4603",
+   "kaynak_madde": "2",
+   "hedef_kanun": "4059",
+   "hedef_madde": "2",
+   "mulga_eden": "KHK-703/16",
+   "sinyaller": [
+    "A",
+    "B"
+   ],
+   "A_madde": "genel",
+   "dipnotlar": [
+    {
+     "sinyal": "A",
+     "dosya": "corpus/4059.txt",
+     "kunye": "E.2018/117, K.2023/212",
+     "metin": "Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile bu maddenin yürürlükten kaldırılması iptal edilmiştir."
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4059.txt",
+     "kunye": "",
+     "metin": "an , “Dış Ticarette Standardizasyon Denetmenliği,” ibaresi yürürlükten kaldırılmış olup, daha sonra 666 sayılı KHK ile bu maddede yapılan düzenleme; 10/10/2013 tarihli ve 28791 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesi’nin 27/12/2012 tarihli ve E.: 2011/139, K.: 2012/205 sayılı Kararı ile iptal edilmiştir. [12] 2/7/2018 tarihli ve 703 sayılı KHK’nin 16 ncı maddesiyle bu madde başlığı “Sözleşmeli Personel ve Sözleşme ile Araştırma, Etüd ve Proje Yaptırma” iken, metne işlendiği şekilde değiştirilmiştir. [13] 11/10/2011 tarihli ve 666 sayılı KHK ile bu maddede yapılan düzenleme; 10/10/2013 tarihli"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4059.txt",
+     "kunye": "",
+     "metin": " Etüd ve Proje Yaptırma” iken, metne işlendiği şekilde değiştirilmiştir. [13] 11/10/2011 tarihli ve 666 sayılı KHK ile bu maddede yapılan düzenleme; 10/10/2013 tarihli ve 28791 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesi’nin 27/12/2012 tarihli ve E.: 2011/139, K.: 2012/205 sayılı Kararı ile iptal edilmiştir. [14] 2/7/2018 tarihli ve 703 sayılı KHK’nin 16 ncı maddesiyle, bu fıkrada yer alan “Hazine Müsteşarlığının bağlı olduğu Bakan ve Hazine Müsteşarlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde ve “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir. [15] Anayasa Mahkemesinin"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 509,
+   "kaynak_kanun": "442",
+   "kaynak_madde": "20",
+   "hedef_kanun": "442",
+   "hedef_madde": "24",
+   "mulga_eden": "286/3",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/442.txt",
+     "kunye": "",
+     "metin": "rine devam ederler. B) Sadece muhtar seçimi iptal edilmişse yeni muhtar seçilinceye kadar muhtarlık görevlerini yeni seçilen birinci üye görür. (Muhtarın geçici olarak görevini yapamıyacağı hallerde de görevi, aldıkları oy sırasına göre üyeler tarafından yürütülür.) C) Yalnız ihtiyar meclisi seçimi iptal edilmişse eski meclis yeni seçime kadar görevine devam eder. Ek Madde 8 – (18/7/1963 - 286/1 md. ile gelen ek 9 uncu madde hükmü olup madde numarası teselsül ettirilmiştir.) Devlet İstatistik Enstitüsü İlçe seçim kurulları tarafından seçimi takip eden bir ay zarfında kendisine intikal ettirilecek belgele"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 514,
+   "kaynak_kanun": "4634",
+   "kaynak_madde": "GEÇICI 6",
+   "hedef_kanun": "4634",
+   "hedef_madde": "8",
+   "mulga_eden": "KHK-696/74 (aynen kabul 7079/69)",
+   "sinyaller": [
+    "B",
+    "C"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4634.txt",
+     "kunye": "",
+     "metin": "/102 sayılı Kararı ile.) Geçici Madde 9- (Ek: 20/11/2017-KHK-696/73 md.; Aynen kabul: 1/2/2018-7079/68 md.) Şeker Kurumu bu maddenin yürürlüğe girdiği tarihte başkaca bir işleme gerek kalmaksızın kapatılmıştır. Bu maddenin yürürlüğe girdiği tarihte kapatılan Şeker Kurumunun kullanılmayan ödenekleri iptal edilmiş sayılır. Kapatılan Şeker Kurumunun gerekli her türlü bütçe ve muhasebe işlemleri ile ilgili tereddütleri gidermeye Maliye Bakanlığı yetkilidir. Kapatılan Şeker Kurumunca yapılan işlemler, Bakanlıkça yeni bir işlem yapılıncaya kadar geçerliliğini korur. Kapatılan Şeker Kurumuna ait her türlü taşın"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/4634.txt",
+     "kunye": "",
+     "metin": "erçek ve tüzel kişiler nezdinde” şeklinde, “araştırma” ibaresi “inceleme, araştırma” şeklinde değiştirilmiştir. [4] Anayasa Mahkemesinin 5/4/2023 Tarihli ve E: 2020/103, K: 2023/68 Sayılı Kararı bu fıkrada yer alan “suretlerini alabilir,” ve “her türlü teknolojik imkândan yararlanabilir.” ibareleri iptal edilmiştir. [5] 20/11/2017 tarihli ve 696 sayılı KHK’nin 74 üncü maddesiyle, bu fıkrada yer alan “Kurumun” ibaresi “Bakanlığın” şeklinde değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7079 sayılı Kanunun 69 uncu maddesiyle aynen kabul edilerek kanunlaşmıştır. [6] 2/7/2018 tarihli ve 700 sayılı KH"
+    },
+    {
+     "sinyal": "C",
+     "dosya": "corpus/khk/696.txt",
+     "kunye": "",
+     "metin": "ına yapılmış sayılır.” MADDE 73- 4634 sayılı Kanuna aşağıdaki geçici maddeler eklenmiştir. “GEÇİCİ MADDE 9- Şeker Kurumu bu maddenin yürürlüğe girdiği tarihte başkaca bir işleme gerek kalmaksızın kapatılmıştır. Bu maddenin yürürlüğe girdiği tarihte kapatılan Şeker Kurumunun kullanılmayan ödenekleri iptal edilmiş sayılır. Kapatılan Şeker Kurumunun gerekli her türlü bütçe ve muhasebe işlemleri ile ilgili tereddütleri gidermeye Maliye Bakanlığı yetkilidir. Kapatılan Şeker Kurumunca yapılan işlemler, Bakanlıkça yeni bir işlem yapılıncaya kadar geçerliliğini korur. Kapatılan Şeker Kurumuna ait her türlü taşın"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 547,
+   "kaynak_kanun": "5434",
+   "kaynak_madde": "60",
+   "hedef_kanun": "5434",
+   "hedef_madde": "55",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 549,
+   "kaynak_kanun": "5434",
+   "kaynak_madde": "EK 31",
+   "hedef_kanun": "5434",
+   "hedef_madde": "102",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 573,
+   "kaynak_kanun": "5549",
+   "kaynak_madde": "27",
+   "hedef_kanun": "5549",
+   "hedef_madde": "19",
+   "mulga_eden": "KHK 703/15",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5549.txt",
+     "kunye": "",
+     "metin": "et, vakıf ve dernek kurulması, birleştirilmesi ile bunların idaresi, devredilmesi ve tasfiyesi işlerine ilişkin finansal işlemlerin gerçekleştirilmesi, banka, menkul kıymet ve her türlü hesaplar ile bu hesaplarda yer alan varlıkların idaresi işleriyle sınırlı olmak üzere serbest avukatlar…” ibaresi iptal edilmiştir. [2] 2/7/2018 tarihli ve 703 sayılı KHK’nin 15 inci maddesiyle, bu bentte yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir. [3] 27/12/2020 tarihli ve 7262 sayılı Kanunun 20 nci maddesiyle bu bende “spor kulüpleri” ibaresinden sonra gelmek üzere “, savunma hakk"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5549.txt",
+     "kunye": "",
+     "metin": "olar için 18/10/2006 tarihli ve 26323 sayılı Resmi Gazete’ye bakınız. [14] 11/10/2011 tarihli ve 666 sayılı KHK ile bu maddede yapılan düzenlemeler; 10/10/2013 tarihli ve 28791 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesi’nin 27/12/2012 tarihli ve E.: 2011/139, K.: 2012/205 sayılı Kararı ile iptal edilmiştir. [15] 2/7/2018 tarihli ve 703 sayılı KHK’nin 15 inci maddesiyle, bu maddede yer alan “Bakanlar Kurulunca, Kanunun yayımı tarihini izleyen altı ay içinde çıkarılacak” ibaresi “Cumhurbaşkanınca çıkarılan” şeklinde değiştirilmiştir."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 574,
+   "kaynak_kanun": "5549",
+   "kaynak_madde": "27",
+   "hedef_kanun": "5549",
+   "hedef_madde": "20",
+   "mulga_eden": "KHK 703/15",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5549.txt",
+     "kunye": "",
+     "metin": "et, vakıf ve dernek kurulması, birleştirilmesi ile bunların idaresi, devredilmesi ve tasfiyesi işlerine ilişkin finansal işlemlerin gerçekleştirilmesi, banka, menkul kıymet ve her türlü hesaplar ile bu hesaplarda yer alan varlıkların idaresi işleriyle sınırlı olmak üzere serbest avukatlar…” ibaresi iptal edilmiştir. [2] 2/7/2018 tarihli ve 703 sayılı KHK’nin 15 inci maddesiyle, bu bentte yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir. [3] 27/12/2020 tarihli ve 7262 sayılı Kanunun 20 nci maddesiyle bu bende “spor kulüpleri” ibaresinden sonra gelmek üzere “, savunma hakk"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5549.txt",
+     "kunye": "",
+     "metin": "olar için 18/10/2006 tarihli ve 26323 sayılı Resmi Gazete’ye bakınız. [14] 11/10/2011 tarihli ve 666 sayılı KHK ile bu maddede yapılan düzenlemeler; 10/10/2013 tarihli ve 28791 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesi’nin 27/12/2012 tarihli ve E.: 2011/139, K.: 2012/205 sayılı Kararı ile iptal edilmiştir. [15] 2/7/2018 tarihli ve 703 sayılı KHK’nin 15 inci maddesiyle, bu maddede yer alan “Bakanlar Kurulunca, Kanunun yayımı tarihini izleyen altı ay içinde çıkarılacak” ibaresi “Cumhurbaşkanınca çıkarılan” şeklinde değiştirilmiştir."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 584,
+   "kaynak_kanun": "6085",
+   "kaynak_madde": "GEÇİCİ 1",
+   "hedef_kanun": "6085",
+   "hedef_madde": "79",
+   "mulga_eden": "AYM E.2011/21 K.2013/36",
+   "sinyaller": [
+    "A"
+   ],
+   "A_madde": "genel",
+   "dipnotlar": [
+    {
+     "sinyal": "A",
+     "dosya": "corpus/6085.txt",
+     "kunye": "E.2018/117, K.2023/212",
+     "metin": "Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile bu fıkranın yürürlükten kaldırılması iptal edilmiştir."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 587,
+   "kaynak_kanun": "6362",
+   "kaynak_madde": "86",
+   "hedef_kanun": "6102",
+   "hedef_madde": "341",
+   "mulga_eden": "6335/43",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/6102.txt",
+     "kunye": "",
+     "metin": " fıkrasında yer alan “bir tüzükle” ibaresi “Gümrük ve Ticaret Bakanlığınca hazırlanan ve Bakanlar Kurulunca çıkarılacak yönetmelikte” şeklinde değiştirilmiştir. [13] Anayasa Mahkemesinin 3/6/2025 tarihli ve E.: 2024/208, K.: 2025/122 sayılı Kararı ile bu maddede yer alan “…disiplin işleri…” ibaresi iptal edilmiştir. [14] 2/7/2018 tarihli ve 700 sayılı Kanun Hükmünde Kararnamenin 192 nci maddesiyle bu fıkrada yer alan “Gümrük ve Ticaret Bakanlığınca hazırlanan ve Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir. [15] 26/6/2012 tarihli ve 6335 sayılı Kanunun 40 ıncı maddesiyle, bu f"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/6102.txt",
+     "kunye": "",
+     "metin": "6/6/2012 tarihli ve 6335 sayılı Kanunun 41 inci maddesiyle, bu bentte yer alan “işlem denetçileri de dâhil olmak üzere,” ibaresi madde metninden çıkarılmıştır. [92] Anayasa Mahkemesinin 25/12/2025 tarihli ve E: 2025/128, K: 2025/273 sayılı Kararı ile bu bent “iki ortaklı limited şirketler” yönünden iptal edilmiştir. [93] Anayasa Mahkemesinin 25/12/2025 tarihli ve E: 2025/128, K: 2025/273 sayılı Kararı ile bu bentte yer alan “Bir ortağın haklı sebepler dolayısıyla şirketten çıkarılması için mahkemeye başvurulması…” ibaresi “iki ortaklı limited şirketler” yönünden iptal edilmiştir. [94] Bu maddenin “II - İ"
+    },
+    {
+     "sinyal": "B",
+     "dosya": "corpus/6102.txt",
+     "kunye": "",
+     "metin": "2020 tarihli ve 31248 sayılı Resmî Gazete’de yayımlanan 2948 sayılı Cumhurbaşkanı Kararı ile bu fıkrada belirtilen sürenin üç ay uzatılmasına karar verilmiştir. [116] Anayasa Mahkemesinin 1/6/2023 Tarihli ve E: 2020/56, K: 2023/108 Sayılı Kararı ile bu fıkrada yer alan \"… istisnalar ile...\" ibaresi iptal edilmiştir. [117] 26/6/2012 tarihli ve 6335 sayılı Kanunun 39 uncu maddesiyle, bu maddenin birinci fıkrasında yer alan “; geçici 2 nci ve geçici 3 üncü maddeler ise bu Kanunun yayımı ile birlikte” ibaresi ile üçüncü fıkrasında yer alan “Küçük ve orta ölçekli sermaye şirketleri ile” ibaresi madde metninde"
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 598,
+   "kaynak_kanun": "657",
+   "kaynak_madde": "147",
+   "hedef_kanun": "657",
+   "hedef_madde": "123",
+   "mulga_eden": "6111/117",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/657.txt",
+     "kunye": "",
+     "metin": "aranmıyacağı 27/6/1989 tarihli ve 375 sayılı KHK’nin geçici 5 inci maddesi ile hükme bağlanmıştır. [113] Anayasa Mahkemesinin 25/2/2010 tarihli ve E.: 2008/17, K.: 2010/44 sayılı Kararı ile bu alt bentte yer alan “… milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, …” ibaresi iptal edilmiştir. [114] 21/4/2005 tarihli ve 5335 sayılı Kanunun 29 uncu maddesiyle bu bentte yer alan “…vücut veya…” ile “…veya vücut sakatlığı ile özürlü…” ibareleri yürürlükten kaldırılmıştır. [115] 13/2/2011 tarihli ve 6111 sayılı Kanunun 99 uncu maddesiyle bu madde başlığı \"Özürlülerin devlet memurluğuna "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1079,
+   "kaynak_kanun": "2937",
+   "kaynak_madde": "31",
+   "hedef_kanun": "5434",
+   "hedef_madde": "32",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1084,
+   "kaynak_kanun": "3160",
+   "kaynak_madde": "15",
+   "hedef_kanun": "5434",
+   "hedef_madde": "32",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1085,
+   "kaynak_kanun": "3160",
+   "kaynak_madde": "15",
+   "hedef_kanun": "5434",
+   "hedef_madde": "36",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1086,
+   "kaynak_kanun": "3269",
+   "kaynak_madde": "17",
+   "hedef_kanun": "5434",
+   "hedef_madde": "32",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1087,
+   "kaynak_kanun": "3292",
+   "kaynak_madde": "3",
+   "hedef_kanun": "5434",
+   "hedef_madde": "67",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1088,
+   "kaynak_kanun": "3466",
+   "kaynak_madde": "26",
+   "hedef_kanun": "5434",
+   "hedef_madde": "32",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1089,
+   "kaynak_kanun": "3671",
+   "kaynak_madde": "GEÇICI 8",
+   "hedef_kanun": "5434",
+   "hedef_madde": "68",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1090,
+   "kaynak_kanun": "4046",
+   "kaynak_madde": "22",
+   "hedef_kanun": "5434",
+   "hedef_madde": "73",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1093,
+   "kaynak_kanun": "4678",
+   "kaynak_madde": "18",
+   "hedef_kanun": "5434",
+   "hedef_madde": "32",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1094,
+   "kaynak_kanun": "4678",
+   "kaynak_madde": "18",
+   "hedef_kanun": "5434",
+   "hedef_madde": "36",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1095,
+   "kaynak_kanun": "4691",
+   "kaynak_madde": "7",
+   "hedef_kanun": "5434",
+   "hedef_madde": "31",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1096,
+   "kaynak_kanun": "5176",
+   "kaynak_madde": "2",
+   "hedef_kanun": "5434",
+   "hedef_madde": "68",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1106,
+   "kaynak_kanun": "657",
+   "kaynak_madde": "77",
+   "hedef_kanun": "5434",
+   "hedef_madde": "31",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1107,
+   "kaynak_kanun": "926",
+   "kaynak_madde": "EK 10",
+   "hedef_kanun": "5434",
+   "hedef_madde": "31",
+   "mulga_eden": "5510/106",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/5434.txt",
+     "kunye": "",
+     "metin": "spit edilmiş emekli keseneğine esas aylığı bulunmayanlar hakkında prim ödeme süreleri ve öğrenim durumlarına göre tespit edilecek derece, kademe ve ek göstergeler esas alınmak suretiyle yukarıdaki hükümler uygulanır. Bunlardan Sandıkça bağlanmış emekli aylıkları, herhangi bir nedenle kesilmiş ya da iptal edilmiş olanlar hakkında da ödenmiş olan emekli aylıklarının defaten tahsili suretiyle yukarıdaki fıkralara göre işlem yapılır. Geçici Madde 210 – (Ek: 11/5/2000 – 4567/2 md. ; Mülga: 31/5/2006-5510/106 md.) Geçici Madde 211 – (Ek : 15/9/2000 – KHK-624/3 md.; İptal: Anayasa Mahkemesinin 26/10/2000 tarih "
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1157,
+   "kaynak_kanun": "2935",
+   "kaynak_madde": "11",
+   "hedef_kanun": "2709",
+   "hedef_madde": "121",
+   "mulga_eden": "6771 m. 16/E",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/2709.txt",
+     "kunye": "",
+     "metin": "2/2008 tarihli ve 5735 sayılı Kanunun 1 inci maddesiyle, bu fıkraya “bütün işlemlerinde” ibaresinden sonra gelmek üzere “ve her türlü kamu hizmetlerinden yararlanılmasında” ibaresi eklenmiştir. Daha sonra bu ibare; Anayasa Mahkemesinin 5/6/2008 tarihli ve E.: 2008/16, K.: 2008/116 sayılı Kararı ile iptal edilmiştir. [10] 21/1/2017 tarihli ve 6771 sayılı Kanunun 16 ncı maddesiyle, bu fıkrada yer alan “, sıkıyönetim” ibaresi madde metninden çıkarılmıştır. [11] 7/5/2004 tarihli ve 5170 sayılı Kanunun 2 nci maddesiyle, bu fıkrada yer alan “ile, ölüm cezalarının infazı” ibaresi madde metninden çıkartılmıştır."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1158,
+   "kaynak_kanun": "2935",
+   "kaynak_madde": "4",
+   "hedef_kanun": "2709",
+   "hedef_madde": "91",
+   "mulga_eden": "6771 m. 16/E",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/2709.txt",
+     "kunye": "",
+     "metin": "2/2008 tarihli ve 5735 sayılı Kanunun 1 inci maddesiyle, bu fıkraya “bütün işlemlerinde” ibaresinden sonra gelmek üzere “ve her türlü kamu hizmetlerinden yararlanılmasında” ibaresi eklenmiştir. Daha sonra bu ibare; Anayasa Mahkemesinin 5/6/2008 tarihli ve E.: 2008/16, K.: 2008/116 sayılı Kararı ile iptal edilmiştir. [10] 21/1/2017 tarihli ve 6771 sayılı Kanunun 16 ncı maddesiyle, bu fıkrada yer alan “, sıkıyönetim” ibaresi madde metninden çıkarılmıştır. [11] 7/5/2004 tarihli ve 5170 sayılı Kanunun 2 nci maddesiyle, bu fıkrada yer alan “ile, ölüm cezalarının infazı” ibaresi madde metninden çıkartılmıştır."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1159,
+   "kaynak_kanun": "3346",
+   "kaynak_madde": "2",
+   "hedef_kanun": "2709",
+   "hedef_madde": "162",
+   "mulga_eden": "6771 m. 16/E",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/2709.txt",
+     "kunye": "",
+     "metin": "2/2008 tarihli ve 5735 sayılı Kanunun 1 inci maddesiyle, bu fıkraya “bütün işlemlerinde” ibaresinden sonra gelmek üzere “ve her türlü kamu hizmetlerinden yararlanılmasında” ibaresi eklenmiştir. Daha sonra bu ibare; Anayasa Mahkemesinin 5/6/2008 tarihli ve E.: 2008/16, K.: 2008/116 sayılı Kararı ile iptal edilmiştir. [10] 21/1/2017 tarihli ve 6771 sayılı Kanunun 16 ncı maddesiyle, bu fıkrada yer alan “, sıkıyönetim” ibaresi madde metninden çıkarılmıştır. [11] 7/5/2004 tarihli ve 5170 sayılı Kanunun 2 nci maddesiyle, bu fıkrada yer alan “ile, ölüm cezalarının infazı” ibaresi madde metninden çıkartılmıştır."
+    }
+   ]
+  },
+  {
+   "kume": "tarama",
+   "id": 1163,
+   "kaynak_kanun": "3713",
+   "kaynak_madde": "4",
+   "hedef_kanun": "2709",
+   "hedef_madde": "120",
+   "mulga_eden": "6771 m. 16/E",
+   "sinyaller": [
+    "B"
+   ],
+   "A_madde": "yok",
+   "dipnotlar": [
+    {
+     "sinyal": "B",
+     "dosya": "corpus/2709.txt",
+     "kunye": "",
+     "metin": "2/2008 tarihli ve 5735 sayılı Kanunun 1 inci maddesiyle, bu fıkraya “bütün işlemlerinde” ibaresinden sonra gelmek üzere “ve her türlü kamu hizmetlerinden yararlanılmasında” ibaresi eklenmiştir. Daha sonra bu ibare; Anayasa Mahkemesinin 5/6/2008 tarihli ve E.: 2008/16, K.: 2008/116 sayılı Kararı ile iptal edilmiştir. [10] 21/1/2017 tarihli ve 6771 sayılı Kanunun 16 ncı maddesiyle, bu fıkrada yer alan “, sıkıyönetim” ibaresi madde metninden çıkarılmıştır. [11] 7/5/2004 tarihli ve 5170 sayılı Kanunun 2 nci maddesiyle, bu fıkrada yer alan “ile, ölüm cezalarının infazı” ibaresi madde metninden çıkartılmıştır."
+    }
+   ]
+  }
+ ],
+ "regresyon": [
+  {
+   "id": 116,
+   "karar": "belirsiz",
+   "isaretli": false,
+   "sinyaller": []
+  },
+  {
+   "id": 247,
+   "karar": "belirsiz",
+   "isaretli": true,
+   "sinyaller": [
+    "B"
+   ]
+  },
+  {
+   "id": 262,
+   "karar": "belirsiz",
+   "isaretli": true,
+   "sinyaller": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": 581,
+   "karar": "belirsiz",
+   "isaretli": true,
+   "sinyaller": [
+    "A"
+   ]
+  }
+ ],
+ "hat_oncesi_cozulemeyen": [
+  {
+   "no": 1,
+   "atif_yapilan": "CMK m. 250 (özel yetkili ağır ceza mahkemeleri)"
+  },
+  {
+   "no": 2,
+   "atif_yapilan": "CMK m. 250/1"
+  },
+  {
+   "no": 3,
+   "atif_yapilan": "CMK m. 250/1-(a),(b),(c)"
+  },
+  {
+   "no": 5,
+   "atif_yapilan": "4389 sayılı Bankalar Kanunu m. 22/3-4 (zimmet)"
+  },
+  {
+   "no": 6,
+   "atif_yapilan": "4926 sayılı Kaçakçılıkla Mücadele Kanunu"
+  },
+  {
+   "no": 7,
+   "atif_yapilan": "4389 sayılı Bankalar Kanunu"
+  },
+  {
+   "no": 8,
+   "atif_yapilan": "1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun"
+  },
+  {
+   "no": 15,
+   "atif_yapilan": "5680 sayılı Basın Kanunu m. 3, 14, 15"
+  },
+  {
+   "no": 16,
+   "atif_yapilan": "2253 sayılı Çocuk Mahkemelerinin Kuruluşu, Görev ve Yargılama Usulleri Hakkında Kanun"
+  }
+ ],
+ "dipnotlu_dosyalar": [
+  {
+   "dosya": "corpus/1211.txt",
+   "adet": 2,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/1309.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/1700.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/2659.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/2690.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/278.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/2802.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/2813.txt",
+   "adet": 2,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/2954.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/3238.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/4054.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/4059.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/4301.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/4628.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/4641.txt",
+   "adet": 2,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/4734.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/4865.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/5441.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/5442.txt",
+   "adet": 2,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/5580.txt",
+   "adet": 2,
+   "kunyeler": [
+    "E.2014/88, K.2015/68"
+   ]
+  },
+  {
+   "dosya": "corpus/5627.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/5659.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/5737.txt",
+   "adet": 1,
+   "kunyeler": []
+  },
+  {
+   "dosya": "corpus/5902.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/5977.txt",
+   "adet": 2,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/5978.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/6015.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/6085.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/6093.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/6216.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/6253.txt",
+   "adet": 3,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/633.txt",
+   "adet": 6,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/6331.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  },
+  {
+   "dosya": "corpus/6546.txt",
+   "adet": 1,
+   "kunyeler": []
+  },
+  {
+   "dosya": "corpus/6701.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/6940.txt",
+   "adet": 1,
+   "kunyeler": [
+    "E.2018/117, K.2023/212"
+   ]
+  },
+  {
+   "dosya": "corpus/7258.txt",
+   "adet": 2,
+   "kunyeler": [
+    "E.2021/125, K.2023/213"
+   ]
+  }
+ ]
+}

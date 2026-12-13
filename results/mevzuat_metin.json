@@ -1,0 +1,363 @@
+{
+ "1:1156": {
+  "no": "1156",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 859,
+  "madde": 4
+ },
+ "1:1288": {
+  "no": "1288",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 669,
+  "madde": 3
+ },
+ "1:153": {
+  "no": "153",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 546,
+  "madde": 3
+ },
+ "1:1684": {
+  "no": "1684",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 736,
+  "madde": 3
+ },
+ "1:1844": {
+  "no": "1844",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 957,
+  "madde": 5
+ },
+ "1:2279": {
+  "no": "2279",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 897,
+  "madde": 3
+ },
+ "1:2308": {
+  "no": "2308",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 907,
+  "madde": 4
+ },
+ "1:239": {
+  "no": "239",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:245": {
+  "no": "245",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 986,
+  "madde": 5
+ },
+ "1:2587": {
+  "no": "2587",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 401,
+  "madde": 3
+ },
+ "1:2595": {
+  "no": "2595",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:2622": {
+  "no": "2622",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 869,
+  "madde": 4
+ },
+ "1:286": {
+  "no": "286",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:3588": {
+  "no": "3588",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:3941": {
+  "no": "3941",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 729,
+  "madde": 3
+ },
+ "1:3984": {
+  "no": "3984",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:4471": {
+  "no": "4471",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 792,
+  "madde": 3
+ },
+ "1:4619": {
+  "no": "4619",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:4630": {
+  "no": "4630",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:4655": {
+  "no": "4655",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:4748": {
+  "no": "4748",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:4917": {
+  "no": "4917",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:5179": {
+  "no": "5179",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:5728": {
+  "no": "5728",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:5763": {
+  "no": "5763",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:5795": {
+  "no": "5795",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 576,
+  "madde": 3
+ },
+ "1:5980": {
+  "no": "5980",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:6088": {
+  "no": "6088",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:6335": {
+  "no": "6335",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:6385": {
+  "no": "6385",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:6514": {
+  "no": "6514",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:671": {
+  "no": "671",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 654,
+  "madde": 3
+ },
+ "1:6771": {
+  "no": "6771",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:7": {
+  "no": "7",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 847,
+  "madde": 2
+ },
+ "1:7073": {
+  "no": "7073",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:7079": {
+  "no": "7079",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:7099": {
+  "no": "7099",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:7102": {
+  "no": "7102",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:7127": {
+  "no": "7127",
+  "tur": 1,
+  "tertip": 3,
+  "bicim": "doc",
+  "karakter": 930,
+  "madde": 5
+ },
+ "1:7139": {
+  "no": "7139",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:7349": {
+  "no": "7349",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:7397": {
+  "no": "7397",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "1:7443": {
+  "no": "7443",
+  "tur": 1,
+  "tertip": 5,
+  "bicim": "pdf",
+  "karakter": 462,
+  "madde": 3
+ },
+ "1:7444": {
+  "no": "7444",
+  "tur": 1,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 741,
+  "madde": 3
+ },
+ "1:7448": {
+  "no": "7448",
+  "tur": 1,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 519,
+  "madde": 3
+ },
+ "1:7449": {
+  "no": "7449",
+  "tur": 1,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 582,
+  "madde": 3
+ },
+ "1:7450": {
+  "no": "7450",
+  "tur": 1,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 803,
+  "madde": 4
+ },
+ "1:7453": {
+  "no": "7453",
+  "tur": 1,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 589,
+  "madde": 3
+ },
+ "1:7454": {
+  "no": "7454",
+  "tur": 1,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 653,
+  "madde": 3
+ },
+ "1:7523": {
+  "no": "7523",
+  "tur": 1,
+  "durum": "bulunamadi"
+ },
+ "4:560": {
+  "no": "560",
+  "tur": 4,
+  "durum": "bulunamadi"
+ },
+ "4:681": {
+  "no": "681",
+  "tur": 4,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 46228,
+  "madde": 100
+ },
+ "4:687": {
+  "no": "687",
+  "tur": 4,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 3096,
+  "madde": 11
+ },
+ "4:696": {
+  "no": "696",
+  "tur": 4,
+  "durum": "bulunamadi"
+ },
+ "4:703": {
+  "no": "703",
+  "tur": 4,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 91726,
+  "madde": 227
+ },
+ "4:90": {
+  "no": "90",
+  "tur": 4,
+  "tertip": 5,
+  "bicim": "doc",
+  "karakter": 14175,
+  "madde": 18
+ }
+}

@@ -1,0 +1,1069 @@
+{
+ "not_": "İkinci okuyucu (dil modeli) görüşleri: ilk okuyucunun gerçek dediği kayıtların çürütülmesi ve rastgele 4 sahte kaydın yeniden okunması. İnsan incelemesi değildir. Son okuma turunun (tamamlama iş akışı) görüşleridir.",
+ "gorusler": [
+  {
+   "parti": 5,
+   "id": "G1",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Yönetmelik m.2 bir dayanak maddesi: 1 sayılı CBK'nin 474 ve 479 uncu maddelerine dayanıyor. 1_5.txt'te \"MADDE 479 – (Mülga:RG-17/1/2020-31011-CK-56/7 md.)\" yazıyor. Görev m.478'deki Denizcilik Genel Müdürlüğüne geçmiş. CBK 1'deki 'kaldırılan birimlere yapılan atıflar' yollamaları birim düzeyinde, madde atfını kapsamıyor. Dayanaklardan biri (474) hâlâ yürürlükte. Bu yüzden bulgu zayıf bir dayanak bulgusu; nedende 'dayanak maddesi' notu zaten var, karar doğru."
+  },
+  {
+   "parti": 5,
+   "id": "G2",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Dayanak maddesi 4 sayılı CBK m.39/1-(d)'yi gösteriyor. 4_5.txt'te 'Sivil Savunma Dairesi Başkanlığı' başlıklı \"MADDE 39 – (Mülga:RG-9/6/2022-31861-C.K-103/8 md.)\" hükmü doğrulandı. Madde düzeyinde bir yollama bulamadım. Bu bir dayanak maddesi bulgusu ve nedende belirtilmiş."
+  },
+  {
+   "parti": 5,
+   "id": "G3",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Darphane döner sermaye yönetmeliğinin m.2'si 4 sayılı CBK m.117/6'ya dayanıyor. 117 metinde \"(İptal: Anayasa Mahkemesinin 1/2/2024 tarihli ve E.: 2022/68; K.: 2024/26 sayılı Kararı ile)\" olarak geçiyor, yerine bir hüküm yok. Külliyattaki kanunlarda Darphane döner sermayesini düzenleyen yeni bir hüküm bulamadım. Bu bir dayanak maddesi bulgusu. Not: iptalin yürürlük tarihi (erteleme) doğrulanmadı."
+  },
+  {
+   "parti": 5,
+   "id": "G4",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Yönetmelik m.4/1, sermayenin '4 sayılı Cumhurbaşkanlığı Kararnamesinin 117 nci maddesinin birinci fıkrası hükmü uyarınca' artırılabileceğini söylüyor. Bu işleyen bir hüküm ve hedefi AYM tarafından iptal edilmiş. Yollama yok. Karar doğru."
+  },
+  {
+   "parti": 5,
+   "id": "G9",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "74123 sayılı Yönetmeliğin m.21'i '8. maddede belirtilen gelir tespit komisyonu üyeleri'ne yolluk ödenmesini düzenliyor ve değiştirilmemiş. m.8 ile 9 ve 11-16 Cumhurbaşkanı Kararı 5475/8 ile mülga. 5475 aynı tarihte m.10, 17, 18 ve 20'yi değiştirdiği halde m.21'e dokunmamış; atıf boşta kalmış. Yollama yok. Küçük not: mulga_eden alanındaki 'CK-5475' bir Cumhurbaşkanı Kararıdır, kararname değildir."
+  },
+  {
+   "parti": 5,
+   "id": "G172",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "BTK yönetmeliğinin m.11/6'sı canlı bir hüküm ve 1086 sayılı Kanunun m.245/1-(3)'üne atıf yapıyor. 6100 m.450'de '... tümüyle yürürlükten kaldırılmıştır' ifadesi var. 6100 m.447/2'deki 'Mevzuatta, yürürlükten kaldırılan ... 1086 sayılı ... yapılan yollamalar ... karşılığını oluşturan maddelerine yapılmış sayılır.' yollaması da doğrulandı."
+  },
+  {
+   "parti": 5,
+   "id": "G173",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Yönetmelik m.14 bir dayanak maddesi ve 1111 m.17'ye dayanıyor. 7179 m.63/1'in kaldırma hükmü de m.63/2'deki 'Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır.' yollaması da birebir doğrulandı. Nedende 'dayanak maddesi' notu var."
+  },
+  {
+   "parti": 5,
+   "id": "G176",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "belirsiz",
+   "gerekce": "Atıf, tüzüğün yürürlük maddesinde (m.19) geçiyor: '1447 sayılı ... 21 inci maddesine dayanılarak hazırlanan ve Danıştayca incelenmiş olan bu Tüzük hükümleri, Resmi Gazete ile yayımı tarihinde yürürlüğe girer.' Yürürlük maddesi tükenmiş bir hükümdür ve buradaki atıf tarihsel bir kayıttır (kalıp 4). Ayrıca 6750 geçici m.1/2'ye göre 'yürürlüğe girdiği tarihten önce ... tesis edilen rehin haklarına ilişkin ilgili mevzuat hükümleri uygulanmaya devam eder'; yani 1447'ye bağlı tüzük eski rehinler için bilerek ayakta tutuluyor. 1447'nin 6750 m.17 ile mülga olduğu doğru, ama bunu canlı bir bulgu saymak zor. Yeniden incelenmeli; bence belirsiz ya da sahte."
+  },
+  {
+   "parti": 5,
+   "id": "G283",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Tüzüğün m.10'u işleyen bir hüküm ve 1475 m.25'e atıf yapıyor. 1475 metninde 'Madde 15-110- (Mülga: 22/5/2003/4857/120 md.)' yazıyor; 4857 m.120 yalnız m.14'ü yürürlükte bırakıyor. 4857 geçici m.1'deki 'Diğer mevzuatta 1475 sayılı İş Kanununa yapılan atıflar bu Kanuna yapılmış sayılır.' yollaması birebir doğrulandı. 4857 geçici m.5 de 1475 m.25'i ayrıca anıyor. Not: tüzük 506 sayılı Kanun döneminden kalma; 5510 sonrasında uygulanıp uygulanmadığı ayrı bir soru."
+  },
+  {
+   "parti": 5,
+   "id": "G10",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Geçici m.4 (2004/7040 K.) yalnız '2004 Yılı sonuna kadar yapılacak atamalarında' uygulanan tükenmiş bir geçiş hükmü. Sahte kararı doğru."
+  },
+  {
+   "parti": 5,
+   "id": "G12",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "KHK 663 m.58 bir yürürlükten kaldırılan hükümler listesi; 1219 m.9 orada kaldırılan hüküm olarak sayılıyor (kalıp 4). Sahte kararı doğru."
+  },
+  {
+   "parti": 5,
+   "id": "G174",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Atıf, '1402 sayılı Sıkıyönetim Kanununun 2 nci maddesi gereğince emekli edilenler' diye geçmişte işlem görmüş bir kişi grubunu tanımlıyor; mülga hükmün bugün uygulanmasını gerektirmiyor. Bu bilinçli tarihsel bir atıf (kalıp 5); sahte kararı savunulabilir."
+  },
+  {
+   "parti": 5,
+   "id": "G5",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Aynı yönetmeliğin eki Hastalıklar Listesinde 'MADDE 17' (A) dilimiyle yürürlükte (satır 5851). Atıf 'hastalıklar listesinin ... 17 nci ... maddelerinin (A), (B) ve (D) dilimleri'ne yapılıyor, yönetmeliğin mülga m.17'sine değil. Yanlış hedef; sahte kararı doğru. Aynı gerekçe G6-G8 için de geçerli."
+  },
+  {
+   "parti": 6,
+   "id": "G285",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Doğrulandı. Tüzük (315481_3) m.58/g canlı bir yasak hükmü: '1593 sayılı Umumi Hıfzıssıhha Kanununun 170 inci maddesinin uygulandığı yerlerde...'. corpus/1593.txt: 'Madde 170 ila 172 - (Mülga: 24/6/1995 - KHK - 560/21 md.; Aynen kabul : 27/5/2004-5179/37 md.)'. 5996 m.48/3 yalnız 'bu Kanun ile yürürlükten kaldırılan kanunlara' yapılan atıfları kapsıyor; 5996 m.47 1593'e dokunmuyor. 560 KHK'da atıf yollaması yok. Tüzüğün kendi dipnotları yalnız 4/6891 tüzüğüne aykırı hükümleri ve bakanlık adını ilgilendiriyor."
+  },
+  {
+   "parti": 6,
+   "id": "G286",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Doğrulandı. m.59/k canlı yasak: '1593 sayılı Umumi Hıfzıssıhha Kanunun 171 inci maddesine göre belirlenen koşullara uymayan müesseselerde...'. Hedef G285'teki aynı toplu mülga başlıkla (560 KHK/21, 5179/37) kalkmış. Yollama yok (5996 m.48/3 kapsamı dışında). Tüzükteki diğer '171 inci madde' anmaları (s. 3039 vb.) tüzüğün kendi maddeleri, bu atıfla karışmıyor."
+  },
+  {
+   "parti": 6,
+   "id": "G177",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Büyük ölçüde doğru. Nizamname (16.2.1935) m.72 canlı bir görev hükmü olarak 'Kaçakçılığın Men ve Takibi hakkındaki Kanunun 6 ncı maddesindeki arama salahiyeti'ni işletiyor. 1935 tarihinde yürürlükte olan kanun 1918 sayılı (7/1/1932). Kanun adı tam eşleşmiyor ama 1918 ve ondan önceki kanun, ikisi de mülga. Mülgalık yalnız 5607 geç. m.1'deki 'Diğer kanunlarda mülga ... 1918 sayılı' ifadesiyle kanıtlanıyor; kaldıran 4926 metni külliyatta yok. 5607 geç. m.1 'Diğer kanunlarda ... yapılan atıflar, bu Kanuna yapılmış sayılır' diyor, yani lafzen yalnız kanunları kapsıyor ve tüzüğe uzanmıyor. Bu sınırlı okuma savunulabilir. Ama geniş yorumla gercek_yollamali da denebilir. Sınır durumu, nedende belirtilmeli."
+  },
+  {
+   "parti": 6,
+   "id": "G178",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Doğrulandı. 1985 tarihli Sahil Güvenlik tüzüğü m.2/A-5, idari görev olarak 'Kaçakçılığın Men ve Takibine Dair Kanunun ek 1 inci maddesi hükmüne göre kurulan emniyet bölgelerinde...' denetimi öngörüyor. Bu canlı bir görev hükmü, değişiklik notu değil. 1918 mülga. 5607 geç. m.1'deki yollama 'diğer kanunlarda'ki atıflarla sınırlı. Ayrıca 5607'de emniyet bölgesi karşılığı görülmedi. G177'deki kapsam çekincesi burada da geçerli."
+  },
+  {
+   "parti": 6,
+   "id": "G179",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Doğrulandı. CB_YONETMELIK 715754 m.13 parantez içinde canlı bir kural koyuyor: 'Sözleşmeli olarak çalıştırılacak hekimler için 2162 sayılı Kanunun 6 ve 7 nci maddeleri hükümleri geçerlidir'. Metnin [15] numaralı dipnotu: '2162 sayılı Kanun 2368 sayılı Kanun ile yürürlükten kaldırılmış olup...'. corpus/kaldiran/2368.txt m.6 kaldıran cümleyi içeriyor. 224 sayılı Kanunun cetveli de 2162'nin 2368 ile kalktığını gösteriyor. 2368'de atıf/yollama hükmü yok. Not: alinti_mulga cümlesi tek başına belirsiz okunuyor ('2162 sayılı Kanun ile, ... 224 ... 3 ncü maddesi'). Kanıt olarak dipnot [15] alıntısı daha açık olurdu."
+  },
+  {
+   "parti": 6,
+   "id": "G183",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Doğrulandı. Bu bir dayanak maddesi (m.4: '... 2499 sayılı Kanun'un 29 uncu maddesi uyarınca düzenlenmiştir'). 6362 m.139 birebir şöyle: '2499 sayılı Sermaye Piyasası Kanunu yürürlükten kaldırılmıştır. Mevzuatta 2499 sayılı Kanun hükümlerine yapılan atıflar, bu Kanunun ilgili hükümlerine yapılmış sayılır.' Yollama 'mevzuatta' dediği için yönetmeliği de kapsıyor. Nedende 'dayanak maddesi' diye belirtilmiş, TALIMAT_EK'e uygun."
+  },
+  {
+   "parti": 6,
+   "id": "G20",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Olgular doğru. Tüzük m.7 (Yürürlük) '2692 sayılı ... Kanununun 22 nci maddesine dayanılarak hazırlanmış ... bu Tüzük' diyor. corpus/2692.txt'de 'Madde 22 – (Mülga: 25/7/2016-KHK-668/35 md.; Aynen kabul: 8/11/2016-6755/35 md.)' var. 2692'deki atıf yollamaları yalnız kurum ve personel adlarını kapsıyor. Ancak bu atıf, bir yürürlük maddesindeki tarihsel dayanak kaydıdır ve işleyen bir hüküm değildir. TALIMAT_EK'e göre gercek sayılabilir, ama değeri en zayıf bulgudur. Nedende 'dayanak/yürürlük maddesi, tarihsel' diye açıkça işaretlenmeli."
+  },
+  {
+   "parti": 6,
+   "id": "G186",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Doğrulandı. Yönetmelik m.25 canlı bir satış hükmü: '2924 sayılı Kanunun 2 nci maddesinin (c) bendi kapsamına giren...'. 6292 m.13/10 '... 2924 sayılı ... Kanun ile ... 4070 sayılı ... Kanun yürürlükten kaldırılmıştır.' 6292 m.14/1: 'Diğer mevzuatta 2924 sayılı Kanuna ve 4070 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır.' Yollama maddeye değil kanuna yöneliyor, yine de genel yollama olarak geçerli."
+  },
+  {
+   "parti": 6,
+   "id": "G187",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Doğrulandı. Bu bir dayanak maddesi (m.3: '... 2924 sayılı ... Kanun'un 21 inci maddesine dayanılarak hazırlanmıştır'). Kanunun kalkışı 6292 m.13/10, yollama 6292 m.14/1 ('Diğer mevzuatta'), ikisi de birebir doğrulandı. Nedende dayanak maddesi olduğu belirtilmiş."
+  },
+  {
+   "parti": 6,
+   "id": "G188",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Doğrulandı. m.52 canlı bir hüküm ('2924 sayılı Kanunun 2 nci maddesinin (d) bendi kapsamına giren köy yapılarının...'). Bent harfi madde numarasıyla karışmamış, hedef doğru olarak 2924 m.2. Kalkış ve yollama 6292 m.13/10 ve m.14/1."
+  },
+  {
+   "parti": 6,
+   "id": "G189",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Doğrulandı. m.67 canlı bir muafiyet hükmü ('... 2924 sayılı Kanunun 20 nci maddesi gereği her türlü vergi, resim ve harçtan muaftır'). Kalkış 6292 m.13/10, yollama 6292 m.14/1. Ayrıca muafiyetin dayanağı kalkmış bir maddeye bağlı olduğu için 6292'de karşılık hükmü bulunup bulunmadığı ayrıca not edilebilir."
+  },
+  {
+   "parti": 6,
+   "id": "G287",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "İlk karar hatalı. Yönetmelik (934186, m.77) '1593 sayılı Erişme Kontrollu Karayolları Kanununun 11 inci maddesinde öngörülen duyuru Genel Müdürlükçe yapılır' diyor. Bu ad yanlış değil: 6/6/1972 tarihli ve 1593 sayılı (5. tertip) Erişme Kontrollü Karayolları Kanunu gerçek bir kanundur. Umumi Hıfzıssıhha ise 3. tertipteki 1593'tür. Ayrıştırıcı hedefi yanlış tertibe bağlamış, ama gerçek hedef külliyatta doğrulanabiliyor. corpus/6001.txt m.47/1: '... 6/6/1972 tarihli ve 1593 sayılı Erişme Kontrollü Karayolları Kanunu yürürlükten kaldırılmıştır. Mevzuatta anılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır.' 4854 sayılı Kanun da aynı kanunu '6.6.1972 tarihli ve 1593 sayılı' diye anıyor. Atıf canlı bir işleyiş hükmünde. Hedef '1593 (1972, EKK Kanunu) m.11', mülga eden 6001/47, yollama 6001 m.47/1 olarak düzeltilmeli."
+  },
+  {
+   "parti": 6,
+   "id": "G18",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Sahte kararı doğru. Atıf 30/6/1934 tarihli ve 2548 sayılı 'Ceza Evleriyle Mahkeme Binaları İnşası Karşılığı Olarak Alınacak Harçlar ve Mahkûmlara Ödettirilecek Yiyecek Bedelleri Hakkında Kanun'a gidiyor. corpus/_kanunlar.json bu kanunu yürürlükteki kanunlar arasında listeliyor (no 2548, tertip 3). Külliyattaki 2548.txt ise 5. tertipteki Gemi Sağlık Resmi Kanunu, yani numara çakışması var. Bir sınırlama: 2548/1934 metni corpus'ta olmadığı için m.2'nin tek tek yürürlükte olduğu okunamadı. 4301 m.18 yalnız m.1 ve 3'te değişiklik yapıyor."
+  },
+  {
+   "parti": 6,
+   "id": "G290",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Doğrulandı. Yönetmelik m.1 '... 33 üncü maddesi gereğince bu Kanunun uygulanmasına ilişkin esas ve usulleri belirtmektir' diyor. 2565 m.33 yürürlükte ('Bu Kanunun ilgili maddelerinde belirtilen hususları ve Kanunun uygulanmasına ilişkin esas ve usulleri belirtmek üzere bir yönetmelik düzenlenir'). 'Ek 33' bir ayrıştırma hatası."
+  },
+  {
+   "parti": 6,
+   "id": "G288",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Doğrulandı. '(20 nci maddeye göre yapılacak performans kesintisi hariç)' bir iç atıftır. Yönetmeliğin kendi MADDE 20'si koruyucu hekimlik başarı oranına göre kesinti düzenliyor, MADDE 23 de '20 nci maddesine göre yapılacak kesintiler'den söz ediyor. Atıf 209 sayılı Kanuna gitmiyor."
+  },
+  {
+   "parti": 7,
+   "id": "G193",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Kararı doğruluyorum. Tüzük m.47 (yürürlük maddesi) Tüzüğün 2992 sayılı Kanunun 15. maddesine dayandığını söylüyor; 703 sayılı KHK m.1 ile 2992 sayılı Kanun bütünüyle kaldırılmış. 703 m.216 yalnız bakanlık ve kurumlara yapılan atıfları yönlendiriyor, madde atıfları için yollama yok. Bu bir dayanak maddesi, yani tarihsel bir kayıt. Tüzükte tarih 29/4/1984 diye yanlış yazılmış (künyede 29.3.1984)."
+  },
+  {
+   "parti": 7,
+   "id": "G21",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Kararı doğruluyorum. Yönetmelik m.3 bir dayanak maddesi: '3046 sayılı Kanunun 37 nci maddesine dayanılarak'. corpus/3046.txt'de 'Madde 37 – (Mülga: 2/7/2018-KHK-703/41 md.)' yazıyor (m.36-39 da mülga). Genel bir madde yollaması yok. Dayanak maddesi olduğu not edilmeli."
+  },
+  {
+   "parti": 7,
+   "id": "G201",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Kararı doğruluyorum. Yönetmelik m.2 bir dayanak maddesi: 3056 sayılı Kanunun 2 ve 33. maddeleri. 703 KHK m.218/1 3056 sayılı Kanunu kaldırıyor; m.218/2'deki yollama yalnız 'Başbakanlığa yapılan atıflar' içindir, madde atfını yönlendirmez."
+  },
+  {
+   "parti": 7,
+   "id": "G204",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. 383 KHK m.25/b ('Uygulanmayacak Hükümler') 3167 sayılı Kara Avcılığı Kanununun 2. maddesi I/c hükmünün uygulanmayacağını söylüyor. 4915 m.34 3167 sayılı Kanunu kaldırmış, 4915 m.33 ise genel yollama içeriyor ('Diğer mevzuatla ... 3167 sayılı Kara Avcılığı Kanununa yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır'). Not: 383 KHK ile kurulan Başkanlık 648/644 KHK ile kapatılmış, ama dipnot [2]'ye göre KHK'deki işler Bakanlıkça yürütülüyor; dolayısıyla hüküm canlı. Hedefin Çek Kanunu (corpus/mulga/3167) olmadığına dair not da doğru."
+  },
+  {
+   "parti": 7,
+   "id": "G22",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Büyük ölçüde doğruluyorum. Tüzük m.17 (yürürlük) 3201 sayılı Kanunun 83. maddesini dayanak gösteriyor. 3201t3 satır 1358'de '83 – (Mülga: 2/1/2017-KHK-682/37 md.; Aynen kabul: ...7068/37)' yazıyor; 7068 m.37/1 de bunu doğruluyor. Yollama yok. Çekince: 7068 geçici m.1 Tüzüğü geçmişe dönük olarak anıyor; Tüzük 7068 ile fiilen aşılmış olabilir. Ancak yerel metinde açık bir kaldırma hükmü yok, bu yüzden bulgu dayanak maddesi notuyla kalabilir."
+  },
+  {
+   "parti": 7,
+   "id": "G205",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. Atıf m.130'da (satır 3450): '3285 sayılı ... Kanununun 51 inci maddesine göre işlem yapılır'. 5996 m.47/3 3285 sayılı Kanunu kaldırıyor; m.48/3 genel yollama içeriyor. 5996 geçici m.1 3285'e dayanan yönetmeliklerin aykırı olmayan hükümlerini yürürlükte tuttuğu için atıf canlı. Bu bir yaptırım atfı; yollamanın ceza hükmüne uygulanması tartışmalı olabilir, ama sınıf doğru."
+  },
+  {
+   "parti": 7,
+   "id": "G206",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. Atıf m.18'de (satır 362): '3285 sayılı Kanunun 5 inci maddesine göre tesbit edilen gümrük kapılarına'. Kanun 5996 m.47/3 ile kaldırılmış; m.48/3 yollaması var."
+  },
+  {
+   "parti": 7,
+   "id": "G207",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. Atıf m.34'te (satır 652): '3285 sayılı Kanunun 9 uncu maddesinde yazılı görevliler'. 5996 m.47/3 ile kaldırılmış; m.48/3 yollaması var."
+  },
+  {
+   "parti": 7,
+   "id": "G208",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. Atıf m.42'de (satır 806): '3285 sayılı Kanunun 46 ncı maddesine göre işlem yapılmak üzere mahalli mahkemeye sevk'. 5996 m.47/3 ile kaldırılmış; m.48/3 yollaması var. Bu bir yaptırım atfı."
+  },
+  {
+   "parti": 7,
+   "id": "G209",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. Atıf m.44'te (satır 860): '3285 sayılı Kanunun 4 üncü maddesine göre tespit ve ilan edilen hastalıklar'. 5996 m.47/3 ile kaldırılmış; m.48/3 yollaması var."
+  },
+  {
+   "parti": 7,
+   "id": "G210",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. Atıf m.44'te (satır 871): '3285 sayılı Kanunun 49 uncu maddesi hükümleri uygulanır'. 5996 m.47/3 ile kaldırılmış; m.48/3 yollaması var. Bu bir yaptırım atfı."
+  },
+  {
+   "parti": 7,
+   "id": "G211",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. Atıf m.56'da (satır 1055): '3285 sayılı Kanunun 46 ncı maddesine göre işlem yapılmak üzere'. 5996 m.47/3 ile kaldırılmış; m.48/3 yollaması var."
+  },
+  {
+   "parti": 7,
+   "id": "G212",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Kararı doğruluyorum. Atıf m.91'de (satır 1711): 'Hayvan sağlık zabıtası komisyonları 3285 sayılı Kanunun 4 üncü maddesine göre'. 5996 m.47/3 ile kaldırılmış; m.48/3 yollaması var. Not: aynı maddede 3285 m.41'e de bir atıf var (satır 1726); bu partide aday olarak yer almıyor."
+  },
+  {
+   "parti": 7,
+   "id": "G200",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte kontrolü. 703 KHK geçici m.17 satır 2573-2580'de geçen '221 inci madde' 703'ün kendi maddesi. 3056 m.35/4'e yapılan atıf ise 'mülga ... uygulanmasına aynı şekilde devam edilir' biçiminde bilinçli bir geçiş hükmü. Sahte kararı doğru."
+  },
+  {
+   "parti": 7,
+   "id": "G195",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte kontrolü. 375 KHK m.15'in metni '(… 3056 sayılı Kanunun 31 inci maddesinin değiştirilmesi ile ilgili olup, yerine işlenmiştir.)' notundan ibaret, yani bir değiştirme hükmü. Sahte kararı doğru."
+  },
+  {
+   "parti": 7,
+   "id": "G196",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte kontrolü. 375 KHK ek m.12'nin (f) bendi, yürürlükten kaldırılan ibareleri sayan bir listenin parçası (3056 m.35/1'deki ibareler). Canlı bir atıf değil. Sahte kararı doğru."
+  },
+  {
+   "parti": 7,
+   "id": "G291",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte kontrolü. Hedef 3201 sayılı Emniyet Teşkilatı Kanunu (corpus/3201t3.txt); satır 753'te 'Madde 55 – (Değişik: 27/3/2015-6638/22 md.)' olarak yürürlükte. Ayrıştırıcı aynı numaralı başka kanunu seçmiş. Sahte kararı doğru."
+  },
+  {
+   "parti": 8,
+   "id": "G213",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Doğrulandı. Hayvan Sağlığı ve Zabıtası Yönetmeliği (89/13838) m.91/d işleyen bir hüküm: '3285 sayılı Kanunun 41 inci maddesinde yazılı hastalıklar sebebi ile itlaf edilecek hayvanların kıymet takdiri için kurulan komisyona…'. 3285 sayılı Kanunu 5996 m.47/3 bütünüyle kaldırıyor ('8/5/1986 tarihli ve 3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu yürürlükten kaldırılmıştır'). Genel yollama 5996 m.48/3'te: 'Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır.' 5996 geçici m.1'e göre 3285'e dayanan yönetmelik, 5996'ya aykırı olmayan hükümleriyle uygulanmaya devam ediyor. Kaldırma, geçiş, bent karışıklığı ya da yanlış hedef kalıbı yok. Tek çekince: yönetmeliğin bugün fiilen yürürlükte olup olmadığını, sonradan 5996'ya dayanarak çıkarılan yönetmeliklerin onu örtülü olarak aşıp aşmadığını külliyattan doğrulayamadım. Aynı yönetmelikte 3285'in 4, 9, 46 ve 49. maddelerine de atıflar var; bu atıflar da aynı durumda."
+  },
+  {
+   "parti": 8,
+   "id": "G215",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "sahte",
+   "gerekce": "Kaynak, nizamnamenin 13. maddesi. Bu madde yalnız dayanağı gösteren bir yürürlük maddesi: '3763 sayılı kanunun 6 ncı maddesi hükmüne dayanarak hazırlanmış … bu Nizamname hükümleri, Resmi Gazete'de basıldığı günün ertesinden itibaren yürümeğe başlar.' Hükmü bir kez işlemiş ve tükenmiş; tarihsel bir kayıttır. Ayrıca nizamnamenin kendisi de artık uygulanmıyor. 5201 geçici m.1 nizamnameyi yalnız '9 uncu maddede öngörülen yönetmelik yürürlüğe girinceye kadar' uygulatıyordu. Bu yönetmelik, 5201'e dayanan 2007/11994 sayılı 'Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Yönetmelik' olarak 6/5/2007 tarihli Resmî Gazete'de yayımlandı (kulliyat_genis/YONETMELIK/200711994_5.txt). Dolayısıyla geçiş süresi bitmiş. Hedef olan 3763'ün mülgalığı doğru (5201 m.10), ama ortada canlı bir işleyen hüküm yok. Sahte; en iyimser okumayla, yalnız 'dayanak maddesi, kaynak fiilen uygulanmıyor' notuyla."
+  },
+  {
+   "parti": 8,
+   "id": "G305",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Kısmen doğrulandı. Mahalle Muhtar ve İhtiyar Kurulları Tüzüğü (3/2412) m.31 ceza uygulatan işleyen bir hüküm: 'Muhtar ve ihtiyar kurulları seçimlerinde yapılan yolsuzluklar hakkında 4541 sayılı kanunun 15 inci maddesi delaletiyle 1580 sayılı Belediye Kanununda yazılı) aşağıdaki hükümler uygulanır'. 4541 corpus metninde 'Madde 11 – 16 – (Mülga: 7/7/1950-5671/2 md.)' yazıyor; hedef mülga. Külliyatta bir yollama bulamadım. Ancak iki çekince var. Birincisi, tüzüğün kendi [1] dipnotu seçim hükümlerinin 2972 sayılı Kanunla yeniden düzenlendiğini belirtiyor; m.31 büyük olasılıkla örtülü olarak ilga edilmiş, yani ölü bir metin içinde ölü bir atıf. İkincisi, delalet edilen 1580 sayılı Kanun da mülga. Bulgu metin düzeyinde gerçek. Raporda bu durum 'örtülü ilga olasılığı' notuyla verilmeli."
+  },
+  {
+   "parti": 8,
+   "id": "G297",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Teyit edildi. Yönetmelik m.55'teki '51 inci maddedeki diplomaların düzenlemesine ilişkin esaslar' ibaresi yönetmeliğin kendi 'Diploma ve diplomanın düzenlenmesi' maddesini anıyor; 3308'in 51. maddesini değil. Hedef yanlış çözülmüş."
+  },
+  {
+   "parti": 8,
+   "id": "G304",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Teyit edildi. 442 sayılı Kanunda 'Madde 74 [5] – Köy muhtarı ve ihtiyar meclisi…' başlığı var ve madde yürürlükte; ekli ve değişik fıkralarıyla güvenlik korucularını düzenliyor. Hedef madde mevcut."
+  },
+  {
+   "parti": 8,
+   "id": "G300",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Teyit edildi. Geçici m.1'deki '4208 Sayılı Kanunun Uygulanmasına İlişkin Yönetmeliğin 14/A maddesi, 16 ncı maddesinin ikinci fıkrası ile 16/A maddesi' ibaresi 97/9523 sayılı BKK ile yürürlüğe konulan yönetmeliğin maddelerini anıyor; 4208 sayılı Kanunu değil. Hedef yanlış. Hüküm ayrıca yeni düzenleme yürürlüğe girinceye kadar uygulanan bir geçiş hükmü."
+  },
+  {
+   "parti": 8,
+   "id": "G37",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Teyit edildi. Atıf tüzüğün [1] dipnotunda geçiyor ('18/7/1963 tarih ve 287 sayılı Kanunla, bu tüzüğün dayanağı olan 4541 sayılı Kanunun … 7 ve 9 uncu maddeleri kaldırılmış'). Değişiklik geçmişini anlatan bir bilgi notu; işleyen bir hüküm değil. Aynı gerekçe G38–G41 için de geçerli."
+  },
+  {
+   "parti": 9,
+   "id": "G216",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Teyit. 3584 sayılı Yönetmelik m.3/1 dayanak maddesi 4703/14'ü anıyor; 7223 m.25/1 4703'ü bütünüyle kaldırıyor, m.25/2 'Mevzuatta 4703 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış kabul edilir.' Yollama doğru. Not: atıf dayanak maddesinde (neden alanında belirtilmiş); ayrıca 7223 geçici m.1/1, 4703/14'te belirtilen uygulama mevzuatının yeni düzenleme yapılıncaya kadar uygulanmasını sürdürüyor. Bu bir saklı tutma hükmü, sınıfı değiştirmiyor ama gerekçeye eklenebilir."
+  },
+  {
+   "parti": 9,
+   "id": "G45",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Teyit. 2003/5960 sayılı Tüzük m.57(c) metni 'Türk Medeni Kanununun 659 uncu maddesinde öngörülen hususları düzenleyen yönetmelik' diyor. corpus/4721.txt'de 'Madde 659- (Mülga: 30/4/2014-6537/9 md.)' yazıyor; 659-668 hep birlikte mülga. 5403 ve TMK'da 659'a yapılan atıfları yönlendiren bir yollama bulamadım. Zayıf nokta: m.57 'en geç bir yıl içerisinde çıkarılır' diyen ve süresi 2004'te dolmuş bir düzenleme yetkisi hükmü. Tükenmiş (tarihsel) hüküm sayılarak sahteye çekilebilir. Ancak yetkili bakanlığı belirleyen bu metin hâlâ yürürlükte ve konu 6537 ile 5403'e taşınmış; bu yüzden gerçek bulgu olarak bırakılabilir."
+  },
+  {
+   "parti": 9,
+   "id": "G46",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Teyit. 2004/7753 BKK Yönetmeliğinin tanım maddesinde 'Ücret Garanti Fonu: 4857 sayılı İş Kanununun 33 üncü maddesine göre oluşturulan fonu' yazıyor. corpus/4857.txt'de 'Madde 33 – (Mülga : 15/5/2008-5763/37 md.)' var. Fon artık 4447 ek m.1'de (Ek: 5763/17) düzenleniyor. 4447'de ve külliyatta 4857/33'e yapılan atıfları yönlendiren bir hüküm yok; 5763'ün kendi metni külliyatta bulunmadığından ondaki olası bir yollama denetlenemedi. Tanım maddesi işleyen hükümdür."
+  },
+  {
+   "parti": 9,
+   "id": "G47",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Kısmen teyit. Yönetmelik m.3 dayanak maddesi 4865/12 ve 13'ü anıyor. corpus/4865.txt'de 12, 13 ve 14 üncü maddeler '(Mülga: 2/7/2018 - KHK/703/117 md.)'. 703 m.216 yalnız kurum atıflarını yönlendiriyor; madde atfı için yollama yok. Gözden kaçan nokta: 703 geçici m.16, değiştirilen kanunlar gereğince yürürlüğe konulmuş BK yönetmeliklerinin 'yürürlükten kaldırılmadıkça geçerliliğini sürdür'eceğini söylüyor. Bu yollama değil bir saklı tutma hükmü; dayanak atfını yeni hükme yönlendirmez ama gerekçede anılmalı. Sınıf dayanak maddesi kaydıyla gercek_yollamasiz kalabilir; tarihsel dayanak kaydı sayılarak sahteye çekilmesi de savunulabilir."
+  },
+  {
+   "parti": 9,
+   "id": "G48",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "G47 ile aynı cümle ve aynı değerlendirme. 4865/13 '(Mülga: 2/7/2018 - KHK/703/117 md.)'. Madde atfı için yollama yok, ama 703 geçici m.16'daki geçerlilik saklaması gerekçeye eklenmeli. Atıf dayanak maddesinde."
+  },
+  {
+   "parti": 9,
+   "id": "G218",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Teyit. 2012/2665 sayılı Karar m.1/1(c), '4954 sayılı Kanunun 24 üncü maddesi … hükümlerine göre istihdam edilen sözleşmeli personel'e ek ödeme öngörüyor; bu işleyen bir hüküm. 703 m.2: '4954 sayılı Türkiye Adalet Akademisi Kanunu yürürlükten kaldırılmıştır.' Akademiyi yeniden kuran 34 sayılı CBK'nın m.16'sında (değiştirilen ve kaldırılan hükümler ile atıflar) 4954'e yapılan atıflar için yollama yok. 703 m.216 yalnız kurum atıflarını kapsıyor. 703 geçici m.16 BKK'nın geçerliliğini sürdürüyor ama atfı yönlendirmiyor."
+  },
+  {
+   "parti": 9,
+   "id": "G318",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Teyit. Yönetmelikte '506 Sayılı Sosyal Sigortalar Kanununun 3 üncü maddesinin II nci fıkrasının A bendi hükmü saklıdır' yazıyor. corpus/506.txt'de 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' var; 3 üncü madde bu aralıkta. 5510 m.104/1 (5754/62 ile değişik) 506'ya yapılan atıflardan 'sigortalılığa' ilişkin olanları 'bu Kanunun ilgili maddelerine yapılmış sayılır' diyerek yönlendiriyor. Yabancı sigortaya tabi yabancıların sigortalılık dışı kalması sigortalılık konusudur, yollamanın kapsamına giriyor."
+  },
+  {
+   "parti": 9,
+   "id": "G42",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte denetimi. corpus/4652.txt'de 'Madde 15 – (Mülga birinci fıkra: 27/3/2015-6638/37 md.) (Yeniden düzenleme:23/11/2022-7422/10 md.)' yazıyor; ardından gövde ve değişik ikinci fıkra geliyor. Madde yürürlükte. Atıf da dayanak maddesinde. Sahte kararı doğru."
+  },
+  {
+   "parti": 9,
+   "id": "G312",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte denetimi. corpus/474.txt'de 'Madde 3 [8] – a) 2 nci maddede yazılı Bakanlık…' başlığıyla madde mevcut ve mülga notu taşımıyor. Dipnot imi ayrıştırmayı bozmuş. Sahte kararı doğru."
+  },
+  {
+   "parti": 9,
+   "id": "G49",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte denetimi. 375 sayılı KHK ek m.12'deki atıf, 'k) 6/11/2003 tarihli ve 5000 sayılı Kanunun 26 ncı maddesinin birinci fıkrasının birinci cümlesi' gibi bentlerden oluşan bir yürürlükten kaldırma listesinde (a…l bentleri). Canlı atıf değil, sahte kararı doğru."
+  },
+  {
+   "parti": 9,
+   "id": "G317",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte denetimi. Yönetmelik satır 177'deki 'bu madde ve 6/A maddesi esaslarına göre' ifadesi, Yönetmeliğin kendi 'MADDE 6/A – (Ek:RG-27/12/2018-30638-C.K.-513/6 md.)' maddesini kastediyor. Hedef 506 sayılı Kanun değil; yanlış hedef. Sahte kararı doğru."
+  },
+  {
+   "parti": 10,
+   "id": "G319",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Tüzük m.43/A-7 görev hükmünde '506 sayılı ... 25., 57. ve 101 inci maddelerinde' atfı var. corpus/506.txt'de 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' yazıyor. 5510 m.104 malullük ve sosyal sigorta atıflarını 5510'a yönlendiriyor. Çürütülemedi. Not: Tüzüğün kendisinin 5510 sonrasında fiilen uygulanıp uygulanmadığı ayrıca bakılabilir. Metinde kaldırılma notu yok."
+  },
+  {
+   "parti": 10,
+   "id": "G320",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "G319 ile aynı cümle. 506 m.57, mülga 1-96 aralığında. 5510 m.104 lafzı malullük konusunu kapsıyor."
+  },
+  {
+   "parti": 10,
+   "id": "G321",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Aynı cümle. 506 m.101 'Madde 98 ilâ 140 - (Mülga: 31/5/2006-5510/106 md.)' aralığında; bu aralığı metinden doğruladım. Yollama 5510 m.104."
+  },
+  {
+   "parti": 10,
+   "id": "G322",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "m.43/A-8 '506 sayılı ... 12 nci maddesinin (F) bendine göre' yurt dışı tedavi itirazlarına atıf yapıyor. Hedef 12. madde; bent harfi yalnız alt birimi gösteriyor, ayrıştırma hatası yok. Madde mülga 1-96 aralığında. 5510 m.104 sağlık hizmetleri atıflarını kapsıyor."
+  },
+  {
+   "parti": 10,
+   "id": "G323",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "m.67 bir yürürlük maddesi ve tüzüğün dayanağını kaydediyor: '506 sayılı ... 135 inci maddesinin (A) bendine dayanılarak düzenlenen ve Danıştayca incelenen'. 506 m.135, 98-140 mülga aralığında. TALIMAT_EK dayanak maddesinin 'dayanak' notuyla gerçek sayılmasına izin veriyor ve neden alanı bunu belirtiyor. Ancak bu atıf tarihsel kayıt niteliğine en yakın kayıt; sahte de sayılabilir. 5510 m.104 tüzük çıkarma yetkisini kapsamıyor, bu yüzden 'yollamasız' doğru."
+  },
+  {
+   "parti": 10,
+   "id": "G50",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "belirsiz",
+   "gerekce": "Yönetmelik m.17 '5084 sayılı Kanunun 5 inci maddesinin dördüncü fıkrasında belirtilen 5 yıllık süre'ye atıf yapıyor, 5084 m.5 de 5838/32 ile mülga. Öte yandan 5084 geçici m.3 'Mülga 5 inci madde kapsamında bedelsiz irtifak hakkı tesis edilen veya kullanma izni verilen taşınmazlar hakkında söz konusu hükümlerin uygulanmasına devam edilir' diyor. Yönetmelik yalnız bu geçiş kapsamındaki taşınmazlara uygulanıyor. Bu nedenle atfın gösterdiği 5 yıllık süre hükmü kanunen işlemeye devam ediyor ve atıf ölü sayılmaz. Bu geçiş-kalıbı (TALIMAT sahte kalıp 5'e yakın) yüzünden 'gerçek yollamasız' güçlü değil. Belirsiz ya da sahte demek daha doğru."
+  },
+  {
+   "parti": 10,
+   "id": "G51",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Dayanak maddesi: 'Kanunun 5 inci maddesine istinaden hazırlanmıştır'. 5084 m.5 mülga, yeni hükme yollama yok. Dayanak notu neden alanında açıkça yazılmış. Ancak geçici m.3 mülga 5. maddenin geçiş kapsamında uygulanmasını sürdürdüğü için yönetmelik o kapsamda dayanaksız kalmış sayılmayabilir. Gerekçe alanında bu belirtildi; karar zayıf ama kabul edilebilir."
+  },
+  {
+   "parti": 10,
+   "id": "G324",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "430 sayılı KHK m.6 metninde 'Türk Ceza Kanununun 490 ıncı maddesindeki süre içinde' ibaresi var. 1990 tarihli metin 765 sayılı TCK'yı kastediyor; ayrıştırıcı hedefi yanlışlıkla 5237 diye çözmüş. Gerçek hedef 765 ve bu kanun 5252 m.12/1-b ile bütünüyle kaldırılmış. 5252 m.3/1 'Mevzuatta' yapılan yollamaları kapsıyor, KHK de bunun içinde. AYM iptali dipnot [2]'de doğrulandı. Madde 'olağanüstü halin devamı süresince' bağlamında olduğu için fiilen uygulanmıyor; bu bir zayıflık, çürütme değil."
+  },
+  {
+   "parti": 10,
+   "id": "G325",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Aynı m.6'nın son fıkrası: 'Türk Ceza Kanununun 481 inci maddesinin uygulandığı hallerde'. Hedef 765; G324 ile aynı değerlendirme."
+  },
+  {
+   "parti": 10,
+   "id": "G326",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "m.6/1: 'Türk Ceza Kanununun 480 inci maddesinde yazılı hakaret suçlarının'. Hedef 765 m.480; 5252 m.3/1 yollaması geçerli. G324'teki OHAL notu burada da geçerli."
+  },
+  {
+   "parti": 10,
+   "id": "G327",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Gıda Tüzüğü m.709 (Değişik: 21/3/1956) işleyen bir ceza yollaması ve 'Türk Ceza Kanununun 363, 396 ve 398 inci maddeleri'ni anıyor. Bu 765 sayılı TCK; m.709 mülga değil. 5252 m.3/1 'Mevzuatta ... yollamalar' tüzüğü de kapsıyor."
+  },
+  {
+   "parti": 10,
+   "id": "G328",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "G327 ile aynı cümle, 765 m.396."
+  },
+  {
+   "parti": 10,
+   "id": "G329",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "G327 ile aynı cümle, 765 m.398."
+  },
+  {
+   "parti": 10,
+   "id": "G330",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Genelev Tüzüğü m.103 işleyen bir hüküm ve mülga notu taşımıyor: 'Türk Ceza Kanununun 526 ncı maddesi gereğince kovuşturma yapılır'. 1961 tarihli metin 765'i kastediyor; yollama 5252 m.3/1."
+  },
+  {
+   "parti": 10,
+   "id": "G331",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Patlayıcı Maddeler Tüzüğü Ek Madde 1 (Ek: 4/5/1999 - 99/12746 K.) mülga değil. Mülga olanlar Geçici Madde 1 kayıtları. Bendi 'E - Türk Ceza Kanununun 403 ve 404 üncü maddelerinde yazılı suçların birinden mahkum olanlar' diyor. 1999'da yürürlükteki kanun 765; corpus/mulga/765.txt'de Madde 403 bulunuyor. Yollama 5252 m.3/1."
+  },
+  {
+   "parti": 10,
+   "id": "G332",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "G331 ile aynı bent, 765 m.404."
+  },
+  {
+   "parti": 10,
+   "id": "G333",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "155 sayılı Kanuna göre çıkarılan İşaretlerin Korunması Yönetmeliği m.11: 'tahrip edenler ayrıca Türk Ceza Kanunun 516 ncı maddesi uyarınca cezalandırılırlar'. Yönetmelikte mülga ya da kaldırma notu yok; 1971 metni 765'i kastediyor. Yollama 5252 m.3/1."
+  },
+  {
+   "parti": 10,
+   "id": "G219",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Yönetmelik m.1 (amaç), '5422 sayılı Kurumlar Vergisi Kanununun l4 üncü maddesinin 6 numaralı bendine' eklenen hükümlere dayanıyor. 5422, 5520 m.36 ile kaldırılmış. 5520 geçici m.1/5 'Diğer kanunlarla 5422 sayılı Kanuna yapılmış olan atıflar ... bu Kanuna yapılmış sayılır' diyor. Lafzın yalnız kanunları kapsaması çekincesi neden alanında yazılmış. Amaç maddesi yarı dayanak, yarı tarihsel nitelikte; yine de karar savunulabilir."
+  },
+  {
+   "parti": 10,
+   "id": "G52",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "375 sayılı KHK ek m.12'deki kaldırılan hükümler listesinin (l) bendi '5429 sayılı Kanunun 45 inci maddesinin birinci ve ikinci fıkraları' kaydını içeriyor. Kaynak, hedefi kaldıran hükmün kendisi; doğru."
+  },
+  {
+   "parti": 10,
+   "id": "G61",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "281 sayılı KHK m.9 yalnız bir işleme notu: '(8/6/1949 tarihli ve 5434 sayılı Kanunun 64 üncü maddesinin değiştirilmesiyle ilgili olup, yerine işlenmiştir.)' Değiştiren metin; canlı atıf değil."
+  },
+  {
+   "parti": 10,
+   "id": "G337",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "351 sayılı KHK m.1 de yalnız işleme notu: '5434 sayılı Kanunun değişik 122 nci maddesinin değiştirilmesiyle ilgili olup; yerine işlenmiştir'. Sahte."
+  },
+  {
+   "parti": 10,
+   "id": "G63",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "375 sayılı KHK m.26 da yalnız işleme notu: '5434 sayılı Kanunun 14 üncü maddesinin değiştirilmesi ile ilgili olup, yerine işlenmiştir'. Sahte."
+  },
+  {
+   "parti": 10,
+   "id": "G338",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Vazife Malullükleri Tüzüğü m.2 '5434 sayılı kanunun 45 inci maddesinin b, c, ç fıkralarına' atıf yapıyor; harfler fıkra/bent gösteriyor, hedef 45. madde. corpus/5434.txt'de 'Madde 44 ilâ 52 –' mülga başlığı var. 1599. satırdaki 'Madde 45' ise kanun sonundaki işlenemeyen ek hüküm bölümünde, bu yüzden numara yeniden kullanımı değil. 5510 m.104 vazife malullüğü atıflarını kapsıyor."
+  },
+  {
+   "parti": 10,
+   "id": "G339",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "m.2/4 '5434 sayılı kanunun 48 inci maddesi gereğince' atfı var; m.48, 44-52 mülga aralığında. 1622. satırdaki 'Ek Madde 48' başka bir madde ve karışıklık yaratmıyor. Yollama 5510 m.104."
+  },
+  {
+   "parti": 11,
+   "id": "G340",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "belirsiz",
+   "gerekce": "Kaynak (Tüzük 313653 m.6) yürürlük maddesidir: '5434 sayılı kanunun 51 inci maddesine dayanılarak tanzim ... edilmiş olan bu Tüzük hükümleri ... yürürlüğe girer'. Etkisini bir kez göstermiş tarihsel dayanak kaydı. 5434 m.44-52'nin 5510/106 ile mülgalığı doğru ('Madde 44 ilâ 52 – (Mülga: 31/5/2006-5510/106 md.)'), 5510 m.104 yollaması da var. Ancak 5510 geçici m.4, 2008 öncesi iştirakçiler için 'bu Kanunla yürürlükten kaldırılan hükümleri de dahil 5434 sayılı Kanun hükümlerine göre işlem yapılır' diyor. Yani mülga vazife malullüğü hükümleri bir grup için hâlâ uygulanıyor ve dayanak tümüyle kalkmış değil. Yürürlük maddesi ile saklılık birlikte düşünülünce 'gerçek bulgu' sayılması zayıf. En fazla dayanak notu düşülmüş bir kayıt olabilir."
+  },
+  {
+   "parti": 11,
+   "id": "G341",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "belirsiz",
+   "gerekce": "Atıf metinde doğru: Nizamname m.1, '5434 ... 52 nci maddesinde 6 derece olarak belirtilen vazife malûllüklerinin nevileri'. 5434 m.52 de 5510/106 ile mülga. Ne var ki 5510 geçici m.4'ün son fıkrası, 2008 öncesi iştirakçiler ile dul ve yetimleri hakkında mülga hükümler dahil 5434'e göre işlem yapılmasını öngörüyor. Üçüncü fıkra da '5434 sayılı Kanunun mülga hükümlerine göre vazife malullüğü aylığı bağlananlar'dan söz ediyor. Bu yüzden m.52'ye yapılan atıf eski iştirakçiler için hukuken işler durumda. Yeni sigortalılar için ise 5510 m.104 yollaması ve 5510 m.47 devreye giriyor. 'Mülgaya yapılmış ölü atıf' olarak kesin sınıflandırmak yanıltıcı olur. Kaldı ki 5510'da altı dereceli bir karşılık bulunmadığından yollamanın yöneldiği yer de belirsiz."
+  },
+  {
+   "parti": 11,
+   "id": "G342",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "belirsiz",
+   "gerekce": "G340 ile aynı durum. Nizamname m.2 bir yürürlük maddesi: '52 nci maddesi gereğince tanzim ve Devlet Şürasınca tetkik edilmiş olan bu Nizamname hükümleri ... yürürlüğe girer'. Etkisini bir kez göstermiş tarihsel dayanak kaydı. Mülgalık (5510/106) ve 5510 m.104 yollaması doğru. Fakat 5510 geçici m.4, mülga 5434 hükümlerini eski iştirakçiler için saklı tutuyor. Gerçek bulgu sayılacaksa nedende 'dayanak/yürürlük maddesi' ve geçici m.4 saklılığı açıkça yazılmalı."
+  },
+  {
+   "parti": 11,
+   "id": "G66",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Teyit edildi. Yönetmelik 85105 m.3(c) tanım hükmü canlı: '5434 sayılı Kanuna 1101 sayılı Kanunla eklenen Ek 5 inci maddenin son fıkrası'. 5434'te bu hüküm 'Ek Madde 11 – (7/2/1969 – 1101/1 md. İle gelen Ek 5 inci madde hükmü ...; Mülga: 31/5/2006-5510/106 md.)' olarak yer alıyor. 5510 m.106/8 listesinde de 'ek 11 inci maddesi' sayılıyor. Hedef numara yeniden kullanılmamış, bent veya fıkra karışıklığı yok. Atıf personel istihdam yetkisine ilişkin. 5510 m.104 ise yalnız emeklilik, malullük, iştirakçilik gibi haklara ilişkin atıfları yönlendiriyor, bu atfa uymuyor. Mülga Ek 5'in içeriği külliyatta okunamadığı için yollamanın tamamen dışlanması küçük bir belirsizlik taşıyor."
+  },
+  {
+   "parti": 11,
+   "id": "G220",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Teyit edildi, ama zayıf bir kayıt. Tüzük 611684 m.41 bir yürürlük ve dayanak maddesi ('67 nci maddesinin üçüncü fıkrasına dayanılarak hazırlanan ... bu Tüzük hükümleri ... yürürlüğe girer'), yani tarihsel kayıt. 5584, 6475 m.31(1) ile bütünüyle kaldırılmış. Aynı fıkrada 'Diğer mevzuatta 5584 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır' yollaması var. TALIMAT_EK'e uygun biçimde 'dayanak maddesi' notu düşülmüş."
+  },
+  {
+   "parti": 11,
+   "id": "G221",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Teyit edildi. Posta Tüzüğü 76156 m.184 bir yürürlük ve dayanak maddesi (tarihsel kayıt). 5584 mülga (6475/31), 6475 m.31(1) genel yollaması var. 'III numaralı bendi' bir bent işareti ama hedef zaten bütünüyle mülga bir kanun, bu yüzden sonucu etkilemiyor. Dayanak notu doğru."
+  },
+  {
+   "parti": 11,
+   "id": "G222",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Teyit edildi. Nizamname 48513 m.2 işleyen bir hüküm ('5590 sayılı kanunun 62 nci maddesinin (H) fıkrası gereğince ... Birliği vasıtasiyle de çıkartabilir'). '(H) fıkrası' bir bent işareti ama hedef bütünüyle mülga bir kanun. 5174 m.103 hem 5590'ı kaldırıyor hem de 'Diğer mevzuatla 8.3.1950 tarihli ve 5590 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır' diyor. Ayrıca not: Nizamname 'İktisat ve Ticaret Vekaleti'ni anıyor; TSG bugün TTK 6102 kapsamında düzenleniyor. Nizamname fiilen eskimiş olabilir, ama külliyatta yürürlükte görünüyor."
+  },
+  {
+   "parti": 11,
+   "id": "G223",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Teyit edildi. Personel Yönetmeliği 836620 m.1 bir amaç ve dayanak maddesi: 'Bu Yönetmelik 5590 sayılı Kanunun 2567 sayılı Kanunla değiştirilen 86 ncı maddesi gereğince'. 5590, 5174 m.103 ile kaldırılmış ve aynı madde genel yollama içeriyor. Dayanak notu düşülmüş."
+  },
+  {
+   "parti": 11,
+   "id": "G224",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Teyit edildi. Aynı yönetmeliğin m.34'ü işleyen bir hüküm: 'benzeri konular 5590 sayılı Kanunun 85 inci maddesi gereğince kuruluşların hazırlayacağı iç yönetmeliklerinde gösterilir'. Hedef kanun bütünüyle mülga (5174/103), 5174 m.103'te genel yollama var."
+  },
+  {
+   "parti": 11,
+   "id": "G225",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Teyit edildi. Sicil Yönetmeliği 946101 m.2 bir kapsam maddesi ve dayanak niteliği taşıyor: 'Bu Yönetmelik, 5590 sayılı Kanunun 2567 sayılı Kanunla değiştirilen 86 ncı maddesi gereğince ... kapsar'. 5590 mülga (5174/103), 5174 m.103'te yollama var. Dayanak notu düşülmüş."
+  },
+  {
+   "parti": 11,
+   "id": "G226",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Metin düzeyinde teyit edildi. KHK 430 m.6/2: 'fiillerin 15/7/1950 tarihli ve 5680 sayılı Basın Kanununun 3 üncü maddesinde belirtilen mevkuteler vasıtasıyla işlenmesi halinde'. 5187 m.30 '5680 sayılı Basın Kanunu yürürlükten kaldırılmıştır' diyor; 5187'de atıf yollaması yok. Çekince: KHK 430 bir olağanüstü hal KHK'sı ve m.6 yalnız OHAL bölgesindeki illerde uygulanıyor. AYM 1991/20 kararıyla bölge dışı yönünden iptal edilmiş, OHAL bölgesi de bugün yok. Aynı maddede mülga 765 sayılı TCK'ya (m.480, 490) da atıf var. Hüküm biçimsel olarak yürürlükte, fiilen ise uygulanmıyor. Bulgu raporunda bu not korunmalı."
+  },
+  {
+   "parti": 11,
+   "id": "G72",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Teyit edildi. Ek Ödeme Kararı m.1(c), ek ödemeyi '6004 sayılı Kanunun geçici 6 ncı maddesinin üçüncü fıkrası hükümlerine göre istihdam edilen sözleşmeli personele' bağlıyor. 6004'te 'GEÇİCİ MADDE 6- (Mülga: 2/7/2018-KHK-703/6 md.)' yazıyor. Hedef gerçekten geçici m.6, ek veya geçici madde karışıklığı yok. KHK 703 m.216 yalnız bakanlık ve kurum atıflarını yönlendiriyor. 1 sayılı CBK'da 6004 geçici m.6'ya karşılık gelen bir hüküm ya da madde yollaması bulamadım."
+  },
+  {
+   "parti": 11,
+   "id": "G75",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Teyit edildi. Yönetmelik 200611068 m.8 işleyen bir hüküm: '6200 sayılı Kanunun 1 inci ve 2 nci maddeleri ile DSİ'ye verilen görevler çerçevesinde'. 6200'de 'Madde 1- (Mülga: 2/7/2018 – KHK-703/69 md.)' ve 'Madde 2 – (Mülga: 2/7/2018 – KHK-703/69 md.)' yazıyor. KHK 703 m.216 yalnız kurum atıfları için. CB kararnamelerinde 'yapılan atıflar' içeren hükümler yalnız birim ve kurum atıflarına ilişkin; 6200 m.1-2'ye karşılık bir madde yollaması bulunamadı."
+  },
+  {
+   "parti": 11,
+   "id": "G346",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek, teyit edildi. KHK 375 geçici m.44'teki 'ek 26 ncı ve ek 27 nci maddeler' ifadesi KHK 375'in kendi maddeleridir: 'Ek Madde 26- (Ek: 2/7/2018 – KHK-703/178' ve 'Ek Madde 27-' mevcut. Hedef yanlışlıkla 5510 olarak çözülmüş."
+  },
+  {
+   "parti": 11,
+   "id": "G349",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek, teyit edildi. Yönetmelik 42485 'j) Kanun: 3/1/2002 tarihli ve 4733 sayılı Tütün,...' diye tanımlıyor. 4733'te '8/A- (Ek:30/11/2022-7423/5 md.)' mevcut. Hedef 6183 değil, 4733."
+  },
+  {
+   "parti": 11,
+   "id": "G350",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek, teyit edildi. Gemi Sicil Yönetmeliği 'g) Kanun: 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanununu' diye tanımlıyor. TTK 'MADDE 940 - (1) Her Türk gemisi Türk Bayrağı çeker.' hükmü yürürlükte. Cümledeki 6361, kiralamanın dayanağı olarak anılıyor; madde numarası 6102'ye ait."
+  },
+  {
+   "parti": 11,
+   "id": "G67",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek, teyit edildi. KHK 375 geçici m.15(a), 'Ek 12 nci maddenin ikinci fıkrasıyla 31/12/2011 tarihi itibarıyla yürürlükten kaldırılan' hükümlerin '31/12/2012 tarihine kadar' uygulanmasını öngörüyor. Bu, kaldıran düzenlemenin kendi bilinçli geçiş hükmü ve süresi de dolmuş. Sahte kalıp 5."
+  },
+  {
+   "parti": 12,
+   "id": "G91",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "KKY 40819 (Diyanet aday memur yönetmeliği) m. 32 işleyen bir ilişik kesme hükmü; '657 sayılı Kanunun 56 ncı ve 57 nci maddelerine göre' diyor. 657 m. 57 'Madde 57 – (Mülga: 23/1/2026 - 7573/2 md.)', m. 56 7573/1 ile değişik. 7573'te ya da 657'de genel yollama bulunamadı. Not: m. 57'nin konusu yeni m. 56'ya katılmış görünüyor; atıf anlamca m. 56 ile karşılanıyor, ama 57'ye yapılan atıf karşılıksız kalıyor. Karar doğru."
+  },
+  {
+   "parti": 12,
+   "id": "G92",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Tarım Reformu GM Teftiş Kurulu Tüzüğü m. 32, denetleme raporunu '657 sayılı Devlet Memurları Kanununun 110 uncu maddesinde öngörülen' rapor diye tanımlıyor. 657 m. 110 6111/117 ile mülga. 657 Geçici 36 bir yollama değil, yalnız eski sicillerin saklanmasına dair bir geçiş hükmü. Yollama yok. Not: Tüzüğün ait olduğu Genel Müdürlük fiilen kapatılmış olabilir; külliyatta yürürlükte göründüğü için bulgu geçerli."
+  },
+  {
+   "parti": 12,
+   "id": "G93",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Devlet Memurlarının Tedavi Yardımı ve Cenaze Giderleri Yönetmeliğinde doğum giderlerini düzenleyen hüküm '657 sayılı ... Kanununun 207 nci maddesi gereğince yapılan doğum yardımından başka' diyor. 657 m. 207 6637/23 ile mülga. Külliyattaki 6637 metninde ve 657'de 'atıflar ... yapılmış sayılır' türünden bir hüküm yok. Atıf betimleyici nitelikte, ama hükmün içinde ve karşılıksız. Karar doğru."
+  },
+  {
+   "parti": 12,
+   "id": "G94",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Oda/Borsa Personel Yönetmeliği, ilaç bedellerinde '657 m. 209'a 2771 ile eklenen fıkra uygulanır' diyor. 657 m. 209 5510/106 ile mülga. 5510 m. 104'ü okudum: yalnız 506, 1479, 2925, 2926 ve 5434'e yapılan atıfları kapsıyor, 657'yi kapsamıyor. Yollama yok. Karar doğru."
+  },
+  {
+   "parti": 12,
+   "id": "G229",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Ateşli Silahlar Yönetmeliği (91/1779) m. 8 canlı bir izin hükmü ve '6762 sayılı Türk Ticaret Kanununun 1467 nci maddesindeki yetkileri bulunan gemi kaptanlarına' diyor. corpus/mulga/6762.txt m. 1467'ye göre kaptan disiplin amiridir. 6762 bütünüyle 6102 m. 1533 ile mülga. 6103 m. 7 birebir doğru alıntılanmış. Uyarı: 6102'de kaptanın disiplin yetkisini karşılayan bir hüküm bulamadım ('disiplin amiri' ve 'inzibat' aramaları boş döndü). Bu durumda yollamanın ikinci cümlesi işler (hâkim TMK m. 1'i uygular); yollama somut bir maddeye çözülmüyor. Raporda bu belirtilmeli."
+  },
+  {
+   "parti": 12,
+   "id": "G230",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Zirai Mücadele İlaç ve Aletleri Nizamnamesi m. 19 işleyen bir izin hükmü ve '6968 sayılı kanunun 39 uncu maddesi hükümleri nazara alınarak' diyor. 5996 m. 47/4 6968'i kaldırıyor; m. 48/3 'Mevzuatta bu Kanun ile yürürlükten kaldırılan kanunlara yapılan atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır' diyor (birebir doğrulandı). 5996 ayrıca 6968'e dayanılarak çıkarılmış mevzuatın aykırı olmayan hükümlerinin uygulanmasını sürdürüyor. 6968'in metni corpus/mulga'da yok; m. 39'un içeriği doğrulanamadı, ama karar bundan etkilenmiyor."
+  },
+  {
+   "parti": 12,
+   "id": "G231",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "sahte",
+   "gerekce": "Kaynak m. 72, nizamnamenin yürürlük maddesi: '6968 sayılı ... 40 ncı ve 64 ncü maddelerine göre tanzim ve Şürayı Devletçe tetkik edilmiş bulunan bu Nizamname hükümleri, Resmi Gazete ile neşri tarihinden itibaren mer'iyete girer.' Atıf, hazırlanma dayanağını anlatan tarihsel bir kayıt. Yürürlüğe giriş 1959'da bir kez işlemiş, işleyen bir hüküm değil. Mülgalık (5996/47-4) ve yollama (5996/48-3) doğru, ama canlı atıf sayılmamalı. Proje dayanak kayıtlarını sayacaksa en fazla 'gercek_yollamali (dayanak/yürürlük kaydı)' olabilir."
+  },
+  {
+   "parti": 12,
+   "id": "G232",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "sahte",
+   "gerekce": "G231 ile aynı kalıp. Tüzük m. 13, '6968 sayılı kanunun 47 nci maddesine dayanılarak hazırlanmış ve Danıştay'ca incelenmiş olan bu Tüzük hükümleri ... yayımı tarihinde yürürlüğe girer' diyor. Bu, 1963'te işlemiş bir yürürlük maddesindeki tarihsel dayanak anlatımı, işleyen bir hüküm değil. Mülgalık ve yollama alıntıları doğru. Dayanak kayıtları sayılacaksa ancak açık bir 'dayanak/yürürlük kaydı' notuyla gerçek sayılabilir."
+  },
+  {
+   "parti": 12,
+   "id": "G352",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek. TMSF Teşkilat Yönetmeliği m. 4'te 'ç) Kanun: ... 5411 sayılı Bankacılık' tanımı var; m. 20'deki 'Kanunun 132 ve 134 üncü maddeleri' 5411'i gösteriyor. 5411 m. 134 yürürlükte. 6758 yanlış hedef. Sahte doğru."
+  },
+  {
+   "parti": 12,
+   "id": "G96",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek. KHK 375 Geçici 15/a, 31/12/2011 itibarıyla kaldırılan hükümlerin (6831 m. 71'in son fıkrası dahil) 31/12/2012'ye kadar uygulanmasını öngören süreli bir geçiş hükmü. Süre dolmuş, atıf tarihsel. Sahte doğru (G97 için de aynı)."
+  },
+  {
+   "parti": 12,
+   "id": "G90",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek. KHK 375 m. 29'un metni yalnız '(... 657 sayılı Kanunun Ek Geçici 7 nci maddesinin değiştirilmesi ile ilgili olup, yerine işlenmiştir.)' notundan ibaret. Bu bir değişiklik kaydı, canlı atıf değil. Sahte doğru."
+  },
+  {
+   "parti": 12,
+   "id": "G88",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek. KHK 241 m. 40 bir kaldırma listesi: 'a) 657 sayılı Devlet Memurları Kanununun Ek Geçici 7 nci maddesinin son fıkrası,'. Bu, kaldıran hükmün kendisi. Sahte doğru."
+  },
+  {
+   "parti": 13,
+   "id": "G233",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "TUZUK/63346_5 m.46/2 metinden okundu: '...haber vermiyenler hakkında 6968 sayılı kanunun 17 nci maddesi hükümleri uygulanır.' İşleyen yaptırım hükmü; kaldırma ya da geçiş maddesi değil. 6968 bütünüyle 5996 m.47/4 ile kaldırılmış. 5996 m.48/3'teki genel yollama birebir doğru. Çürütülemedi."
+  },
+  {
+   "parti": 13,
+   "id": "G234",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Tüzük m.50 son cümlesi metinden okundu: '...almıyanlar hakkında 6968 sayılı Kanunun 19 uncu maddesi hükmü uygulanır.' Canlı hüküm. Kaldıran hüküm 5996 m.47/4, yollama 5996 m.48/3; ikisi de doğrulandı."
+  },
+  {
+   "parti": 13,
+   "id": "G235",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "m.59 bir yürürlük maddesi; dayanak olarak 6968 m.15 ve 64'ü gösteriyor. TALIMAT_EK'e göre dayanak maddesi kaydı 'gercek' sayılabilir ve neden alanı bunu açıkça belirtiyor. 5996 m.48/3 ile geçici m.1/1'deki sürdürme hükmü doğrulandı. Tutarlılık notu: aynı partide yürürlük maddesindeki usul kayıtları (G244-G248) sahte sayıldı. Ana oturum dayanak kayıtlarını ayrı bir alt küme olarak saymalı."
+  },
+  {
+   "parti": 13,
+   "id": "G238",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "2003/5960 sayılı Tüzük m.48 yürürlükte ve işleyen hüküm: '818 sayılı Borçlar Kanununun 225 inci maddesindeki özel ihtiyari artırma usulü uygulanır.' 818 bütünüyle 6098 m.647 ile kaldırılmış. 6101 m.8/1 'Diğer mevzuatta' yapılan yollamaları kapsıyor; alıntı birebir doğru. Tüzüğün kendisi mülga değil; m.58 yalnız 6/5100 sayılı Tüzüğü kaldırıyor."
+  },
+  {
+   "parti": 13,
+   "id": "G241",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "TUZUK/71564_5 m.2/2 metinden okundu: işleyen saklama hükmü, 832 m.38 son fıkraya atıf yapıyor. 832 (geçici m.11 hariç) 6085 m.82/1-a ile kaldırılmış. 6085 geçici m.3/5 yalnız 'Diğer kanunlarda 832 sayılı Kanuna yapılan atıflar' diyor; tüzüğü lafzen kapsamıyor. Kıyasen uygulanabileceği tartışılabilir ama yollamasız sınıflaması savunulabilir. Ayrıca 6085 m.82/1-c istisnai denetim usullerini de kaldırdığı için atfın konusu da düşmüş olabilir."
+  },
+  {
+   "parti": 13,
+   "id": "G242",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Tüzük m.3 son fıkrası canlı hüküm: '832 sayılı Sayıştay Kanununun 38 inci maddesi gereğince düzenlenecek yönetmelikte...' 832 6085 m.82/1-a ile mülga. 6085 geçici m.3/5 yalnız kanunlardaki atıfları kapsıyor. G241 ile aynı değerlendirme geçerli."
+  },
+  {
+   "parti": 13,
+   "id": "G243",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "m.5 bir yürürlük maddesi; dayanak olarak 832 m.102'yi gösteriyor. Neden alanı 'dayanak maddesi' diye açıkça belirtiyor; TALIMAT_EK buna izin veriyor. Kaldıran hüküm doğrulandı: 6085 m.82/1-a. Yollama yok. G235 için yazılan tutarlılık notu burada da geçerli: tarihsel kayıt olarak sahte de sayılabilir."
+  },
+  {
+   "parti": 13,
+   "id": "G250",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Kamu Konutları Yönetmeliği m.35/1 (Değişik: 2011/2164 K.) yürürlükte ve işleyen hüküm: 178 sayılı KHK m.13/e uyarınca Milli Emlak Genel Müdürlüğünce yönetilir. 178 703 m.13 ile kaldırılmış (birebir doğrulandı). 703 m.216 yalnız bakanlık ve kuruma yapılan atıfları yönlendiriyor. 703 ve CB kararnamelerinde 178'e norm atfı için genel bir yollama bulunamadı."
+  },
+  {
+   "parti": 13,
+   "id": "G251",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Yönetmelik m.6/2 metinden okundu: '178 sayılı ... Kararnamenin 13 üncü maddesinin (d) bendi ile 1050 sayılı Muhasebei Umumiye Kanununun 23 üncü maddesi uyarınca' tahsis. Canlı hüküm; 178 703 m.13 ile mülga, yollama yok. Gözden kaçmış olası ek bulgu: aynı cümledeki 1050 sayılı Kanun da 5018 ile kaldırılmıştır; bu ayrı bir aday olarak bakılmaya değer."
+  },
+  {
+   "parti": 13,
+   "id": "G252",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "YONETMELIK/859898_5 m.2 saf dayanak maddesi: '189 Sayılı Kanun Hükmünde Kararnamenin 15 inci maddesi uyarınca hazırlanmıştır.' 189 703 m.58 ile kaldırılmış (doğrulandı). CB kararnamelerinde '189 sayılı' geçen yerler 189 sayılı Cumhurbaşkanı Kararnamesine ait; KHK 189 için yollama bulunamadı. Dayanak kaydı olduğu neden alanında belirtilmiş, sınıflama kabul edilebilir."
+  },
+  {
+   "parti": 13,
+   "id": "G253",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "375 sayılı KHK ek m.6 (Ek: 5793/23) yürürlükte; '190 sayılı ... Kararnamenin 2 nci maddesi kapsamına giren' kurumlara atıf yapıyor. 190 703 geçici m.9/1 ile kaldırılmış. 2 sayılı CBK m.15/1 'Diğer mevzuatta' 190'a yapılan atıfları CBK'ye yönlendiriyor; alıntı birebir doğru."
+  },
+  {
+   "parti": 13,
+   "id": "G254",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "375 sayılı KHK ek m.7/1 (Ek: 5917/28) canlı hüküm; 190 m.2'de belirtilen idarelere atıf yapıyor. Kaldıran hüküm ve 2 sayılı CBK m.15/1 doğrulandı. Ek m.7 mülga değil; [26] dipnotu yalnız yürürlük tarihi notu."
+  },
+  {
+   "parti": 13,
+   "id": "G236",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte kontrolü. 6/5100 sayılı Tüzük 2003/5960 m.58 ile kaldırılmış. Geçici m.1 yalnız miras hükümlerini önceki ölümler için sürdürüyor. m.12 vesayete ilişkin (6972'nin uygulanması bölümü), dolayısıyla canlı değil. Sahte kararı doğru."
+  },
+  {
+   "parti": 13,
+   "id": "G237",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte kontrolü. KKY/40459_5 geçici m.1/1 metinden okundu: hedef açıkça 'Mülga 2/7/2018 tarihli ve 702 sayılı ... Kararnamenin geçici 2 nci maddesinin sekizinci fıkrası' diye anılıyor. Bilinçli tarihsel geçiş atfı; sahte kararı doğru."
+  },
+  {
+   "parti": 13,
+   "id": "G244",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte kontrolü. YONETMELIK/836510_5 m.13 bir yürürlük maddesi: '832 sayılı Kanunun 105 inci maddesi uyarınca Sayıştayca da incelenmiş olan bu Yönetmelik...' Çıkarılış usulünün tarihsel kaydı; sahte kararı doğru. Gözden kaçmış olası ek bulgu: aynı yönetmeliğin 114. satırında işleyen bir hüküm var: '...sorumlulukları hakkında 832 sayılı Sayıştay Kanunu hükümleri saklıdır.' Mülga 832'ye genel atıf olduğu için ayrı bir aday olabilir."
+  },
+  {
+   "parti": 13,
+   "id": "G255",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele sahte kontrolü. 664 sayılı KHK geçici m.2/1 metinden okundu: 'yayımı tarihinden itibaren bir yıl süreyle 190 sayılı ... 9 uncu maddesinde yer alan sınırlama ile bağlı olmaksızın' yetki veriyor. Süresi 2012'de dolmuş bir geçiş hükmü; sahte kararı doğru."
+  },
+  {
+   "parti": 14,
+   "id": "G258",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "Metinden doğrulandı. 848029 sayılı Yönetmelik m. 2 bir dayanak maddesi ve 190 sayılı KHK'nin 6 ve 8 nci maddelerine dayanıyor. 703 sayılı KHK geçici m. 9/1, 190 sayılı KHK'yi bütünüyle kaldırıyor. 2 sayılı CBK m. 15 ('Atıflar') 190 sayılı KHK'ye yapılan atıfları bu Kararnameye yönlendiriyor. Dayanak maddesi olduğu için tarihsel kayıt sayılabilir; ilk okuyucu bunu nedende zaten belirtmiş."
+  },
+  {
+   "parti": 14,
+   "id": "G260",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "1025 sayılı CB Yönetmeliği (2019) m. 3/c, 'Kurum' tanımını 'Mülga ... 217 sayılı ... KHK'nin 2 nci maddesi' ile yapıyor. 217 sayılı KHK, 703 m. 123 ile kalktı. 375 sayılı KHK geçici m. 30 metni birebir doğrulandı. Not: atıf bilinçli yapılmış (metin 'Mülga' diyor) ve geçici m. 30 ile hukuken işliyor, yani bir kusur değil. Kalıp 5'e (bilinçli atıf) yakın, bu yüzden ana oturum isterse sahteye çevirebilir. Mevcut sınıflandırma ölçütüne göre gercek_yollamali kabul edilebilir."
+  },
+  {
+   "parti": 14,
+   "id": "G261",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "715754 sayılı Esaslar m. 9 (2018/11809 ile değişik) yürürlükte bir izin hükmü ve '217 sayılı ... 2 nci maddesinde belirtilen kurumlar'a atıf yapıyor. 217 sayılı KHK mülga; yollama olarak 375 sayılı KHK geçici m. 30 var. Çürütülemedi."
+  },
+  {
+   "parti": 14,
+   "id": "G262",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "715754 ek m. 9'daki özelleştirme personeline atama teklifi fıkrası (dipnot [41]) süregelen bir usul hükmü. Atamalar '217 sayılı ... 2 nci maddesinin (a), (b) ve (e) bentlerinde sayılan' kurumlara yapılıyor. Bent harfleri burada maddenin içindeki bentleri gösteriyor, ayrı bir madde numarası sanılmamış; hedef 217 m. 2 doğru. Yollama 375 geçici m. 30."
+  },
+  {
+   "parti": 14,
+   "id": "G265",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "sahte",
+   "gerekce": "KKY 40858 m. 6/7 atfı açıkça '375 sayılı Kanun Hükmünde Kararnamenin geçici 30 uncu maddesine göre yapılan atıflar bakımından uygulanmasına devam olunan mülga 217 sayılı ... 2 nci maddesi' biçiminde kuruyor. Yani saklama hükmünü kendisi anan, bilinçli ve doğru kurulmuş bir atıf. Ortada güncellenmemiş eski bir atıf yok (kalıp 5). Teknik ölçüte göre gercek_yollamali da savunulabilir, ama burada bir kusur yok."
+  },
+  {
+   "parti": 14,
+   "id": "G266",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "8610982 sayılı Tüzük m. 28/2, görevlendirilen personelin aylıksız izinli sayılmasını '217 sayılı Kanun Hükmünde Kararnamenin 2 nci maddesi kapsamına giren' kurumlarda çalışmaya bağlıyor. Hüküm işleyen bir hüküm, hedef mülga, yollama 375 geçici m. 30. Çürütülemedi."
+  },
+  {
+   "parti": 14,
+   "id": "G267",
+   "ilk_karar": "gercek_yollamali",
+   "ikinci_karar": "gercek_yollamali",
+   "gerekce": "836620 sayılı TOBB personel yönetmeliğinde yükselme için gereken hizmet süresi hesaplanırken '217 sayılı Kanun Hükmünde Kararnamenin 2 nci maddesine tabi kurumlar' sayılıyor. Hüküm işleyen bir hüküm, hedef mülga, yollama 375 geçici m. 30. Çürütülemedi."
+  },
+  {
+   "parti": 14,
+   "id": "G147",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "20112512 sayılı Yönetmelik m. 2 bir dayanak maddesi ve 633 sayılı KHK m. 11'e dayanıyor. 633 m. 11 '(Mülga: 2/7/2018-KHK-703/3 md.)'. 633'ün kendi atıf maddesi (m. 35) de mülga. 703 m. 216 yalnız bakanlık ve kurum atıflarını yönlendiriyor, madde atfı için yollama bulunamadı. Bunu kendim de doğruladım. Dayanak maddesi olduğu için tarihsel kayıt niteliği de taşıyor."
+  },
+  {
+   "parti": 14,
+   "id": "G263",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek. 375 ek m. 12'deki a-ü bentleri yürürlükten kaldırılan hükümlerin listesi ('s) 217 sayılı ... ek 1 inci maddesi'). Atıf canlı değil, kalıp 4 doğru."
+  },
+  {
+   "parti": 14,
+   "id": "G128",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek. Fıkranın önceki cümlesi '969 sayılı Kanunun 3 üncü maddesinin son fıkrası'nı anıyor ve üretimi teşvik primi de 969 m. 3'e ait. 'Anılan 3 üncü madde' bu nedenle 969 m. 3; hedef yanlış çözülmüş (kalıp 3)."
+  },
+  {
+   "parti": 14,
+   "id": "G102",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek. 233 sayılı KHK m. 64 yürürlük maddesi ve 46 ncı maddenin ceza hükümlerinin yürürlük tarihini belirliyor. m. 46, AYM'nin E. 1988/5, K. 1988/55 sayılı kararıyla iptal edilmiş. Tükenmiş bir tarihsel hüküm, canlı atıf değil."
+  },
+  {
+   "parti": 14,
+   "id": "G363",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele örnek. Cümlede '2 sayılı KHK ile değişik' ifadesi 657 m. 2'nin değişiklik notu. Asıl atıf '657 sayılı Kanunun ... aynı Kanunun 2670 sayılı Kanunla değişik 72 nci maddesi'ne yapılıyor. Hedef 2 sayılı KHK değil 657 sayılı Kanun; yanlış hedef (kalıp 3) doğru."
+  },
+  {
+   "parti": 15,
+   "id": "G159",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "belirsiz",
+   "gerekce": "Mülgalık doğru: 663 sayılı KHK'nin 1326. satırında 'GEÇİCİ MADDE 13- (Ek: 2/1/2014-6514/8 md; Mülga: 2/7/2018-KHK-703/25 md.)' yazıyor. KHK 703 m. 216 ve geçici maddelerdeki yollamalar yalnız kurumlara ve kadro unvanlarına ilişkin; bu atıf için yollama yok. Ancak 375 geçici 11'in son fıkrası, '663 sayılı KHK'nin geçici 13 üncü maddesi kapsamında yer alan Araştırmacı kadrosunda bulunanlar' diye 2014'te o geçiş hükmüyle atanmış kişileri sayıyor. Yani tükenmiş bir geçiş hükmüne dayanarak kişileri tanımlıyor. Geçiş hükmünün kaldırılması, o hükümle kazanılmış statüyü ortadan kaldırmaz ve atıf bu kişileri hâlâ belirleyebilir. Bu, sahte kalıplarından 5'e (bilinçli tarihsel/geçiş atfı) yakın. Hükmün işlerliği bozulmadığı için gerçek bulgu saymak tartışmalı; belirsiz öneriyorum, sahteye yakın."
+  },
+  {
+   "parti": 15,
+   "id": "G162",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Tüzük 5984 m. 39/2 metinden doğrulandı: 'Tedaviyi üzerine alan tabibin 27 nci maddede yazılı ihtisas şartlarını haiz olması...' Hedef, 'Hususi muayene' başlığı altındaki 'Madde 27 – 31 - (Mülga 31.1.1973 - 7/5786)'. Aynı BKK, m. 40'ı değiştirip özel tabibin deri ve zührevi hastalıklar uzmanı olmasını şart koşuyor. Bu yeni şart içerik olarak 27'nin yerini alıyor, ancak m. 39'daki atfı yönlendiren biçimsel bir yollama yok. Tüzük metninde bütünüyle kaldırıldığına dair bir not da yok. Gerçek bulgu doğru."
+  },
+  {
+   "parti": 15,
+   "id": "G163",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "m. 41 değiştirilmemiş, işleyen bir hüküm: 'bu Tüzüğün 27 ve 38 inci maddeleri hükümlerinin uygulanıp uygulanmıyacağı' komisyonca kararlaştırılır. m. 38 yürürlükte, ama m. 27 ('Madde 27 – 31 - (Mülga 31.1.1973 - 7/5786)') mülga. Bu durum atfın 27'ye ilişkin kısmını boşa düşürüyor. Bent/fıkra karışıklığı, yanlış hedef ya da yollama bulunmadı."
+  },
+  {
+   "parti": 15,
+   "id": "G164",
+   "ilk_karar": "gercek_yollamasiz",
+   "ikinci_karar": "gercek_yollamasiz",
+   "gerekce": "Yönetmelik 76913 m. 45/2'de cenaze giderleri için canlı atıf var: 'bu Yönetmeliğin 5 inci maddesine dayanılarak tedavi görmek üzere yurt dışına gönderilmiş'. Hedef, 'Yurt içinde tedavinin mümkün olmaması hali' başlıklı 'Madde 5 – (Mülga: 9/7/1999 - 99/13144 K.)'. Yönetmelikte yurt dışına tedaviye göndermeyi düzenleyen başka bir madde bulunmadı. 'Ek Madde 1' yalnız ücret sınırlamasıyla ilgili. Atfı yönlendiren bir yollama da yok. m. 45'in [2] dipnotu yalnız 'aile yardımı ödeneğine müstahak' ibaresiyle ilgili. Gerçek bulgu doğru."
+  },
+  {
+   "parti": 15,
+   "id": "G153",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele kontrol. 652 Ek 5 metni '6114 sayılı Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığının Teşkilat ve Görevleri Hakkında Kanunun 7 nci maddesinin ...' diye başlıyor ve 9/10 numaraları 6114'e ait. Hedef yanlış çözülmüş, sahte doğru."
+  },
+  {
+   "parti": 15,
+   "id": "G160",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele kontrol. Cümle 663'teki yürürlükten kaldırma listesinin (g) bendi: '209 sayılı ... Döner Sermaye Hakkında Kanunun 7 nci, 8 inci, 9 uncu ve 11 inci maddeleri ile 12 nci maddesinin ikinci fıkrası ile ek 4 üncü maddesi, ... yürürlükten k[aldırılmıştır]'. Hem kaldırma listesi hem de hedef 209; sahte doğru."
+  },
+  {
+   "parti": 15,
+   "id": "G161",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele kontrol. 663 m. 57 'MADDE 57- (Mülga: 2/7/2018-KHK-703/25 md.) (Yeniden düzenleme: 21/7/2025-7557/25 md.)' olarak bugün yürürlükte ve ruhsatlandırma ve belge ücretlerini düzenliyor. Bu, lisans yönetmeliğinin dayanak konusuyla uyumlu. Numara benzer içerikle sürdüğü için sahte (kalıp 6). Not: 2018-2025 arasında dayanak boşluğu vardı, ancak bugün gerçek bir bulgu değil."
+  },
+  {
+   "parti": 15,
+   "id": "G165",
+   "ilk_karar": "sahte",
+   "ikinci_karar": "sahte",
+   "gerekce": "Rastgele kontrol. Yönetmelik 836181 'Geçici Madde 2' yönetmeliğin yürürlüğe girdiği tarihteki personeli ve kadroların alınmasını izleyen 4 aylık süreyi düzenliyor. Hedef m. 8 ve m. 14 '(Mülga: 29/9/2006-2006/11076 K.)', ama kaynak, uygulaması tükenmiş bir geçiş hükmü (kalıp 5). Sahte doğru. Aynı gerekçe G166-G171 için de geçerli."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="338" viewBox="0 0 880 338" role="img">
+<rect x="0.5" y="0.5" width="879" height="337" rx="12" fill="#151b23" stroke="#30363d"/>
+<text x="24.0" y="36.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">Kanıt nasıl işliyor</text>
+<text x="24.0" y="56.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="start">Teorem, metindeki mülgalık işaretini Lean çekirdeğine hesaplatır. Yanlış iddia derlenmez.</text>
+<rect x="24.0" y="76.0" width="190.0" height="70.0" rx="9" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="119.0" y="106.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="middle">mevzuat.gov.tr</text>
+<text x="119.0" y="126.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#9198a1" text-anchor="middle">kanun metni</text>
+<path d="M223.0,105.0 l6,6 l-6,6" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="238.0" y="76.0" width="190.0" height="70.0" rx="9" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="333.0" y="106.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="middle">Python</text>
+<text x="333.0" y="126.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#9198a1" text-anchor="middle">başlıklar ve (Mülga …) notları</text>
+<path d="M437.0,105.0 l6,6 l-6,6" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="452.0" y="76.0" width="190.0" height="70.0" rx="9" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="547.0" y="106.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="middle">Lean verisi</text>
+<text x="547.0" y="126.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#9198a1" text-anchor="middle">Kanun, Madde, mülga bayrağı</text>
+<path d="M651.0,105.0 l6,6 l-6,6" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="666.0" y="76.0" width="190.0" height="70.0" rx="9" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="761.0" y="106.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="middle">Lean çekirdeği</text>
+<text x="761.0" y="126.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#9198a1" text-anchor="middle">sonuc t ⟨id, madde⟩ hesaplanır</text>
+<rect x="24.0" y="172.0" width="408.0" height="138.0" rx="9" fill="#0d1117" stroke="#3fb950" stroke-width="1.6"/>
+<text x="40.0" y="200.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#3fb950" text-anchor="start">Doğru iddia: derlenir</text>
+<rect x="36.0" y="212.0" width="384.0" height="52.0" rx="6" fill="#0d1117"/>
+<text x="46.0" y="232.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">theorem a001_5774_1005_2 :</text>
+<text x="46.0" y="250.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.2" font-weight="400" fill="#e6edf3" text-anchor="start">  sonuc t_1005 ⟨1, 200⟩ = .maddeMulga := by decide +kernel</text>
+<text x="40.0" y="284.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#9198a1" text-anchor="start">5774 m. 8 → 1005 m. 2, 6495/102 ile mülga</text>
+<rect x="448.0" y="172.0" width="408.0" height="138.0" rx="9" fill="#0d1117" stroke="#f85149" stroke-width="1.6"/>
+<text x="464.0" y="200.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f85149" text-anchor="start">Yanlış iddia: Lean reddeder</text>
+<rect x="460.0" y="212.0" width="384.0" height="52.0" rx="6" fill="#0d1117"/>
+<text x="470.0" y="232.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">theorem neg1 :  -- 5510 m. 1 yürürlükte</text>
+<text x="470.0" y="250.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.2" font-weight="400" fill="#e6edf3" text-anchor="start">  sonuc t_5510 ⟨20, 100⟩ = .maddeMulga := by decide +kernel</text>
+<text x="464.0" y="280.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="400" fill="#f85149" text-anchor="start">error: Tactic `decide` proved that the proposition</text>
+<text x="464.0" y="296.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.9" font-weight="400" fill="#f85149" text-anchor="start">  sonuc t_5510 { id := 20, madde := 100 } = Sonuc.maddeMulga is false</text>
+</svg>

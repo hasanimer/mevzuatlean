@@ -1,0 +1,108 @@
+{
+ "aciklama": "13 Aralık 2026 okuma turu. scan.clean düzeltmesinden (gövdesi \\xa0 ile başlayan maddeler) sonra tarama_v2.py 36 yeni aday üretti (adaylar_v3.json, kimlik 1194-1229). Adaylar hedef kanuna göre sıralanıp ikiye bölündü ve results/dogrulama/TALIMAT.md ile iki alt ajana okutuldu. Her aday bir kez okundu; ikinci okuma yapılmadı.",
+ "tarih": "2026-12-13",
+ "ana_oturum": {
+  "arac": "Claude Code (masaüstü uygulaması)",
+  "model": "claude-opus-5-5"
+ },
+ "alt_ajan": {
+  "arac": "Claude Code alt ajanı (general-purpose)",
+  "model": "claude-opus-5-5",
+  "sayi": 2,
+  "paralel": true
+ },
+ "partiler": [
+  {
+   "parti": 30,
+   "girdi": "results/dogrulama/girdi_30.json",
+   "cikti": "results/dogrulama/cikti_30.json",
+   "aday": [
+    1194,
+    1195,
+    1196,
+    1197,
+    1198,
+    1199,
+    1200,
+    1201,
+    1202,
+    1203,
+    1204,
+    1205,
+    1206,
+    1207,
+    1208,
+    1209,
+    1210,
+    1211
+   ],
+   "karar_dagilimi": {
+    "gercek_yollamasiz": 10,
+    "sahte": 8
+   },
+   "gorev_metni": "You are a reader for the mevzuat-lean project at ~/Developer/mevzuat-lean (Turkish law: finding citations to repealed/nonexistent articles). Your instructions are the file results/dogrulama/TALIMAT.md — read it fully and follow it exactly (it is in Turkish; write your outputs in Turkish).\n\nYour batch: K = 30. Input: results/dogrulama/girdi_30.json (18 candidates, ids in the 1194-1229 range). Output: results/dogrulama/cikti_30.json — one object per candidate, exact format in TALIMAT.md. Quotes must be copied VERBATIM from the law texts in corpus/ (corpus/<no>.txt; repealed whole laws in corpus/mulga/<no>.txt). Note: a mülgalık quote (alinti_mulga) for a real finding must contain the repeal wording itself (e.g. \"Mülga\", \"İptal\", \"yürürlükten kaldırılmıştır\"); a fragment without the repeal verb is rejected by the code. Do not invent dates, article numbers or quotes; if you cannot verify, use \"belirsiz\".\n\nBefore finishing you MUST run `python3 scripts/kanit_kontrol.py results/dogrulama/cikti_30.json` and fix every reported quote until it reports zero problems.\n\nRules: write ONLY results/dogrulama/cikti_30.json. Do not edit any other file, do not commit, do not install anything. Network only as TALIMAT.md allows (mevzuat.gov.tr for a repealed law missing from corpus/mulga, ≥1 s between requests, few requests); prefer the local corpus. Another reader is handling girdi_31.json in parallel — do not touch it.\n\nFinal report (Turkish, short): counts per karar, the kanit_kontrol result, and each real finding as id: kaynak → hedef."
+  },
+  {
+   "parti": 31,
+   "girdi": "results/dogrulama/girdi_31.json",
+   "cikti": "results/dogrulama/cikti_31.json",
+   "aday": [
+    1212,
+    1213,
+    1214,
+    1215,
+    1216,
+    1217,
+    1224,
+    1225,
+    1218,
+    1219,
+    1220,
+    1227,
+    1228,
+    1229,
+    1221,
+    1222,
+    1223,
+    1226
+   ],
+   "karar_dagilimi": {
+    "sahte": 10,
+    "gercek_yollamasiz": 5,
+    "gercek_yollamali": 3
+   },
+   "gorev_metni": "You are a reader for the mevzuat-lean project at ~/Developer/mevzuat-lean (Turkish law: finding citations to repealed/nonexistent articles). Your instructions are the file results/dogrulama/TALIMAT.md — read it fully and follow it exactly (it is in Turkish; write your outputs in Turkish).\n\nYour batch: K = 31. Input: results/dogrulama/girdi_31.json (18 candidates, ids in the 1194-1229 range). Output: results/dogrulama/cikti_31.json — one object per candidate, exact format in TALIMAT.md. Quotes must be copied VERBATIM from the law texts in corpus/ (corpus/<no>.txt; repealed whole laws in corpus/mulga/<no>.txt). Note: a mülgalık quote (alinti_mulga) for a real finding must contain the repeal wording itself (e.g. \"Mülga\", \"İptal\", \"yürürlükten kaldırılmıştır\"); a fragment without the repeal verb is rejected by the code. Do not invent dates, article numbers or quotes; if you cannot verify, use \"belirsiz\".\n\nBefore finishing you MUST run `python3 scripts/kanit_kontrol.py results/dogrulama/cikti_31.json` and fix every reported quote until it reports zero problems.\n\nRules: write ONLY results/dogrulama/cikti_31.json. Do not edit any other file, do not commit, do not install anything. Network only as TALIMAT.md allows (mevzuat.gov.tr for a repealed law missing from corpus/mulga, ≥1 s between requests, few requests); prefer the local corpus. Another reader is handling girdi_30.json in parallel — do not touch it.\n\nFinal report (Turkish, short): counts per karar, the kanit_kontrol result, and each real finding as id: kaynak → hedef."
+  }
+ ],
+ "kanit_kontrolu": {
+  "alt_ajan": "Her iki ajan scripts/kanit_kontrol.py ile sıfır sorunlu kayıt bildirdi.",
+  "ana_oturum": "Ana oturum aynı betiği iki çıktı dosyasında bağımsız çalıştırdı: sorunlu kayıt 0 (cikti_30: 10 gercek_yollamasiz, 8 sahte; cikti_31: 5 gercek_yollamasiz, 3 gercek_yollamali, 10 sahte).",
+  "kabul": "scripts/dogrulanan_uret.py 18 gerçek kararın 18ini kodla kabul etti; 17si Lean teoremi aldı (1195: atıf alıntısı hedef madde numarasını göstermiyor)."
+ },
+ "kabul_edilen": [
+  1194,
+  1195,
+  1196,
+  1197,
+  1198,
+  1202,
+  1203,
+  1204,
+  1205,
+  1208,
+  1219,
+  1220,
+  1222,
+  1224,
+  1225,
+  1227,
+  1228,
+  1229
+ ],
+ "notlar": [
+  "Okuyucuya 6455 sayılı Kanunun metni sunulmadı (külliyatta yoktu); yollama yalnız 1593 sayılı Kanunda arandı. Sonra yollama taraması için metin Resmî Gazete'den alındı (results/resmi_kaynak.json, kaldiran/6455) ve 1593 m. 183'ü kaldıran 6455 m. 89'da atıf cümlesi bulunmadı.",
+  "4551 ve 7118 sayılı kanunların metni yalnız taranmış Resmî Gazete arşivinde var; yollama taraması bu dört kayıtta (1202, 1203, 1205, 1219) 'okunamadi' durumundadır.",
+  "Kullanıcı 13 Aralık 2026'da 18 kaydın ana bulgu kümesine eklenmesine karar verdi (259 → 277).",
+  "Tam oturum dökümleri depoda değildir."
+ ]
+}

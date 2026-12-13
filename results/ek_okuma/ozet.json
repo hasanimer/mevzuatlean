@@ -1,0 +1,26 @@
+{
+ "aday": 256,
+ "okunan": 256,
+ "kabul": 91,
+ "red": 148,
+ "kaniti_tutmayan": 17,
+ "dagilim": {
+  "genis/belirsiz": 5,
+  "genis/gercek_yollamali": 63,
+  "genis/gercek_yollamasiz": 45,
+  "genis/sahte": 143
+ },
+ "iki_okumada_gercek": 81,
+ "gorus_ayriligi_kabulde": 10,
+ "gorus_ayriligi_redde": 1,
+ "ikinci_okuma_dagilimi": {
+  "genis/kabul/gorus_ayriligi": 10,
+  "genis/kabul/uyusuyor": 81,
+  "genis/kanit_tutmadi/uyusuyor": 17,
+  "genis/red/gorus_ayriligi": 1,
+  "genis/red/ikinci_okuma_yok": 104,
+  "genis/red/uyusuyor": 43
+ },
+ "ikinci_okuma_kapsami": "İkinci okuyucu ilk okumada gerçek denen bütün kayıtları ve her partiden rastgele 4 sahte kaydı okudu.",
+ "not_": "Dil modeli okuması, kodla alıntı denetimi. İnsan incelemesi değildir. Ana bulgu sayılarına eklenmez."
+}

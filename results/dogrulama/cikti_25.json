@@ -1,0 +1,29 @@
+[
+ {
+  "id": 1141,
+  "karar": "sahte",
+  "neden": "2981 m. 2, 1984 tarihli bir imar affı kanunudur; '6785 sayılı Kanuna 1605 sayılı Kanunla eklenen Ek 7 ve 8 inci maddeler' bilinçli, tarihsel bir kapsam tanımıdır. Hedef 1605 olarak yanlış çözülmüş, atıf 6785'e gider.",
+  "alinti_atif": "6785 sayılı Kanuna 1605 sayılı Kanunla eklenen Ek 7 ve 8 inci maddeler gereğince çıkarılan yönet",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1142,
+  "karar": "sahte",
+  "neden": "Aynı cümle: '(...) yönetmeliğin 103 maddesi' 6785 sayılı Kanunun ek maddeleri gereğince çıkarılan yönetmeliğin maddesidir; 1605 sayılı Kanunun maddesi değildir.",
+  "alinti_atif": "yönetmeliğin 103 maddesi kapsamına giren alanlardaki yapılar, c) (b) bendi dışın",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 1143,
+  "karar": "sahte",
+  "neden": "'bu Kanunun 10 uncu maddesine göre' ifadesi 2960 sayılı Boğaziçi Kanununun kendi 10. maddesidir; ayrıştırıcı önceki 'N sayılı' (2805) numarasına bağlamış.",
+  "alinti_atif": "Boğaziçi Alanında 2805 sayılı Kanuna göre ıslah imar planlarının yapılması ve onayı bu Kanunun 10 uncu maddesine göre yürütülür. Geçici Madde 6 – Bu Kanunun yürürlüğe ",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ }
+]

@@ -1,0 +1,512 @@
+[
+ {
+  "id": 0,
+  "karar": "sahte",
+  "neden": "6736 m.4(10), 2016 takvim yılına ilişkin süreli ve tek seferlik yapılandırma hükmüdür (tarih-bazlı atıf); 193 m.64 atıf anında yürürlükteydi, 2021'de 7349 m.3 ile mülga oldu ve başvuru süresi çoktan doldu.",
+  "alinti_atif": "31/12/1960 tarihli ve 193 sayılı Gelir Vergisi Kanununun 64 üncü maddesinde sayılan diğer ücret mükelleflerinin, bu Kanunun yayımlandığı tarihi takip eden ikinci ayın sonuna kadar vergi dairelerine başvurarak 2016 takvim yılına ilişkin gelir vergilerini tarh ettirmeleri",
+  "alinti_mulga": "Madde 64 – (Mülga:22/12/2021-7349/3 md.)",
+  "mulga_eden": "7349/3",
+  "yollama": null
+ },
+ {
+  "id": 1,
+  "karar": "gercek_yollamali",
+  "neden": "5774 m.8(2) hâlâ 1005 m.2(1) ve ek m.1'e atıf yapıyor; ikisi de 6495 m.102 ile mülga. 6495 m.102(2), kaldırılan hükümlere yapılan atıfları 'bu Kanunla düzenlenen ilgili hükümlere' yönlendiren genel yollamadır (karşılık gelen hüküm corpus'tan tespit edilemedi).",
+  "alinti_atif": "(2) Bu Kanuna göre aylık bağlanan amatör sporcuların kendileri 24/2/1968 tarihli ve 1005 sayılı İstiklal Madalyası Verilmiş Bulunanlara Vatani Hizmet Tertibinden Şeref Aylığı Bağlanması Hakkında Kanunun 2 nci maddesinin birinci fıkrası ile ek 1 inci maddesinde düzenlenen haklardan",
+  "alinti_mulga": "Madde 2 – (Mülga: 12/7/2013-6495/102 md.) Ek Madde 1 – (Ek: 6/3/2007-5595/3 md.; Mülga: 12/7/2013-6495/102 md.)",
+  "mulga_eden": "6495/102",
+  "yollama": {
+   "hukum": "6495 m.102/2",
+   "alinti": "(2) Diğer mevzuatta bu Kanunla yürürlükten kaldırılan hükümlere yapılan atıflar, bu Kanunla düzenlenen ilgili hükümlere yapılmış sayılır."
+  }
+ },
+ {
+  "id": 2,
+  "karar": "gercek_yollamali",
+  "neden": "5710 m.9, yaptırım işlemi için 4628 m.11'e ('Yaptırımlar ve yaptırımların uygulanmasında usul') atıf yapıyor; 4628 m.11 6446 m.30 ile mülga. 6446 m.31(1), 4628'in kaldırılan maddelerine yapılan atıfları 6446'nın ilgili hükümlerine yönlendirir (olası karşılık m.16 yaptırımlar; doğrulanmadı).",
+  "alinti_atif": "Bu Kanunun hükümlerine aykırı hareket eden toptan ve/veya perakende satış lisansı sahibi tüzel kişiler hakkında EPDK tarafından 20/2/2001 tarihli ve 4628 sayılı Elektrik Piyasası Kanununun 11 inci maddesi hükümleri çerçevesinde işlem yapılır.",
+  "alinti_mulga": "Madde 11 – (Mülga: 14/3/2013-6446/30 md.)",
+  "mulga_eden": "6446/30",
+  "yollama": {
+   "hukum": "6446 m.31/1",
+   "alinti": "(1) Diğer mevzuatta, 4628 sayılı Kanunun bu Kanunla yürürlükten kaldırılan maddelerine yapılan atıflar, bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 3,
+  "karar": "sahte",
+  "neden": "Atıf 4958 geçici m.1(K)'ye (tarama 'geçici 1'i m.1 saymış) ve 'Bu Kanunun yürürlüğe girdiği tarihten önce ... ödemekte olanlar' diye geçmiş duruma bağlıdır (geçiş hükmü); 4958 geçici 1, 5502 m.43 ile 5458'den sonra mülga olmuştur.",
+  "alinti_atif": "Bu Kanunun yürürlüğe girdiği tarihten önce 6183 sayılı Kanunun 48 inci maddesine göre veya 29/7/2003 tarihli ve 4958 sayılı Sosyal Sigortalar Kurumu Kanununun geçici 1 inci maddesinin (K) fıkrası uyarınca",
+  "alinti_mulga": "Geçici Madde 1- (Mülga: 16/5/2006-5502/43 md.)",
+  "mulga_eden": "5502/43",
+  "yollama": null
+ },
+ {
+  "id": 4,
+  "karar": "sahte",
+  "neden": "5286 geçici m.1(c), 2005'te yapılan tek seferlik devri düzenler; '4046 m.25 uyarınca tahsis edilmiş kadrolar' geçmiş tahsisi anar (geçiş bağlamı). 4046 m.25 sonradan KHK 703 ile mülga olmuştur.",
+  "alinti_atif": "c) 24.11.1994 tarihli ve 4046 sayılı Kanunun 25 inci maddesi uyarınca tahsis edilmiş kadrolarında görev yapan personeli, kadrolarıyla birlikte merkezde Tarım ve Köyişleri Bakanlığı merkez teşkilâtına",
+  "alinti_mulga": "Madde 25 – (Mülga:2/7/2018-KHK-703/85 md.)",
+  "mulga_eden": "KHK 703/85",
+  "yollama": null
+ },
+ {
+  "id": 5,
+  "karar": "sahte",
+  "neden": "5286 geçici m.2 (2005), tasfiye edilen döner sermaye kârlarının dağıtımında 3202 m.44(10)'daki üst sınırı bilinçli geçiş hükmü olarak anıyor; 3202 m.44'ü mülga eden de 5286'nın kendi m.5'idir.",
+  "alinti_atif": "Devredilen veya tasfiye edilen döner sermaye işletmelerinin, devir veya tasfiye tarihi itibarıyla tespit edilen kârları, 3202 sayılı Kanunun 44 üncü maddesinin onuncu fıkrasında yer alan üst sınırın",
+  "alinti_mulga": "Madde 44 – (Mülga: 13/1/2005-5286/5 md.)",
+  "mulga_eden": "5286/5",
+  "yollama": null
+ },
+ {
+  "id": 6,
+  "karar": "sahte",
+  "neden": "5286 geçici m.3 (2005) geçmiş tahsise ilişkin devir hükmüdür ('tahsis edilmiş kadrolar ... tahsis edilmiş sayılır'); 4046 m.25 sonradan KHK 703 ile mülga olmuştur (geçiş bağlamı).",
+  "alinti_atif": "4046 sayılı Kanunun 25 inci maddesi uyarınca Köy Hizmetleri Genel Müdürlüğüne tahsis edilmiş kadrolar Tarım ve Köyişleri Bakanlığına tahsis edilmiş sayılır.",
+  "alinti_mulga": "Madde 25 – (Mülga:2/7/2018-KHK-703/85 md.)",
+  "mulga_eden": "KHK 703/85",
+  "yollama": null
+ },
+ {
+  "id": 7,
+  "karar": "sahte",
+  "neden": "5273 m.3 (2004) Arsa Ofisi kadrolarının devrine ilişkin tek seferlik hükümdür; '4046 m.25 uyarınca tahsis edilen kadrolar' geçmiş tahsisi anar. 4046 m.25 sonradan KHK 703 ile mülga olmuştur (geçiş bağlamı).",
+  "alinti_atif": "24.11.1994 tarihli ve 4046 sayılı Kanunun 25 inci maddesi uyarınca Arsa Ofisi Genel Müdürlüğüne tahsis edilen kadrolar Bayındırlık ve İskân Bakanlığına tahsis edilmiş sayılır.",
+  "alinti_mulga": "Madde 25 – (Mülga:2/7/2018-KHK-703/85 md.)",
+  "mulga_eden": "KHK 703/85",
+  "yollama": null
+ },
+ {
+  "id": 8,
+  "karar": "sahte",
+  "neden": "5273 geçici m.2, 'daha önce ... devredilen' arazilerin iadesine ilişkin geçiş hükmüdür; 1164 m.7'yi mülga eden de 5273'ün kendi m.6'sıdır (bilinçli geçiş atfı).",
+  "alinti_atif": "1164 sayılı Kanunun 7 nci maddesi uyarınca daha önce Hazine tarafından Arsa Ofisi Genel Müdürlüğüne devredilen arsa ve arazilerden kamu hizmeti için gerekli olması nedeniyle Hazine tarafından devri talep edilenler, bedelsiz olarak Hazineye iade edilir.",
+  "alinti_mulga": "Madde 7 – (Mülga: 8/12/2004-5273/6 md.)",
+  "mulga_eden": "5273/6",
+  "yollama": null
+ },
+ {
+  "id": 9,
+  "karar": "gercek_yollamasiz",
+  "neden": "4678 m.16(2), 'aile fertleri' için 211 m.69'a atıf yapıyor; 211 m.69, KHK 681 m.5 ile mülga (7073 m.5 ile aynen kabul), aynı KHK m.70 ile 4678 m.16 değiştirildiği hâlde atıf güncellenmemiş. 7073'te (corpus dışı, TBMM metni), 211'de ve 4678'de atfı yönlendiren yollama bulunamadı.",
+  "alinti_atif": "Aile fertleri, 4/1/1961 tarihli ve 211 sayılı Kanunun 69 uncu maddesinde belirtilen aile fertlerini kapsar.",
+  "alinti_mulga": "Madde 69 – (Mülga: 2/1/2017-KHK-681/5 md.; Aynen kabul: 1/2/2018-7073/5 md.)",
+  "mulga_eden": "KHK 681/5 (7073/5 ile aynen kabul)",
+  "yollama": null
+ },
+ {
+  "id": 10,
+  "karar": "sahte",
+  "neden": "Tarama hatası: 'bu Kanunun geçici 1 inci maddesinin (3) numaralı fıkrası' 4603'ün kendi hükmüdür, 1475'e değildir. 1475'e yapılan tek atıf m.17'dir ve 31.12.2003'e kadar süreli geçiş hükmünde geçer.",
+  "alinti_atif": "1475 sayılı İş Kanununun 17 nci maddesi dışında kalan sebeplerle bankalar tarafından feshedilmesi halinde söz konusu personel hakkında bu Kanunun geçici 1 inci maddesinin (3) numaralı fıkrası uyarınca işlem tesis edilmek üzere",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 11,
+  "karar": "sahte",
+  "neden": "Atıf 926 sayılı Kanunun 'Ek-17 nci maddesi'ne (hizmet tazminatı) yapılıyor ve bu madde yürürlüktedir; tarama 'Ek-17'yi m.17 (mülga) sanmış.",
+  "alinti_atif": "926 sayılı Türk Silâhlı Kuvvetleri Personel Kanunu Ek-17 nci maddesine göre ödenen Türk Silâhlı Kuvvetleri hizmet tazminatından hangisi fazla ise o ödenir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 12,
+  "karar": "sahte",
+  "neden": "4481 (17.8.1999 depremi sonrası ek vergiler) geçici nitelikli bir kanundur ve m.11, yayımını izleyen aydan itibaren tahsil edilen 'ek vergi'yi anar (tarih-bazlı atıf). 3065 m.60 sonradan 4760 m.18 ile mülga olmuştur; hüküm fiilen uygulama alanını yitirmiştir.",
+  "alinti_atif": "bu Kanunun yayımı tarihini izleyen ayın başından itibaren 3065 sayılı Katma Değer Vergisi Kanununun 60 ıncı maddesine istinaden tahsil ettikleri ek verginin ilgili tahsil dairesine zamanında ve tam olarak ödenmesini sağlamakla yükümlüdürler",
+  "alinti_mulga": "Madde 60 – (Mülga: 6/6/2002-4760/18 md.)",
+  "mulga_eden": "4760/18",
+  "yollama": null
+ },
+ {
+  "id": 13,
+  "karar": "sahte",
+  "neden": "Atıf, değiştiren hükmün künyesidir ('değişiklik yapılmasına dair olup adı geçen kanundaki yerlerine işlenmişlerdir'); canlı bir atıf değildir. Metin tarama tarafından m.43 gövdesine bağlanmış, gerçekte 'Madde 44 ila 61' başlığındadır.",
+  "alinti_atif": "“Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun” un 7, 14, 52, 103, 149, 151, 152, 153, 157, 159, 160, 161, 162, 164, 168, 169, 170 ve 180 inci maddelerinde değişiklik yapılmasına dair olup adı geçen kanundaki yerlerine işlenmişlerdir.)",
+  "alinti_mulga": "Madde 103 – (Mülga: 8/4/2010-5980/32 md.)",
+  "mulga_eden": "5980/32",
+  "yollama": null
+ },
+ {
+  "id": 14,
+  "karar": "gercek_yollamali",
+  "neden": "2820 m.10, personel görevlendirmede 298 m.31(3)'e atıf yapıyor; 298 m.31 ('Devamlı veya geçici personel ve görevlendirme yetkisi') 7062 m.12(6) ile mülga (1/1/2018). 7062 m.12(7), 298'in kaldırılan hükümlerine yapılan atıfları 7062'nin ilgili hükümlerine yönlendiren genel yollamadır.",
+  "alinti_atif": "Cumhuriyet Başsavcılığı, üye listelerinin düzenlenmesi, yazımı, bunların ilçe seçim kurullarına gönderilmesi ve buna ait işlerde 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanunun 31 inci maddesinin üçüncü fıkrasındaki esaslar dairesinde personel görevlendirebileceği gibi",
+  "alinti_mulga": "Madde 31 – (Mülga: 30/11/2017-7062/12 md.)",
+  "mulga_eden": "7062/12",
+  "yollama": {
+   "hukum": "7062 m.12/7",
+   "alinti": "(7) Mevzuatta 298 sayılı Kanunun bu Kanunla yürürlükten kaldırılan hükümlerine yapılan atıflar, bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 15,
+  "karar": "sahte",
+  "neden": "Madde, 'değiştirilen hükümler' notudur ('ek-17. maddesinin (a) bendinin değiştirilmesine ilişkin olup ... yerine işlenmiştir'); canlı atıf değil. Ayrıca atıf yürürlükteki Ek Madde 17'yedir, tarama 'ek-17'yi m.17 sanmış.",
+  "alinti_atif": "Madde 20 – (926 sayılı Türk Silahlı Kuvvetleri Personel Kanununun ek-17. maddesinin (a) bendinin değiştirilmesine ilişkin olup, ilgili kanundaki yerine işlenmiştir.)",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 16,
+  "karar": "sahte",
+  "neden": "Atıf 926 Ek Madde 17'yedir ('ek-17 nci maddesine göre') ve bu madde yürürlüktedir; tarama 'ek-17'yi m.17 (mülga) sanmış. Hüküm ayrıca 1982'deki yürürlük tarihine bağlı geçiş hükmüdür.",
+  "alinti_atif": "kendilerine 926 sayılı Türk Silahlı Kuvvetleri Personel Kanununun ek-17 nci maddesine göre emsali bulundukları rütbedekilere ödenen tazminat miktarı kadar aylık atlayış tazminatı verilir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 17,
+  "karar": "sahte",
+  "neden": "Atıf tarihçe notudur ('mezkür madde ... 3238 sayılı Kanunun 18 inci maddesi ile tekrar değiştirilmiştir'); 3670 m.11'in değiştirilmesine dair eski bir not olup canlı atıf değildir.",
+  "alinti_atif": "Madde 5 – (Bu madde, 3670 sayılı Milli Piyango Teşkiline Dair Kanunun 11 inci maddesinin değiştirilmesine dair olup, mezkür madde 7/11/1985 tarih ve 3238 sayılı Kanunun 18 inci maddesi ile tekrar değiştirilmiştir.)",
+  "alinti_mulga": "Madde 18 – (Mülga: 2/7/2018 – KHK/703/121 md.)",
+  "mulga_eden": "KHK 703/121",
+  "yollama": null
+ },
+ {
+  "id": 18,
+  "karar": "sahte",
+  "neden": "Atıf, değiştiren hükmün künyesidir ('488 sayılı Kanunun ... değiştirilmesine ... dair olup mezkür kanundaki yerlerine işlenmiştir'); canlı atıf değildir.",
+  "alinti_atif": "Madde 94 –101 – (Bu maddeler, 1/7/1964 tarih ve 488 sayılı Kanunun 11 inci maddesinin ve 22 nci maddenin (b) bendinin değiştirilmesine ve 14,15,16,17,18 ve 19 ve 22 nci maddelere birer fıkra eklenmesine dair olup mezkür kanundaki yerlerine işlenmiştir.)",
+  "alinti_mulga": "Madde 16 – (Mülga: 30/12/2004-5281/44 md.)",
+  "mulga_eden": "5281/44",
+  "yollama": null
+ },
+ {
+  "id": 19,
+  "karar": "sahte",
+  "neden": "3238 m.16, 3065 m.60(2)'yi değiştiren hükmün kendisidir ('aşağıdaki şekilde değiştirilmiştir'); değiştiren kanunun kendi madde numarası, canlı atıf değildir. 3065 m.60 sonradan 4760 m.18 ile mülga olmuştur.",
+  "alinti_atif": "Madde 16 – 3065 sayılı Katma Değer Vergisi Kanununun 60 ıncı maddesinin 2 nci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+  "alinti_mulga": "Madde 60 – (Mülga: 6/6/2002-4760/18 md.)",
+  "mulga_eden": "4760/18",
+  "yollama": null
+ },
+ {
+  "id": 20,
+  "karar": "gercek_yollamasiz",
+  "neden": "6331 m.9(1), tehlike sınıfı için 5510 m.83'e göre belirlenen prim tarifesine atıf yapıyor; 5510 m.83 6385 m.10 ile mülga (6385 m.21'e göre 1/9/2013'ten itibaren). 6385'in Resmî Gazete metninde (corpus dışı) ve 6331'de atfı yönlendiren yollama bulunamadı.",
+  "alinti_atif": "İşyeri tehlike sınıfları; 31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 83 üncü maddesine göre belirlenen kısa vadeli sigorta kolları prim tarifesi de dikkate alınarak",
+  "alinti_mulga": "MADDE 83- (Mülga: 10/1/2013-6385/10 md.)",
+  "mulga_eden": "6385/10",
+  "yollama": null
+ },
+ {
+  "id": 21,
+  "karar": "sahte",
+  "neden": "213 m.415 kaldırma maddesidir; hedefteki 6802 m.64 bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "6802 sayılı Gider Vergileri Kanununun 64 üncü maddesi, 6936 sayılı Hususi Otomobil vergisi Kanununun 12 nci maddesi, 7338 sayılı Veraset ve İntikal Vergisi Kanununun 15 inci maddesi ve diğer kanunların bu kanuna uymıyan hükümleri kaldırılmıştır.",
+  "alinti_mulga": "Madde 64 – (Mülga: 4/1/1961 - 213/415 md.)",
+  "mulga_eden": "213/415",
+  "yollama": null
+ },
+ {
+  "id": 22,
+  "karar": "sahte",
+  "neden": "213 m.415 kaldırma maddesidir; hedefteki 7338 m.15 bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "6936 sayılı Hususi Otomobil vergisi Kanununun 12 nci maddesi, 7338 sayılı Veraset ve İntikal Vergisi Kanununun 15 inci maddesi ve diğer kanunların bu kanuna uymıyan hükümleri kaldırılmıştır.",
+  "alinti_mulga": "Madde 15 – (Mülga: 4/1/1961 - 213/415 md.)",
+  "mulga_eden": "213/415",
+  "yollama": null
+ },
+ {
+  "id": 23,
+  "karar": "gercek_yollamasiz",
+  "neden": "193 m.63(1) hâlâ 657 m.190 ('Ek sosyal sigorta ve Yardımlaşma') uyarınca yapılan kesintileri indirim sayıyor (1980'de eklenmiş); 657 m.190, 2595 m.19(a) ile 1982'de mülga. 2595'in tam metninde (corpus dışı) yeni hükme yönlendiren yollama bulunamadı, GVK'da da yok.",
+  "alinti_atif": "1. (Ek: 24/12/1980-2361/45 md.) 657 sayılı Devlet Memurları Kanununun 190 ncı maddesi uyarınca yapılan kesintilerle, Ordu Yardımlaşma Kurumu ve benzeri kamu kurumları için yapılan kanuni kesintiler,",
+  "alinti_mulga": "Madde 190 – (Mülga: 12/2/1982 - 2595/19-a)",
+  "mulga_eden": "2595/19-a",
+  "yollama": null
+ },
+ {
+  "id": 24,
+  "karar": "sahte",
+  "neden": "197 geçici m.4 (Ek: 5035/26, Aralık 2003), 2004 yılı için mahsup ve iadeyi düzenleyen süreli geçiş hükmüdür; AYM iptalinden sonra bile 4962 m.21 uyarınca ödenmiş vergiye atıf bilinçlidir.",
+  "alinti_atif": "30.7.2003 tarihli ve 4962 sayılı Bazı Kanunlarda Değişiklik Yapılması ve Vakıflara Vergi Muafiyeti Tanınması Hakkında Kanunun 21 inci maddesi hükümlerine göre taşıt vergisini ödeyen mükelleflerin ödediği tutarlar, 2004 yılı için tahakkuk edecek olan motorlu taşıtlar vergisinden mahsup edilir.",
+  "alinti_mulga": "Madde 21 – (İptal: Anayasa Mahkemesinin 7/10/2003 tarihli ve E:2003/73, K:2003/86 sayılı Kararı ile.)",
+  "mulga_eden": "AYM E.2003/73 K.2003/86",
+  "yollama": null
+ },
+ {
+  "id": 25,
+  "karar": "sahte",
+  "neden": "Atıf 926 'ek 17 nci Maddesi'ne (hizmet tazminatı) yapılıyor ve bu madde yürürlüktedir; tarama 'ek 17'yi m.17 (mülga) sanmış.",
+  "alinti_atif": "926 sayılı Türk Silâhlı Kuvvetleri Personel Kanununun ek 17 nci Maddesine göre ödenen Türk Silâhlı Kuvvetleri hizmet tazminatından hangisi fazla ise o ödenir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 26,
+  "karar": "gercek_yollamasiz",
+  "neden": "6112 m.30(3), seçim yayınlarında 298 m.149/A'ya ('Özel radyo ve televizyon yayınlarına ilişkin suçlar') atıf yapıyor; 298 m.149/A, KHK 687 m.10 ile mülga (7076 m.10 ile aynen kabul; yürürlük 9/2/2017). 7076 metninde (corpus dışı, mevzuat.gov.tr) ve 6112'de atfı yönlendiren yollama yok (6112 geçici m.6 yalnız 3984'e yapılan atıflar içindir).",
+  "alinti_atif": "(3) 26/4/1961 tarihli ve 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanunun 149/A maddesinde düzenlenen hükümler, Yüksek Seçim Kurulu kararlarını müteakip Üst Kurulca yerine getirilir.",
+  "alinti_mulga": "Madde 149/A- (Yeniden düzenleme: 15/7/2003-4928/4 md.; Mülga: 2/1/2017-KHK-687/10 md.; Aynen kabul: 1/2/2018-7076/10 md.)",
+  "mulga_eden": "KHK 687/10 (7076/10 ile aynen kabul)",
+  "yollama": null
+ },
+ {
+  "id": 27,
+  "karar": "sahte",
+  "neden": "926 m.209 yürürlük maddesidir; 'bu Kanunun ... 111 inci maddeleri' 926'nın kendi m.111'idir. Tarama, cümlede geçen '657 sayılı ... Kanunun mali hükümleri' ibaresinden dolayı hedefi 657 m.111 sanmış (kanun içi atıf).",
+  "alinti_atif": "bu Kanunun, 28, 37-46, 50 – 57,59 – 63, 76 – 78, 80, 84 – 99, 101 – 105 ve 111 inci maddeleri ile 47 nci maddesinin (c) bendi ve 65 inci maddesinin (f) ve (g) bentleri 14/7/1965 tarih ve 657 sayılı Devlet Memurları Kanununun mali hükümlerinin uygulandığı yılı takibeden yılın 31 Ağustos tarihinde",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 28,
+  "karar": "gercek_yollamasiz",
+  "neden": "6245 m.52 (1981'den beri güncellenmemiş) harcırah verilmeyecek haller için 492 m.34'e ('Yol giderleri ve tazminatı') atıf yapıyor; 492 m.34, 3717 m.3 ile 1991'de mülga. 3717'de, 6245'te ve 492'de yollama yok; 3717 m.2 yol tazminatını getirmiş ama atfı açıkça yönlendirmiyor.",
+  "alinti_atif": "492 sayılı Harçlar Kanunun değişik 34 ncü ve 70 nci maddelerinde yazılı hallerde hâkim, adliye memuru, tebliğ memuru, akit icrasına giden tapu memuru veya konsolosluk memurlarına bu Kanuna göre ayrıca harcırah verilmez.",
+  "alinti_mulga": "Madde 34 – (Mülga : 8/5/1991 - 3717/3 md.)",
+  "mulga_eden": "3717/3",
+  "yollama": null
+ },
+ {
+  "id": 29,
+  "karar": "gercek_yollamali",
+  "neden": "657 m.93 (1975'ten beri), emeklilikle ilgili görevlere yeniden atanamayacaklar için 5434 m.104'e atıf yapıyor; 5434 m.104, 5510 m.106 ile mülga. 5510 m.104(1), 5434'e yapılan emeklilik ve sosyal sigorta konulu atıfları 5510'un ilgili maddelerine yönlendiren genel yollamadır (karşılık gelen madde doğrulanmadı).",
+  "alinti_atif": "(5434 sayılı Kanunun 104 üncü maddesine göre emeklilikle ilgili görevlere yeniden atanamayacaklar hariç)",
+  "alinti_mulga": "Madde 104 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": {
+   "hukum": "5510 m.104/1",
+   "alinti": "Bu Kanunla yürürlükten kaldırılmayan hükümleri saklı kalmak kaydıyla, 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 30,
+  "karar": "sahte",
+  "neden": "657 geçici m.41 (Ek: 6495/9), 25/6/2013 itibarıyla var olan sözleşmeli pozisyonların memur kadrosuna geçişini düzenleyen tek seferlik, tarih-bazlı geçiş hükmüdür. Ayrıca atıf 2985 Ek Madde 3'edir (yürürlükte); tarama 'ek 3'ü m.3 (mülga) sanmış.",
+  "alinti_atif": "4) 2/3/1984 tarihli ve 2985 sayılı Toplu Konut Kanununun ek 3 üncü maddesi,",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 31,
+  "karar": "sahte",
+  "neden": "657 geçici m.41, 25/6/2013 itibarıyla var olan sözleşmeli pozisyonları sayan tarih-bazlı geçiş listesidir; atıf yapılan 3238 m.8 o tarihte yürürlükteydi, KHK 703 ile 2018'de mülga oldu (bilinçli geçiş bağlamı).",
+  "alinti_atif": "6) 7/11/1985 tarihli ve 3238 sayılı Kanunun 8 inci maddesi,",
+  "alinti_mulga": "Madde 8 – (Mülga: 2/7/2018 - KHK/703/121 md.)",
+  "mulga_eden": "KHK 703/121",
+  "yollama": null
+ },
+ {
+  "id": 32,
+  "karar": "sahte",
+  "neden": "657 geçici m.41, 25/6/2013 itibarıyla var olan sözleşmeli pozisyonları sayan tarih-bazlı geçiş listesidir; atıf yapılan 5000 m.26 o tarihte yürürlükteydi, KHK 703 ile 2018'de mülga oldu (bilinçli geçiş bağlamı).",
+  "alinti_atif": "11) 6/11/2003 tarihli ve 5000 sayılı Türk Patent ve Marka Kurumu Kuruluş ve Görevleri Hakkında Kanunun 26 ncı maddesi,",
+  "alinti_mulga": "Madde 26- (Mülga: 2/7/2018-KHK-703/86 md.)",
+  "mulga_eden": "KHK 703/86",
+  "yollama": null
+ },
+ {
+  "id": 33,
+  "karar": "sahte",
+  "neden": "657 geçici m.41, 25/6/2013 itibarıyla var olan sözleşmeli pozisyonları sayan tarih-bazlı geçiş listesidir; atıf yapılan 5978 m.21 o tarihte yürürlükteydi, KHK 703 ile 2018'de mülga oldu (bilinçli geçiş bağlamı).",
+  "alinti_atif": "16) 24/4/2010 tarihli ve 5978 sayılı Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı Teşkilat ve Görevleri Hakkında Kanunun 21 inci maddesinin üçüncü fıkrası,",
+  "alinti_mulga": "MADDE 21 –(Mülga: 2/7/2018 - KHK/703/104 md.)",
+  "mulga_eden": "KHK 703/104",
+  "yollama": null
+ },
+ {
+  "id": 34,
+  "karar": "sahte",
+  "neden": "657 geçici m.41, 25/6/2013 itibarıyla var olan sözleşmeli pozisyonları sayan tarih-bazlı geçiş listesidir; atıf yapılan 6093 m.7 o tarihte yürürlükteydi, KHK 703 ile 2018'de mülga oldu (bilinçli geçiş bağlamı).",
+  "alinti_atif": "17) 28/12/2010 tarihli ve 6093 sayılı Türkiye Yazma Eserler Kurumu Başkanlığı Kuruluş ve Görevleri Hakkında Kanunun 7 nci maddesi,",
+  "alinti_mulga": "MADDE 7- (Mülga: 2/7/2018/KHK/703/103 md.)",
+  "mulga_eden": "KHK 703/103",
+  "yollama": null
+ },
+ {
+  "id": 35,
+  "karar": "sahte",
+  "neden": "Atıf 2954 'geçici 12 nci maddesi'nedir (yürürlükte); tarama 'geçici 12'yi m.12 (mülga) sanmış. Ayrıca 657 geçici m.41, 25/6/2013 itibarıyla var olan sözleşmeli pozisyonlara ilişkin tarih-bazlı geçiş hükmüdür.",
+  "alinti_atif": "Kurumunda 11/11/1983 tarihli ve 2954 sayılı Kanunun 50 nci maddesinin birinci fıkrasının (ı) bendi ile geçici 12 nci maddesi çerçevesinde 25/6/2013 tarihi itibarıyla sözleşmeli personel pozisyonlarında çalışmakta olan",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 36,
+  "karar": "gercek_yollamasiz",
+  "neden": "2575 m.54(c) (hiç güncellenmemiş) 657 m.226(B)'deki danışma kurulu görevine ('Danışma kurulları') atıf yapıyor; 657 m.226, 6111 m.117 ile 2011'de mülga. 6111, 2575 ve 657 metinlerinde atfı yönlendiren yollama bulunamadı.",
+  "alinti_atif": "c) Danıştay memurları hakkında 657 sayılı Devlet Memurları Kanununun 226 ncı maddesinin (B) bendinde yazılı görüşme ve danışma kurulu görevini yapar.",
+  "alinti_mulga": "Madde 226 – (Mülga: 13/2/2011 - 6111/117 md.)",
+  "mulga_eden": "6111/117",
+  "yollama": null
+ },
+ {
+  "id": 37,
+  "karar": "gercek_yollamasiz",
+  "neden": "4760 m.17(2)(e), 4733 m.5'teki giderler için ('Kurumun gelir ve giderleri ile denetimi') ÖTV hasılatından %0,2 pay ayırıyor; 4733 m.5, KHK 696 m.82 ile mülga (7079 m.77 ile aynen kabul) ve Kurum kapatıldı (4733 geçici m.7). 4733 ek m.4 yalnız kanun adı ve kurum atıflarını yönlendirir, m.5'e yönlendirmez; başka yollama bulunamadı.",
+  "alinti_atif": "e) 3.1.2002 tarihli ve 4733 sayılı Kanunun 5 inci Maddesinde yer alan giderlerde kullanılmak üzere %0,2 oranında pay ayrılır.",
+  "alinti_mulga": "Madde 5 - (Mülga: 20/11/2017-KHK-696/82 md.; Aynen kabul: 1/2/2018-7079/77 md.)",
+  "mulga_eden": "KHK 696/82 (7079/77 ile aynen kabul)",
+  "yollama": null
+ },
+ {
+  "id": 38,
+  "karar": "sahte",
+  "neden": "Cümledeki '4 üncü madde' 5510'un kendi m.4'üdür (kanun içi atıf); tarama bir önceki ifadeden dolayı 5434'e bağlamış. 5434'e yapılan açık atıf m.56'dır ve o madde yürürlüktedir.",
+  "alinti_atif": "8/6/1949 tarihli ve 5434 sayılı Kanunun 56 ncı maddesi uygulanarak aylık bağlanmasını gerektiren kanunlara göre vazife malullüğü aylığı bağlanmış malullerden, 4 üncü maddenin birinci fıkrasının (a), (b) ve (c) bentleri kapsamında sigortalı olarak çalışmaya başlayanların aylıkları kesilmez.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 39,
+  "karar": "sahte",
+  "neden": "5510 m.106 kaldırma maddesidir; hedefteki 2108 m.5 bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "3) 29/8/1977 tarihli ve 2108 sayılı Muhtar Ödenek ve Sosyal Güvenlik Yasasının 5 inci maddesi,",
+  "alinti_mulga": "Madde 5 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": null
+ },
+ {
+  "id": 40,
+  "karar": "sahte",
+  "neden": "5510 m.106 kaldırma maddesidir; hedefteki 2925 m.24 bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "6) 17/10/1983 tarihli ve 2925 sayılı Tarım İşçileri Sosyal Sigortalar Kanununun 1 ilâ 5 inci, 13 ilâ 17 nci, 24 üncü, 33 üncü ve 35 inci maddeleri,",
+  "alinti_mulga": "Madde 24 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": null
+ },
+ {
+  "id": 41,
+  "karar": "sahte",
+  "neden": "5510 m.106 kaldırma maddesidir; hedefteki 2925 m.33 bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "6) 17/10/1983 tarihli ve 2925 sayılı Tarım İşçileri Sosyal Sigortalar Kanununun 1 ilâ 5 inci, 13 ilâ 17 nci, 24 üncü, 33 üncü ve 35 inci maddeleri,",
+  "alinti_mulga": "Madde 33 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": null
+ },
+ {
+  "id": 42,
+  "karar": "sahte",
+  "neden": "5510 m.106 kaldırma maddesidir; hedefteki 2925 m.35 bu madde ile (6111 m.46 ile değişik hâliyle) kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "6) 17/10/1983 tarihli ve 2925 sayılı Tarım İşçileri Sosyal Sigortalar Kanununun 1 ilâ 5 inci, 13 ilâ 17 nci, 24 üncü, 33 üncü ve 35 inci maddeleri,",
+  "alinti_mulga": "Madde 35 – (Mülga: 13/2/2011-6111/46 md. ile değişik 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106 (6111/46 ile değişik)",
+  "yollama": null
+ },
+ {
+  "id": 43,
+  "karar": "sahte",
+  "neden": "5510 m.106 kaldırma maddesidir; hedefteki 5434 m.23 bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "8) 8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanununun 12 ilâ 19 uncu maddeleri, 23 üncü maddesi, 30 ilâ 39 uncu maddeleri,",
+  "alinti_mulga": "Madde 23 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": null
+ },
+ {
+  "id": 44,
+  "karar": "sahte",
+  "neden": "5510 m.106 kaldırma maddesidir; hedefteki 5434 m.39 ('30 ilâ 39' aralığında) bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "8) 8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanununun 12 ilâ 19 uncu maddeleri, 23 üncü maddesi, 30 ilâ 39 uncu maddeleri, 41 ilâ 55 inci maddeleri,",
+  "alinti_mulga": "Madde 39 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": null
+ },
+ {
+  "id": 45,
+  "karar": "sahte",
+  "neden": "5510 m.106 kaldırma maddesidir; hedefteki 5434 m.55 ('41 ilâ 55' aralığında) bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "8) 8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanununun 12 ilâ 19 uncu maddeleri, 23 üncü maddesi, 30 ilâ 39 uncu maddeleri, 41 ilâ 55 inci maddeleri,",
+  "alinti_mulga": "Madde 55 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510/106",
+  "yollama": null
+ },
+ {
+  "id": 46,
+  "karar": "gercek_yollamasiz",
+  "neden": "5395 m.41/G (Ek: 7343/45, 2021), 5651 m.9'a ('İçeriğin yayından çıkarılması ve erişimin engellenmesi') atıf yapıyor; 5651 m.9, AYM'nin 11/10/2023 tarihli E.2020/76 K.2023/172 sayılı kararıyla iptal edildi (5651'deki tabloya göre 10/10/2024'te yürürlüğe girdi). 5395 ve 5651'de atfı yönlendiren yollama yok; iptal yürürlük tarihi ayrıca doğrulanmalı.",
+  "alinti_atif": "4/5/2007 tarihli ve 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanunun 9 uncu maddesi uyarınca içeriğin çıkarılması veya erişimin engellenmesini isteyebilir.",
+  "alinti_mulga": "MADDE 9- (Değişik: 6/2/2014-6518/93 md.) (İptal: Anayasa Mahkemesinin 11/10/2023 tarihli ve E.: 2020/76; K.: 2023/172 sayılı Kararı ile )",
+  "mulga_eden": "AYM E.2020/76 K.2023/172",
+  "yollama": null
+ },
+ {
+  "id": 47,
+  "karar": "gercek_yollamali",
+  "neden": "3065 geçici m.29 (2012; 2023'te yalnız tarih 2028'e uzatıldı), 3359 ek m.7'ye göre YPK kararlı sağlık tesisi projelerine atıf yapıyor (tarama 'ek 7'yi m.7 sanmış; ek m.7 de mülga). 3359 ek m.7, 6428 m.12 ile mülga; 6428 m.12 'ek 7 nci maddesine yapılan atıflar bu Kanuna yapılmış sayılır' diyen özel yollamayı içerir.",
+  "alinti_atif": "7/5/1987 tarihli ve 3359 sayılı Sağlık Hizmetleri Temel Kanununun ek 7 nci maddesine göre Yüksek Planlama Kurulu tarafından kiralama karşılığı yaptırılmasına karar verilen sağlık tesislerine ilişkin projeler",
+  "alinti_mulga": "Ek Madde 7- (Ek: 3/7/2005-5396/1 md.; Mülga: 21/2/2013-6428/12 md.)",
+  "mulga_eden": "6428/12",
+  "yollama": {
+   "hukum": "6428 m.12",
+   "alinti": "Mevzuatta 3359 sayılı Kanunun ek 7 nci maddesine yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 48,
+  "karar": "gercek_yollamasiz",
+  "neden": "298 m.55/A(1), özel radyo-televizyon yayınlarında 2954 m.31(2)'ye ('Yayınların denetimi') atıf yapıyor; 2954 m.31, KHK 703 m.95 ile 2018'de mülga. KHK 703 m.95 yalnız 'yerine işlenmiştir' notudur, genel yollamaları (m.216, m.218) bakanlık ve kurum atıflarına ilişkindir; 298, 2954 ve 6112'de de yollama bulunamadı.",
+  "alinti_atif": "özel radyo ve televizyon kuruluşları, yapacakları yayınlarda 2954 sayılı Türkiye Radyo ve Televizyon Kanununun 5, 20, 22 ve 23 üncü maddeleri ile 31 inci maddesinin ikinci fıkrası hükümlerine tâbidir.",
+  "alinti_mulga": "Madde 31 – (Mülga:2/7/2018-KHK-703/95 md.)",
+  "mulga_eden": "KHK 703/95",
+  "yollama": null
+ },
+ {
+  "id": 49,
+  "karar": "sahte",
+  "neden": "Cümledeki '2 nci maddeye göre yapılacak işler' 189 sayılı Kanunun kendi m.2'sidir (kanun içi atıf); tarama en yakın kanun numarası olan 3238'e bağlamış. 3238'e yapılan tek atıf maddesizdir ('3238 sayılı kanunla kurulan ... Fon').",
+  "alinti_atif": "3238 sayılı kanunla kurulan Savunma Sanayii Destekleme Fonuna transfer edilmesi ile 2 nci maddeye göre yapılacak işlerin gerektirdiği her türlü gider için",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 50,
+  "karar": "sahte",
+  "neden": "7126 m.59 kaldırma maddesidir; 5593'ün 1 ve 2 nci maddeleri bu madde ile mer'iyetten kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "3502 sayılı Hava Taarruzlarına karşı Korunma Kanunu buna ek 5593 sayılı kununun 1 ve 2 nci maddeleriyle 3992 sayılı kanun ve şehir, kasaba ve köylerin lüzumunda tahliye veya seyrekleştirilmesi hakkındaki 4656 sayılı kanun mer'iyetten kaldırılmıştır.",
+  "alinti_mulga": "Madde 1 – (Mülga: 9/6/1958 - 7126/59 md.)",
+  "mulga_eden": "7126/59",
+  "yollama": null
+ },
+ {
+  "id": 51,
+  "karar": "sahte",
+  "neden": "7126 m.59 kaldırma maddesidir; 5593'ün 1 ve 2 nci maddeleri bu madde ile mer'iyetten kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "3502 sayılı Hava Taarruzlarına karşı Korunma Kanunu buna ek 5593 sayılı kununun 1 ve 2 nci maddeleriyle 3992 sayılı kanun ve şehir, kasaba ve köylerin lüzumunda tahliye veya seyrekleştirilmesi hakkındaki 4656 sayılı kanun mer'iyetten kaldırılmıştır.",
+  "alinti_mulga": "Madde 2 – (Mülga: 9/6/1958 - 7126/59 md.)",
+  "mulga_eden": "7126/59",
+  "yollama": null
+ },
+ {
+  "id": 52,
+  "karar": "sahte",
+  "neden": "6940 m.25 kaldırma maddesidir; 5441 m.16 bu madde ile kaldırılmıştır (kaldırma/tarihçe hükmü, canlı atıf değil).",
+  "alinti_atif": "3942 sayılı kanunun Riyaseticumhur Filarmoni Orkestrası ile ilgili hükümleri ve 5441 sayılı kanunun 16 ncı maddesi kaldırılmış",
+  "alinti_mulga": "Madde 16 – (Mülga: 25/3/1957 - 6940/25 md.)",
+  "mulga_eden": "6940/25",
+  "yollama": null
+ },
+ {
+  "id": 53,
+  "karar": "sahte",
+  "neden": "6283 m.13 kaldırma maddesidir; 1219 m.64 bu madde ile kaldırılmıştır (kaldırma listesi, canlı atıf değil).",
+  "alinti_atif": "1219 sayılı kanunun 64 üncü maddesiyle 3017 sayılı kanunun 4253 sayılı kanunla değiştirilen 61 inci maddesi hükümleri kaldırılmıştır.",
+  "alinti_mulga": "Madde 64 – (Mülga: 25/2/1954 – 6283/13 md.)",
+  "mulga_eden": "6283/13",
+  "yollama": null
+ },
+ {
+  "id": 54,
+  "karar": "sahte",
+  "neden": "Atıf 657 'ek 34 üncü maddesi'nedir (yürürlükte, tahsil masrafları); tarama 'ek 34'ü m.34 (mülga) sanmış.",
+  "alinti_atif": "657 sayılı Devlet Memurları Kanununun ek 34 üncü maddesine göre tahsil masraflarını faizleriyle birlikte ödemeye mecburdur.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ }
+]

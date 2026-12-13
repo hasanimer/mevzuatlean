@@ -1,0 +1,57 @@
+{
+ "uretim_zamani": "2026-12-12T18:57:18Z",
+ "turler": {
+  "CB_KARARNAME": {
+   "aciklama": "Cumhurbaşkanlığı kararnamesi",
+   "listede": 56,
+   "kayitli": 56,
+   "durum": {
+    "tamam": 50,
+    "bos": 6
+   }
+  },
+  "CB_YONETMELIK": {
+   "aciklama": "Cumhurbaşkanlığı yönetmeliği",
+   "listede": 186,
+   "kayitli": 186,
+   "durum": {
+    "tamam": 186
+   }
+  },
+  "KHK": {
+   "aciklama": "Kanun hükmünde kararname",
+   "listede": 63,
+   "kayitli": 63,
+   "durum": {
+    "tamam": 57,
+    "bos": 6
+   }
+  },
+  "KKY": {
+   "aciklama": "Kurum ve kuruluş yönetmeliği",
+   "listede": 4048,
+   "kayitli": 4047,
+   "durum": {
+    "tamam": 4025,
+    "bos": 22
+   }
+  },
+  "TUZUK": {
+   "aciklama": "Tüzük",
+   "listede": 110,
+   "kayitli": 110,
+   "durum": {
+    "tamam": 110
+   }
+  },
+  "YONETMELIK": {
+   "aciklama": "Bakanlar Kurulu yönetmeliği",
+   "listede": 172,
+   "kayitli": 172,
+   "durum": {
+    "tamam": 171,
+    "bos": 1
+   }
+  }
+ }
+}

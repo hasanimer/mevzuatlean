@@ -1,0 +1,42 @@
+{
+ "aciklama": "Mevzuat.Hukuk modeli için elle yazılmış girdi -> beklenen atıf sonucu. Normlar uydurmadır (9001-9009; 765 yalnız numara olarak). Olay: [tür, gün|null, (karar yayım günü)]. Madde: [[tür, no, harf], olaylar]. Beklenen değer Lean sözdizimiyle yazılmıştır.",
+ "veriGunu": 20261211,
+ "normlar": {
+  "a": {"no": 9001, "olaylar": [["giris", 20000101]], "tamListe": false,
+        "maddeler": [[["madde", 5, 0], [["giris", 20000101], ["ilga", 20100701]]],
+                     [["madde", 7, 0], [["giris", 20000101], ["iptal", 20200101, 20190601]]],
+                     [["madde", 8, 0], [["giris", 20000101], ["ilga", 20100101], ["kaldirmaninIptali", 20150101]]],
+                     [["madde", 9, 0], [["giris", null], ["ilga", null]]],
+                     [["madde", 14, 4], [["giris", 20000101]]]]},
+  "b": {"no": 9002, "olaylar": [["giris", 20000101]], "tamListe": true,
+        "maddeler": [[["madde", 1, 0], [["giris", 20000101]]], [["madde", 14, 4], [["giris", 20000101]]],
+                     [["ek", 3, 0], [["giris", 20050101]]]]},
+  "eski": {"no": 765, "olaylar": [["giris", 19260701], ["ilga", 20050601]], "tamListe": false, "maddeler": []},
+  "gelecek": {"no": 9003, "olaylar": [["giris", 20300101]], "tamListe": false, "maddeler": []}
+ },
+ "yollamalar": [{"kapsam_norm": 765, "dayanak": "Y", "gun": 20060101}],
+ "gecis": [{"kapsam_norm": 765, "dayanak": "G", "bitis": 20051231}],
+ "vakalar": [
+  {"ad": "ilgadan önceki gün tamam", "norm": 9001, "madde": ["madde", 5, 0], "gun": 20100630, "beklenen": ".tamam"},
+  {"ad": "ilga günü kopuk", "norm": 9001, "madde": ["madde", 5, 0], "gun": 20100701, "beklenen": ".kopuk .mulga false false"},
+  {"ad": "ertelenmiş iptal: yayımdan sonra, hüküm doğurmadan önce", "norm": 9001, "madde": ["madde", 7, 0], "gun": 20190701, "beklenen": ".tamam"},
+  {"ad": "ertelenmiş iptal: hüküm doğurduğu gün", "norm": 9001, "madde": ["madde", 7, 0], "gun": 20200101, "beklenen": ".kopuk .iptal false false"},
+  {"ad": "kaldırmanın iptalinden önce mülga", "norm": 9001, "madde": ["madde", 8, 0], "gun": 20120101, "beklenen": ".kopuk .mulga false false"},
+  {"ad": "kaldırmanın iptalinden sonra (model varsayımı) yürürlükte", "norm": 9001, "madde": ["madde", 8, 0], "gun": 20160101, "beklenen": ".tamam"},
+  {"ad": "tarihsiz mülga notu: veri gününde kopuk", "norm": 9001, "madde": ["madde", 9, 0], "gun": 20261211, "beklenen": ".kopuk .mulga false false"},
+  {"ad": "tarihsiz mülga notu: geçmişte bilinmiyor", "norm": 9001, "madde": ["madde", 9, 0], "gun": 20200101, "beklenen": ".bilinmiyor"},
+  {"ad": "eksik dizinde bulunamayan madde bilinmiyor", "norm": 9001, "madde": ["madde", 6, 0], "gun": 20261211, "beklenen": ".bilinmiyor"},
+  {"ad": "tam dizinde bulunamayan madde yok", "norm": 9002, "madde": ["madde", 6, 0], "gun": 20261211, "beklenen": ".kopuk .yok false false"},
+  {"ad": "Türkçe harf: 14/Ç var", "norm": 9002, "madde": ["madde", 14, 4], "gun": 20261211, "beklenen": ".tamam"},
+  {"ad": "Türkçe harf: 14/C yok (Ç ile karışmaz)", "norm": 9002, "madde": ["madde", 14, 3], "gun": 20261211, "beklenen": ".kopuk .yok false false"},
+  {"ad": "ek madde düz maddeyle karışmaz", "norm": 9002, "madde": ["ek", 3, 0], "gun": 20261211, "beklenen": ".tamam"},
+  {"ad": "ek 3 var ama m. 3 yok", "norm": 9002, "madde": ["madde", 3, 0], "gun": 20261211, "beklenen": ".kopuk .yok false false"},
+  {"ad": "norm henüz yürürlükte değil", "norm": 9003, "madde": null, "gun": 20261211, "beklenen": ".henuzYururlukteDegil"},
+  {"ad": "mülga normun dizinde olmayan maddesi, mülgadan önce: bilinmiyor", "norm": 765, "madde": ["madde", 1, 0], "gun": 20050531, "beklenen": ".bilinmiyor"},
+  {"ad": "veride olmayan norm bilinmiyor", "norm": 9009, "madde": null, "gun": 20261211, "beklenen": ".bilinmiyor"},
+  {"ad": "mülga normdan önce tamam (normun bütünü)", "norm": 765, "madde": null, "gun": 20050531, "beklenen": ".tamam"},
+  {"ad": "geçiş hükmü süresince uygulanır", "norm": 765, "madde": ["madde", 1, 0], "gun": 20051001, "beklenen": ".gecisHukmuyleUygulanir \"G\""},
+  {"ad": "geçiş bitti, yollama yürürlükte: çözüldü", "norm": 765, "madde": ["madde", 1, 0], "gun": 20060101, "beklenen": ".yollamaylaCozuldu \"Y\" none"},
+  {"ad": "geçiş bitti, yollama yürürlüğe girmeden önce kopuk", "norm": 765, "madde": null, "gun": 20051231, "beklenen": ".kopuk .mulga true false"}
+ ]
+}

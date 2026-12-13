@@ -1,0 +1,2721 @@
+{
+ "veri_gunu": 20261212,
+ "teoremler": [
+  {
+   "cbk": "1",
+   "madde": "GEÇİCİ 3",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 33",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 33 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_gec3_khk_375_ek33",
+   "satir": 60
+  },
+  {
+   "cbk": "1",
+   "madde": "10",
+   "hedef_tur": "kanun",
+   "hedef_no": "5436",
+   "hedef_madde": "15",
+   "alinti": "5436 sayılı Kanunun 15 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m10_kanun_5436_m15",
+   "satir": 66
+  },
+  {
+   "cbk": "1",
+   "madde": "63",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m63_khk_375_ek24",
+   "satir": 72
+  },
+  {
+   "cbk": "1",
+   "madde": "63/A",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m63h1_khk_375_ek26",
+   "satir": 78
+  },
+  {
+   "cbk": "1",
+   "madde": "77",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m77_khk_375_ek24",
+   "satir": 84
+  },
+  {
+   "cbk": "1",
+   "madde": "95",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m95_khk_375_ek24",
+   "satir": 90
+  },
+  {
+   "cbk": "1",
+   "madde": "110",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m110_khk_375_ek24",
+   "satir": 96
+  },
+  {
+   "cbk": "1",
+   "madde": "125",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m125_khk_375_ek24",
+   "satir": 102
+  },
+  {
+   "cbk": "1",
+   "madde": "126",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m126_khk_375_ek26",
+   "satir": 108
+  },
+  {
+   "cbk": "1",
+   "madde": "160",
+   "hedef_tur": "kanun",
+   "hedef_no": "5018",
+   "hedef_madde": "60",
+   "alinti": "5018 sayılı Kanunun 60 ıncı maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m160_kanun_5018_m60",
+   "satir": 114
+  },
+  {
+   "cbk": "1",
+   "madde": "160",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m160_khk_375_ek26",
+   "satir": 119
+  },
+  {
+   "cbk": "1",
+   "madde": "183",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m183_khk_375_ek24",
+   "satir": 125
+  },
+  {
+   "cbk": "1",
+   "madde": "206",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m206_khk_375_ek24",
+   "satir": 131
+  },
+  {
+   "cbk": "1",
+   "madde": "207",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m207_khk_375_ek25",
+   "satir": 137
+  },
+  {
+   "cbk": "1",
+   "madde": "208",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m208_khk_375_ek24",
+   "satir": 143
+  },
+  {
+   "cbk": "1",
+   "madde": "221",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m221_khk_375_ek24",
+   "satir": 149
+  },
+  {
+   "cbk": "1",
+   "madde": "225",
+   "hedef_tur": "cbk",
+   "hedef_no": "13",
+   "hedef_madde": "2",
+   "alinti": "13 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m225_cbk_13_m2",
+   "satir": 155
+  },
+  {
+   "cbk": "1",
+   "madde": "227/B",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m227h2_khk_375_ek24",
+   "satir": 161
+  },
+  {
+   "cbk": "1",
+   "madde": "229",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m229_khk_375_ek24",
+   "satir": 167
+  },
+  {
+   "cbk": "1",
+   "madde": "241",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m241_khk_375_ek24",
+   "satir": 173
+  },
+  {
+   "cbk": "1",
+   "madde": "252",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun hükmünde Kararnamenin ek 26 ncı maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m252_khk_375_ek26",
+   "satir": 179
+  },
+  {
+   "cbk": "1",
+   "madde": "276",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m276_khk_375_ek24",
+   "satir": 185
+  },
+  {
+   "cbk": "1",
+   "madde": "285",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m285_khk_375_ek24",
+   "satir": 191
+  },
+  {
+   "cbk": "1",
+   "madde": "288",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m288_khk_375_ek24",
+   "satir": 197
+  },
+  {
+   "cbk": "1",
+   "madde": "320",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m320_khk_375_ek24",
+   "satir": 203
+  },
+  {
+   "cbk": "1",
+   "madde": "327",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m327_khk_375_ek24",
+   "satir": 209
+  },
+  {
+   "cbk": "1",
+   "madde": "335",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m335_khk_375_ek25",
+   "satir": 215
+  },
+  {
+   "cbk": "1",
+   "madde": "340",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m340_khk_375_ek24",
+   "satir": 221
+  },
+  {
+   "cbk": "1",
+   "madde": "342",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m342_khk_375_ek26",
+   "satir": 227
+  },
+  {
+   "cbk": "1",
+   "madde": "351",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m351_khk_375_ek25",
+   "satir": 233
+  },
+  {
+   "cbk": "1",
+   "madde": "376",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m376_khk_375_ek24",
+   "satir": 239
+  },
+  {
+   "cbk": "1",
+   "madde": "396",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m396_khk_375_ek24",
+   "satir": 245
+  },
+  {
+   "cbk": "1",
+   "madde": "417",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m417_khk_375_ek24",
+   "satir": 251
+  },
+  {
+   "cbk": "1",
+   "madde": "424",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m424_khk_375_ek24",
+   "satir": 257
+  },
+  {
+   "cbk": "1",
+   "madde": "459",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m459_khk_375_ek24",
+   "satir": 263
+  },
+  {
+   "cbk": "1",
+   "madde": "470",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m470_khk_375_ek24",
+   "satir": 269
+  },
+  {
+   "cbk": "1",
+   "madde": "487",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m487_khk_375_ek24",
+   "satir": 275
+  },
+  {
+   "cbk": "1",
+   "madde": "522",
+   "hedef_tur": "kanun",
+   "hedef_no": "3213",
+   "hedef_madde": "7",
+   "alinti": "3213 sayılı Kanunun 7 nci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m522_kanun_3213_m7",
+   "satir": 281
+  },
+  {
+   "cbk": "1",
+   "madde": "522",
+   "hedef_tur": "kanun",
+   "hedef_no": "5015",
+   "hedef_madde": "16",
+   "alinti": "5015 sayılı Kanunun 16 ncı maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m522_kanun_5015_m16",
+   "satir": 286
+  },
+  {
+   "cbk": "1",
+   "madde": "529",
+   "hedef_tur": "kanun",
+   "hedef_no": "5523",
+   "hedef_madde": "10",
+   "alinti": "5523 sayılı Kanunun 10 uncu maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m529_kanun_5523_m10",
+   "satir": 292
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "hedef_tur": "cbk",
+   "hedef_no": "14",
+   "hedef_madde": "26",
+   "alinti": "14 sayılı Cumhurbaşkanlığı Kararnamesinin 26 ncı maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m539_cbk_14_m26",
+   "satir": 298
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "hedef_tur": "kanun",
+   "hedef_no": "6004",
+   "hedef_madde": "11",
+   "alinti": "6004 sayılı Kanunun 11 inci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m539_kanun_6004_m11",
+   "satir": 303
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_1_m539_khk_375_ek24",
+   "satir": 308
+  },
+  {
+   "cbk": "2",
+   "madde": "52",
+   "hedef_tur": "cbk",
+   "hedef_no": "2",
+   "hedef_madde": "GEÇİCİ 1",
+   "alinti": "Bu Cumhurbaşkanlığı Kararnamesinin geçici 1 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_2_m52_cbk_2_gec1",
+   "satir": 314
+  },
+  {
+   "cbk": "4",
+   "madde": "GEÇİCİ 4",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "GEÇİCİ 31",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin geçici 31 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_gec4_khk_375_gec31",
+   "satir": 320
+  },
+  {
+   "cbk": "4",
+   "madde": "50",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m50_khk_375_ek25",
+   "satir": 326
+  },
+  {
+   "cbk": "4",
+   "madde": "55",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m55_khk_375_ek24",
+   "satir": 332
+  },
+  {
+   "cbk": "4",
+   "madde": "56",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m56_khk_375_ek26",
+   "satir": 338
+  },
+  {
+   "cbk": "4",
+   "madde": "72",
+   "hedef_tur": "kanun",
+   "hedef_no": "5659",
+   "hedef_madde": "10",
+   "alinti": "5659 sayılı Kanunun 10 uncu maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m72_kanun_5659_m10",
+   "satir": 344
+  },
+  {
+   "cbk": "4",
+   "madde": "91",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m91_khk_375_ek26",
+   "satir": 350
+  },
+  {
+   "cbk": "4",
+   "madde": "100",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m100_khk_375_ek25",
+   "satir": 356
+  },
+  {
+   "cbk": "4",
+   "madde": "100",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 28",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 28 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m100_khk_375_ek28",
+   "satir": 361
+  },
+  {
+   "cbk": "4",
+   "madde": "100",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 31",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 31 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m100_khk_375_ek31",
+   "satir": 366
+  },
+  {
+   "cbk": "4",
+   "madde": "126",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m126_khk_375_ek24",
+   "satir": 372
+  },
+  {
+   "cbk": "4",
+   "madde": "155",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m155_khk_375_ek26",
+   "satir": 378
+  },
+  {
+   "cbk": "4",
+   "madde": "165",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m165_khk_375_ek25",
+   "satir": 384
+  },
+  {
+   "cbk": "4",
+   "madde": "166",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m166_khk_375_ek24",
+   "satir": 390
+  },
+  {
+   "cbk": "4",
+   "madde": "166",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m166_khk_375_ek26",
+   "satir": 395
+  },
+  {
+   "cbk": "4",
+   "madde": "183",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m183_khk_375_ek25",
+   "satir": 401
+  },
+  {
+   "cbk": "4",
+   "madde": "200",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m200_khk_375_ek25",
+   "satir": 407
+  },
+  {
+   "cbk": "4",
+   "madde": "200",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 28",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 28 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m200_khk_375_ek28",
+   "satir": 412
+  },
+  {
+   "cbk": "4",
+   "madde": "223",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m223_khk_375_ek24",
+   "satir": 418
+  },
+  {
+   "cbk": "4",
+   "madde": "235",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 23",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 23 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m235_khk_375_ek23",
+   "satir": 424
+  },
+  {
+   "cbk": "4",
+   "madde": "235",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m235_khk_375_ek24",
+   "satir": 429
+  },
+  {
+   "cbk": "4",
+   "madde": "235",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m235_khk_375_ek25",
+   "satir": 434
+  },
+  {
+   "cbk": "4",
+   "madde": "235",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m235_khk_375_ek26",
+   "satir": 439
+  },
+  {
+   "cbk": "4",
+   "madde": "235",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 27",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 27 nci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m235_khk_375_ek27",
+   "satir": 444
+  },
+  {
+   "cbk": "4",
+   "madde": "235",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 31",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 31 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m235_khk_375_ek31",
+   "satir": 449
+  },
+  {
+   "cbk": "4",
+   "madde": "256",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 23",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 23 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m256_khk_375_ek23",
+   "satir": 455
+  },
+  {
+   "cbk": "4",
+   "madde": "256",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m256_khk_375_ek26",
+   "satir": 460
+  },
+  {
+   "cbk": "4",
+   "madde": "281",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m281_khk_375_ek24",
+   "satir": 466
+  },
+  {
+   "cbk": "4",
+   "madde": "311",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m311_khk_375_ek24",
+   "satir": 472
+  },
+  {
+   "cbk": "4",
+   "madde": "311",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m311_khk_375_ek26",
+   "satir": 477
+  },
+  {
+   "cbk": "4",
+   "madde": "323",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m323_khk_375_ek26",
+   "satir": 483
+  },
+  {
+   "cbk": "4",
+   "madde": "341",
+   "hedef_tur": "kanun",
+   "hedef_no": "5217",
+   "hedef_madde": "GEÇİCİ 1",
+   "alinti": "5217 sayılı Kanunun geçici 1 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m341_kanun_5217_gec1",
+   "satir": 489
+  },
+  {
+   "cbk": "4",
+   "madde": "344",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m344_khk_375_ek24",
+   "satir": 495
+  },
+  {
+   "cbk": "4",
+   "madde": "350",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m350_khk_375_ek25",
+   "satir": 501
+  },
+  {
+   "cbk": "4",
+   "madde": "350",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m350_khk_375_ek26",
+   "satir": 506
+  },
+  {
+   "cbk": "4",
+   "madde": "356",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m356_khk_375_ek26",
+   "satir": 512
+  },
+  {
+   "cbk": "4",
+   "madde": "357",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m357_khk_375_ek25",
+   "satir": 518
+  },
+  {
+   "cbk": "4",
+   "madde": "383",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m383_khk_375_ek26",
+   "satir": 524
+  },
+  {
+   "cbk": "4",
+   "madde": "383",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 31",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 31 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m383_khk_375_ek31",
+   "satir": 529
+  },
+  {
+   "cbk": "4",
+   "madde": "428",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m428_khk_375_ek24",
+   "satir": 535
+  },
+  {
+   "cbk": "4",
+   "madde": "445",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m445_khk_375_ek26",
+   "satir": 541
+  },
+  {
+   "cbk": "4",
+   "madde": "466",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 28",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 28 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m466_khk_375_ek28",
+   "satir": 547
+  },
+  {
+   "cbk": "4",
+   "madde": "467",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m467_khk_375_ek25",
+   "satir": 553
+  },
+  {
+   "cbk": "4",
+   "madde": "476",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m476_khk_375_ek25",
+   "satir": 559
+  },
+  {
+   "cbk": "4",
+   "madde": "484",
+   "hedef_tur": "kanun",
+   "hedef_no": "5436",
+   "hedef_madde": "15",
+   "alinti": "5436 sayılı Kanunun 15 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m484_kanun_5436_m15",
+   "satir": 565
+  },
+  {
+   "cbk": "4",
+   "madde": "486",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m486_khk_375_ek24",
+   "satir": 571
+  },
+  {
+   "cbk": "4",
+   "madde": "502",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m502_khk_375_ek25",
+   "satir": 577
+  },
+  {
+   "cbk": "4",
+   "madde": "502",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 27",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 27 nci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m502_khk_375_ek27",
+   "satir": 582
+  },
+  {
+   "cbk": "4",
+   "madde": "519",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m519_khk_375_ek26",
+   "satir": 588
+  },
+  {
+   "cbk": "4",
+   "madde": "530",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m530_khk_375_ek25",
+   "satir": 594
+  },
+  {
+   "cbk": "4",
+   "madde": "530",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m530_khk_375_ek26",
+   "satir": 599
+  },
+  {
+   "cbk": "4",
+   "madde": "561",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m561_khk_375_ek25",
+   "satir": 605
+  },
+  {
+   "cbk": "4",
+   "madde": "561",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m561_khk_375_ek26",
+   "satir": 610
+  },
+  {
+   "cbk": "4",
+   "madde": "561",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 27",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 27 nci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m561_khk_375_ek27",
+   "satir": 615
+  },
+  {
+   "cbk": "4",
+   "madde": "561",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 31",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 31 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m561_khk_375_ek31",
+   "satir": 620
+  },
+  {
+   "cbk": "4",
+   "madde": "562",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 23",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 23 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m562_khk_375_ek23",
+   "satir": 626
+  },
+  {
+   "cbk": "4",
+   "madde": "562",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m562_khk_375_ek24",
+   "satir": 631
+  },
+  {
+   "cbk": "4",
+   "madde": "592",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 28",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 28 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m592_khk_375_ek28",
+   "satir": 637
+  },
+  {
+   "cbk": "4",
+   "madde": "604",
+   "hedef_tur": "kanun",
+   "hedef_no": "5436",
+   "hedef_madde": "15",
+   "alinti": "5436 sayılı Kanunun 15 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m604_kanun_5436_m15",
+   "satir": 643
+  },
+  {
+   "cbk": "4",
+   "madde": "605",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m605_khk_375_ek25",
+   "satir": 649
+  },
+  {
+   "cbk": "4",
+   "madde": "609",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m609_khk_375_ek26",
+   "satir": 655
+  },
+  {
+   "cbk": "4",
+   "madde": "610/A",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m610h1_khk_375_ek24",
+   "satir": 661
+  },
+  {
+   "cbk": "4",
+   "madde": "611",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m611_khk_375_ek25",
+   "satir": 667
+  },
+  {
+   "cbk": "4",
+   "madde": "614",
+   "hedef_tur": "kanun",
+   "hedef_no": "5429",
+   "hedef_madde": "49",
+   "alinti": "5429 sayılı Kanunun 49 uncu maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m614_kanun_5429_m49",
+   "satir": 673
+  },
+  {
+   "cbk": "4",
+   "madde": "623",
+   "hedef_tur": "kanun",
+   "hedef_no": "4447",
+   "hedef_madde": "EK 2",
+   "alinti": "4447 sayılı Kanunun ek 2 nci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m623_kanun_4447_ek2",
+   "satir": 679
+  },
+  {
+   "cbk": "4",
+   "madde": "636",
+   "hedef_tur": "kanun",
+   "hedef_no": "5436",
+   "hedef_madde": "15",
+   "alinti": "5436 sayılı Kanunun 15 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m636_kanun_5436_m15",
+   "satir": 685
+  },
+  {
+   "cbk": "4",
+   "madde": "637",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 23",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 23 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m637_khk_375_ek23",
+   "satir": 691
+  },
+  {
+   "cbk": "4",
+   "madde": "661",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m661_khk_375_ek24",
+   "satir": 697
+  },
+  {
+   "cbk": "4",
+   "madde": "662",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m662_khk_375_ek26",
+   "satir": 703
+  },
+  {
+   "cbk": "4",
+   "madde": "673",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m673_khk_375_ek26",
+   "satir": 709
+  },
+  {
+   "cbk": "4",
+   "madde": "673",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 28",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 28 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m673_khk_375_ek28",
+   "satir": 714
+  },
+  {
+   "cbk": "4",
+   "madde": "674",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m674_khk_375_ek25",
+   "satir": 720
+  },
+  {
+   "cbk": "4",
+   "madde": "687",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m687_khk_375_ek24",
+   "satir": 726
+  },
+  {
+   "cbk": "4",
+   "madde": "687",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m687_khk_375_ek25",
+   "satir": 731
+  },
+  {
+   "cbk": "4",
+   "madde": "687",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m687_khk_375_ek26",
+   "satir": 736
+  },
+  {
+   "cbk": "4",
+   "madde": "687",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 27",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 27 nci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m687_khk_375_ek27",
+   "satir": 741
+  },
+  {
+   "cbk": "4",
+   "madde": "721",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m721_khk_375_ek24",
+   "satir": 747
+  },
+  {
+   "cbk": "4",
+   "madde": "726",
+   "hedef_tur": "kanun",
+   "hedef_no": "5436",
+   "hedef_madde": "15",
+   "alinti": "5436 sayılı Kanunun 15 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m726_kanun_5436_m15",
+   "satir": 753
+  },
+  {
+   "cbk": "4",
+   "madde": "748",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m748_khk_375_ek26",
+   "satir": 759
+  },
+  {
+   "cbk": "4",
+   "madde": "749",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m749_khk_375_ek25",
+   "satir": 765
+  },
+  {
+   "cbk": "4",
+   "madde": "772/C",
+   "hedef_tur": "kanun",
+   "hedef_no": "3213",
+   "hedef_madde": "2",
+   "alinti": "3213 sayılı Kanunun 2 nci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m772h3_kanun_3213_m2",
+   "satir": 771
+  },
+  {
+   "cbk": "4",
+   "madde": "772/Ç",
+   "hedef_tur": "kanun",
+   "hedef_no": "3213",
+   "hedef_madde": "2",
+   "alinti": "3213 sayılı Kanunun 2 nci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m772h4_kanun_3213_m2",
+   "satir": 777
+  },
+  {
+   "cbk": "4",
+   "madde": "772/D",
+   "hedef_tur": "kanun",
+   "hedef_no": "3213",
+   "hedef_madde": "2",
+   "alinti": "3213 sayılı Kanunun 2 nci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m772h5_kanun_3213_m2",
+   "satir": 783
+  },
+  {
+   "cbk": "4",
+   "madde": "772/E",
+   "hedef_tur": "kanun",
+   "hedef_no": "3213",
+   "hedef_madde": "2",
+   "alinti": "3213 sayılı Kanunun 2 nci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m772h6_kanun_3213_m2",
+   "satir": 789
+  },
+  {
+   "cbk": "4",
+   "madde": "772/F",
+   "hedef_tur": "kanun",
+   "hedef_no": "3213",
+   "hedef_madde": "2",
+   "alinti": "3213 sayılı Kanunun 2 nci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m772h7_kanun_3213_m2",
+   "satir": 795
+  },
+  {
+   "cbk": "4",
+   "madde": "772/K",
+   "hedef_tur": "kanun",
+   "hedef_no": "3213",
+   "hedef_madde": "2",
+   "alinti": "3213 sayılı Kanunun 2 nci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m772h14_kanun_3213_m2",
+   "satir": 801
+  },
+  {
+   "cbk": "4",
+   "madde": "774",
+   "hedef_tur": "kanun",
+   "hedef_no": "5436",
+   "hedef_madde": "15",
+   "alinti": "5436 sayılı Kanunun 15 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m774_kanun_5436_m15",
+   "satir": 807
+  },
+  {
+   "cbk": "4",
+   "madde": "782",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m782_khk_375_ek24",
+   "satir": 813
+  },
+  {
+   "cbk": "4",
+   "madde": "782",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m782_khk_375_ek26",
+   "satir": 818
+  },
+  {
+   "cbk": "4",
+   "madde": "792/H",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m792h10_khk_375_ek25",
+   "satir": 824
+  },
+  {
+   "cbk": "4",
+   "madde": "792/H",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m792h10_khk_375_ek26",
+   "satir": 829
+  },
+  {
+   "cbk": "4",
+   "madde": "792/Z",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 24",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_4_m792h29_khk_375_ek24",
+   "satir": 835
+  },
+  {
+   "cbk": "5",
+   "madde": "23",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 14",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin Ek 14 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_5_m23_khk_375_ek14",
+   "satir": 841
+  },
+  {
+   "cbk": "6",
+   "madde": "16",
+   "hedef_tur": "kanun",
+   "hedef_no": "5436",
+   "hedef_madde": "15",
+   "alinti": "5436 sayılı Kanunun 15 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_6_m16_kanun_5436_m15",
+   "satir": 847
+  },
+  {
+   "cbk": "6",
+   "madde": "27",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_6_m27_khk_375_ek26",
+   "satir": 853
+  },
+  {
+   "cbk": "6",
+   "madde": "28",
+   "hedef_tur": "kanun",
+   "hedef_no": "926",
+   "hedef_madde": "124",
+   "alinti": "926 sayılı Kanunun 124 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_6_m28_kanun_926_m124",
+   "satir": 859
+  },
+  {
+   "cbk": "6",
+   "madde": "28",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_6_m28_khk_375_ek25",
+   "satir": 864
+  },
+  {
+   "cbk": "7",
+   "madde": "8",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_7_m8_khk_375_ek25",
+   "satir": 870
+  },
+  {
+   "cbk": "7",
+   "madde": "8",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_7_m8_khk_375_ek26",
+   "satir": 875
+  },
+  {
+   "cbk": "11",
+   "madde": "25",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_11_m25_khk_375_ek26",
+   "satir": 881
+  },
+  {
+   "cbk": "12",
+   "madde": "GEÇİCİ 1",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "GEÇİCİ 23",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin geçici 23 üncü maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_12_gec1_khk_375_gec23",
+   "satir": 887
+  },
+  {
+   "cbk": "13",
+   "madde": "11",
+   "hedef_tur": "kanun",
+   "hedef_no": "5436",
+   "hedef_madde": "15",
+   "alinti": "5436 sayılı Kanunun 15 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_13_m11_kanun_5436_m15",
+   "satir": 893
+  },
+  {
+   "cbk": "13",
+   "madde": "20",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_13_m20_khk_375_ek26",
+   "satir": 899
+  },
+  {
+   "cbk": "13",
+   "madde": "25",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_13_m25_khk_375_ek25",
+   "satir": 905
+  },
+  {
+   "cbk": "14",
+   "madde": "21",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_14_m21_khk_375_ek26",
+   "satir": 911
+  },
+  {
+   "cbk": "23",
+   "madde": "10",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_23_m10_khk_375_ek25",
+   "satir": 917
+  },
+  {
+   "cbk": "25",
+   "madde": "1",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_25_m1_khk_375_ek26",
+   "satir": 923
+  },
+  {
+   "cbk": "34",
+   "madde": "GEÇİCİ 1",
+   "hedef_tur": "cbk",
+   "hedef_no": "2",
+   "hedef_madde": "8",
+   "alinti": "2 sayılı Cumhurbaşkanlığı Kararnamesinin 8 inci maddesindeki",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_34_gec1_cbk_2_m8",
+   "satir": 929
+  },
+  {
+   "cbk": "34",
+   "madde": "GEÇİCİ 1",
+   "hedef_tur": "cbk",
+   "hedef_no": "2",
+   "hedef_madde": "11",
+   "alinti": "2 sayılı Cumhurbaşkanlığı Kararnamesinin 11 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_34_gec1_cbk_2_m11",
+   "satir": 934
+  },
+  {
+   "cbk": "34",
+   "madde": "9",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_34_m9_khk_375_ek25",
+   "satir": 940
+  },
+  {
+   "cbk": "38",
+   "madde": "GEÇİCİ 1",
+   "hedef_tur": "kanun",
+   "hedef_no": "7174",
+   "hedef_madde": "5",
+   "alinti": "7174 sayılı Kanunun 5 inci maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_38_gec1_kanun_7174_m5",
+   "satir": 946
+  },
+  {
+   "cbk": "38",
+   "madde": "2",
+   "hedef_tur": "kanun",
+   "hedef_no": "7174",
+   "hedef_madde": "2",
+   "alinti": "7174 sayılı Kanunun 2 nci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_38_m2_kanun_7174_m2",
+   "satir": 952
+  },
+  {
+   "cbk": "38",
+   "madde": "2",
+   "hedef_tur": "kanun",
+   "hedef_no": "7174",
+   "hedef_madde": "5",
+   "alinti": "7174 sayılı Kanunun 5 inci maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_38_m2_kanun_7174_m5",
+   "satir": 957
+  },
+  {
+   "cbk": "38",
+   "madde": "4",
+   "hedef_tur": "kanun",
+   "hedef_no": "7174",
+   "hedef_madde": "8",
+   "alinti": "7174 sayılı Kanunun 8 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_38_m4_kanun_7174_m8",
+   "satir": 963
+  },
+  {
+   "cbk": "38",
+   "madde": "6",
+   "hedef_tur": "kanun",
+   "hedef_no": "7174",
+   "hedef_madde": "8",
+   "alinti": "7174 sayılı Kanunun 8 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_38_m6_kanun_7174_m8",
+   "satir": 969
+  },
+  {
+   "cbk": "38",
+   "madde": "7",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_38_m7_khk_375_ek25",
+   "satir": 975
+  },
+  {
+   "cbk": "38",
+   "madde": "7",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 28",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 28 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_38_m7_khk_375_ek28",
+   "satir": 980
+  },
+  {
+   "cbk": "38",
+   "madde": "7",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 31",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 31 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_38_m7_khk_375_ek31",
+   "satir": 985
+  },
+  {
+   "cbk": "47",
+   "madde": "14",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 26",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 26 ncı maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_47_m14_khk_375_ek26",
+   "satir": 991
+  },
+  {
+   "cbk": "49",
+   "madde": "11",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 23",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 23 üncü maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_49_m11_khk_375_ek23",
+   "satir": 997
+  },
+  {
+   "cbk": "63",
+   "madde": "GEÇİCİ 1",
+   "hedef_tur": "cbk",
+   "hedef_no": "2",
+   "hedef_madde": "11",
+   "alinti": "2 sayılı Cumhurbaşkanlığı Kararnamesinin 11 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_63_gec1_cbk_2_m11",
+   "satir": 1003
+  },
+  {
+   "cbk": "63",
+   "madde": "11",
+   "hedef_tur": "kanun",
+   "hedef_no": "5271",
+   "hedef_madde": "236",
+   "alinti": "5271 sayılı Kanunun 236 ncı maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_63_m11_kanun_5271_m236",
+   "satir": 1009
+  },
+  {
+   "cbk": "117",
+   "madde": "6",
+   "hedef_tur": "kanun",
+   "hedef_no": "7432",
+   "hedef_madde": "9",
+   "alinti": "7432 sayılı Kanunun 9 uncu maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_117_m6_kanun_7432_m9",
+   "satir": 1015
+  },
+  {
+   "cbk": "117",
+   "madde": "7",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 25",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 25 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_117_m7_khk_375_ek25",
+   "satir": 1021
+  },
+  {
+   "cbk": "117",
+   "madde": "7",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 28",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 28 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_117_m7_khk_375_ek28",
+   "satir": 1026
+  },
+  {
+   "cbk": "117",
+   "madde": "7",
+   "hedef_tur": "khk",
+   "hedef_no": "375",
+   "hedef_madde": "EK 31",
+   "alinti": "375 sayılı Kanun Hükmünde Kararnamenin ek 31 inci maddesine",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_117_m7_khk_375_ek31",
+   "satir": 1031
+  },
+  {
+   "cbk": "120",
+   "madde": "4",
+   "hedef_tur": "kanun",
+   "hedef_no": "5271",
+   "hedef_madde": "108",
+   "alinti": "5271 sayılı Kanunun 108 inci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_120_m4_kanun_5271_m108",
+   "satir": 1037
+  },
+  {
+   "cbk": "125",
+   "madde": "3",
+   "hedef_tur": "kanun",
+   "hedef_no": "4857",
+   "hedef_madde": "39",
+   "alinti": "4857 sayılı Kanunun 39 uncu maddesince",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_125_m3_kanun_4857_m39",
+   "satir": 1043
+  },
+  {
+   "cbk": "125",
+   "madde": "4",
+   "hedef_tur": "kanun",
+   "hedef_no": "4447",
+   "hedef_madde": "EK 2",
+   "alinti": "4447 sayılı Kanunun ek 2 nci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_125_m4_kanun_4447_ek2",
+   "satir": 1049
+  },
+  {
+   "cbk": "125",
+   "madde": "4",
+   "hedef_tur": "kanun",
+   "hedef_no": "4447",
+   "hedef_madde": "50",
+   "alinti": "4447 sayılı Kanunun 50 nci maddesindeki",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_125_m4_kanun_4447_m50",
+   "satir": 1054
+  },
+  {
+   "cbk": "125",
+   "madde": "4",
+   "hedef_tur": "kanun",
+   "hedef_no": "4447",
+   "hedef_madde": "51",
+   "alinti": "4447 sayılı Kanunun 51 inci maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_125_m4_kanun_4447_m51",
+   "satir": 1059
+  },
+  {
+   "cbk": "125",
+   "madde": "5",
+   "hedef_tur": "kanun",
+   "hedef_no": "4857",
+   "hedef_madde": "38",
+   "alinti": "4857 sayılı Kanunun 38 inci maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_125_m5_kanun_4857_m38",
+   "satir": 1065
+  },
+  {
+   "cbk": "126",
+   "madde": "2",
+   "hedef_tur": "kanun",
+   "hedef_no": "2942",
+   "hedef_madde": "30",
+   "alinti": "2942 sayılı Kanunun 30 uncu maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_126_m2_kanun_2942_m30",
+   "satir": 1071
+  },
+  {
+   "cbk": "126",
+   "madde": "2",
+   "hedef_tur": "kanun",
+   "hedef_no": "6831",
+   "hedef_madde": "EK 16",
+   "alinti": "6831 sayılı Kanunun ek 16 ncı maddesinde",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_126_m2_kanun_6831_ek16",
+   "satir": 1076
+  },
+  {
+   "cbk": "127",
+   "madde": "2",
+   "hedef_tur": "cbk",
+   "hedef_no": "120",
+   "hedef_madde": "2",
+   "alinti": "120 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_127_m2_cbk_120_m2",
+   "satir": 1082
+  },
+  {
+   "cbk": "127",
+   "madde": "5",
+   "hedef_tur": "kanun",
+   "hedef_no": "4734",
+   "hedef_madde": "22",
+   "alinti": "4734 sayılı Kanunun 22 nci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_127_m5_kanun_4734_m22",
+   "satir": 1088
+  },
+  {
+   "cbk": "130",
+   "madde": "2",
+   "hedef_tur": "kanun",
+   "hedef_no": "2828",
+   "hedef_madde": "EK 10",
+   "alinti": "2828 sayılı Kanunun ek 10 uncu maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_130_m2_kanun_2828_ek10",
+   "satir": 1094
+  },
+  {
+   "cbk": "131",
+   "madde": "5",
+   "hedef_tur": "kanun",
+   "hedef_no": "5580",
+   "hedef_madde": "7",
+   "alinti": "5580 sayılı Kanunun 7 nci maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_131_m5_kanun_5580_m7",
+   "satir": 1100
+  },
+  {
+   "cbk": "136",
+   "madde": "2",
+   "hedef_tur": "kanun",
+   "hedef_no": "2942",
+   "hedef_madde": "30",
+   "alinti": "2942 sayılı Kanunun 30 uncu maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_136_m2_kanun_2942_m30",
+   "satir": 1106
+  },
+  {
+   "cbk": "138",
+   "madde": "4",
+   "hedef_tur": "kanun",
+   "hedef_no": "5746",
+   "hedef_madde": "3",
+   "alinti": "5746 sayılı Kanunun 3 üncü maddesinin",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_138_m4_kanun_5746_m3",
+   "satir": 1112
+  },
+  {
+   "cbk": "140",
+   "madde": "2",
+   "hedef_tur": "kanun",
+   "hedef_no": "213",
+   "hedef_madde": "267",
+   "alinti": "213 sayılı Kanunun 267 nci maddesi",
+   "durum": "yururlukte",
+   "teorem": "Mevzuat.Hukuk.Cbk.cbk_140_m2_kanun_213_m267",
+   "satir": 1118
+  }
+ ],
+ "disarida": [
+  {
+   "cbk": "12",
+   "madde": "19/A",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "13",
+   "madde": "24",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "13",
+   "madde": "GEÇİCİ 1",
+   "alinti": "657 sayılı Kanunun 79 uncu maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "14",
+   "madde": "GEÇİCİ 2",
+   "alinti": "657 sayılı Kanunun 36 ncı maddesinin",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "62",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "83",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "96/Ğ",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "125",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "125",
+   "alinti": "657 sayılı Kanunun ek 44 üncü maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "160",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "161",
+   "alinti": "657 sayılı Kanunun 59 uncu maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "161",
+   "alinti": "657 sayılı Kanunun 59 uncu maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "182",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "205",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "241",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "275",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "275",
+   "alinti": "657 sayılı Kanunun ek 44 üncü maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "300",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "332",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "375",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "440",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "469",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "502",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "73 sayılı Cumhurbaşkanlığı Kararnamesinin 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "183 sayılı Cumhurbaşkanlığı Kararnamesinin 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "183 sayılı Cumhurbaşkanlığı Kararnamesinin 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "163 sayılı Cumhurbaşkanlığı Kararnamesinin 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin 5 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "183 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin 6 ncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin 11 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin 12 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin 15 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin 16 ncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin 18 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "73 sayılı Cumhurbaşkanlığı Kararnamesinin 7 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "73 sayılı Cumhurbaşkanlığı Kararnamesinin 8 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "73 sayılı Cumhurbaşkanlığı Kararnamesinin 9 uncu maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "73 sayılı Cumhurbaşkanlığı Kararnamesinin 25 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "163 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "163 sayılı Cumhurbaşkanlığı Kararnamesinin 3 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "163 sayılı Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "163 sayılı Cumhurbaşkanlığı Kararnamesinin 8 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "32 sayılı Cumhurbaşkanlığı Kararnamesinin 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "37 sayılı Cumhurbaşkanlığı Kararnamesinin 8 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "70 sayılı Cumhurbaşkanlığı Kararnamesinin Geçici 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "28 sayılı Cumhurbaşkanlığı Kararnamesinin 3 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "163 sayılı Cumhurbaşkanlığı Kararnamesinin 13 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "56 sayılı Cumhurbaşkanlığı Kararnamesinin 8 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "1",
+   "madde": "539",
+   "alinti": "73 sayılı Cumhurbaşkanlığı Kararnamesinin 40 ıncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "23",
+   "madde": "13",
+   "alinti": "52 sayılı Cumhurbaşkanlığı Kararnamesinin Geçici 1 inci Maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "17",
+   "alinti": "15 sayılı Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesinin",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "17",
+   "alinti": "17 sayılı Cumhurbaşkanlığı Kararnamesinin 5 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "105",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin Geçici 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "20",
+   "alinti": "45 sayılı Cumhurbaşkanlığı Kararnamesinin 6 ncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "45",
+   "alinti": "59 sayılı Cumhurbaşkanlığı Kararnamesinin 23 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "23",
+   "alinti": "60 sayılı Cumhurbaşkanlığı Kararnamesinin 20 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "24",
+   "alinti": "70 sayılı Cumhurbaşkanlığı Kararnamesinin Geçici 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "52",
+   "alinti": "73 sayılı Cumhurbaşkanlığı Kararnamesinin Geçici 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "38",
+   "alinti": "85 sayılı Cumhurbaşkanlığı Kararnamesinin 39 uncu maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "39",
+   "alinti": "85 sayılı Cumhurbaşkanlığı Kararnamesinin Geçici 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "19",
+   "alinti": "107 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "21",
+   "alinti": "170 sayılı Cumhurbaşkanlığı Kararnamesinin 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "2",
+   "madde": "18",
+   "alinti": "192 sayılı Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "3",
+   "madde": "3",
+   "alinti": "657 sayılı Kanunun 48 inci maddesinde",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "3",
+   "madde": "3",
+   "alinti": "657 sayılı Kanunun 59 uncu maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "3",
+   "madde": "15",
+   "alinti": "27 sayılı Cumhurbaşkanlığı Kararnamesinin Geçici 1 inci maddesinin",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "3",
+   "madde": "15",
+   "alinti": "43 sayılı Cumhurbaşkanlığı Kararnamesinin Geçici 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "47",
+   "madde": "14",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "55",
+   "alinti": "657 sayılı Kanunun ek 44 üncü maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "64",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesi",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "80",
+   "alinti": "2548 sayılı Kanunun 1 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "166",
+   "alinti": "657 sayılı Kanunun ek 44 üncü maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "530",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "626",
+   "alinti": "657 sayılı Kanunun ek 44 üncü maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "748",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "782",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 1 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 3 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 8 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 8 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 9 uncu maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 12 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 16 ncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 17 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 18 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 19 uncu maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 20 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 20 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 23 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 26 ncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "54 sayılı Cumhurbaşkanlığı Kararnamesinin 3 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 27 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "164 sayılı Cumhurbaşkanlığı Kararnamesinin 5 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 20 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 21 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 33 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 36 ncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "54 sayılı Cumhurbaşkanlığı Kararnamesinin 3 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "57 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "164 sayılı Cumhurbaşkanlığı Kararnamesinin 6 ncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 40 ıncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 32 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "58 sayılı Cumhurbaşkanlığı Kararnamesinin 32 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 41 inci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 42 nci maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 44 üncü maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "4",
+   "madde": "802",
+   "alinti": "30 sayılı Cumhurbaşkanlığı Kararnamesinin 46 ncı maddesi",
+   "neden": "hedef_dizinde_bulunamadi"
+  },
+  {
+   "cbk": "6",
+   "madde": "27",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  },
+  {
+   "cbk": "7",
+   "madde": "8",
+   "alinti": "657 sayılı Kanunun ek 41 inci maddesine",
+   "neden": "tertip_belirsiz"
+  }
+ ]
+}

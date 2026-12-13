@@ -1,0 +1,235 @@
+"""scripts/web_veri_uret.py için değişmez denetimleri.
+
+Çalıştırma (depo kökünden):
+    uv run --no-project --with pytest python -m pytest web/testler_py -q
+Betik geçici bir dizine üretim yapar; web/public/veri'ye dokunmaz. corpus/ yoksa külliyata bağlı denetimler atlanır.
+"""
+import json
+import os
+import re
+import runpy
+import sqlite3
+import subprocess
+import sys
+
+import pytest
+
+KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+KULLIYAT = os.path.isdir(os.path.join(KOK, 'corpus'))
+
+
+@pytest.fixture(scope='module')
+def cikti(tmp_path_factory):
+    d = tmp_path_factory.mktemp('veri')
+    r = subprocess.run([sys.executable, '-I', os.path.join(KOK, 'scripts', 'web_veri_uret.py'), '--cikti', str(d)],
+                       capture_output=True, text=True, timeout=600)
+    assert r.returncode == 0, r.stderr
+    return str(d)
+
+
+def oku(d, ad):
+    with open(os.path.join(d, ad), encoding='utf-8') as f:
+        return json.load(f)
+
+
+def test_kimlik_bicimi_ve_sayilar(cikti):
+    kayitlar = oku(cikti, 'kayitlar.json')
+    dog = json.load(open(os.path.join(KOK, 'results', 'dogrulanan.json'), encoding='utf-8'))
+    bul = json.load(open(os.path.join(KOK, 'results', 'bulgular.json'), encoding='utf-8'))
+    assert all(re.fullmatch(r'ML-[AH]\d+', k['kimlik']) for k in kayitlar)
+    assert len({k['kimlik'] for k in kayitlar}) == len(kayitlar)
+    assert sum(k['kume'] == 'tarama' for k in kayitlar) == len(dog['kabul'])
+    assert sum(k['kume'] == 'hat_oncesi' for k in kayitlar) == len(bul)
+    assert {f'ML-A{x["id"]}' for x in dog['kabul']} <= {k['kimlik'] for k in kayitlar}
+
+
+def test_insan_dogrulama_uydurulmaz(cikti):
+    inceleme = os.path.join(KOK, 'inceleme', 'kayitlar.jsonl')
+    kayitlar = oku(cikti, 'kayitlar.json')
+    meta = oku(cikti, 'meta.json')
+    if not os.path.exists(inceleme) or os.path.getsize(inceleme) == 0:
+        assert all(k['insan'] == 'incelenmedi' for k in kayitlar)
+        assert meta['sayaclar']['insan_incelemesi']['deger'] == 0
+    # dil modeli okuması insan incelemesi alanına yazılmaz
+    for k in kayitlar[:50]:
+        a = oku(cikti, f'kayit/{k["kimlik"]}.json')
+        assert a['insan_dogrulama']['durum'] != (a.get('yz_okumasi') or {}).get('karar')
+
+
+def test_sayaclar_kaynaktan(cikti):
+    meta = oku(cikti, 'meta.json')
+    oz = json.load(open(os.path.join(KOK, 'results', 'tarama_ozeti.json'), encoding='utf-8'))
+    s = meta['sayaclar']
+    okunamayan = len(json.load(open(os.path.join(KOK, 'results', 'okunamayan_kanunlar.json'), encoding='utf-8'))['kanun'])
+    assert s['taranan_duzenleme']['deger'] == oz['indirilen_kanun'] - okunamayan
+    assert s['incelenen_atif']['deger'] == oz['cikarilan_atif']
+    dog = json.load(open(os.path.join(KOK, 'results', 'dogrulanan.json'), encoding='utf-8'))
+    assert s['yollamasiz']['deger'] == sum(x['karar'] == 'gercek_yollamasiz' for x in dog['kabul'])
+    assert s['yollamali']['deger'] == sum(x['karar'] == 'gercek_yollamali' for x in dog['kabul'])
+    for v in s.values():
+        assert v['tanim'] and v['kaynak']
+    # Sayaç adı yanıltmasın: Lean sayacı "doğrulanan" değil, sorunlu adaylardan önerme bağlanan kayıt sayısıdır.
+    assert 'lean_onerme' not in s
+    assert s['lean_kayit']['payda'] == s['sorunlu_aday']['deger']
+    assert 0 <= s['lean_kayit']['deger'] <= s['lean_kayit']['payda']
+
+
+def test_dagilimlar_ana_sayacla_ayni_kumeden(cikti):
+    meta = oku(cikti, 'meta.json')
+    n = meta['sayaclar']['sorunlu_aday']['deger']
+    assert meta['dagilim_kumesi']['toplam'] == n
+    for ad in ('alan', 'sorun_turu'):
+        assert sum(x['sayi'] for x in meta['dagilim'][ad]) == n, ad
+    kayitlar = oku(cikti, 'kayitlar.json')
+    disarida = {x['kimlik'] for x in meta['dagilim_kumesi']['disarida']}
+    assert len(kayitlar) - len(disarida) == n
+    assert all(k['kume'] == 'hat_oncesi' and k['hat_oncesi_durum'] != 'bulgu'
+               for k in kayitlar if k['kimlik'] in disarida)
+
+
+def test_kanun_sayilari_tek_zincir(cikti):
+    meta = oku(cikti, 'meta.json')
+    k = meta['kapsam']
+    oz = json.load(open(os.path.join(KOK, 'results', 'tarama_ozeti.json'), encoding='utf-8'))
+    assert k['indirilen'] == oz['indirilen_kanun']
+    assert k['taranan'] == meta['sayaclar']['taranan_duzenleme']['deger']
+    if k['listede'] is not None:
+        assert k['listede'] - k['indirilemeyen'] == k['indirilen']
+        assert k['farkli_numara'] + k['ayni_numarali_eski'] == k['listede']
+    assert k['indirilen'] - k['okunamayan'] == k['taranan']
+    # Nedeni veriyle tutmayan fark "bilinmiyor" kalır; uydurulmaz.
+    assert k['indirilemeyen'] == 0 or k['indirilemeyen_nedeni']
+
+
+@pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')
+def test_harita_dugum_dokumu(cikti):
+    meta = oku(cikti, 'meta.json')
+    ag = oku(cikti, 'ag.json')
+    d = meta['ag_ozeti']['dugum_durum']
+    assert d['listede'] + d['mulga'] + d['bilinmiyor'] == meta['ag_ozeti']['dugum'] == len(ag['dugumler'])
+    assert d['listede'] + meta['ag_ozeti']['listede_baglantisiz'] == sum(
+        1 for x in oku(cikti, 'kanunlar.json') if x['durum'] == 'yururlukte')
+
+
+def test_ornek_bulgu_kurala_uyar(cikti):
+    o = oku(cikti, 'meta.json').get('ornek_bulgu')
+    if o is None:
+        return
+    k = oku(cikti, f'kayit/{o["kimlik"]}.json')
+    assert k['kume'] == 'tarama' and k['yollama_var'] is False
+    assert k['oncelik'] in ('Kritik', 'Yüksek')
+    assert any(t['tur'] == 'hukuk:bulgu' for t in k['teoremler'])
+    assert o['mulga_eden'] == k['mulga_eden'] and o['insan'] == k['insan_dogrulama']['durum']
+
+
+def test_kaynak_durumu_henuz(cikti):
+    meta = oku(cikti, 'meta.json')
+    for ad, v in meta['kaynak_durumu'].items():
+        assert v['durum'] in ('mevcut', 'henuz_uretilmedi'), ad
+    assert not os.path.exists(os.path.join(cikti, 'karsilastirma.json'))
+
+
+@pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')
+def test_ag_tutarli_ve_bilinmeyen_mulga_sayilmaz(cikti):
+    ag = oku(cikti, 'ag.json')
+    kimlikler = {d['id'] for d in ag['dugumler']}
+    for s, t, n, p in ag['kenarlar']:
+        assert s in kimlikler and t in kimlikler and s != t
+        assert n >= 0 and p >= 0 and n + p > 0
+    meta = oku(cikti, 'meta.json')
+    assert sum(n for _, _, n, _ in ag['kenarlar']) == meta['ag_ozeti']['kanunlar_arasi_atif']
+    mul = {str(m['no']) for m in json.load(open(os.path.join(KOK, 'corpus', '_mulga.json'), encoding='utf-8'))}
+    for k in oku(cikti, 'kanunlar.json'):
+        if k['durum'] == 'mulga':
+            d = oku(cikti, f'kanun/{k["id"]}.json')
+            assert d.get('durum_kaynagi'), k['id']
+        if k['durum'] == 'bilinmiyor':
+            assert k['id'] not in mul
+
+
+@pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')
+def test_madde_metni_657_210(cikti):
+    m = oku(cikti, 'metin/657.json')
+    md = {x['m']: x for x in m['maddeler']}
+    assert '210' in md and not md['210']['mulga']
+    assert md['209']['mulga']
+    assert any('cenaze' in p.lower() for p in md['210']['p'])
+
+
+def test_lean_dizini_surume_bagli():
+    betik = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))
+    commit = 'a' * 40
+    dizin = betik['lean_dizini'](commit)
+    assert dizin
+    for t in dizin.values():
+        assert t['url'] == f"https://github.com/hasanimer/mevzuatlean/blob/{commit}/{t['dosya']}#L{t['satir']}"
+    assert betik['lean_baglantisi'](None, 'Ornek.lean', 7) is None
+
+
+def test_lean_baglantilari(cikti):
+    commit = oku(cikti, 'meta.json')['commit']
+    if commit:
+        assert re.fullmatch(r'[a-f0-9]{40}', commit)
+    for k in oku(cikti, 'kayitlar.json'):
+        if not k['teorem_sayisi']:
+            continue
+        a = oku(cikti, f'kayit/{k["kimlik"]}.json')
+        for t in a['teoremler']:
+            if commit and t.get('dosya') and t.get('satir'):
+                assert t['url'] == f"https://github.com/hasanimer/mevzuatlean/blob/{commit}/{t['dosya']}#L{t['satir']}"
+                dosya = os.path.join(KOK, t['dosya'])
+                satirlar = open(dosya, encoding='utf-8').read().split('\n')
+                assert t['ad'].split('.')[-1] in satirlar[t['satir'] - 1]
+            else:
+                assert not t.get('url')
+
+
+def test_sqlite(cikti):
+    db = sqlite3.connect(os.path.join(cikti, 'indir', 'mevzuatlean.sqlite'))
+    n = db.execute('select count(*) from kayit').fetchone()[0]
+    assert n == len(oku(cikti, 'kayitlar.json'))
+    assert db.execute("select count(*) from kayit where insan_dogrulama is null").fetchone()[0] == 0
+
+
+@pytest.mark.skipif(not os.path.exists(os.path.join(KOK, 'results/yonetmelik/envanter.json')), reason='Envanter yok')
+def test_yonetmelik_parcalari(cikti):
+    import gzip
+    yol = os.path.join(cikti, 'yonetmelik')
+    dizin = {x['kimlik']: x for x in oku(yol, 'dizin.json')}
+    ozet = oku(yol, 'ozet.json')
+    assert len(dizin) == ozet['listede']
+    assert {'kky-223577', 'kky-223751'} <= dizin.keys()
+    bulgular = []
+    aday = 0
+    for son in {k[-2:] for k in dizin}:
+        with gzip.open(os.path.join(yol, son + '.json.gz'), 'rt', encoding='utf-8') as f:
+            detay = json.load(f)
+        ag = oku(yol, son + '.json')
+        assert ag.keys() == detay.keys() == {k for k in dizin if k.endswith(son)}
+        for k, d in detay.items():
+            assert all(e['hedef'] in dizin for e in ag[k]['giden_yonetmelik'])
+            assert all(e['kaynak'] in dizin for e in ag[k]['gelen_yonetmelik'])
+            assert len(d['adaylar']) == dizin[k]['aday']
+            assert [b['kimlik'] for b in d['bulgular']] == dizin[k]['bulgular']
+            bulgular.extend(d['bulgular'])
+            aday += len(d['adaylar'])
+    assert aday == ozet['aday']
+    assert len(bulgular) == ozet['bulgu']
+    assert sum(bool(x['teorem']) for x in bulgular) == ozet['teorem']
+    assert all(not x['teorem'] for x in bulgular if x['okuma_durumu'] == 'gorus_ayriligi')
+    assert all(x['id'] in dizin for v in oku(yol, 'ilgili.json').values() for x in v)
+
+
+@pytest.mark.skipif(not os.path.exists(os.path.join(KOK, 'kulliyat_genis/CB_KARARNAME/_liste.json')), reason='CBK dizini yok')
+def test_cbk_dizini(cikti):
+    import gzip
+    liste = oku(cikti, 'cbk/dizin.json')
+    assert len({x['no'] for x in liste}) == len(oku(KOK, 'kulliyat_genis/CB_KARARNAME/_liste.json')['liste'])
+    for x in liste:
+        with gzip.open(os.path.join(cikti, 'cbk', x['no'] + '.json.gz'), 'rt', encoding='utf-8') as f:
+            veri = json.load(f)
+        assert len({m['m'] for m in veri['maddeler']}) == x['adet']
+        assert len(veri['ilgili']) == x['ilgili']
+        if x['no'] == '1':
+            assert '254' in veri['ilgili']['kky-352545']['dayanak']
+            assert any(m['m'] == '254' for m in veri['maddeler'])

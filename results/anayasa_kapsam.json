@@ -1,0 +1,139 @@
+{
+ "anayasa": {
+  "madde": 177,
+  "en_buyuk_madde": 177,
+  "gecici_madde": 21
+ },
+ "capraz_sinama": {
+  "anayasa_mulga_madde_sayisi": 25,
+  "anayasa_6771_16_notlu": [
+   91,
+   99,
+   100,
+   102,
+   107,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   120,
+   121,
+   122,
+   145,
+   156,
+   157,
+   162,
+   163,
+   164
+  ],
+  "kanun_6771_m16E_listesi": [
+   91,
+   99,
+   100,
+   102,
+   107,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   120,
+   121,
+   122,
+   145,
+   156,
+   157,
+   162,
+   163,
+   164
+  ],
+  "liste_ayni": true,
+  "diger_mulga_notlari": {
+   "52": "23/7/1995-4121/3 md.",
+   "143": "7/5/2004-5170/9 md.",
+   "GEÇICI 4": "17/5/1987-3361/4 md.",
+   "GEÇICI 15": "7/5/2010-5982/24 md."
+  },
+  "ayristirma_mulga_isaretli": [
+   "52",
+   "91",
+   "99",
+   "100",
+   "102",
+   "107",
+   "109",
+   "110",
+   "111",
+   "112",
+   "113",
+   "114",
+   "115",
+   "120",
+   "121",
+   "122",
+   "143",
+   "145",
+   "156",
+   "157",
+   "162",
+   "163",
+   "164",
+   "GEÇICI 4",
+   "GEÇICI 15"
+  ],
+  "not_ile_ayristirma_ayni": true
+ },
+ "bagimsiz_regex": {
+  "regex_eslesme": 5,
+  "tarayicida_olan": 5,
+  "tarayicida_olmayan": [],
+  "degisiklik_kanunu_dipnotu": [
+   [
+    "2709",
+    "113"
+   ]
+  ],
+  "tarayici_mulga_maddeye_atif": 7
+ },
+ "anayasaya_atif": {
+  "toplam_atif": 55,
+  "madde_numarasi_atfi": 61,
+  "mulga_madde": 9,
+  "kaynak_kanun_sayisi": 18,
+  "ham_aday": 9,
+  "ham_aday_turleri": {
+   "hedef mülga": 9
+  },
+  "politika_ile_elenen": 1,
+  "etiketler": {
+   "degistiren_kanun": 1,
+   "gecici_ek_kaynak": 3,
+   "ayni_kanun": 1
+  },
+  "dogrulanan_bulgu": 4,
+  "dogrulanan_kimlikler": [
+   1157,
+   1158,
+   1159,
+   1163
+  ]
+ },
+ "anayasadan_atif": {
+  "toplam_atif": 29,
+  "hedef_kanunlar": {
+   "2709": 25,
+   "743": 1,
+   "2356": 1,
+   "2461": 1,
+   "2575": 1
+  },
+  "dogrulanan_bulgu": 0,
+  "dogrulanan_kimlikler": []
+ },
+ "toplam_cikarilan_atif": 15140
+}

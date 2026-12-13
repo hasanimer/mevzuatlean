@@ -1,0 +1,500 @@
+[
+ {
+  "id": 628,
+  "karar": "gercek_yollamali",
+  "neden": "İİK m.259 (ihtiyati haciz), alacaklının vereceği teminat için hâlâ 1086 sayılı HUMK m.96'ya (teminatın nev'i ve şekli) atıf yapıyor; 1086, 6100 m.450 ile tümüyle mülga. 6100 m.447/2 genel yollama içeriyor, karşılık maddeyi göstermiyor.",
+  "alinti_atif": "İhtiyati haciz istiyen alacaklı hacizde haksız çıktığı taktirde borçlunun ve üçüncü şahsın bu yüzden uğrayacakları bütün zararlardan mesul ve Hukuk Usulü Muhakemeleri Kanununun 96 ncı maddesinde yazılı teminatı vermeğe mecburdur.",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 629,
+  "karar": "gercek_yollamali",
+  "neden": "İİK m.50, iki icra mahkemesi arasındaki yetki uyuşmazlığında 1086 sayılı HUMK m.25'i (merci tayini) uyguluyor; 1086, 6100 m.450 ile tümüyle mülga. 6100 m.447/2 genel yollama.",
+  "alinti_atif": "İki icra mahkemesi arasında yetki noktasından ihtilaf çıkarsa Hukuk Usulü Muhakemeleri Kanununun 25 inci maddesi hükmü tatbik olunur.",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 630,
+  "karar": "gercek_yollamali",
+  "neden": "3867 m.6 (hakem heyeti), 1086 sayılı HUMK m.529'u (hakemlerin 6 ay içinde hüküm verme zorunluluğu) istisna tutarak tahkim hükümlerine yolluyor; 1086, 6100 m.450 ile tümüyle mülga. 3867, 1940 tarihli tek seferlik bir devir kanunu olsa da mülga değil; metin güncellenmemiş. 6100 m.447/2 genel yollama.",
+  "alinti_atif": "Hakem heyeti tarafından yapılan tetkiklerde Hukuk Usulü Muhakemeleri Kanununun 529 uncu maddesi hükmü müstesna olmak üzere tahkime mütaallik hükümleri tatbik olunur.",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 631,
+  "karar": "gercek_yollamali",
+  "neden": "4308 m.1, askerî şahıslara adli müzaheret tanırken 1086 sayılı HUMK m.465/1'deki şartlara (adli müzaheret) atıf yapıyor; 1086, 6100 m.450 ile tümüyle mülga. İşleyen hüküm; 6100 m.447/2 genel yollama içeriyor.",
+  "alinti_atif": "mahkeme veya icra hakimi, alakalının veya mümessilinin talebi üzerine veya re'sen ve Hukuk Usulü Muhakemeleri Kanununun 465 inci maddesinin birinci fıkrasında yazılı şartları aramaksızın adli müzaherete mütaallik hükümleri tatbik edebilir.",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 632,
+  "karar": "sahte",
+  "neden": "Kaynak 4787 m.9, 'Değiştirilen ve yürürlükten kaldırılan hükümler' başlıklı değiştirici maddedir: 1086 m.8'in alt bentlerini değiştirip (5) numaralı alt bendi kaldırıyor. Canlı atıf değil, kaynak değiştirme/kaldırma maddesi (kalıp 4).",
+  "alinti_atif": "2) 18.6.1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 8 inci maddesinin II numaralı bendinin (4) numaralı alt bendi aşağıdaki şekilde değiştirilmiş, (5) numaralı alt bendi yürürlükten kaldırılmış",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": null
+ },
+ {
+  "id": 634,
+  "karar": "gercek_yollamali",
+  "neden": "TTK m.1339 (2011), Tazminat Fonu'nun davaya katılması için 1086 sayılı HUMK m.49'a (davanın ihbarı) atıf yapıyor; 1086, 6100 m.450 ile tümüyle mülga ve TTK metni güncellenmemiş. 6100 m.447/2 genel yollama içeriyor.",
+  "alinti_atif": "Hukuk Usulü Muhakemeleri Kanununun 49 uncu maddesi uyarınca ihbar üzerine veya aynı Kanunun 53 üncü maddesi uyarınca müdahale yoluyla davaya katılması için",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 635,
+  "karar": "gercek_yollamali",
+  "neden": "TTK m.1339 (2011), 'aynı Kanunun 53 üncü maddesi' diyerek 1086 sayılı HUMK m.53'e (müdahale) atıf yapıyor ('aynı Kanun' HUMK'tur); 1086, 6100 m.450 ile tümüyle mülga. 6100 m.447/2 genel yollama içeriyor.",
+  "alinti_atif": "ihbar üzerine veya aynı Kanunun 53 üncü maddesi uyarınca müdahale yoluyla davaya katılması için, bu istemini içeren bir dilekçeyi mahkemeye vermesi yeterlidir",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 636,
+  "karar": "gercek_yollamali",
+  "neden": "Tebligat Kanunu m.34, tebligat gideri ödenmediğinde 1086 sayılı HUMK m.409'a (dosyanın işlemden kaldırılması) atıf yapıyor; 1086, 6100 m.450 ile tümüyle mülga. İşleyen hüküm; 6100 m.447/2 genel yollama.",
+  "alinti_atif": "Verilen süreye rağmen ödenmeyen tebligat gideri dava dilekçesinin tebliğine ilişkin ise Hukuk Usulü Muhakemeleri Kanununun 409 uncu maddesi uyarınca işlem yapılır.",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 637,
+  "karar": "sahte",
+  "neden": "Kaynak 211 m.119 'yürürlükten kaldırılan hükümler' cümlesidir: 1111 m.1'in son fıkrasını kaldırıyor (kalıp 4). Hedef fıkra gerçekten 211/119 ile mülga olmuş, canlı atıf değil.",
+  "alinti_atif": "ve 285O sayılı Kanunla tadil edilen 1111 sayılı Askerlik Kanununun 1 inci maddesinin son fıkrası yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": null
+ },
+ {
+  "id": 638,
+  "karar": "gercek_yollamali",
+  "neden": "3238 m.12(l), Savunma Sanayii Destekleme Fonu gelirlerinden biri olarak 1111 sayılı Askerlik Kanunu m.10'daki bedelli askerlik gelirlerine atıf yapıyor; 1111, 7179 m.63/1 ile tümüyle mülga. 7179 m.63/2 genel yollama içeriyor.",
+  "alinti_atif": "l) 1111 sayılı Askerlik Kanununun 10 uncu maddesi gereğince bedelli askerlikten elde edilecek gelirler,",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": {
+   "hukum": "7179 m. 63/2",
+   "alinti": "Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 639,
+  "karar": "gercek_yollamali",
+  "neden": "3269 m.11 (uzman erbaş izinleri), 1111 sayılı Kanunun 78 inci maddesindeki esaslara göre izin verilmesini öngörüyor; madde 2024'te (7517) bile değiştirildiği hâlde 1111'e atıf duruyor. 1111, 7179 m.63/1 ile mülga; 7179 m.63/2 genel yollama.",
+  "alinti_atif": "Uzman erbaşlara yıllık izinleri dışında, ayrıca 1111 sayılı Kanunun 78 inci maddesinde belirtilen esaslara göre izin verilir.",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": {
+   "hukum": "7179 m. 63/2",
+   "alinti": "Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 640,
+  "karar": "sahte",
+  "neden": "Kaynak 4109 m.14, 1111 m.71-73'ü kaldıran kaldırma hükmüdür (kalıp 4); hedef maddeler zaten '(Mülga: 11/8/1941 - 4109/14 md.)' notuyla anılır. Canlı atıf değil.",
+  "alinti_atif": "1111 sayılı Askerlik Kanununun 71,72,73 üncü maddeleri mülgadır.",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": null
+ },
+ {
+  "id": 641,
+  "karar": "gercek_yollamali",
+  "neden": "4109 m.6, silah altına alınmayanlardan yardım parası tahsilini '1111 sayılı kanunun 63 ve 64 üncü maddelerinde yazılı sebeplerle' (tecil) tanımlıyor; 1111, 7179 m.63/1 ile mülga. İşleyen hüküm, 7179 m.63/2 genel yollama içeriyor (karşılık madde yok).",
+  "alinti_atif": "1076 sayılı kanunun 25 inci ve 1111 sayılı kanunun 63 ve 64 üncü maddelerinde yazılı sebeplerle silah altına alınmayanlardan, mahalli belediyeler ve ihtiyar meclisleri tarafından asker ailelerine yardım karşılığı olarak beher müecceliyet senesi için beş lira tahsil olunur.",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": {
+   "hukum": "7179 m. 63/2",
+   "alinti": "Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 642,
+  "karar": "gercek_yollamali",
+  "neden": "4678 m.23(b)(1) hâlâ 1111 sayılı Kanunun 5 inci maddesinin ikinci fıkrasına göre süre hesaplıyor; madde 2009'da (5907) yazıldı, 7179 ile güncellenmedi. 1111, 7179 m.63/1 ile mülga, 7179 m.63/2 genel yollama.",
+  "alinti_atif": "Sözleşmesinin sona erme tarihinde 16/6/1927 tarihli ve 1076 sayılı Kanuna tabi olanlardan, 21/6/1927 tarihli ve 1111 sayılı Kanunun 5 inci maddesinin ikinci fıkrasına göre belirlenen süreyi karşılayanlar,",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": {
+   "hukum": "7179 m. 63/2",
+   "alinti": "Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 643,
+  "karar": "gercek_yollamali",
+  "neden": "4678 m.23(b)(2) 'söz konusu Kanunun 5 inci maddesinin birinci fıkrası' diyerek 1111 m.5/1'e (muvazzaflık süresi) atıf yapıyor; 1111, 7179 m.63/1 ile mülga, 7179 m.63/2 genel yollama.",
+  "alinti_atif": "Sözleşmesinin sona erme tarihinde 21/6/1927 tarihli ve 1111 sayılı Kanuna tabi olanlardan, söz konusu Kanunun 5 inci maddesinin birinci fıkrasına göre belirlenen süreyi karşılayanlar,",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": {
+   "hukum": "7179 m. 63/2",
+   "alinti": "Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 644,
+  "karar": "gercek_yollamali",
+  "neden": "4678 m.23'ün son paragrafı, ilişiği kesilen sözleşmeli subay/astsubaylar için 1111 m.5/1'deki süreyi esas alıyor; 1111, 7179 m.63/1 ile mülga, 7179 m.63/2 genel yollama.",
+  "alinti_atif": "ön sözleşme ve sözleşme sürelerinin toplamı 21/6/1927 tarihli ve 1111 sayılı Kanunun 5 inci maddesinin birinci fıkrasına göre belirlenen süreyi karşılayanlar,",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": {
+   "hukum": "7179 m. 63/2",
+   "alinti": "Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 645,
+  "karar": "gercek_yollamali",
+  "neden": "5275 m.117 (asker edilenlerin hapis cezasının infazı), 21.6.1927 tarihli 1111 sayılı Kanunun 39 uncu maddesini uygulatıyor; 1111, 7179 m.63/1 ile tümüyle mülga; atıf 7179'a göre güncellenmemiş. 7179 m.63/2 genel yollama, karşılık maddeyi göstermiyor.",
+  "alinti_atif": "Cezanın kesinleşmesinden sonra asker edilen kişiler hakkındaki hapis cezasının infazı ve geri bırakılması hususunda da 21.6.1927 tarihli ve 1111 sayılı Askerlik Kanununun 39 uncu maddesi göz önünde bulundurulur ve uygulanır.",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": {
+   "hukum": "7179 m. 63/2",
+   "alinti": "Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 646,
+  "karar": "sahte",
+  "neden": "Kaynak 7179 geçici m.1(3), kaldıran kanunun kendi geçiş hükmüdür ve 'mülga 1111 sayılı Kanun' diye bilerek anar (kalıp 5). 'ile 24 üncü madde' ise 7179'un kendi m.24'üdür (idari para cezası maddesi); ayrıştırıcı bunu 1111 m.24 sanmış (kalıp 3; 1111 m.24 zaten 6318/22 ile mülga).",
+  "alinti_atif": "Bu kapsamda bedelli askerlik yükümlülüğünü tamamlayanlar hakkında mülga 1111 sayılı Kanun ile 24 üncü madde gereğince verilen idari para cezalarının tahsilinden vazgeçilir.",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": null
+ },
+ {
+  "id": 647,
+  "karar": "sahte",
+  "neden": "Kaynak 7179 geçici m.1(7), kaldıran kanunun kendi geçiş hükmüdür ve 'mülga 1111 sayılı Kanun' diye bilerek anar (kalıp 5). 'ile 24 üncü madde' 7179'un kendi m.24'üdür (idari para cezası); ayrıştırıcı bunu 1111 m.24 sanmış (kalıp 3).",
+  "alinti_atif": "hakkında mülga 1111 sayılı Kanun ile 24 üncü madde gereğince verilen idari para cezalarından askere sevk tarihi itibarıyla ödenmemiş olanların tahsilinden vazgeçilir.",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": null
+ },
+ {
+  "id": 648,
+  "karar": "sahte",
+  "neden": "Kaynak 3011 m.3, 1322 m.1'in (Z) fıkrasını kaldıran kaldırma hükmüdür (kalıp 4); hedefteki '1 inci madde' aslında bir fıkra harfidir. 1322'nin tamamı sonradan KHK 703 m.231 ile kalktı; canlı atıf değil.",
+  "alinti_atif": "23 Mayıs 1928 tarihli ve 1322 sayılı Kanunun 1 inci maddesinin (Z) fıkrası yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "Bu Kanun 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 231 inci maddesiyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "KHK 703/231",
+  "yollama": null
+ },
+ {
+  "id": 649,
+  "karar": "gercek_yollamali",
+  "neden": "151 m.7'nin 1930 tarihli ek fıkrası (A bendi), irtibatlı davaların birleştirilmeden görülmesinde 1412 sayılı CMUK m.3'e (irtibat) atıf yapıyor; 1412, 5320 m.18 ile mülga. İşleyen hüküm; 5320 m.3/1 genel yollama içeriyor.",
+  "alinti_atif": "A – Mahkeme bu maddenin tatbikında, Ceza Muhakemeleri Usulü Kanununun 3 üncü maddesine göre, aralarında irtibat mevcut sayılan suçların davalarını birleştir meksizin tetkik ile hükme rapteder.",
+  "alinti_mulga": "1 Haziran 2005 tarihi itibarıyla; a) 4.4.1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu, b) 8.6.1936 tarihli ve 3005 sayılı Meşhud Suçların Muhakeme Usulü Kanunu, c) 7.5.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun, d) 30.7.1999 tarihli ve 4422 sayılı Çıkar Amaçlı Suç Örgütleriyle Mücadele Kanunu, Bütün ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5320/18",
+  "yollama": {
+   "hukum": "5320 m. 3/1",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan Ceza Muhakemeleri Usulü Kanununa yapılan yollamalar, Ceza Muhakemesi Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 650,
+  "karar": "gercek_yollamali",
+  "neden": "VUK m.151'in 4. bendi, bilgi istenemeyecek evrak için CMUK m.88'e (resmî dairelerde saklı evrakın ifşası) atıf yapıyor; 1412, 5320 m.18 ile mülga ve VUK metni güncellenmemiş. 5320 m.3/1 genel yollama içeriyor, karşılık maddeyi göstermiyor.",
+  "alinti_atif": "4. Ceza Muhakemeleri Usulü Kanununun 88 inci maddesi gereğince gösterilmesi veya teslimi caiz olmıyan evrakın muhteviyatı hakkında bilgi istenemez.",
+  "alinti_mulga": "1 Haziran 2005 tarihi itibarıyla; a) 4.4.1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu, b) 8.6.1936 tarihli ve 3005 sayılı Meşhud Suçların Muhakeme Usulü Kanunu, c) 7.5.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun, d) 30.7.1999 tarihli ve 4422 sayılı Çıkar Amaçlı Suç Örgütleriyle Mücadele Kanunu, Bütün ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5320/18",
+  "yollama": {
+   "hukum": "5320 m. 3/1",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan Ceza Muhakemeleri Usulü Kanununa yapılan yollamalar, Ceza Muhakemesi Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 651,
+  "karar": "gercek_yollamali",
+  "neden": "4483 m.2 (2003 ek fıkrası), 765 sayılı TCK m.243/245 ile 1412 sayılı CMUK m.154/4 kapsamındaki soruşturmalarda Kanunun uygulanmayacağını söylüyor; 1412, 5320 m.18 ile mülga ve atıf yeni CMK'ya uyarlanmamış. 5320 m.3/1 genel yollama içeriyor.",
+  "alinti_atif": "765 sayılı Türk Ceza Kanununun 243 ve 245 inci maddeleri ile 1412 sayılı Ceza Muhakemeleri Usulü Kanununun 154 üncü maddesinin dördüncü fıkrası kapsamında açılacak soruşturma ve kovuşturmalarda bu Kanun hükümleri uygulanmaz.",
+  "alinti_mulga": "1 Haziran 2005 tarihi itibarıyla; a) 4.4.1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu, b) 8.6.1936 tarihli ve 3005 sayılı Meşhud Suçların Muhakeme Usulü Kanunu, c) 7.5.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun, d) 30.7.1999 tarihli ve 4422 sayılı Çıkar Amaçlı Suç Örgütleriyle Mücadele Kanunu, Bütün ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5320/18",
+  "yollama": {
+   "hukum": "5320 m. 3/1",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan Ceza Muhakemeleri Usulü Kanununa yapılan yollamalar, Ceza Muhakemesi Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 652,
+  "karar": "sahte",
+  "neden": "Kaynak 4675 m.7'nin gövdesi yalnızca '(CMUK m.116 ile ilgili olup yerine işlenmiştir.)' notundan ibarettir: CMUK m.116'yı değiştiren hükmün o kanuna işlendiğini bildiren editoryal not, işleyen bir atıf değil. 1412 sonradan 5320 m.18 ile kalktı.",
+  "alinti_atif": "(Ceza Muhakemeleri Usulü Kanununun 116 ncı maddesi ile ilgili olup yerine işlenmiştir.)",
+  "alinti_mulga": "1 Haziran 2005 tarihi itibarıyla; a) 4.4.1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu, b) 8.6.1936 tarihli ve 3005 sayılı Meşhud Suçların Muhakeme Usulü Kanunu, c) 7.5.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun, d) 30.7.1999 tarihli ve 4422 sayılı Çıkar Amaçlı Suç Örgütleriyle Mücadele Kanunu, Bütün ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5320/18",
+  "yollama": null
+ },
+ {
+  "id": 653,
+  "karar": "gercek_yollamali",
+  "neden": "4912 m.7, 4912 uyarınca verilen tutuklama kararları için CMUK m.112'yi (tutukluluğun incelenmesi) uyguluyor; 1412, 5320 m.18 ile mülga ve metin CMK'ya uyarlanmamış. İşleyen hüküm; 5320 m.3/1 genel yollama içeriyor.",
+  "alinti_atif": "Bu Kanun uyarınca verilen tutuklama kararları hakkında, Ceza Muhakemeleri Usulü Kanununun 112 nci maddesi uygulanır.",
+  "alinti_mulga": "1 Haziran 2005 tarihi itibarıyla; a) 4.4.1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu, b) 8.6.1936 tarihli ve 3005 sayılı Meşhud Suçların Muhakeme Usulü Kanunu, c) 7.5.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun, d) 30.7.1999 tarihli ve 4422 sayılı Çıkar Amaçlı Suç Örgütleriyle Mücadele Kanunu, Bütün ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5320/18",
+  "yollama": {
+   "hukum": "5320 m. 3/1",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan Ceza Muhakemeleri Usulü Kanununa yapılan yollamalar, Ceza Muhakemesi Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 654,
+  "karar": "sahte",
+  "neden": "Kaynak 7201 m.62, 'Bu kanunla ... Kaldırılmıştır' diye CMUK m.36, 37, 38, 271, 274'ü (ve başka hükümleri) kaldıran kaldırma listesidir (kalıp 4 ve 7); canlı atıf değil.",
+  "alinti_atif": "3. Ceza Muhakemeleri Usulü Kanununun 36, 37, 38, 271 ve 274 üncü maddeleri, 4. Askeri Muhakeme Usulü Kanununun 74, 75 ve 76 ncı maddeleri, 5. Noterlik Kanununun 33 üncü maddesinin ikinci fıkrası ile 75 inci maddesi, 6. Harclar Kanununun 33 üncü maddesi,",
+  "alinti_mulga": "1 Haziran 2005 tarihi itibarıyla; a) 4.4.1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu, b) 8.6.1936 tarihli ve 3005 sayılı Meşhud Suçların Muhakeme Usulü Kanunu, c) 7.5.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun, d) 30.7.1999 tarihli ve 4422 sayılı Çıkar Amaçlı Suç Örgütleriyle Mücadele Kanunu, Bütün ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5320/18",
+  "yollama": null
+ },
+ {
+  "id": 655,
+  "karar": "sahte",
+  "neden": "3202 geçici m.9 (1985), geçmişte açılmış Hazine davalarının 'her ne safhada olursa olsun düşeceğini' söyleyen tek seferlik geçiş hükmüdür; 1617 m.8 ihlalinden açılmış iptal davalarını geçmiş zaman kipiyle anar (kalıp 5). 1617 m.8 zaten 3083 m.26 ile (1984) kalkmıştı.",
+  "alinti_atif": "Hazine tarafından açılan geri alma davaları ile 1617 sayılı Tarım Reformu Ön Tedbirler Kanununun 8 inci maddesine aykırılıktan yine Hazine tarafından açılan iptal davaları her ne safhada olursa olsun düşer.",
+  "alinti_mulga": "1617 sayılı Toprak ve Tarım Reformu Ön Tedbirler Kanununun, 766 sayılı Tapulama Kanununun 33 üncü maddesini değiştiren 20 nci maddesi hariç, diğer maddeleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "3083/26",
+  "yollama": null
+ },
+ {
+  "id": 656,
+  "karar": "sahte",
+  "neden": "Kaynak 3402 m.48 bir kaldırma hükmüdür: 1617 m.20'yi kaldıran cümlenin kendisi (kalıp 4). Hedef madde gerçekten mülga, ama kaynak canlı atıf değil, kaldırma maddesi.",
+  "alinti_atif": "15 Aralık 1934 tarih ve 2613 sayılı Kadastro ve Tapu Tahriri Kanunu, 28 Haziran 1966 tarih ve 766 sayılı Tapulama Kanunu ile 19 Temmuz 1972 tarih ve 1617 sayılı Toprak ve Tarım Reformu Öntedbirler Kanununun 20 nci maddesi yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "15 Aralık 1934 tarih ve 2613 sayılı Kadastro ve Tapu Tahriri Kanunu, 28 Haziran 1966 tarih ve 766 sayılı Tapulama Kanunu ile 19 Temmuz 1972 tarih ve 1617 sayılı Toprak ve Tarım Reformu Öntedbirler Kanununun 20 nci maddesi yürürlükten kaldırılmıştır.",
+  "mulga_eden": "3402/48",
+  "yollama": null
+ },
+ {
+  "id": 657,
+  "karar": "sahte",
+  "neden": "Kaynak 222 m.89, 'mügayir hükümleri yürürlükten kaldırılmıştır' diyen uzun kaldırma listesidir; '1702 sayılı kanunun 8 inci maddesi' listenin bir kalemi (kalıp 4 ve 7). 1702 sonradan 6528 m.27 ile tümüyle kalktı.",
+  "alinti_atif": "Maarif Teşkilatına dair olan 789 sayılı Kanunun 5 inci maddesi ve aynı kanunun 13 üncü maddesini değiştiren 5522 sayılı kanunun 1 inci maddesi, 1702 sayılı kanunun 8 inci maddesi, 1778 sayılı kanunun 3407 sayılı kanun ile bu kanunun 3 üncü maddesinin 1 inci fıkrasını değiştiren 7135 sayılı kanun,",
+  "alinti_mulga": "1/3/2014 tarihli ve 6528 sayılı Kanunun 27 nci maddesiyle yürürlükten kaldırılan 1702 sayılı Kanunun tam metni",
+  "mulga_eden": "6528/27",
+  "yollama": null
+ },
+ {
+  "id": 658,
+  "karar": "sahte",
+  "neden": "Kaynak 4854 m.1, 'aşağıdaki kanunlardaki cezaları idari para cezasına çeviren' değiştirici maddedir; 1734 m.13'teki ceza ibaresini değiştiriyor (kalıp 4). 1734 sonradan 5996 m.47/5 ile tümüyle kalktı; canlı atıf değil.",
+  "alinti_atif": "29.5.1973 tarihli ve 1734 sayılı Yem Kanununun; 13 üncü maddesinde yer alan \"250 liradan 1000 liraya kadar hafif para cezası\" ibaresi \"seksenyedimilyon lira idarî para cezası",
+  "alinti_mulga": "29/5/1973 tarihli ve 1734 sayılı Yem Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5996/47",
+  "yollama": null
+ },
+ {
+  "id": 659,
+  "karar": "sahte",
+  "neden": "Kaynak 3225 m.16, 1738 m.7'yi (ve 7356, 203 sayılı kanun hükümlerini) kaldıran kaldırma cümlesidir (kalıp 4). 1738'in tamamı KHK 703 m.105 ile kalktı; kaynak canlı atıf değil.",
+  "alinti_atif": "ve 30 Mayıs 1973 tarihli ve 1738 sayılı Seyir ve Hidrografi Hizmetleri Kanununun 7 nci maddesi yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "Bu Kanun 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 105 inci maddesiyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "KHK 703/105",
+  "yollama": null
+ },
+ {
+  "id": 660,
+  "karar": "sahte",
+  "neden": "2809 geçici m.3(b), 1983'te yükseköğretim kurumlarına devredilen öğretmenlerin 31/7/1983'e kadarki ödemelerini 1765 hükümlerine göre belirleyen tek seferlik geçiş hükmüdür (kalıp 5); parantezdeki 'bu Kanunun 3 üncü maddesi ile 7 nci maddesinin 3 üncü fıkrası' istisnası da bu geçişe özgüdür. 1765, 2914 m.21 ile kalktı.",
+  "alinti_atif": "657 sayılı Devlet Memurları Kanunu hükümlerine göre aldıkları ek göstergeler ve 1765 sayılı Üniversite Personel Kanunu hükümleri (bu Kanunun 3 üncü maddesi ile 7 nci maddesinin 3 üncü fıkrası hükümleri hariç) esas alınarak ödemede bulunulur.",
+  "alinti_mulga": "25/6/1973 tarih ve 1765 sayılı Üniversite Personel Kanunu ile bu Kanunda değişiklik yapan diğer kanun hükümleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "2914/21",
+  "yollama": null
+ },
+ {
+  "id": 661,
+  "karar": "sahte",
+  "neden": "2809 geçici m.3(b) ile aynı geçiş cümlesi: 1983 devrindeki öğretmenlere 1765 hükümlerinin ('7 nci maddenin 3 üncü fıkrası hariç') esas alınarak ödeme yapılması, tarihe bağlı tek seferlik geçiş hükmüdür (kalıp 5). 1765, 2914 m.21 ile kalktı.",
+  "alinti_atif": "657 sayılı Devlet Memurları Kanunu hükümlerine göre aldıkları ek göstergeler ve 1765 sayılı Üniversite Personel Kanunu hükümleri (bu Kanunun 3 üncü maddesi ile 7 nci maddesinin 3 üncü fıkrası hükümleri hariç) esas alınarak ödemede bulunulur.",
+  "alinti_mulga": "25/6/1973 tarih ve 1765 sayılı Üniversite Personel Kanunu ile bu Kanunda değişiklik yapan diğer kanun hükümleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "2914/21",
+  "yollama": null
+ },
+ {
+  "id": 662,
+  "karar": "sahte",
+  "neden": "2809 geçici m.3, 2547'nin geçici hükümleriyle araştırma görevliliğine intibakı yapılanlara 1765 m.16'daki yan ödemelerin 'aynen ödenmesi'ni düzenleyen tek seferlik 1983 intibak hükmüdür (kalıp 5). 1765, 2914 m.21 ile kalktı.",
+  "alinti_atif": "Bu Kanunla düzenlenen yükseköğretim kurumlarında 2547 sayılı Yükseköğretim Kanununun geçici hükümleri ile araştırma görevliliğine intibakı yapılanlara, 1765 sayılı Üniversite Personel Kanununun değişik 16 ncı maddesinde belirtilen aylıklarının % 40 oranında",
+  "alinti_mulga": "25/6/1973 tarih ve 1765 sayılı Üniversite Personel Kanunu ile bu Kanunda değişiklik yapan diğer kanun hükümleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "2914/21",
+  "yollama": null
+ },
+ {
+  "id": 663,
+  "karar": "sahte",
+  "neden": "Kaynak 2914 geçici m.2, 1765'i kaldıran kanunun kendi geçiş maddesidir; 1765 m.16 uyarınca 'halen ödenmekte olan' tutarları bilerek anıyor (kalıp 5). 1765 aynı Kanunun m.21'iyle kalktı.",
+  "alinti_atif": "Öğretim elemanlarına ve geçici 1 inci madde kapsamına girenler bu Kanunun 12 inci maddesi uyarınca ödenecek Üniversite Ödeneğinin, 1765 sayılı Üniversite Personel Kanununun değişik 16 ncı maddesi uyarınca halen ödenmekte olan",
+  "alinti_mulga": "25/6/1973 tarih ve 1765 sayılı Üniversite Personel Kanunu ile bu Kanunda değişiklik yapan diğer kanun hükümleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "2914/21",
+  "yollama": null
+ },
+ {
+  "id": 672,
+  "karar": "gercek_yollamali",
+  "neden": "3497 m.3, personele 1918 sayılı Kanunun müsadir ikramiyesine ilişkin 60 ıncı maddesi hükümlerinin uygulanmasını öngörüyor; metin güncellenmemiş. 1918, 4926 m.38 ile kaldırıldı (4926'yı da 5607 m.25 kaldırdı); 5607 geçici m.1/1 'mülga 1918'e yapılan atıfları' 5607'ye yönlendiren genel yollamadır, karşılık maddeyi göstermiyor.",
+  "alinti_atif": "1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanunun müsadir ikramiyesiyle ilgili 60 ıncı maddesi hükümleri, bu Kanun kapsamındaki personel için de uygulanır.",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır.",
+  "mulga_eden": "4926/38",
+  "yollama": {
+   "hukum": "5607 geçici m. 1/1",
+   "alinti": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 673,
+  "karar": "gercek_yollamali",
+  "neden": "4250 m.24 (yürürlükte, mülga değil), banderol/etiket sahteciliğinde '1918 sayılı kanunun 25 inci maddesinin üçüncü fıkrasında yazılı cezalara' atıf yapıyor; işleyen ceza hükmü. 1918, 4926 m.38 ile kaldırıldı (4926'yı da 5607 m.25 kaldırdı); 5607 geçici m.1/1 'mülga 1918'e yapılan atıfları' 5607'ye yönlendiren genel yollamadır, karşılık maddeyi göstermiyor.",
+  "alinti_atif": "haklarında 1918 sayılı kanunun 25 inci maddesinin üçüncü fıkrasında yazılı cezalardan başka yüz liradan beş yüz liraya kadar ağır para cezası",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır.",
+  "mulga_eden": "4926/38",
+  "yollama": {
+   "hukum": "5607 geçici m. 1/1",
+   "alinti": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 674,
+  "karar": "gercek_yollamali",
+  "neden": "4250 m.25(f) (yürürlükte), 1918 sayılı Kanunun 14 üncü maddesinin birinci fıkrası kapsamındaki kaçakçılıklarda yalnız müsadere cezası uygulanacağını söylüyor; işleyen ceza hükmü. 1918, 4926 m.38 ile kaldırıldı (4926'yı da 5607 m.25 kaldırdı); 5607 geçici m.1/1 'mülga 1918'e yapılan atıfları' 5607'ye yönlendiren genel yollamadır, karşılık maddeyi göstermiyor.",
+  "alinti_atif": "f) 1918 sayılı kanunun 14 üncü maddesinin birinci fıkrası mevzuuna giren kaçakçılıklarda yalnız müsadere cezası tatbik edilir.",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır.",
+  "mulga_eden": "4926/38",
+  "yollama": {
+   "hukum": "5607 geçici m. 1/1",
+   "alinti": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 675,
+  "karar": "gercek_yollamali",
+  "neden": "4250 m.37 (yürürlükte), inhisar maddelerinin kaçakçılığında 1918 sayılı Kanun hükümlerini uygulatıyor ve '14 üncü maddesinin birinci fıkrası hükmü mahfuzdur' diyor; işleyen hüküm. 1918, 4926 m.38 ile kaldırıldı (4926'yı da 5607 m.25 kaldırdı); 5607 geçici m.1/1 'mülga 1918'e yapılan atıfları' 5607'ye yönlendiren genel yollamadır, karşılık maddeyi göstermiyor.",
+  "alinti_atif": "tutulan kaçak maddeler müsadere edilir. 1918 sayılı kanunun 14 üncü maddesinin birinci fıkrası hükmü mahfuzdur.",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır.",
+  "mulga_eden": "4926/38",
+  "yollama": {
+   "hukum": "5607 geçici m. 1/1",
+   "alinti": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 676,
+  "karar": "sahte",
+  "neden": "Kaynak 4250 m.44 'kaldırılmıştır' diyen kaldırma hükmüdür: 790 sayılı kanun ile 1918 m.63'ü kaldırıyor (kalıp 4); canlı atıf değil.",
+  "alinti_atif": "İspirto ve Meşrubatı Küuliye İnhisarı hakkındaki 790 sayılı ve 22/3/1926 tarihli kanun ile 1918 sayılı kanunun 63 üncü maddesi ve bu kanuna muhalif sair hükümler kaldırılmıştır.",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır.",
+  "mulga_eden": "4926/38",
+  "yollama": null
+ },
+ {
+  "id": 677,
+  "karar": "sahte",
+  "neden": "Kaynak 4458 m.246 (Gümrük Kanunu), 'yürürlükten kaldırılan hükümler' listesidir: 1918 m.15 ve 16'yı kaldırıyor (kalıp 4); canlı atıf değil.",
+  "alinti_atif": "e)7.1.1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanunun 15 ve 16 ncı maddeleri, yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır.",
+  "mulga_eden": "4926/38",
+  "yollama": null
+ },
+ {
+  "id": 678,
+  "karar": "sahte",
+  "neden": "4616 m.1, 23 Nisan 1999'a kadar işlenen suçlara ilişkin tek seferlik af/erteleme kanunudur; 'Kaçakçılığın Men ve Takibine Dair Kanunun 26 ilâ 30, 33 ve 36' maddeleri, o tarihteki mevzuata göre kapsam dışı bırakılan suç listesindeki bir kalemdir (kalıp 5 ve 7; ayrıştırıcı aralık uçlarını almış). Canlı bir işleyen atıf değil.",
+  "alinti_atif": "c) Kaçakçılığın Men ve Takibine Dair Kanunun 26 ilâ 30, 33 ve 36 ncı maddelerinde, d) Atatürk Aleyhine İşlenen Suçlar Hakkında Kanunda,",
+  "alinti_mulga": "Diğer kanunlarda mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun ile bu Kanunla yürürlükten kaldırılan Kaçakçılıkla Mücadele Kanununa yapılan atıflar, bu Kanuna yapılmış sayılır.",
+  "mulga_eden": "4926/38",
+  "yollama": null
+ },
+ {
+  "id": 682,
+  "karar": "sahte",
+  "neden": "Kaynak 2840 m.8, 2172 m.1'i ve bu maddeye dayanan kararnameleri kaldıran kaldırma hükmüdür (kalıp 4); (b) bendi 2172'nin kalan hükümlerini altı ay sonra kaldırır. Canlı atıf değil.",
+  "alinti_atif": "a) 4/10/1978 tarih ve 2172 sayılı Devletçe İşletilecek Madenler Hakkında Kanunun 1 inci maddesi ile bu madde gereğince çıkarılan kararnameler yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "b) 4/10/1978 tarih ve 2172 sayılı Devletçe İşletilecek Madenler Hakkında Kanunun diğer hükümleri bu Kanunun yürürlüğe girdiği tarihten itibaren altı ay sonra yürürlükten kalkar.",
+  "mulga_eden": "2840/8",
+  "yollama": null
+ },
+ {
+  "id": 684,
+  "karar": "sahte",
+  "neden": "Kaynak 4629 m.6, bir dizi kanunda 'değiştirilmiştir / yürürlükten kaldırılmıştır' diyen değiştirici maddedir; 2499 m.28 ve 29'daki 'Fon' ibarelerini değiştiriyor (kalıp 4). 2499 sonradan 6362 m.139 ile kalktı; canlı atıf değil.",
+  "alinti_atif": "c) 28.7.1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanununun 28 ve 29 uncu maddelerinde yer alan \"Fon\" ibareleri \"Özel Hesap\" olarak değiştirilmiştir.",
+  "alinti_mulga": "28/7/1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6362/139",
+  "yollama": null
+ },
+ {
+  "id": 685,
+  "karar": "sahte",
+  "neden": "6362 m.138(4) (Borsa İstanbul geçişi), kaldıran kanunun kendi maddesidir ve 'bu Kanunla mülga ... 2499 sayılı Kanunun 40/A maddesi uyarınca kurulan İstanbul Altın Borsası' diyerek hedefi bilerek anar (kalıp 5). 2499, 6362 m.139 ile kalktı.",
+  "alinti_atif": "Bu Kanunla mülga 91 sayılı Kanun Hükmünde Kararnameye göre kurulan İstanbul Menkul Kıymetler Borsasının ve bu Kanunla mülga 2499 sayılı Kanunun 40/A maddesi uyarınca kurulan İstanbul Altın Borsasının tüzel kişilikleri",
+  "alinti_mulga": "28/7/1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6362/139",
+  "yollama": null
+ },
+ {
+  "id": 686,
+  "karar": "sahte",
+  "neden": "6362 geçici m.4(3), kaldıran kanunun kendi geçiş hükmüdür; 'Bu Kanunla mülga 2499 sayılı Kanunun 46/B maddesi çerçevesinde tedricî tasfiyesi devam eden' kurumları bilerek anar (kalıp 5). 2499, 6362 m.139 ile kalktı.",
+  "alinti_atif": "Bu Kanunla mülga 2499 sayılı Kanunun 46/B maddesi çerçevesinde tedricî tasfiyesi devam eden aracı kurumlar hakkında 84 üncü madde uygulanmaz.",
+  "alinti_mulga": "28/7/1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6362/139",
+  "yollama": null
+ },
+ {
+  "id": 687,
+  "karar": "sahte",
+  "neden": "Aynı cümledeki '84 üncü madde' 6362'nin kendi m.84'üdür (yatırımcıları tazmin kapsamı); 2499'un metni 52. maddede biter, 84. madde yoktur. Ayrıştırıcı sayıyı 2499'a bağlamış (kalıp 3); ayrıca kaynak, kaldıran kanunun geçiş hükmüdür (kalıp 5).",
+  "alinti_atif": "Bu Kanunla mülga 2499 sayılı Kanunun 46/B maddesi çerçevesinde tedricî tasfiyesi devam eden aracı kurumlar hakkında 84 üncü madde uygulanmaz.",
+  "alinti_mulga": "28/7/1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6362/139",
+  "yollama": null
+ },
+ {
+  "id": 688,
+  "karar": "sahte",
+  "neden": "6362 geçici m.5(1), kaldıran kanunun kendi geçiş hükmüdür; 'Bu Kanunla mülga 2499 sayılı Kanunun 40/B maddesinde düzenlenen' birliğin unvan değişikliğini bilerek anar (kalıp 5). 2499, 6362 m.139 ile kalktı.",
+  "alinti_atif": "Bu Kanunla mülga 2499 sayılı Kanunun 40/B maddesinde düzenlenen Türkiye Sermaye Piyasası Aracı Kuruluşları Birliğinin unvanı, bu Kanunun 74 üncü maddesinde düzenlenen Türkiye Sermaye Piyasaları Birliği olarak değiştirilmiştir.",
+  "alinti_mulga": "28/7/1981 tarihli ve 2499 sayılı Sermaye Piyasası Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6362/139",
+  "yollama": null
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "id": "G1",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak maddesi: Türk Boğazları Deniz Trafik Düzeni Yönetmeliği m.2, 1 sayılı CBK'nin 479 uncu maddesine dayanıyor; m.479 CK-56/7 ile mülga. CBK 1'de yalnız kaldırılan birimlere yapılan atıflar için yollama var, madde atfı için yollama bulunamadı.",
+  "alinti_atif": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 474 üncü ve 479 uncu maddelerine dayanılarak hazırlanmıştır.",
+  "alinti_mulga": "MADDE 479 – (Mülga:RG-17/1/2020-31011-CK-56/7 md.)",
+  "mulga_eden": "CK-56/7",
+  "yollama": null
+ },
+ {
+  "id": "G2",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak maddesi: KBRN Tehdit ve Tehlikelerine Dair Görev Yönetmeliği m.3, 4 sayılı CBK m.39/1-(d)'ye (Sivil Savunma Dairesi Başkanlığı) dayanıyor; m.39 CK-103/8 ile mülga. CBK 4 geçici m.2/2 yalnız kaldırılan birimlere yapılan atıfları yönlendiriyor; madde atfı için yollama bulunamadı.",
+  "alinti_atif": "Cumhurbaşkanlığı Kararnamesinin 39 uncu maddesinin birinci fıkrasının (d) bendine dayanılarak hazırlanmıştır.",
+  "alinti_mulga": "MADDE 39 – (Mülga:RG-9/6/2022-31861-C.K-103/8 md.)",
+  "mulga_eden": "CK-103/8",
+  "yollama": null
+ },
+ {
+  "id": "G3",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak maddesi: Darphane döner sermaye yönetmeliği m.2, 4 sayılı CBK m.117/6'ya dayanıyor; m.117 AYM'nin 1/2/2024 tarihli, E.2022/68 K.2024/26 kararıyla iptal edilmiş. Yollama bulunamadı.",
+  "alinti_atif": "Cumhurbaşkanlığı Kararnamesinin 117 nci maddesinin altıncı fıkrasına dayanılarak hazırlanmıştır.",
+  "alinti_mulga": "MADDE 117 – (Değişik:RG-29/3/2022-31793-CK-96/11 md.) (İptal: Anayasa Mahkemesinin 1/2/2024 tarihli ve E.: 2022/68; K.: 2024/26 sayılı Kararı ile)",
+  "mulga_eden": "AYM 2022/68 E., 2024/26 K.",
+  "yollama": null
+ },
+ {
+  "id": "G4",
+  "karar": "gercek_yollamasiz",
+  "neden": "Yönetmelik m.4 (işleyen hüküm) döner sermayenin 4 sayılı CBK m.117/1 uyarınca artırılabileceğini söylüyor; m.117 AYM kararıyla iptal edilmiş. Yollama bulunamadı.",
+  "alinti_atif": "Gerektiğinde bu tutar, 4 sayılı Cumhurbaşkanlığı Kararnamesinin 117 nci maddesinin birinci fıkrası hükmü uyarınca artırılabilir.",
+  "alinti_mulga": "MADDE 117 – (Değişik:RG-29/3/2022-31793-CK-96/11 md.) (İptal: Anayasa Mahkemesinin 1/2/2024 tarihli ve E.: 2022/68; K.: 2024/26 sayılı Kararı ile)",
+  "mulga_eden": "AYM 2022/68 E., 2024/26 K.",
+  "yollama": null
+ },
+ {
+  "id": "G5",
+  "karar": "sahte",
+  "neden": "Atıf Yönetmeliğin kendi 17 nci maddesine (mülga) değil, eki Hastalıklar Listesinin 17 nci maddesine ((A), (B), (D) dilimleri) yapılıyor; listede 'MADDE 17' yürürlükte (kalıp 3, yanlış hedef).",
+  "alinti_atif": "Uzman erbaşlardan yeniden göreve dönmek isteyenler (ruhsal bozuklukları nedeniyle bu Yönetmeliğin hastalıklar listesinin 15 inci, 16 ncı, 17 nci ve 18 inci maddelerinin (A), (B) ve (D) dilimlerinden",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G6",
+  "karar": "sahte",
+  "neden": "Atıf Yönetmeliğin kendi 17 nci maddesine (mülga) değil, eki Hastalıklar Listesinin 17 nci maddesine ((A), (B), (D) dilimleri) yapılıyor; listede 'MADDE 17' yürürlükte (kalıp 3, yanlış hedef).",
+  "alinti_atif": "Uzman jandarmalardan yeniden göreve dönmek isteyenler (ruhsal bozuklukları nedeniyle bu Yönetmeliğin hastalıklar listesinin 15 inci, 16 ncı, 17 nci ve 18 inci maddelerinin (A), (B) ve (D) dilimlerinden",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G7",
+  "karar": "sahte",
+  "neden": "Atıf Yönetmeliğin kendi 17 nci maddesine (mülga) değil, eki Hastalıklar Listesinin 17 nci maddesine ((A), (B), (D) dilimleri) yapılıyor; listede 'MADDE 17' yürürlükte (kalıp 3, yanlış hedef).",
+  "alinti_atif": "Subay ve astsubaylardan yeniden göreve dönmek isteyenler (ruhsal bozuklukları nedeniyle bu Yönetmeliğin hastalıklar listesinin 15 inci, 16 ncı, 17 nci ve 18 inci maddelerinin (A), (B) ve (D) diliminden",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G8",
+  "karar": "sahte",
+  "neden": "Atıf Yönetmeliğin kendi 17 nci maddesine (mülga) değil, eki Hastalıklar Listesinin 17 nci maddesine ((A), (B), (D) dilimleri) yapılıyor; listede 'MADDE 17' yürürlükte (kalıp 3, yanlış hedef).",
+  "alinti_atif": "Hastalıklar Listesinin ruh sağlığı ve hastalıklarına ilişkin 15 inci, 16 ncı, 17 nci ve 18 inci maddelerinin ilgili fıkralarına göre işlem gören personelin silah taşıma ve silahlı görev yapma durumu aşağıdaki tabloda gösterilmiştir.",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G9",
+  "karar": "gercek_yollamasiz",
+  "neden": "Yönetmelik m.21 (yürürlükte) 8 inci maddedeki gelir tespit komisyonu üyelerine yolluk ödenmesini düzenliyor; m.8 (ve m.9) 21/4/2022 tarihli Cumhurbaşkanı Kararı 5475/8 ile mülga. Yollama bulunamadı.",
+  "alinti_atif": "8. maddede belirtilen gelir tespit komisyonu üyeleri, bu yönetmelikte yer alan görevlerde çalışmak üzere bulundukları mahal dışına çıkarlarsa 6245 sayılı Harcırah Kanunu hükümlerine göre yolluk ödenir.",
+  "alinti_mulga": "Madde 8 – (Mülga: RG-21/4/2022-31816-CK-5475/8 md.)",
+  "mulga_eden": "CK-5475/8",
+  "yollama": null
+ },
+ {
+  "id": "G10",
+  "karar": "sahte",
+  "neden": "Kaynak geçici m.4 yalnız 2004 yılı sonuna kadar yapılacak atamalara uygulanan tükenmiş geçiş hükmüdür; m.15'in 2016/8516 K. ile mülga olması bunu canlı atıf yapmaz (kalıp 5).",
+  "alinti_atif": "eğitim müdürleri haricindeki personelinin 2004 Yılı sonuna kadar yapılacak atamalarında, bu Yönetmeliğin 15 inci maddesinin birinci fıkrasının (a) bendi ile Ek-1 inci maddesi hükümleri uygulanmaz.",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G11",
+  "karar": "sahte",
+  "neden": "Kaynak geçici m.7 (2010/192 K.) 10 uncu maddede o tarihte yapılan değişiklik için ders notları hazırlanıncaya kadar uygulanacak tükenmiş geçiş hükmüdür; m.10 sonradan 2013/4957 K. ile mülga olmuştur (kalıp 5).",
+  "alinti_atif": "maddede yapılan değişiklikle öngörülen ilave ders konularına ilişkin ders notları hazırlanıncaya kadar, görevde yükselme eğitimleri, ortak konulara ilişkin mevcut ders notları esas alınarak gerçekleştirilir.",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G172",
+  "karar": "gercek_yollamali",
+  "neden": "BTK Teşkilat Yönetmeliği m.11/6 (işleyen hüküm) Kurul üyelerinin oylamaya katılamayacağı akrabalık derecesini 1086 sayılı HUMK m.245'e bağlıyor; 1086, 6100 m.450 ile tümüyle mülga. 6100 m.447/2 genel yollama içeriyor.",
+  "alinti_atif": "Kurul üyelerinin bizzat kendisi veya 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 245 inci maddesinin birinci fıkrasının (3) numaralı bendinde yazılı derecelerde akrabalığı bulunan kişiler",
+  "alinti_mulga": "18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6100/450",
+  "yollama": {
+   "hukum": "6100 m. 447/2",
+   "alinti": "Mevzuatta, yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G173",
+  "karar": "gercek_yollamali",
+  "neden": "Dayanak maddesi: İlk yoklama yönetmeliği m.14, 1111 sayılı Askerlik Kanununun 17 nci maddesine dayanıyor; 1111, 7179 m.63/1 ile mülga. 7179 m.63/2 genel yollama içeriyor.",
+  "alinti_atif": "Bu Yönetmelik 1111 sayılı Askerlik Kanununun 17 nci maddesine dayanılarak hazırlanmıştır.",
+  "alinti_mulga": "21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu ile 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7179/63",
+  "yollama": {
+   "hukum": "7179 m. 63/2",
+   "alinti": "Mevzuatta 1111 sayılı Kanun ile 1076 sayılı Kanuna yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G12",
+  "karar": "sahte",
+  "neden": "Kaynak KHK 663 m.58/14, 1219 sayılı Kanunun 9 uncu maddesini yürürlükten kaldıran listedir; canlı atıf değil (kalıp 4).",
+  "alinti_atif": "11/4/1928 tarihli ve 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanunun 9 uncu maddesi,",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ },
+ {
+  "id": "G174",
+  "karar": "sahte",
+  "neden": "1402 sayılı Sıkıyönetim Kanunu 7145 m.3 ile mülga; ancak atıf, geçmişte o Kanunun 2 nci maddesi gereğince emekli edilmiş kişileri tanımlayan tarihsel bir 'gereğince' atfıdır, mülga hükmün bugün uygulanmasını gerektirmez (kalıp 5).",
+  "alinti_atif": "1402 sayılı Sıkıyönetim Kanununun 2 nci maddesi gereğince emekli edilenler",
+  "alinti_mulga": "13/5/1971 tarihli ve 1402 sayılı Sıkıyönetim Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7145/3",
+  "yollama": null
+ },
+ {
+  "id": "G175",
+  "karar": "sahte",
+  "neden": "1402 sayılı Sıkıyönetim Kanunu 7145 m.3 ile mülga; ancak atıf, geçmişte o Kanunun 2 nci maddesi gereğince emekli edilmiş kişileri tanımlayan tarihsel bir 'gereğince' atfıdır, mülga hükmün bugün uygulanmasını gerektirmez (kalıp 5).",
+  "alinti_atif": "ilişikleri kesilenlere veya 1402 sayılı Kanunun 2 nci maddesi gereğince emekli edilenler ile disiplin kurulları ya da mahkeme kararıyla",
+  "alinti_mulga": "13/5/1971 tarihli ve 1402 sayılı Sıkıyönetim Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "7145/3",
+  "yollama": null
+ },
+ {
+  "id": "G176",
+  "karar": "gercek_yollamasiz",
+  "neden": "Dayanak maddesi (tüzüğün yürürlük maddesi içinde): Ticari İşletme Rehni Sicili Tüzüğü 1447 sayılı Kanunun 21 inci maddesine dayanıyor; 1447, 6750 m.17 ile mülga. 6750'de atıf yollaması bulunamadı. Atıf yürürlük maddesinde olduğundan tarihsel kayıt da sayılabilir.",
+  "alinti_atif": "1447 sayılı Ticari İşletme Rehni Kanununun 21 inci maddesine dayanılarak hazırlanan ve Danıştayca incelenmiş olan bu Tüzük hükümleri, Resmi Gazete ile yayımı tarihinde yürürlüğe girer.",
+  "alinti_mulga": "21/7/1971 tarihli ve 1447 sayılı Ticari İşletme Rehni Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6750/17",
+  "yollama": null
+ },
+ {
+  "id": "G283",
+  "karar": "gercek_yollamali",
+  "neden": "Sosyal Sigorta Sağlık İşlemleri Tüzüğü m.10 (işleyen hüküm) 1475 sayılı İş Kanununun 25 inci maddesine atıf yapıyor; 1475'in 14 üncü madde dışındaki maddeleri 4857 m.120 ile mülga (1475 metninde 'Madde 15-110' mülga). 4857 geçici m.1 genel yollama içeriyor.",
+  "alinti_atif": "seviyelere yükselmesi yahut1475 sayılı İş Kanununun 25 inci maddesi hükmü gereğince, bedensel veya ruhsal sakatlık derecelerine uygun işlere yerleştirilenlerin",
+  "alinti_mulga": "25.8.1971 tarihli ve 1475 sayılı İş Kanununun 14 üncü maddesi hariç diğer maddeleri yürürlükten kaldırılmıştır.",
+  "mulga_eden": "4857/120",
+  "yollama": {
+   "hukum": "4857 geçici m. 1",
+   "alinti": "Diğer mevzuatta 1475 sayılı İş Kanununa yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": "G284",
+  "karar": "sahte",
+  "neden": "Kaynak KHK 663 m.58/14, 1593 sayılı Kanunun 10 ilâ 15 inci maddelerini yürürlükten kaldıran listedir; canlı atıf değil (kalıp 4).",
+  "alinti_atif": "24/4/1530 tarihli ve 1593 sayılı Umumi Hıfzıssıhha Kanununun 10 ilâ 15 inci maddeleri, 17 nci maddesi ve 180 inci maddesi,",
+  "alinti_mulga": "",
+  "mulga_eden": "",
+  "yollama": null
+ }
+]

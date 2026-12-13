@@ -1,0 +1,148 @@
+{
+ "kaldiran/2595": {
+  "ad": "2595 sayılı 657 sayılı Devlet Memurları Kanunu, 1765 sayılı Üniversite Personel Kanunu ile 5434 sayılı T.C. Emekli Sandığı Kanununun Bazı Maddelerinin Değiştirilmesi, Bazı Maddelerinin Kaldırılması Hakkında Kanun",
+  "bayt": 3905859,
+  "bicim": "taranmış arşiv PDF",
+  "capraz_sinama": {
+   "aciklama": "RG m. 19(a) listesindeki tam madde kaldırmaları (kenar ibareler hariç) külliyattaki 657 sayılı Kanun '2595/19-a' notlarıyla karşılaştırıldı; yollama kalıpları RG'nin metin katmanında ve OCR metninde boşluğa duyarsız arandı",
+   "kulliyat_657_2595_19a_notlari": {
+    "ek_gecici_madde": [
+     20
+    ],
+    "madde": [
+     190
+    ]
+   },
+   "rg_m19a_ek_gecici_madde": [
+    20
+   ],
+   "rg_m19a_tam_madde": [
+    190
+   ],
+   "sonuc": "ayni",
+   "yollama_kalibi": {
+    "atıf": {
+     "ocr": 0,
+     "rg_katmani": 0
+    },
+    "yapılmış sayılır/olur": {
+     "ocr": 0,
+     "rg_katmani": 0
+    },
+    "yerine": {
+     "ocr": 0,
+     "rg_katmani": 0
+    },
+    "yollama": {
+     "ocr": 0,
+     "rg_katmani": 0
+    }
+   },
+   "yollama_kalibi_sonuc": "yok"
+  },
+  "durum": "mevcut_dosyayla_ayni",
+  "elle_dogrulama": {
+   "sayfa_10": "MADDE 20: Bu Kanun 1 Mart 1982 tarihinde yürürlüğe girer. MADDE 21: Bu Kanun hükümlerini Bakanlar Kurulu yürütür.",
+   "sayfa_8": "MADDE 19: a) 657 sayılı Devlet Memurları Kanununun; 4 ncü maddesinin (B) bendinin üçüncü fıkrasındaki ibare; 154 ncü maddesinin üçüncü fıkrasındaki ibare; 190 ncı maddesi ve Ek Geçici 20 nci maddesi; b) 1765 sayılı Üniversite Personel Kanununun değişik 16 ncı maddesinin ikinci fıkrası; c) 5434 sayılı T.C. Emekli Sandığı Kanununa 24.12.1980 tarih ve 2363 sayılı Kanun ile eklenen Ek 3 ncü maddenin yedinci fıkrasının (a) ve (b) bendleri; d) 31.12.1980 tarih ve 2368 sayılı Kanunun 5 ncı maddesi; yürürlükten kaldırılmıştır.",
+   "sayfa_9": "GEÇİCİ MADDE 4: bu Kanunla kaldırılan 190 ve Ek Geçici 20 nci maddeleri uyarınca T.C. Merkez Bankasındaki özel hesapta toplanmış Memur Yardımlaşma Kurumu kesenekleri, 1.3.1982 tarihinden sonraki süreler için faiziyle birlikte iade edilir (iade hükmüdür; kaldırılan maddeye yapılan atıfları başka bir hükme yönlendirmez).",
+   "sonuc": "Madde 1-21 ve Geçici Madde 1-9 içinde, kaldırılan 190 ve Ek Geçici 20 nci maddeye ya da başka bir hükme atıf aktaran (yollama) cümle yok.",
+   "tarih": "2026-12-11",
+   "yontem": "Belirleyici ifadeler RG sayfa görüntülerinden gözle okundu (OCR rakamları güvenilmez); Madde 13-21 ve Geçici Madde 1-9 RG metin katmanından, Madde 1-16 ayrıca lexpera.com.tr dijital metninden okundu."
+  },
+  "indirme_tarihi": "2026-12-11",
+  "karakter": 25661,
+  "kurum": "Resmî Gazete",
+  "metin_katmani_karakter": 22174,
+  "metin_sha256": "d348ec7e79534e81d6b04382287a6752a43a5004a63e707eba4bf1ede11b34ee",
+  "ocr": {
+   "dpi": 300,
+   "motor": "Apple Vision (tr-TR)",
+   "surum": "Apple Vision revision 3; macOS Version 27.0.1 (Build 26A434)"
+  },
+  "pdf": {
+   "metin_katmani_ureticisi": "ABBYY FineReader 9.0 Professional Edition",
+   "sayfa_sayisi": 64
+  },
+  "resmi_gazete_sayisi": "17606",
+  "resmi_gazete_tarihi": "15/2/1982",
+  "sayfa": [
+   1,
+   10
+  ],
+  "sha256": "1ac41839c27beb681724725650879d1797d21b920babf52d2de1c25c3d94b2f3",
+  "url": "https://www.resmigazete.gov.tr/arsiv/17606.pdf"
+ },
+ "kaldiran/6455": {
+  "ad": "6455 sayılı Gümrük Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun",
+  "bayt": 199975,
+  "durum": "yazildi",
+  "indirme_tarihi": "2026-12-13",
+  "karakter": 100044,
+  "kurum": "Resmî Gazete",
+  "metin_sha256": "e054dadb1d252a54e1c339088bf966fd1d976814750334e078fd7e0ae45b8592",
+  "resmi_gazete_sayisi": "28615",
+  "resmi_gazete_tarihi": "11/4/2013",
+  "sha256": "992763a24523ccf41dcf3a52302631ed6d0863eb4d352e99a19b48dc881da4b8",
+  "url": "https://www.resmigazete.gov.tr/eskiler/2013/04/20130411-1.htm"
+ },
+ "kaldiran/6771": {
+  "ad": "6771 sayılı Türkiye Cumhuriyeti Anayasasında Değişiklik Yapılmasına Dair Kanun",
+  "bayt": 74490,
+  "durum": "mevcut_dosyayla_ayni",
+  "indirme_tarihi": "2026-12-11",
+  "karakter": 32656,
+  "kurum": "Resmî Gazete",
+  "metin_sha256": "3b1e4d948c5c0aaa963a4e484d99cb1b24e5650d032f0473eadc9398f821ebd7",
+  "resmi_gazete_sayisi": "29976",
+  "resmi_gazete_tarihi": "11/2/2017",
+  "sha256": "776167aba28f5e2c8cc6aa278b667cdd96394c2e94f285db664a652538f38d52",
+  "url": "https://www.resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm"
+ },
+ "khk/560": {
+  "ad": "560 sayılı KHK (Gıdaların Üretimi, Tüketimi ve Denetlenmesine Dair KHK)",
+  "bayt": 476320,
+  "capraz_sinama": {
+   "aciklama": "sayfadaki m. 21 listesi (1 inci maddenin 4 üncü fıkrası hariç, fıkra notu madde başlığında görünmez) ile külliyattaki 4250 'KHK-560/21' notlu madde başlıkları karşılaştırıldı",
+   "kulliyat_4250_mulga_notlari": [
+    12,
+    13,
+    29,
+    30,
+    31,
+    34
+   ],
+   "sayfa_4250_maddeleri": [
+    12,
+    13,
+    29,
+    30,
+    31,
+    34
+   ],
+   "sonuc": "ayni"
+  },
+  "durum": "mevcut_dosyayla_ayni",
+  "indirme_tarihi": "2026-12-11",
+  "karakter": 21563,
+  "kurum": "T.C. Sağlık Bakanlığı (saglik.gov.tr)",
+  "metin_sha256": "1553d092a37fdeeaf685db29ccba68344c8b0a8078adb417a8144a14dc7f95c5",
+  "resmi_gazete_sayisi": "22327",
+  "resmi_gazete_tarihi": "28/6/1995",
+  "sha256": "c6047944eeeacc7d2cc7532d2d725ca5e121feedae420fdc1f2306b9aa0c25ff",
+  "sha256_notu": "Sayfa her indirmede farklı bir __VIEWSTATE jetonu taşır (315 bayt değişir); ham sayfanın sha256'sı yeniden üretilemez, kararlı özet metin_sha256'dır.",
+  "url": "https://www.saglik.gov.tr/TR-10393/sayisi560--rg-tarihi28061995--rg-sayisi22327-gidalarin-uretimi-tuketimi-ve-denetlenmesine-dair-kanun-hukmunde-kararname.html"
+ },
+ "khk/696": {
+  "ad": "696 sayılı KHK (Olağanüstü hal kapsamında bazı düzenlemeler)",
+  "bayt": 432572,
+  "durum": "mevcut_dosyayla_ayni",
+  "indirme_tarihi": "2026-12-11",
+  "karakter": 147418,
+  "kurum": "Resmî Gazete",
+  "metin_sha256": "f5074aa247b675793b83eace97b5ab23428fcbc4b20494130d48fecf082af773",
+  "resmi_gazete_sayisi": "30280",
+  "resmi_gazete_tarihi": "24/12/2017",
+  "sha256": "2ec6abcc1e1f49299e79e486f8edd2b83c78b6421f4a7c0f8671cc583eb1f136",
+  "url": "https://resmigazete.gov.tr/eskiler/2017/12/20171224-22.htm"
+ }
+}

@@ -1,0 +1,71 @@
+name: Lean
+
+on:
+  push:
+    branches: ["main", "platform/**"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # README `sorry` ve `native_decide` olmadığını vaat eder. Eşleşme (çıkış 0) ve hata (>1) adımı bozar.
+      - name: sorry, admit veya native_decide yok
+        run: |
+          set +e
+          # `decide +native` de derleyiciye güvenir; aksiyomu `..._native.decide.ax_*` adını taşır.
+          { git grep -nwE 'sorry|admit|native_decide' -- '*.lean'; r1=$?; git grep -nE '\+native' -- '*.lean'; r2=$?; }
+          if [ "$r1" -eq 0 ] || [ "$r2" -eq 0 ]; then rc=0; elif [ "$r1" -eq 1 ] && [ "$r2" -eq 1 ]; then rc=1; else rc=2; fi
+          set -e
+          if [ "$rc" -eq 0 ]; then
+            echo "::error::Lean kaynaklarında sorry, admit, native_decide ya da +native var"
+            exit 1
+          elif [ "$rc" -ne 1 ]; then
+            echo "::error::tarama yapılamadı (grep çıkış kodu $rc)"
+            exit 1
+          fi
+
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+          build: true
+
+      # Bütün teoremlerin aksiyomları (kanun, Hukuk, CBK ve yönetmelik kitaplıkları): sorryAx (sorry),
+      # Lean.ofReduceBool (native_decide), `decide +native` aksiyomları ve standart dışı her aksiyom (*_YASAK satırları) bulunmamalı.
+      - name: Aksiyom denetimi
+        run: |
+          set -o pipefail
+          : > aksiyom.txt
+          for f in AksiyomDenetimi AksiyomDenetimiCbk AksiyomDenetimiYonetmelik; do
+            lake env lean "scripts/$f.lean" 2>&1 | tee -a aksiyom.txt
+          done
+          for satir in "^TEOREM [0-9]" "^HUKUK_TEOREM [0-9]" "^CBK_TEOREM [0-9]" "^YONETMELIK_TEOREM [0-9]"; do
+            grep -q "$satir" aksiyom.txt || { echo "::error::aksiyom çıktısı okunamadı: $satir"; exit 1; }
+          done
+          if grep -E "sorryAx|Lean.ofReduceBool|Lean.trustCompiler|_native\.|_YASAK " aksiyom.txt; then
+            echo "::error::yasak aksiyom bulundu"; exit 1
+          fi
+
+      # Bilerek yanlış iddialar ve veri mutasyonları derlenmemeli (negatif kontrol).
+      - name: Negatif kontroller
+        run: python3 scripts/lean_negatif_kontrol.py
+
+      # Sayıların ve kanıtların dosyalarla tutarlılığı (külliyata dayanan denetimler CI'da atlanır)
+      # ve Lean'e bağlı Python testleri (golden, negatif, aksiyom). Derlenmiş .lake gerektirir.
+      - name: Tutarlılık ve Lean testleri
+        run: |
+          python3 -m pip install --quiet pytest openpyxl
+          python3 scripts/tutarlilik.py
+          python3 -m pytest tests/test_lean.py -q -p no:cacheprovider

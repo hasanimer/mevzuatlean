@@ -1,0 +1,452 @@
+[
+ {
+  "id": 689,
+  "karar": "sahte",
+  "neden": "Ayrıştırma/hedef hatası: 'bu Kanunun 74 üncü maddesi' 6362'nin kendi m.74'üdür (Türkiye Sermaye Piyasaları Birliği, yürürlükte), 2499'unki değil. 2499 m.40/B'ye yapılan anma ise 'Bu Kanunla mülga' ibaresiyle, mülga edici kanunun kendi geçici maddesinde bilinçli yapılmış tarihsel atıftır.",
+  "alinti_atif": "Bu Kanunla mülga 2499 sayılı Kanunun 40/B maddesinde düzenlenen Türkiye Sermaye Piyasası Aracı Kuruluşları Birliğinin unvanı, bu Kanunun 74 üncü maddesinde düzenlenen Türkiye Sermaye Piyasaları Birliği olarak değiştirilmiştir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 690,
+  "karar": "sahte",
+  "neden": "Yanlış hedef kanun: '33 üncü maddenin dördüncü fıkrasının üçüncü cümlesi' 6362'nin kendi m.33/4 hükmüdür (halka açık ortaklık statüsünden çıkma). 2499'a yapılan anma 'bu Kanunla mülga 2499 sayılı Kanuna göre' diye madde numarasız, bilinçli geçiş atfıdır.",
+  "alinti_atif": "ortak sayısı 250 ila 500 arasında olduğu için bu Kanunla mülga 2499 sayılı Kanuna göre halka açık ortaklık sayılan, ancak bu Kanuna göre halka açık ortaklık niteliğini taşımayan ortaklıklara 33 üncü maddenin dördüncü fıkrasının üçüncü cümlesi uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 691,
+  "karar": "sahte",
+  "neden": "Kaynak, 1318 (Finansman Kanunu) m.114'ün, değiştirilen/kaldırılan hükmü anlatan işlenmiş-hüküm notudur. 2588 m.18 Emlak Alım Vergisi Kanununu kaldıran hükmün kendisidir; canlı bir işleyen hüküm yok (kaynak kaldırma/değiştirme notu).",
+  "alinti_atif": "Madde 114 – (23/6/1965 tarih ve 634 sayılı Kanunun 55 inci maddesinin birinci cümlesindeki muafiyetin Emlak Alım Vergisi için uygulanmayacağına dair olup, Emlak Alım Vergisi Kanunu 21/1/1982 tarih ve 2588 sayılı Kanunun 18 inci maddesi ile yürürlükten kaldırılmıştır.)",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 692,
+  "karar": "sahte",
+  "neden": "Kaynak, 1318 m.81-90'ın 198 sayılı Emlak Alım Vergisi Kanununu değiştiren maddelerine düşülmüş işlenmiş-hüküm notudur; 2588 m.18 kaldıran hükmü anıyor. Canlı atıf değil, kaynak kaldırma/değiştirme notu.",
+  "alinti_atif": "Bu maddeler 18/2/1963 tarih ve 198 sayılı Kanunun, 1, 2, 3, 4, 8, 10, 11, 12, 15, 16, 17 ve 21 inci maddelerinin değiştirilmesine ve 17 nci maddeden sonra bir madde eklenmesine dair olup, mezkür kanun 21/1/1982 tarih ve 2588 sayılı Kanunun 18 inci maddesi ile yürürlüten kaldırılmıştır.)",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 693,
+  "karar": "sahte",
+  "neden": "Kaynak, 1318 m.67-68'in 6802 sayılı Kanuna eklediği maddelere dair işlenmiş-hüküm notudur; 2589 m.5 kaldıran hükmü anıyor. Canlı atıf değil, kaynak kaldırma/değiştirme notu.",
+  "alinti_atif": "Bu maddeler, 13/7/1956 tarih ve 6802 sayılı Kanuna, Bina İnşaat Vergisi başlığı altında Ek 1, 2, 3 ve 4 üncü madde ve 45 inci maddeye bir fıkra eklenmesi ile ilgili olup, mezkür maddeler ve ek fıkra 21/1/1982 tarih ve 2589 sayılı Kanunun 5 inci maddesi ile yürürlükten kaldırılmıştır.)",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 694,
+  "karar": "sahte",
+  "neden": "Kaynak, 1318 m.70'in 6802 sayılı Kanuna eklediği Ek 1 ve 2 nci maddelere dair işlenmiş-hüküm notudur; 2589 m.5 kaldıran hükmü anıyor. Canlı atıf değil, kaynak kaldırma/değiştirme notu.",
+  "alinti_atif": "Madde 70 – (13/7/1956 tarih ve 6802 sayılı Kanuna Altıncı Bölüm Başlığı altında Ek 1 ve 2 nci maddeler eklenmesi ile ilgili olup, mezkür maddeler 21/1/1982 tarih ve 2589 sayılı Kanunun 5 inci maddesi ile yürürlükten kaldırılmıştır.)",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 695,
+  "karar": "gercek_yollamali",
+  "neden": "3194 m.7 son cümle, görevlilerin '2613 sayılı Kadastro ve Tapu Tahriri Kanununun 7 nci maddesindeki selahiyeti' (komisyon ve postaların gayrimenkullere girme yetkisi; m.7 metni corpus/mulga/2613.txt 404 olduğu için RG 2887 arşivinden doğrulandı) haiz olduğunu söyleyen işleyen bir hükümdür; 2613 bütünüyle 3402 m.48 ile kaldırılmıştır. 3402 m.48'in ikinci cümlesi 2613'e yapılan atıfları 3402'nin 'ilgili hükümlerine' yönlendiren genel yollamadır.",
+  "alinti_atif": "Haritaların alınmasına veya imar planlarının tatbikatına memur edilen vazifeliler, vazifelerini yaparlarken 2613 sayılı Kadastro ve Tapu Tahriri Kanununun 7 nci maddesindeki selahiyeti haizdirler.",
+  "alinti_mulga": "15 Aralık 1934 tarih ve 2613 sayılı Kadastro ve Tapu Tahriri Kanunu, 28 Haziran 1966 tarih ve 766 sayılı Tapulama Kanunu ile 19 Temmuz 1972 tarih ve 1617 sayılı Toprak ve Tarım Reformu Öntedbirler Kanununun 20 nci maddesi yürürlükten kaldırılmıştır.",
+  "mulga_eden": "3402/48",
+  "yollama": {
+   "hukum": "3402 m. 48",
+   "alinti": "Diğer kanunların, 2613 ve 766 sayılı kanunlara yaptığı atıflar bu Kanunun ilgili hükümlerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 696,
+  "karar": "sahte",
+  "neden": "Kaynak, 657 Ek Madde 22'nin kendisidir; madde zaten mülga (5510/106) ve parantez içinde yalnızca köken notu var ('2771 sayılı Kanunun 10 uncu maddesi hükmü olup, ek maddeye çevrilerek madde numarası teselsül ettirilmiştir'). Canlı atıf değil.",
+  "alinti_atif": "Ek Madde 22 – (30/12/1982 - 2771 sayılı Kanunun 10 uncu maddesi hükmü olup, ek maddeye çevrilerek madde numarası teselsül ettirilmiştir.; Mülga: 31/5/2006 - 5510/106 md.)",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 697,
+  "karar": "gercek_yollamali",
+  "neden": "4857 m.5, eşit davranma ilkesi ihlalinde işleyen bir hükümde '2821 sayılı Sendikalar Kanununun 31 inci maddesi hükümleri saklıdır' diyor. 2821 bütünüyle 6356 m.81/1 ile kalktı (m.31 sendikaya üye olma/olmama güvencesiydi; içerik karşılığı 6356 m.25/1'dir ama 4857'de güncellenmemiş). 6356 m.81/2 2821'e yapılan atıfları 6356'ya yönlendiriyor.",
+  "alinti_atif": "İş ilişkisinde veya sona ermesinde yukarıdaki fıkra hükümlerine aykırı davranıldığında işçi, dört aya kadar ücreti tutarındaki uygun bir tazminattan başka yoksun bırakıldığı haklarını da talep edebilir. 2821 sayılı Sendikalar Kanununun 31 inci maddesi hükümleri saklıdır.",
+  "alinti_mulga": "5/5/1983 tarihli ve 2821 sayılı Sendikalar Kanunu, 5/5/1983 tarihli ve 2822 sayılı Toplu İş Sözleşmesi, Grev ve Lokavt Kanunu ve 30/1/1950 tarihli ve 5521 sayılı İş Mahkemeleri Kanununun 1 inci maddesinin ikinci fıkrasının (A) bendi yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6356/81",
+  "yollama": {
+   "hukum": "6356 m. 81/2",
+   "alinti": "Diğer mevzuatta 2821 ve 2822 sayılı kanunlara yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 698,
+  "karar": "sahte",
+  "neden": "Yanlış hedef kanun: '20 nci madde hükümleri saklı kalmak üzere' ifadesindeki madde, aynı Kanunun (4857) m.20'sidir (Fesih bildirimine itiraz ve usulü; yürürlükte), 2821'in değil. 2821 m.31 atfı ayrı aday (697).",
+  "alinti_atif": "20 nci madde hükümleri saklı kalmak üzere işverenin yukarıdaki fıkra hükümlerine aykırı davrandığını işçi ispat etmekle yükümlüdür.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 699,
+  "karar": "gercek_yollamali",
+  "neden": "5510 ek m.1 (2009), işveren bildirimlerinin '2821 sayılı Sendikalar Kanununun 62 nci maddesi' uyarınca Bakanlığa yapılacak bildirimlerin yerine geçeceğini söyleyen işleyen bir hükümdür. 2821 (m.62: işe alınan/ayrılan işçilerin bildirilmesi) 6356 m.81/1 ile kalktı; 6356 m.81/2 atıfları 6356'ya yönlendiren genel yollamadır (karşılık madde belirtilmemiş).",
+  "alinti_atif": "2821 sayılı Sendikalar Kanununun 62 nci maddesi, 4447 sayılı İşsizlik Sigortası Kanununun 48 inci maddesi ve 4857 sayılı İş Kanununun 3 üncü maddesi hükümleri uyarınca Bakanlık ile ilgili bölge müdürlüklerine ve Türkiye İş Kurumuna yapılması gereken bildirimlerin yerine geçer.",
+  "alinti_mulga": "5/5/1983 tarihli ve 2821 sayılı Sendikalar Kanunu, 5/5/1983 tarihli ve 2822 sayılı Toplu İş Sözleşmesi, Grev ve Lokavt Kanunu ve 30/1/1950 tarihli ve 5521 sayılı İş Mahkemeleri Kanununun 1 inci maddesinin ikinci fıkrasının (A) bendi yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6356/81",
+  "yollama": {
+   "hukum": "6356 m. 81/2",
+   "alinti": "Diğer mevzuatta 2821 ve 2822 sayılı kanunlara yapılan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 700,
+  "karar": "sahte",
+  "neden": "Mülga edici kanunun (6356) kendi geçici maddesidir; 'mülga 2821 sayılı Kanunun 22 nci ... 25 inci maddesinin ikinci fıkrası hükümlerine göre' diyerek belirli bir süre (yürürlükten sonra ilk yıl) eski hükmün uygulanacağını bilerek anıyor. Bilinçli geçiş atfı.",
+  "alinti_atif": "bu Kanunun yürürlüğe girdiği tarihten itibaren birinci yılın sonuna kadar, mülga 2821 sayılı Kanunun 22 nci maddesinin üçüncü ve beşinci fıkraları ile 25 inci maddesinin ikinci fıkrası hükümlerine göre yapılır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 701,
+  "karar": "sahte",
+  "neden": "Mülga edici kanunun (6356) kendi geçici maddesi; 'Mülga 2822 sayılı Kanunun 12 nci maddesine göre ... yayımlanan 2009 Temmuz istatistiği' geçmiş bir olguya (belirli tarihli istatistik) bilerek atıf yapıyor. Bilinçli geçiş/tarihsel atıf.",
+  "alinti_atif": "Mülga 2822 sayılı Kanunun 12 nci maddesine göre Bakanlıkça yayımlanan 2009 Temmuz istatistiğinde kurulu bulunduğu işkolunda çalışan işçilerin en az yüzde onunu üyesi bulunduran işçi sendikaları",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 702,
+  "karar": "gercek_yollamasiz",
+  "neden": "5411 m.102 (BDDK Kurul üyeleri) işleyen hükümde, birleştirilen hizmetler için '24.5.1983 tarihli ve 2829 sayılı Kanunun 8 inci maddesi uyarınca aylık bağlanır' diyor; 2829 bütünüyle 5510 m.106/1-(5) ile kalktı ve 5411 metni güncellenmemiş. 5510 m.104 yollaması 2829'u kapsamıyor (yalnızca 506, 1479, 2925, 2926, 5434); 5510 geçici m.2 yalnızca 5510 öncesi sigortalılar için mülga 2829 hükümlerinin uygulanmasını sürdürüyor, atıfları yönlendirmiyor.",
+  "alinti_atif": "kendilerine 24.5.1983 tarihli ve 2829 sayılı Kanunun 8 inci maddesi uyarınca aylık bağlanır. Diğer personelin emeklilik açısından durumu 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu ile ek ve değişikliklerine ilişkin hükümler dikkate alınmak suretiyle kıyasen belirlenir.",
+  "alinti_mulga": "farklı sosyal güvenlik kurumlarına ya da bu Kanunda belirtilen sigortalılık hallerinden birden fazlasına tabi olanlara aylık bağlanmasına esas alınacak kanun, bu Kanunla mülga 2829 sayılı Kanun hükümlerine göre tespit olunur",
+  "mulga_eden": "5510/106",
+  "yollama": null
+ },
+ {
+  "id": 703,
+  "karar": "gercek_yollamasiz",
+  "neden": "5411 m.125 (Fon Kurulu üyeleri), m.102 ile aynı kalıpta, '24.5.1983 tarihli ve 2829 sayılı Kanunun 8 inci maddesi uyarınca aylık bağlanır' diyor; 2829 bütünüyle 5510 m.106/1-(5) ile kalktı. 5510 m.104 yollaması 2829'u kapsamıyor; atfı yeni hükme yönlendiren genel yollama bulunamadı (5510 geçici m.2 yalnızca 5510 öncesi sigortalılar için mülga 2829'u sürdürüyor).",
+  "alinti_atif": "kendilerine 24.5.1983 tarihli ve 2829 sayılı Kanunun 8 inci maddesi uyarınca aylık bağlanır. Fon Başkan ve üyelerine, birinci fıkraya göre belirlenen ücretlerinin tutarında, damga vergisi hariç herhangi bir kesintiye tâbi tutulmaksızın, her ay tazminat verilir.",
+  "alinti_mulga": "farklı sosyal güvenlik kurumlarına ya da bu Kanunda belirtilen sigortalılık hallerinden birden fazlasına tabi olanlara aylık bağlanmasına esas alınacak kanun, bu Kanunla mülga 2829 sayılı Kanun hükümlerine göre tespit olunur",
+  "mulga_eden": "5510/106",
+  "yollama": null
+ },
+ {
+  "id": 704,
+  "karar": "sahte",
+  "neden": "5434 m.89 (6270/1 ile 2012'de değiştirilmiş) 'mülga 2829 sayılı ... Kanunun 8 inci maddesi uyarınca birleştirilen hizmet süreleri' diyerek mülga hükmü açıkça ve bilerek anıyor; geçmiş birleştirmelere dair bilinçli tarihsel atıf.",
+  "alinti_atif": "bu Kanun ve/veya 5510 sayılı Kanunun geçici 4 üncü maddesi kapsamında hizmeti bulunanlardan mülga 2829 sayılı Sosyal Güvenlik Kurumlarına Tabi Olarak Geçen Hizmetlerin Birleştirilmesi Hakkında Kanunun 8 inci maddesi uyarınca birleştirilen hizmet süreleri üzerinden",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 705,
+  "karar": "sahte",
+  "neden": "5434 m.89, 'Mülga 2829 sayılı Kanunun 12 nci maddesinin ... bu maddeye aykırı hükümleri uygulanmaz' diyerek mülga hükmü bilerek anıyor ve etkisini sınırlıyor. Bilinçli tarihsel atıf.",
+  "alinti_atif": "Mülga 2829 sayılı Kanunun 12 nci maddesinin birinci fıkrasının birinci cümlesi ile üçüncü fıkrasının son cümlesinin bu maddeye aykırı hükümleri uygulanmaz.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 706,
+  "karar": "sahte",
+  "neden": "5434 m.89, 'mülga 2829 sayılı Kanunun 8 inci maddesi uyarınca birleştirilen hizmet süreleri' ifadesiyle mülga hükmü açıkça ve bilerek anıyor. Bilinçli tarihsel atıf.",
+  "alinti_atif": "Yukarıdaki fıkralara göre (…) mülga 2829 sayılı Kanunun 8 inci maddesi uyarınca birleştirilen hizmet süreleri üzerinden aylık bağlananlara ödenecek emeklilik ikramiyesinin hesabında",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 707,
+  "karar": "sahte",
+  "neden": "5434 geçici m.223 (6270/2, 2012), 'Bu maddenin yürürlük tarihinden önce, mülga 2829 sayılı Kanunun 8 inci maddesi uyarınca birleştirilen hizmet süreleri' diyerek geçmişte bağlanan aylıkları bilerek anıyor. Bilinçli geçiş/tarihsel atıf.",
+  "alinti_atif": "Bu maddenin yürürlük tarihinden önce, mülga 2829 sayılı Kanunun 8 inci maddesi uyarınca birleştirilen hizmet süreleri üzerinden emeklilik, yaşlılık ya da malullük aylığı bağlananlar ile ölenlerin hak sahiplerine",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 708,
+  "karar": "sahte",
+  "neden": "926 geçici m.32, 'mülga ... 2829 sayılı ... Kanunun 8 inci maddesi hükmü uygulanmaksızın' diyerek mülga hükmü açıkça ve bilerek anıyor ve uygulanmamasını öngörüyor. Bilinçli geçiş atfı.",
+  "alinti_atif": "mülga 24/5/1983 tarihli ve 2829 sayılı Sosyal Güvenlik Kurumlarına Tabi Olarak Geçen Hizmetlerin Birleştirilmesi Hakkında Kanunun 8 inci maddesi hükmü uygulanmaksızın 5510 sayılı Kanunla yürürlükten kaldırılan hükümleri dâhil 5434 sayılı Kanun hükümlerine göre aylık bağlanması",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 709,
+  "karar": "sahte",
+  "neden": "926 geçici m.32'nin ikinci geçişinde de aynı kalıp: 'mülga 2829 sayılı Kanunun 8 inci maddesi hükmü uygulanmaksızın' ifadesi mülga hükmü bilerek anıyor. Bilinçli geçiş atfı.",
+  "alinti_atif": "tahsil edilmek ve mülga 2829 sayılı Kanunun 8 inci maddesi hükmü uygulanmaksızın 5510 sayılı Kanunla yürürlükten kaldırılan hükümleri dâhil 5434 sayılı Kanun hükümlerine göre aylık bağlanması",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 710,
+  "karar": "sahte",
+  "neden": "Kaynak 3713 m.23 'Yürürlükten kaldırılan hükümler' listesidir; 2908 m.5'in 7 ve 8 numaralı bentleri bu maddeyle kaldırılan hükümler olarak sayılıyor. Canlı atıf değil, kaynak kaldırma maddesi.",
+  "alinti_atif": "d) 2908 sayılı Dernekler Kanununun 5 inci maddesinin 7 ve 8 numaralı bentleri ile 6 ncı maddesinin 2 numaralı bendi, e) 2932 sayılı \"Türkçeden Başka Dillerle Yapılacak Yayınlar Hakkında Kanun\", Yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 711,
+  "karar": "sahte",
+  "neden": "Kaynak 3713 m.23 'Yürürlükten kaldırılan hükümler' listesidir; 2908 m.6'nın 2 numaralı bendi bu maddeyle kaldırılan hükümler arasında sayılıyor. Canlı atıf değil, kaynak kaldırma maddesi.",
+  "alinti_atif": "d) 2908 sayılı Dernekler Kanununun 5 inci maddesinin 7 ve 8 numaralı bentleri ile 6 ncı maddesinin 2 numaralı bendi, e) 2932 sayılı \"Türkçeden Başka Dillerle Yapılacak Yayınlar Hakkında Kanun\", Yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 712,
+  "karar": "gercek_yollamali",
+  "neden": "4688 m.37 işleyen hükümde, kapatma hükmüne aykırı hareket eden sendika şubesi/sendika/konfederasyon için '2908 sayılı Dernekler Kanununun 54 üncü maddesi uyarınca işlem yapılır' diyor (2908 m.54: valilikçe faaliyetten alıkoyma; metin corpus/mulga/2908.txt 404 olduğu için web kaynağından teyit edildi); 2908 bütünüyle 5253 m.38/H ile kalktı. 5253 m.34, 2908'in 'belli maddelerine yapılan atıfları' 5253'ün aynı konuları düzenleyen maddelerine yönlendiren genel yollamadır.",
+  "alinti_atif": "Yukarıdaki fıkraya aykırı hareket eden sendika şubesi, sendika ve konfederasyonlar hakkında 2908 sayılı Dernekler Kanununun 54 üncü maddesi uyarınca işlem yapılır.",
+  "alinti_mulga": "H) 6.10.1983 tarihli ve 2908 sayılı Dernekler Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5253/38",
+  "yollama": {
+   "hukum": "5253 m. 34",
+   "alinti": "Diğer kanunlarda, 3512 sayılı Cemiyetler Kanunu, 1630 sayılı Dernekler Kanunu veya 2908 sayılı Dernekler Kanunu ile bunların ek ve değişikliklerine veya belli maddelerine yapılan atıflar, bu Kanuna veya bu Kanunun aynı konuları düzenleyen madde veya maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 713,
+  "karar": "sahte",
+  "neden": "Kaynak 4854 m.1, çok sayıda kanundaki para cezası ibarelerini idarî para cezasıyla değiştiren değiştirme maddesidir; 2908 m.75 yalnızca değiştirilen hükümler arasında geçiyor (2003'te yapılmış değişiklik). Canlı atıf değil, kaynak değiştirme maddesi.",
+  "alinti_atif": "33) 6.10.1983 tarihli ve 2908 sayılı Dernekler Kanununun; 75 inci maddesinde yer alan \"beşbin liradan onbin liraya kadar ağır para cezasıyla\" ibaresi \"üçyüzkırkyedimilyon lira idarî para cezasıyla\"",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 714,
+  "karar": "gercek_yollamali",
+  "neden": "5846 m.42 işleyen hükümde meslek birlikleri için '2908 sayılı Dernekler Kanununun 21 inci maddesinin ikinci fıkrası, 30, 37, ... ve 90 ıncı maddeleri' ceza hükümleriyle birlikte uygulanır diyor; 2908 5253 m.38/H ile kalktı, 5846'da atıf güncellenmemiş. 5253 m.34 genel yollaması geçerli.",
+  "alinti_atif": "4/10/1983 tarihli ve 2908 sayılı Dernekler Kanununun 21 inci maddesinin ikinci fıkrası, 30, 37, 40, 42, 43, 44, 45, 48, 65, 66, 67, 68, 69, 70 ve 90 ıncı maddeleri, bu maddeye göre kurulacak meslek birlikleri ve federasyon için de ceza hükümleriyle birlikte uygulanır.",
+  "alinti_mulga": "H) 6.10.1983 tarihli ve 2908 sayılı Dernekler Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5253/38",
+  "yollama": {
+   "hukum": "5253 m. 34",
+   "alinti": "Diğer kanunlarda, 3512 sayılı Cemiyetler Kanunu, 1630 sayılı Dernekler Kanunu veya 2908 sayılı Dernekler Kanunu ile bunların ek ve değişikliklerine veya belli maddelerine yapılan atıflar, bu Kanuna veya bu Kanunun aynı konuları düzenleyen madde veya maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 715,
+  "karar": "gercek_yollamali",
+  "neden": "714 ile aynı cümle: 5846 m.42, 2908'in 30, 37, 40, 42-45, 48, 65-70 ve 90 ıncı maddelerini (numaralar metinde tek tek sayılı, aralık değil) uygulanacak hükümler olarak anıyor; 2908 bütünüyle mülga (5253 m.38/H) ve 5253 m.34 genel yollaması var.",
+  "alinti_atif": "4/10/1983 tarihli ve 2908 sayılı Dernekler Kanununun 21 inci maddesinin ikinci fıkrası, 30, 37, 40, 42, 43, 44, 45, 48, 65, 66, 67, 68, 69, 70 ve 90 ıncı maddeleri, bu maddeye göre kurulacak meslek birlikleri ve federasyon için de ceza hükümleriyle birlikte uygulanır.",
+  "alinti_mulga": "H) 6.10.1983 tarihli ve 2908 sayılı Dernekler Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5253/38",
+  "yollama": {
+   "hukum": "5253 m. 34",
+   "alinti": "Diğer kanunlarda, 3512 sayılı Cemiyetler Kanunu, 1630 sayılı Dernekler Kanunu veya 2908 sayılı Dernekler Kanunu ile bunların ek ve değişikliklerine veya belli maddelerine yapılan atıflar, bu Kanuna veya bu Kanunun aynı konuları düzenleyen madde veya maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 716,
+  "karar": "sahte",
+  "neden": "Kaynak 4049 m.1, 2913 m.5'in değiştirilmesine ilişkin işlenmiş-hüküm notudur ('değiştirilmesiyle ilgili olup, yerine işlenmiştir'); canlı atıf değil, kaynak değiştirme notu.",
+  "alinti_atif": "Madde 1 – (11.10.1983 tarih ve 2913 sayılı Kanun'un 5 inci maddesinin değiştirilmesiyle ilgili olup, yerine işlenmiştir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 717,
+  "karar": "sahte",
+  "neden": "'ek 1 inci madde' düz 1 diye aranmış (ayrıştırma hatası). Ayrıca 6253 geçici m.10/4, mülga edici kanunun kendi geçici maddesidir ve 2919 hükümlerinin 'uygulanmaya devam olunacağı' süreyi bilerek belirliyor. Bilinçli geçiş atfı.",
+  "alinti_atif": "(4) 2919 sayılı Kanunun 12 nci maddesi ile ek 1 inci maddesinin ikinci fıkrası hükümleri bu Kanunun 30 uncu maddesinin yürürlüğe girdiği tarihe kadar uygulanmaya devam olunur.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 718,
+  "karar": "sahte",
+  "neden": "6253 geçici m.10/4, mülga edici kanunun kendi geçici maddesidir; 2919 m.12'nin 24. Yasama Dönemi sonuna kadar uygulanmaya devam edeceğini bilerek ve süreli olarak öngörüyor. Bilinçli geçiş atfı.",
+  "alinti_atif": "Ancak bu Kanunun yürürlüğe girdiği tarihte TBMM’de geçici görevlendirmeyle çalışan personelden 30 uncu maddenin beşinci fıkrası uyarınca istihdam edilemeyecekler hakkında 2919 sayılı Kanunun 12 nci maddesinin uygulanmasına 24 üncü Yasama Dönemi sonuna kadar devam olunur.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 719,
+  "karar": "sahte",
+  "neden": "Kaynak 4342 m.36 'Yürürlükten Kaldırılan Hükümler' listesidir (2924 m.10 bu maddeyle kaldırılan hükümlerden biri). Canlı atıf değil, kaynak kaldırma maddesi.",
+  "alinti_atif": "Madde 36 – 1) 17.10.1983 tarih ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanunun 10 uncu maddesi, 2) 22.11.1984 tarih ve 3083 sayılı Sulama Alanlarında Arazi Düzenlenmesine Dair Tarım Reformu Kanununun 15 inci maddesi,",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 720,
+  "karar": "sahte",
+  "neden": "Kaynak 4629 m.1 (Bazı Fonların Tasfiyesi Hakkında Kanun), sonunda 'yürürlükten kaldırılmıştır' diyen bir kaldırma listesidir; 2924 m.18 ve 19 bu listede kaldırılan hükümlerdir. Canlı atıf değil, kaynak kaldırma maddesi.",
+  "alinti_atif": "g) 17.10.1983 tarihli ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanunun 18 ve 19 uncu maddeleri ile 14 üncü maddesinin ikinci fıkrası,",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 721,
+  "karar": "sahte",
+  "neden": "Kaynak 4629 m.1 kaldırma listesidir; 2924 m.14'ün ikinci fıkrası bu listede kaldırılan hükümlerden biridir. Canlı atıf değil, kaynak kaldırma maddesi.",
+  "alinti_atif": "g) 17.10.1983 tarihli ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanunun 18 ve 19 uncu maddeleri ile 14 üncü maddesinin ikinci fıkrası,",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 722,
+  "karar": "sahte",
+  "neden": "4247 (1997 prim borçları yapılandırması), 'bu maddede belirtilen esaslar ve süreler içerisinde ödenmeyen primler' için 1 Ocak 1997'den itibaren 2926 m.36/2'nin uygulanacağını söyleyen süreli, tarih bağlı geçiş hükmüdür; atıf anında 2926 m.36 yürürlükteydi (2003'te mülga). Tarihsel atıf.",
+  "alinti_atif": "Bu maddede belirtilen esaslar ve süreler içerisinde ödenmeyen primler ile ilgili olarak 1 Ocak 1997 tarihinden itibaren 2926 sayılı Kanunun 36 ncı maddesinin ikinci fıkrası hükmü uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 723,
+  "karar": "sahte",
+  "neden": "5073 m.17 bir yürürlükten kaldırma/yürürlükten kalkma hükmüdür ('2926 sayılı Kanunun bu Kanunla yeniden düzenlenen 33, 34 ve 35 inci maddeleri 1.1.2005 tarihinde yürürlükten kalkar'); kaldıran kanunun kendi geçiş/kaldırma cümlesi, canlı atıf değil.",
+  "alinti_atif": "2926 sayılı Kanunun bu Kanunla yeniden düzenlenen 33, 34 ve 35 inci maddeleri 1.1.2005 tarihinde yürürlükten kalkar.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 724,
+  "karar": "sahte",
+  "neden": "5073 m.3, yalnızca '2004 yılı için' 2926 m.33/1'in uygulanmayacağını söyleyen yıllık, süreli hükümdür; süre dolmuştur ve atıf anında 2926 m.33 yürürlükteydi. Tarih bağlı tarihsel atıf.",
+  "alinti_atif": "1479 sayılı Kanunun 36 ncı maddesinin üçüncü ve dördüncü fıkraları ve 50 nci maddesinin ikinci cümlesi hükmü ile 2926 sayılı Kanunun 33 üncü maddesinin birinci fıkrası hükmü 2004 yılı için uygulanmaz.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 725,
+  "karar": "sahte",
+  "neden": "Yanlış hedef: '49 uncu madde', '2004 Malî Yılı Bütçe Kanununun 49 uncu maddesi'dir (5027 sayılı Kanun), 2926'nın değil. Ayrıca hüküm 2004 yılına bağlı süreli hükümdür.",
+  "alinti_atif": "506, 2925, 1479 ve 2926 sayılı kanunlara göre gelir ve aylık alanlara 2004 Malî Yılı Bütçe Kanununun 49 uncu maddesinin bu Kanunla yürürlükten kaldırılan (r) bendine göre ayrıca sosyal destek ödemesi yapılmaz.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 726,
+  "karar": "sahte",
+  "neden": "5282 m.2, yalnızca '2005 yılı içinde' 2926 m.33/1'in uygulanmayacağını söyleyen yıllık, süreli hükümdür (kanunun başlığı 2005 yılı artışları); süre dolmuştur. Tarih bağlı tarihsel atıf.",
+  "alinti_atif": "1479 sayılı Kanunun 36 ncı maddesinin üçüncü ve dördüncü fıkraları ile 50 nci maddesinin ikinci cümlesi hükmü ve 2926 sayılı Kanunun 33 üncü maddesinin birinci fıkrası hükmü 2005 yılı içinde uygulanmaz.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 727,
+  "karar": "sahte",
+  "neden": "Kaynak 5454 m.10 'yürürlükten kaldırılmıştır' diyen bir kaldırma maddesidir (2978 ve 2926 ek m.1'i kaldırıyor); ayrıca 'ek 1' düz 1 diye aranmış. Canlı atıf değil, kaynak kaldırma maddesi.",
+  "alinti_atif": "Madde 10 — a) 2/2/1984 tarihli ve 2978 sayılı Vergi İadesi Hakkında Kanun, b) 17/10/1983 tarihli ve 2926 sayılı Kanunun ek 1 inci maddesi, yürürlükten kaldırılmıştır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 728,
+  "karar": "sahte",
+  "neden": "5454 m.3, yalnızca '2006 yılı için' 2926 m.33/1'in uygulanmayacağını söyleyen yıllık, süreli hükümdür; süre dolmuştur. Tarih bağlı tarihsel atıf.",
+  "alinti_atif": "1479 sayılı Kanunun 36 ncı maddesinin üçüncü ve dördüncü fıkraları ile 50 nci maddesinin ikinci cümlesi hükmü ve 2926 sayılı Kanunun 33 üncü maddesinin birinci fıkrası hükmü 2006 yılı için uygulanmaz.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 729,
+  "karar": "sahte",
+  "neden": "Yanlış hedef: 'bu Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendi' 5510'un kendi m.4/1-(b) hükmüdür; 2926'ya madde atfı yok ('bu Kanunla mülga 2926 sayılı ... Kanununa tabi olanlar' kanun düzeyinde, bilinçli geçiş anması).",
+  "alinti_atif": "1479 sayılı Esnaf ve Sanatkârlar ve Diğer Bağımsız Çalışanlar Sosyal Sigortalar Kanunu ve bu Kanunla mülga 2926 sayılı Tarımda Kendi Adına ve Hesabına Çalışanlar Sosyal Sigortalar Kanununa tabi olanlar, bu Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendi kapsamında",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 730,
+  "karar": "sahte",
+  "neden": "Yanlış hedef: '4 üncü maddenin birinci fıkrasının (b) bendi' 5510'un kendi hükmüdür; 2926 yalnızca '1479 ve 2926 sayılı kanunlara göre aylık almakta olanlar' diye kanun düzeyinde, madde numarasız anılıyor.",
+  "alinti_atif": "1479 ve 2926 sayılı kanunlara göre aylık almakta olanlarla 4 üncü maddenin birinci fıkrasının (b) bendi kapsamında çalışmaları nedeniyle geçici 2 nci maddeye göre aylık bağlanacaklara",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 731,
+  "karar": "sahte",
+  "neden": "'geçici 2 nci maddeye göre' ifadesi 5510'un kendi geçici m.2'sidir (ayrıştırıcı 'geçici' önekini atıp 2926 m.2 aramış); 2926'ya madde atfı değil.",
+  "alinti_atif": "1479 ve 2926 sayılı kanunlara göre aylık almakta olanlarla 4 üncü maddenin birinci fıkrasının (b) bendi kapsamında çalışmaları nedeniyle geçici 2 nci maddeye göre aylık bağlanacaklara",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 732,
+  "karar": "sahte",
+  "neden": "5510 geçici m.54 (2014), '2926 sayılı Kanunun 2 nci, 5 inci ve 9 uncu maddelerine göre kayıt ve tescili yapılanların' diyerek geçmişte o hükümlere göre yapılmış tescilleri, 31/12/2010 ve 31/12/2013 tarihli sürelerle bilerek anıyor. Bilinçli geçiş/tarihsel atıf.",
+  "alinti_atif": "4 üncü ve 7 nci maddeler ile 2926 sayılı Kanunun 2 nci, 5 inci ve 9 uncu maddelerine göre kayıt ve tescili yapılanların, sigortalılık tescil ve sürelerine esas tarımsal faaliyetleri ile ilgili kurum ve kuruluş üye kayıtlarının",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 733,
+  "karar": "sahte",
+  "neden": "Yanlış hedef: 'bu Kanunun 28 inci maddesinin ikinci ve üçüncü fıkrası' 5510'un kendi m.28 hükmüdür; 2926 yalnızca '506, 1479, 5434, 2925 ve 2926 sayılı kanunlara göre ilk defa sigortalı olanlar' diye kanun düzeyinde anılıyor.",
+  "alinti_atif": "30/4/2008 tarihinden sonra 506, 1479, 5434, 2925 ve 2926 sayılı kanunlara göre ilk defa sigortalı veya iştirakçi olanlar hakkında bu Kanunun 28 inci maddesinin ikinci ve üçüncü fıkrası hükümleri uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 734,
+  "karar": "sahte",
+  "neden": "5510 geçici m.7 (6270/13 ile eklenen fıkra), 'mülga 17/10/1983 tarihli ve 2926 sayılı Kanunun 2 nci maddesi hükmü 2/8/2003 tarihi öncesi için de uygulanır' diyerek mülga hükmü açıkça ve bilerek anıyor ve geçmişe uygulatıyor. Bilinçli geçiş atfı.",
+  "alinti_atif": "24/7/2003 tarihli ve 4956 sayılı Kanunun 48 inci maddesi ile değişik, mülga 17/10/1983 tarihli ve 2926 sayılı Kanunun 2 nci maddesi hükmü 2/8/2003 tarihi öncesi için de uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 735,
+  "karar": "sahte",
+  "neden": "Mülga edici kanunun (6216) kendi geçici m.1/7 hükmüdür: 'bu Kanunla yürürlükten kaldırılan 2949 sayılı Kanunun 14 üncü maddesi hükümleri', yürürlük öncesi tedavi giderleri için bilerek anılıyor. Bilinçli geçiş atfı (ayrıca m.1/6 genel yollama içeriyor).",
+  "alinti_atif": "(7) Bu Kanunun yürürlüğe girdiği tarihten önce gerçekleştirilen tedavi giderleri hakkında bu Kanunla yürürlükten kaldırılan 2949 sayılı Kanunun 14 üncü maddesi hükümleri esas alınır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 736,
+  "karar": "gercek_yollamasiz",
+  "neden": "VUK ek m.12 (3239/33), işleyen bir hüküm olarak '2978 sayılı Ücretlilere Vergi İadesi Hakkında Kanunun 6 ncı maddesi uyarınca kesilen cezalar uzlaşma mevzuuna dahildir' diyor; 2978 bütünüyle 5454 m.10/a ile kalktı (m.6 Müeyyideler, corpus/mulga/2978.txt'te). 5454'te ve 213'te atfı yönlendiren yollama yok; hüküm fiilen eski dönemde kesilmiş cezalara ilişkin, düşük öncelik.",
+  "alinti_atif": "Ücretlilere vergi iadesinde uzlaşma: Ek Madde 12 – (Ek: 4/12/1985-3239/33 md.) 2978 sayılı Ücretlilere Vergi İadesi Hakkında Kanunun 6 ncı maddesi uyarınca kesilen cezalar uzlaşma mevzuuna dahildir.",
+  "alinti_mulga": "Madde 10 — a) 2/2/1984 tarihli ve 2978 sayılı Vergi İadesi Hakkında Kanun, b) 17/10/1983 tarihli ve 2926 sayılı Kanunun ek 1 inci maddesi, yürürlükten kaldırılmıştır.",
+  "mulga_eden": "5454/10",
+  "yollama": null
+ }
+]

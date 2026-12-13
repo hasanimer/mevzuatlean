@@ -1,0 +1,110 @@
+{
+ "560": {
+  "kayit_sayisi": 2,
+  "kayitlar": [
+   {
+    "baskanliga_gelis": "28/06/1995",
+    "baslik": "Gıdaların Üretimi, Tüketimi ve Denetlenmesine Dair Kanun Hükmünde Kararname",
+    "diger_donem": [
+     {
+      "donem": 22,
+      "esas_no": "1 / 238",
+      "sayfa": "https://www.tbmm.gov.tr/Yasama/Khk/f72877bd-991b-037b-e050-007f01005610",
+      "yasama_yili": 2
+     }
+    ],
+    "donem_yasama_yili": "21/1",
+    "esas_no": "1 / 245",
+    "kanun_no": null,
+    "khk_no": "560",
+    "komisyon_raporu": null,
+    "komisyon_raporu_sira_sayisi": null,
+    "metin_pdf": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D21/Y1/T1/WebOnergeMetni/08d3c6e7-8aca-45e7-badf-89b707d2254d.pdf",
+    "pdf_sha256": "4f1a2ca38889116f871502fee8f3a9a6b009b67e2c2fce879fcc5bacf23b7799",
+    "sayfa": "https://www.tbmm.gov.tr/Yasama/Khk/f72877bd-8bf0-037b-e050-007f01005610",
+    "son_durum": "YENİ DÖNEME İNTİKAL"
+   },
+   {
+    "baskanliga_gelis": "28/06/1995",
+    "baslik": "Gıdaların Üretimi, Tüketimi ve Denetlenmesine Dair Kanun Hükmünde Kararname",
+    "diger_donem": [
+     {
+      "donem": 21,
+      "esas_no": "1 / 245",
+      "sayfa": "https://www.tbmm.gov.tr/Yasama/Khk/f72877bd-8bf0-037b-e050-007f01005610",
+      "yasama_yili": 1
+     }
+    ],
+    "donem_yasama_yili": "22/2",
+    "esas_no": "1 / 238",
+    "kanun_no": "5179",
+    "khk_no": "560",
+    "komisyon_raporu": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y2/T1/DosyaKomisyonRaporunuVerdi/286f11bf-528a-48f8-b957-81db23360f89.htm",
+    "komisyon_raporu_sira_sayisi": "428",
+    "metin_pdf": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y2/T1/WebOnergeMetni/93efa8d0-dcf7-4ffe-81af-d4ec8cfcf505.pdf",
+    "pdf_sha256": "4f1a2ca38889116f871502fee8f3a9a6b009b67e2c2fce879fcc5bacf23b7799",
+    "sayfa": "https://www.tbmm.gov.tr/Yasama/Khk/f72877bd-991b-037b-e050-007f01005610",
+    "son_durum": "KANUNLAŞTI"
+   }
+  ],
+  "kaynak": "https://www.tbmm.gov.tr/Yasama/Gecmis-Khklar",
+  "metin": {
+   "bayt": 1580864,
+   "elle_dogrulama": {
+    "sayfa_18": "Madde 21: 8/6/1942 tarihli 4250 sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanununun 1 inci maddesinin 4 üncü fıkrası ile 12, 13, 29, 30, 31 ve 34 üncü maddeleri yürürlükten kaldırılmıştır (daktilo metni; rakamlar açık okundu).",
+    "tarih": "2026-12-11",
+    "yontem": "PDF sayfa görüntüsü (300 ppi, tam çözünürlüklü kırpım) gözle okundu; OCR rakamlarına güvenilmedi."
+   },
+   "m21_4250": {
+    "fikra": 4,
+    "madde": 1,
+    "maddeler": [
+     12,
+     13,
+     29,
+     30,
+     31,
+     34
+    ],
+    "sayfa": 18
+   },
+   "m21_4250_kaynaklar": {
+    "kulliyat_4250_notlari": [
+     12,
+     13,
+     29,
+     30,
+     31,
+     34
+    ],
+    "saglik_bakanligi_sayfasi": [
+     12,
+     13,
+     29,
+     30,
+     31,
+     34
+    ],
+    "tbmm_pdf_ocr": [
+     12,
+     13,
+     29,
+     30,
+     31,
+     34
+    ]
+   },
+   "metin_katmani_karakter": 0,
+   "ocr": {
+    "dpi": 300,
+    "motor": "Apple Vision (tr-TR)",
+    "surum": "Apple Vision revision 3; macOS Version 27.0.1 (Build 26A434)"
+   },
+   "sayfa_sayisi": 20,
+   "sha256": "4f1a2ca38889116f871502fee8f3a9a6b009b67e2c2fce879fcc5bacf23b7799",
+   "sonuc": "ayni"
+  },
+  "pdf_ayni": true,
+  "sorgu_tarihi": "2026-12-11"
+ }
+}

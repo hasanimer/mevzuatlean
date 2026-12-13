@@ -1,0 +1,580 @@
+{
+ "aciklama": "Hat öncesi (ilk hat) taramasında mevzuat.gov.tr'den indirilen kanun ve yönetmelik metinleri; ilk 29 bulgu bunlardan çıktı. İndirmeler 10-11 Aralık 2026 gecesi yapıldı (dosya zamanları `indirildi` alanında). Bayt sayısı 0 olanların sayfası siteden boş geldi ve taranamadı. Metinler depoda yoktur; sha256 değerleri yazarın makinesindeki yerel kopyaya aittir (~/Documents/Codex/ceza-atif/txt). Bu liste dosya sisteminden çıkarılmıştır; taramayı yapan oturumun kendi sayımı (\"yaklaşık 85 kanun\") yaklaşıktı.",
+ "ozet": {
+  "kanun": 91,
+  "dolu": 77,
+  "bos": 14,
+  "yonetmelik": 3
+ },
+ "kanunlar": [
+  {
+   "no": "213",
+   "bayt": 591203,
+   "sha256": "37f385cf585e6d4fd33b191dd55ce3ebb4e45b60535f55d49b5922158f948ad5",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "657",
+   "bayt": 627871,
+   "sha256": "f51632d9cf4da1ee37bb5589fe73171b6fdb174088056640624a026fddc21183",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "765",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "1136",
+   "bayt": 242144,
+   "sha256": "35f1ff3991cc36ea78a9357a516b4b54857ae76981d096e2f27b98428a2889a7",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "1163",
+   "bayt": 108068,
+   "sha256": "90ab4995657c13acd0dd1f37ced79d962e0072d2c9151d910e783e0a820fe793",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "1481",
+   "bayt": 6991,
+   "sha256": "9a6dd19afc38c04d09ccfb81c7a5d01aefc75aef3ee77729499fe500913b3522",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "1593",
+   "bayt": 144864,
+   "sha256": "5026b66eb4ed1677b6774e83e290db6f8fb15ca8644eba4f25ce1580de7fc791",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "1774",
+   "bayt": 20784,
+   "sha256": "0daf2645e362e38f40568da6e808272dc7d60bfcad3082f5c0055cf897479ec6",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "2004",
+   "bayt": 495675,
+   "sha256": "cd1be3dc8ca56668aa3f9af30e1a5f4f2fcf3bddc77ea055d8ad99c235003dea",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2313",
+   "bayt": 29075,
+   "sha256": "829e274fb4b144ba84f57e273fac1968349c08ec6f2f9f85ba0bc163663a724e",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "2495",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2547",
+   "bayt": 495085,
+   "sha256": "c2f0c1aa526bc756be536d610f00fbca8ad3cfd62750fb055e030b946dfb4afd",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2559",
+   "bayt": 61950,
+   "sha256": "ac2094014c049878ce6707e7ed4322e84e2411cee41c401bd6446656f87f32f8",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "2565",
+   "bayt": 45010,
+   "sha256": "a81a623d92c91a10dbbc363a74ebaa2e5aecd976c058625f5b1f0cf018a3a05f",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2577",
+   "bayt": 117943,
+   "sha256": "786720ca1f934436c749422c7c56329922d85448fc5cdfaaf32ded3087ec222e",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2690",
+   "bayt": 21850,
+   "sha256": "b5f1356c2d01255ac503d194442f907343ea81f727448f9885a55164539426d7",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2803",
+   "bayt": 109687,
+   "sha256": "617c86754719c60631b0dd015a943766ea20904ad8ec39688f17f50caef55443",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "2820",
+   "bayt": 141123,
+   "sha256": "a600fd8398b11de6e602519612860e43a40596ab2f4e780859cb9eadac496d56",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2860",
+   "bayt": 20208,
+   "sha256": "69a48427061903bb48adfc094c1b0ff68190ce09a701d93326b3c23012771cdc",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2863",
+   "bayt": 135775,
+   "sha256": "af14e9e689b368496065c4cb0b1721ff4bbbbb3c2b8eb849014091f716d3cee2",
+   "indirildi": "2026-12-10 22:20"
+  },
+  {
+   "no": "2872",
+   "bayt": 127382,
+   "sha256": "df39a726b86a817ea216f415f5b89ffeef225336e9569e278fe867ace512e0fe",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2911",
+   "bayt": 41234,
+   "sha256": "df25f1a2574db28eaac4306c5447bf4bcebb2eed034357fd8aae228630119f29",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "2918",
+   "bayt": 329582,
+   "sha256": "4f0abc2aaf6f142aeae351d88631775d92f71743496e583a82a5da89e02f4429",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "2937",
+   "bayt": 62005,
+   "sha256": "8481e1b8677e5fb9d6656072be1945ef4e548683e67b21ed1b53fc61bb8fcf02",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "3071",
+   "bayt": 5995,
+   "sha256": "d25f73dc633760ccc5bb0f7ad5200d291ee86b672780ed0e7c869bae0de104a0",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "3167",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "3194",
+   "bayt": 184954,
+   "sha256": "80ef7d8b3b23d2e931c92709ecf00ace55c7d575b84a75106831904a9431154a",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "3202",
+   "bayt": 25355,
+   "sha256": "8c27cab9bf9860cf115a233226823a884e44570c52e7cccabe33e06f87d53e00",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "3359",
+   "bayt": 78776,
+   "sha256": "fca7af20f94b442cc7ec3745709372784ee37862612ea241fece7ec1b3dbd51d",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "3573",
+   "bayt": 13486,
+   "sha256": "f3ca12f87af486167a655262593e33b0e7afa6fe21c5a5d929f46117faba31f5",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "3628",
+   "bayt": 22193,
+   "sha256": "d3e3b775246ae27b878038abffd70a60dccf79315f646f4a391fe0d7bc236823",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "3713",
+   "bayt": 95853,
+   "sha256": "92ad19cee9e95037494a098a2c2ee384d15dedba1f82c34081ef253274a488f8",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "4054",
+   "bayt": 87839,
+   "sha256": "802f003ee178d0ccb26a7f9c7d2f7a9871eb5a74db82401cffb85c116ee7413f",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "4077",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "4207",
+   "bayt": 26139,
+   "sha256": "0788716fc931ae052ad3d4238e3224128c82fa6dacfd4836ddbb0ffc58f14e90",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "4208",
+   "bayt": 10595,
+   "sha256": "bc4a0198242695f3347c94866e162c8253958ac6a315931838d320d7c01ad957",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "4458",
+   "bayt": 358346,
+   "sha256": "596995bbb9303cbc4427cfb5b3fa42eca3d7402c55f510269d42d0b347583242",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "4483",
+   "bayt": 22302,
+   "sha256": "074531512cece916d36116b064481aac93c7b8c0fa7769d72a22986991d34b6c",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "4721",
+   "bayt": 480566,
+   "sha256": "2ae91b115ad52949dd9df8dcf4c3c89a7e1b97841310647f857711c46c72ba60",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "4734",
+   "bayt": 249245,
+   "sha256": "c7a4dd56a1ec2eec33ab7f1e62f864af2e6ad2cd1b560d540f26af415398e00d",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "4857",
+   "bayt": 170661,
+   "sha256": "15c0f14e773874414027d19a6f44e784fd43bacc6baa9479bb5dfdf51dd3bcf6",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "4926",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "5018",
+   "bayt": 218611,
+   "sha256": "8fc3a727f9d3cef8d8b3dea5d21d5fd6ddb2a46b728aa9f546f598d9adc11738",
+   "indirildi": "2026-12-10 22:20"
+  },
+  {
+   "no": "5070",
+   "bayt": 26835,
+   "sha256": "2fd188e43b701b12b14dbfd1d3b0be1a5e05329f8ce2e46e96daae538a4218d0",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "5187",
+   "bayt": 47163,
+   "sha256": "952dfe13f68e889b652362b20b7a7f6b9bcf8366d217edeaba37bf954acaf7f6",
+   "indirildi": "2026-12-10 22:20"
+  },
+  {
+   "no": "5188",
+   "bayt": 33735,
+   "sha256": "799e90501bda739a2f5aeeb466922ade542ee17c882ca34bbbcb36b9a8c6f44c",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5199",
+   "bayt": 55215,
+   "sha256": "4b1815eb38b03110ade924a11677970f71d6083c2232dc3f86e0c38128fa4477",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "5237",
+   "bayt": 334847,
+   "sha256": "889c239cab07e3913c950b5eb0ca83d8251a8d0570764c2199ffa8a20d406f16",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5252",
+   "bayt": 15092,
+   "sha256": "d9d739a90fcd552e27b770762e7aa5d18eb82b3b316365285f4538347f7596f2",
+   "indirildi": "2026-12-10 22:21"
+  },
+  {
+   "no": "5253",
+   "bayt": 49467,
+   "sha256": "9c0aaeb2b5a5ff67fa1eb6f0cbad5f225446c6f1af51b6fe0c29379e3f1a60af",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "5271",
+   "bayt": 403396,
+   "sha256": "b5d956ded11621e757d993a63324c68b127587610dda7989efbe15e3bab70e15",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5275",
+   "bayt": 227213,
+   "sha256": "31f44c6bae09a69e5e99b15b0b575fe1a7b6e4ebe7897a300f5759f2912fba3f",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5320",
+   "bayt": 22353,
+   "sha256": "3bd973977cee6a7fbe9f722bf003f1dc4556d53fbbd20fb85bfec120f3eac93b",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5326",
+   "bayt": 50077,
+   "sha256": "e752c7b043cd9092ba0a006b197c09a8c77cdab5abab89e3623828e423e0a812",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5352",
+   "bayt": 19470,
+   "sha256": "7e2e11e2e9bf34cd9b4844b22d98bfbbb547729f6d5fc64786a2c195904ad076",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5395",
+   "bayt": 77792,
+   "sha256": "fc72c978975914c5cd6a97d44976640a4d551565e6f290037ff4ed79e426fb1f",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5411",
+   "bayt": 385650,
+   "sha256": "71f9c0fbef50f27b081e575786a7f8a65ff65d4b9b7b3e528a231956fb21c821",
+   "indirildi": "2026-12-10 22:20"
+  },
+  {
+   "no": "5441",
+   "bayt": 17481,
+   "sha256": "07233d5b0a9e3a3a5c0247315ab26442fbaa997979ed64e7bb25117259ef9f43",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5442",
+   "bayt": 73865,
+   "sha256": "e30c853c6e0e31a84996e3dbb48ae188faae837b06fa67ebaed414cd155dd70d",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5510",
+   "bayt": 843955,
+   "sha256": "a68eb2db4acdce18dc0265604fef406d528a6ce33d00719ad057408ce7ed39e9",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "5549",
+   "bayt": 36727,
+   "sha256": "440ea87b3e54390f778ebd2450e73c82d6a3e0569450142582c7690c94c7a4e8",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5607",
+   "bayt": 71447,
+   "sha256": "09588721a382c4a7c6db2769ce76a2b970cb5cad4ce3c41b5a069f3484ca0e3a",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5651",
+   "bayt": 104704,
+   "sha256": "93338f75c6da2b32debc0042edc48e73ddffe25ee8c121611ae8cd725e0f7094",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5682",
+   "bayt": 45002,
+   "sha256": "99db188b768aa59bb5e9fb33ec227ea037b10da7845e7644151703a5503ab93a",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5726",
+   "bayt": 27478,
+   "sha256": "2119d4d581b9590036704897b2765dab32fe89d77d0e17ed06b5ee44c711fe0e",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5816",
+   "bayt": 1910,
+   "sha256": "2872b25daa3a8f57a8d8372c8c75c8925f2e70e563d298d460605530dfaad560",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "5841",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5846",
+   "bayt": 141719,
+   "sha256": "2a74fe1bff98c5d4e385306d0463da777cb9c12e4baba1aca49dfb83280310ac",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "5979",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6098",
+   "bayt": 344866,
+   "sha256": "ff09104e6c6fa028c244850ea6aab71ac135b00fdb815c4b369c66cabb712457",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6100",
+   "bayt": 329334,
+   "sha256": "ba43abab17ca2e0e9b99baef91d9a69b34b0b4459ee562382e15b7217a2a7cf6",
+   "indirildi": "2026-12-10 22:20"
+  },
+  {
+   "no": "6102",
+   "bayt": 1147888,
+   "sha256": "cfb40edf7d1d1ff12b99b97be633bc720c7d951c9f3e37e8ad421d9e0874d7f0",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6136",
+   "bayt": 67110,
+   "sha256": "0bd3d79a215f4eba08f5b5d3d73baf523ba190e17d26f405802658d96bb07d50",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "6222",
+   "bayt": 58026,
+   "sha256": "c386a077ab6980fefd0f315123633f80c0d5e2921ccecd2d1adccb6dca739939",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "6258",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6284",
+   "bayt": 30405,
+   "sha256": "3b3defaa948002c9d228bb31cc3f23276b4794bef90f213d1b5e6b7d6e83d59e",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "6306",
+   "bayt": 92843,
+   "sha256": "c8505d9a6cfd98e1f6ed5c63a7e1a9fa2e78e07d92c07ef379cb6791fab1ef90",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6359",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6362",
+   "bayt": 369607,
+   "sha256": "2a6b3a54ff0aaeb91211437ee018a3f3c8c93e8602529ddf5ab9b77c20959356",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6495",
+   "bayt": 21531,
+   "sha256": "47e02d1695df31fdbd4b2074db5efc4cf6707dd329929e100b6d923578ef2752",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6545",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "6563",
+   "bayt": 61401,
+   "sha256": "09b8e40f5847823d64b8aae5d07027b44ed75e717b1b91e10c4dcc6115d7c7cb",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6638",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "6698",
+   "bayt": 59791,
+   "sha256": "4238a5310e812ccd4834a1978afeed1cb473964fd29646d874b668aaf138ba4f",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "6706",
+   "bayt": 46337,
+   "sha256": "0fc88ae9a0a1310722a6c48fbac4f73de4e55a59d8b990c3e7bdffd8cd61bf34",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "6831",
+   "bayt": 170196,
+   "sha256": "1edc100c1a236152f06c7c065554f4e5824c8a593ce2d7b3d9b98c898d307ead",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "7164",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "7201",
+   "bayt": 50213,
+   "sha256": "17f6f04d08171f9ef4de2c53a760e6c3cbcdc8175801d2f3314c59d2198bc5dd",
+   "indirildi": "2026-12-11 00:32"
+  },
+  {
+   "no": "7242",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "7499",
+   "bayt": 5124,
+   "sha256": "8b5bf962b0b2236f903c9630812c2e327b043b0120da872dad546c4dee8b66f3",
+   "indirildi": "2026-12-10 22:17"
+  },
+  {
+   "no": "7527",
+   "bayt": 0,
+   "sha256": null,
+   "indirildi": "2026-12-11 00:32"
+  }
+ ],
+ "yonetmelikler": [
+  {
+   "no": "2324",
+   "ad": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik (Cumhurbaşkanı Kararı, 28/3/2020, sayı 2324)",
+   "bayt": 225276,
+   "sha256": "9b8d9178580ac81d5a37979c81baa2eff8d962d0498c571ac9da61107997d232",
+   "indirildi": "2026-12-10 22:29"
+  },
+  {
+   "no": "8197",
+   "ad": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği (mevzuat numarası 8197)",
+   "bayt": 46042,
+   "sha256": "e7ebe891a329e6a981394afdbad13239124e722b8dfceb229fc4f4dca26d84a9",
+   "indirildi": "2026-12-10 22:30"
+  },
+  {
+   "no": "8201",
+   "ad": "Adlî Kolluk Yönetmeliği (mevzuat numarası 8201)",
+   "bayt": 19722,
+   "sha256": "048c0e586906c6ead91c7638de8d2c862561f06f80aff44908f69c277796d768",
+   "indirildi": "2026-12-10 22:30"
+  }
+ ]
+}

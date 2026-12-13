@@ -1,0 +1,509 @@
+[
+ {
+  "id": 143,
+  "karar": "sahte",
+  "neden": "Atıf, 5/6/1945 tarihli 4749 sayılı Kanunla onaylanan Milletlerarası Sivil Havacılık Anlaşmasının 27 nci maddesine yapılıyor; corpus'taki 4749 ise 28/3/2002 tarihli Kamu Finansmanı ve Borç Yönetiminin Düzenlenmesi Hakkında Kanundur (numara çakışması). Atıf bir kanun maddesine değil, onaylanan anlaşmanın maddesine yapılıyor.",
+  "alinti_atif": "e) 5/6/1945 tarihli ve 4749 sayılı Kanunla onaylanan Milletlerarası Sivil Havacılık Anlaşmasının 27 nci maddesinde öngörülen ve bu madde hükümlerinin uygulandığı bir devletin hava aracı ile ilgili fiiller.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 144,
+  "karar": "sahte",
+  "neden": "'Bu Kanunun 121 inci maddesi' ifadesi 6769'un kendi m. 121'ine ('Yükseköğretim kurumlarında gerçekleştirilen buluşlar') işaret ediyor; 6550 sayılı Kanuna (3/7/2014, Araştırma Altyapıları) yapılmış bir madde atfı yok.",
+  "alinti_atif": "6550 sayılı Kanunda yer alan hükümler uygulanır. 6550 sayılı Kanunda hüküm bulunmayan hâllerde bu Kanunun 121 inci maddesi hükmü kıyasen uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 145,
+  "karar": "sahte",
+  "neden": "Hedef madde var ve yürürlükte: 2809 sayılı Kanunda 'Ek Madde 81' (Nevşehir Hacı Bektaş Veli Üniversitesi) bulunuyor; ayrıştırıcı 'ek 81' atfını düz 81 diye aramış. Kaynak ayrıca ad değişikliği yapan, tükenmiş bir değiştirici hükümdür.",
+  "alinti_atif": "MADDE 1 – 28/3/1983 tarihli ve 2809 sayılı Yükseköğretim Kurumları Teşkilatı Kanununun ek 81 inci maddesinin başlığı ile birinci fıkrasında yer alan “Nevşehir Üniversitesi” ibareleri “Nevşehir Hacı Bektaş Veli Üniversitesi” olarak değiştirilmiştir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 146,
+  "karar": "sahte",
+  "neden": "'109 uncu madde' 6362'nin kendi m. 109'udur ('Usulsüz halka arz ve izinsiz sermaye piyasası faaliyeti' suçları); 5651 sayılı Kanunun 8 inci maddesinin bu suçlara da uygulanacağı söyleniyor, 5651'de zaten m. 109 yok (m. 1-14).",
+  "alinti_atif": "(5) 4/5/2007 tarihli ve 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanunun 8 inci maddesi, 109 uncu maddede yer alan suçlar bakımından da uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 147,
+  "karar": "sahte",
+  "neden": "Hedef madde var ve yürürlükte: 7201 sayılı Kanunda 'Madde 7/a' (Elektronik tebligat; 7101/48 ile değişik) bulunuyor; ayrıştırıcı başlıktaki küçük harfli 'a'yı tanımamış.",
+  "alinti_atif": "Bu Kanun ve 7/2/2013 tarihli ve 6415 sayılı Terörizmin Finansmanının Önlenmesi Hakkında Kanunun uygulanması kapsamında yapılacak tebligatlar, 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanununun 7/A maddesinde düzenlenen elektronik tebligata ilişkin usullere bağlı olmaksızın",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 148,
+  "karar": "gercek_yollamali",
+  "neden": "Hedef kanun yanlış çözülmüş: atıf 7/3/1954 tarihli eski Petrol Kanununa (corpus'taki 6326, 7/6/2012 tarihli Turist Rehberliği Meslek Kanunudur; eski kanunun m. 116/3'ü mevzuat.gov.tr'deki mülga metinde var). Eski Petrol Kanunu 6491 m. 27/2 ile tümüyle yürürlükten kalkmış ve aynı fıkra atıfları genel olarak 6491'e yönlendiriyor; 5535 m. 9 ise 2006'da tek seferlik bir terkin hükmüdür.",
+  "alinti_atif": "7/3/1954 tarihli ve 6326 sayılı Petrol Kanununun 116 ncı maddesinin (3) numaralı fıkrası gereğince yapılan transferler nedeniyle",
+  "alinti_mulga": "7/3/1954 tarihli ve 6326 sayılı Petrol Kanunu yürürlükten kaldırılmıştır.",
+  "mulga_eden": "6491 m. 27/2",
+  "yollama": {
+   "hukum": "6491 m. 27/2",
+   "alinti": "Diğer mevzuatta 6326 sayılı Kanuna yapılmış olan atıflar bu Kanuna yapılmış sayılır."
+  }
+ },
+ {
+  "id": 149,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 85 var olmayan bir madde değil, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine gidiyor. 5510 m. 104/1 genel yollaması 506'ya yapılan sigortalılık ve yükümlülük atıflarını 5510'un ilgili maddelerine yönlendiriyor (madde göstermiyor); 5458 m. 1 ise 2006 yapılandırma başvuru süresine bağlı, süresi dolmuş bir hükümdür.",
+  "alinti_atif": "fark işçilik tutarı üzerinden hesaplanacak borçları ve 506 sayılı Sosyal Sigortalar Kanununun 85 inci maddesine göre prim ödeyen isteğe bağlı sigortalıların 1/5/2003 tarihinden 31/3/2005 tarihine kadar isteğe bağlı sigortalılıklarının devam ettiği süre içerisindeki prim borçları",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 150,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 86 var olmayan bir madde değil, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine (topluluk sigortası) gidiyor. 5510 m. 104/1 genel yollaması 506'ya yapılan atıfları 5510'un ilgili maddelerine yönlendiriyor (madde göstermiyor); 5458 m. 1 ise 2006 yapılandırma başvuru süresine bağlı, süresi dolmuş bir hükümdür.",
+  "alinti_atif": "süre içerisindeki prim borçları ile 506 sayılı Kanunun 86 ncı maddesine göre topluluk sigortasına tâbi olanların 31/3/2005 tarihine kadar olan malûllük, yaşlılık ve ölüm sigortalarına ait prim borçları",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 151,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 1479 Geçici m. 19 mevcut ama 'Geçici Madde 19 - (Ek: 24/7/2003-4956/47 md. ; Mülga: 31/5/2006-5510/106 md.)' ile mülga; yani atıf mülga eski kanun maddesine gidiyor. 5510 m. 104/1 genel yollaması 1479'a yapılan atıfları da 5510'un ilgili maddelerine yönlendiriyor (madde göstermiyor).",
+  "alinti_atif": "ya da 1479 sayılı Esnaf ve Sanatkârlar ve Diğer Bağımsız Çalışanlar Sosyal Sigortalar Kurumu Kanununun geçici 19 uncu maddesi uyarınca borçlarını taksitlendirerek, ilgili kanunlardaki taksitlendirme şartlarına uygun olarak ödemekte olanlar",
+  "alinti_mulga": "Geçici Madde 19 - (Ek: 24/7/2003-4956/47 md. ; Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 152,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesine göre kurulmuş sandıklardan aylık veya gelir bağlanmış olanlara da, birinci ve ikinci fıkrada belirtilen usûl ve esaslar ile aynı tutarlara bağlı oranlara göre ek ödeme yapılır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 153,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 140, 506'daki 'Madde 98 ilâ 140 - (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine (idarî para cezaları) gidiyor. 5510 m. 104/1 genel yollaması var ama karşılık maddeyi göstermiyor.",
+  "alinti_atif": "17/7/1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun 140 ıncı maddesine istinaden uygulanan idarî para cezaları doğrudan Sosyal Sigortalar Kurumuna ödenir veya Kurumun ilgili hesaplarına yatırılır.",
+  "alinti_mulga": "Madde 98 ilâ 140 - (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 154,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 1479 m. 80, 1479'daki 'Madde 61 ilâ 82 - (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine (idarî para cezaları) gidiyor. 5510 m. 104/1 genel yollaması 1479'a yapılan atıfları da kapsıyor ama karşılık maddeyi göstermiyor.",
+  "alinti_atif": "2/9/1971 tarihli ve 1479 sayılı Esnaf ve Sanatkârlar ve Diğer Bağımsız Çalışanlar Sosyal Sigortalar Kurumu Kanununun 80 inci maddesine istinaden uygulanan idarî para cezalarının tümü Bağ-Kur tarafından tahsil edilir ve bunlar Kurum geliri olarak değerlendirilir.",
+  "alinti_mulga": "Madde 61 ilâ 82 - (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 155,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "Geçici Madde 7 — 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi kapsamında sandık ve vakıfları bulunan bankalar durumlarını 31.12.2007 tarihine kadar 58 inci madde hükmüne uygun hale getirmek zorundadırlar.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 156,
+  "karar": "sahte",
+  "neden": "'58 inci madde' 5411'in kendi m. 58'idir ('Sandık ve vakıflara ilişkin işlemler'); 506'ya madde atfı yok, 506 yalnızca 'geçici 20 nci madde' atfında geçiyor (o madde de mevcut).",
+  "alinti_atif": "Geçici Madde 7 — 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi kapsamında sandık ve vakıfları bulunan bankalar durumlarını 31.12.2007 tarihine kadar 58 inci madde hükmüne uygun hale getirmek zorundadırlar.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 157,
+  "karar": "sahte",
+  "neden": "'Bu Kanunun 134 üncü maddesi' 5411'in kendi m. 134'üdür ('Fonun alacaklarının tahsiline ilişkin diğer yetkiler'); 4208'e atıf yalnızca 'm. 2 (a) bendinin (6) numaralı alt bendi' içindir.",
+  "alinti_atif": "13.11.1996 tarihli ve 4208 sayılı Kanunun 2 nci maddesinin (a) bendinin (6) numaralı alt bendi; bu Kanunun 134 üncü maddesinin dokuzuncu, onuncu, onbirinci, onikinci ve onüçüncü fıkraları",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 158,
+  "karar": "sahte",
+  "neden": "Hedef madde var ve yürürlükte: 406 sayılı Kanunda 'Ek Madde 37' (7061/1 ile değişik) 'Net satışlar' tanımını içeriyor; ayrıştırıcı 'ek 37'yi düz 37 diye aramış.",
+  "alinti_atif": "Net satış hasılatı: (Ek: 28/11/2017-7061/82 md.) 4/2/1924 tarihli ve 406 sayılı Telgraf ve Telefon Kanununun ek 37 nci maddesinde tanımı yapılan tutarı, İfade eder.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 159,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 72, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine (prime esas kazanç) gidiyor. 5510 m. 104/1 genel yollaması var ama karşılık maddeyi göstermiyor; 5225 m. 5 metni güncellenmemiş.",
+  "alinti_atif": "münhasıran belgeli yatırım veya girişimde çalıştıracakları işçilerin, 506 sayılı Sosyal Sigortalar Kanununun 72 ve 73 üncü maddeleri uyarınca prime esas kazançları üzerinden hesaplanan sigorta primlerinin işveren hissesinin",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 160,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 73, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine (prime esas kazanç) gidiyor. 5510 m. 104/1 genel yollaması var ama karşılık maddeyi göstermiyor; 5225 m. 5 metni güncellenmemiş.",
+  "alinti_atif": "münhasıran belgeli yatırım veya girişimde çalıştıracakları işçilerin, 506 sayılı Sosyal Sigortalar Kanununun 72 ve 73 üncü maddeleri uyarınca prime esas kazançları üzerinden hesaplanan sigorta primlerinin işveren hissesinin",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 161,
+  "karar": "sahte",
+  "neden": "Atıf, Anayasanın 174 üncü maddesine (inkılap kanunları) yapılıyor, 5816'ya değil; 5816 sayılı Kanun yalnızca 5 maddeden oluşur, m. 174 hiç yok.",
+  "alinti_atif": "25.7.1951 tarihli ve 5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanunda, Anayasanın 174 üncü maddesinde yer alan inkılap kanunlarında",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 162,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 72, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine gidiyor. 5510 m. 104/1 genel yollaması var ama karşılık maddeyi göstermiyor; 5084 m. 4 ayrıca 31/12/2012'ye kadar uygulanmak üzere konmuş süreli bir hükümdür.",
+  "alinti_atif": "Prime esas kazançları üzerinden 506 sayılı Sosyal Sigortalar Kanununun 72 ve 73 üncü maddeleri uyarınca hesaplanan sigorta primlerinin işveren hissesinin; organize sanayi veya endüstri bölgelerinde kurulu iş yerleri için tamamı",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 163,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 73, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine gidiyor. 5510 m. 104/1 genel yollaması var ama karşılık maddeyi göstermiyor; 5084 m. 4 ayrıca 31/12/2012'ye kadar uygulanmak üzere konmuş süreli bir hükümdür.",
+  "alinti_atif": "Prime esas kazançları üzerinden 506 sayılı Sosyal Sigortalar Kanununun 72 ve 73 üncü maddeleri uyarınca hesaplanan sigorta primlerinin işveren hissesinin; organize sanayi veya endüstri bölgelerinde kurulu iş yerleri için tamamı",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 164,
+  "karar": "sahte",
+  "neden": "Kaynak, 406 m. 22'deki ceza ibaresini değiştiren tükenmiş bir değiştirici hükümdür (4854 m. 1), işlevsel bir atıf değildir. Hedef madde var ama 'Madde 17 ilâ 28 – (Mülga: 5/11/2008-5809/66 md.)' aralıklı başlığında mülga; 'madde yok' tespiti de yanlış.",
+  "alinti_atif": "2) 4.2.1924 tarihli ve 406 sayılı Telgraf ve Telefon Kanununun; 22 nci maddesinde yer alan \"bir liradan beş liraya kadar cezayi nakdi\" ibaresi \"seksenyedimilyon lira idarî para cezası\"",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 165,
+  "karar": "sahte",
+  "neden": "293 üncü madde, 4854 m. 1'in 7) bendinde sayılan 1593 sayılı Umumi Hıfzıssıhha Kanununa aittir (1593 m. 293 mevcut); 2548 sayılı Kanun yalnızca değiştirilen ibarenin içinde anılıyor. Kaynak ayrıca tükenmiş bir değiştirici hükümdür.",
+  "alinti_atif": "293 üncü maddesinde yer alan \"500 numaralı Rüsumu Sıhhiye Kanununda mündemiç cezayı nakdilerin on misli alınmak suretiyle\" ibaresi \"Gemi Sağlık Resmi Kanununda yer alan para cezalarının on katı idarî para cezasıyla\"",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 166,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesine göre kurulmuş T. Emlak Bankası A.Ş. Mensupları Emekli ve Yardım Sandığı Vakfına tabi personel için de geçici 1 inci maddenin (2) numaralı fıkrası ve bu madde hükümleri uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 167,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesine göre kurulmuş Türkiye Emlak Bankası Anonim Şirketi Mensupları Emekli ve Yardım Sandığı Vakfına tâbi personel için de bu madde hükümleri uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 168,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "T. C. Emekli Sandığı ile 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi uyarınca kurulan Türkiye Emlâk Bankası Anonim Şirketi Emekli ve Yardım Sandığı Vakfı ile irtibatları devam eden personelden isteyenlerin anılan sosyal güvenlik kurumları ile irtibatları devam eder.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 169,
+  "karar": "sahte",
+  "neden": "Hedef madde var: 4306 sayılı Kanunda 'Geçici Madde 1' mevcut ve (A) fıkrası yürürlükte; ayrıştırıcı 'geçici 1' atfını düz 1 diye aramış.",
+  "alinti_atif": "16.8.1997 tarihli ve 4306 sayılı Kanunun geçici 1 inci maddesinin (A) fıkrasında belirtilen işlemler ve kağıtlar için ödenen eğitime katkı payı tutarı kadar ayrıca özel işlem vergisi ödenir",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 170,
+  "karar": "sahte",
+  "neden": "Hedef madde var: 4306 sayılı Kanunda 'Geçici Madde 1' mevcut ve (A) fıkrası yürürlükte; ayrıştırıcı 'geçici 1' atfını düz 1 diye aramış. Ek not: atıf yapılan (A) fıkrasının (8) numaralı bendi güncel metinde yok ((A) fıkrası 5035/43 ile '1.' ve '2.' numaralı kısımlar hâlinde yeniden düzenlenmiş); ancak 4481 m. 9 hükmü 31.12.2003'e kadar uygulanmak üzere konmuş, süresi dolmuştur.",
+  "alinti_atif": "16.8.1997 tarihli ve 4306 sayılı Kanunun Geçici 1 inci maddesinin (A) fıkrasının (8) numaralı bendine göre ödenecek özel işlem vergisinin tutarı, ödenen eğitime katkı payı tutarının %10'unu geçemez.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 171,
+  "karar": "sahte",
+  "neden": "Hedef madde var: 4306 sayılı Kanunda 'Geçici Madde 1' mevcut ve (A) fıkrası yürürlükte; ayrıştırıcı 'geçici 1' atfını düz 1 diye aramış. Ek not: atıf yapılan (A) fıkrasının (10), (11) ve (12) numaralı bentleri güncel metinde yok ((A) fıkrası 5035/43 ile '1.' ve '2.' numaralı kısımlar hâlinde yeniden düzenlenmiş); ancak 4481 m. 9 hükmü 31.12.2003'e kadar uygulanmak üzere konmuş, süresi dolmuştur.",
+  "alinti_atif": "16.8.1997 tarihli ve 4306 sayılı Kanunun Geçici 1 inci maddesinin (A) fıkrasının (10), (11) ve (12) numaralı bentlerinde yer alan hükümler özel işlem vergisi hakkında da uygulanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 172,
+  "karar": "sahte",
+  "neden": "Hedef madde var: 4306 sayılı Kanunda 'Geçici Madde 1' mevcut ve (A) fıkrası yürürlükte; ayrıştırıcı 'geçici 1' atfını düz 1 diye aramış. Ek not: atıf yapılan (A) fıkrasının 13 numaralı bendi güncel metinde yok ((A) fıkrası 5035/43 ile '1.' ve '2.' numaralı kısımlar hâlinde yeniden düzenlenmiş); ancak 4481 m. 9 hükmü 31.12.2003'e kadar uygulanmak üzere konmuş, süresi dolmuştur.",
+  "alinti_atif": "Bakanlar Kurulu özel işlem vergisi tutarlarını 4306 sayılı Kanunun geçici 1 inci maddesinin (A) fıkrasının 13 numaralı bendine bağlı kalmaksızın ayrı ayrı veya birlikte on katına kadar artırmaya yetkilidir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 173,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 72, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine gidiyor. 5510 m. 104/1 genel yollaması var ama karşılık maddeyi göstermiyor; 4325 m. 6 ayrıca 31.12.2002'ye kadar uygulanmak üzere konmuş, süresi dolmuş bir hükümdür.",
+  "alinti_atif": "yeni işe aldıkları ve bu işyerlerinde fiilen çalıştırdıkları işçiler için, 506 sayılı Sosyal Sigortalar Kanununun 72 ve 73 üncü maddeleri uyarınca prime esas kazançları üzerinden tahakkuk ettirilecek primlerin işveren hissesi Hazinece karşılanır.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 174,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 73, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yani atıf mülga eski kanun maddesine gidiyor. 5510 m. 104/1 genel yollaması var ama karşılık maddeyi göstermiyor; 4325 m. 6 ayrıca 31.12.2002'ye kadar uygulanmak üzere konmuş, süresi dolmuş bir hükümdür.",
+  "alinti_atif": "yeni işe aldıkları ve bu işyerlerinde fiilen çalıştırdıkları işçiler için, 506 sayılı Sosyal Sigortalar Kanununun 72 ve 73 üncü maddeleri uyarınca prime esas kazançları üzerinden tahakkuk ettirilecek primlerin işveren hissesi Hazinece karşılanır.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 175,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "Sosyal güvenlik kuruluşları; Sosyal Güvenlik Kurumu ile 17/7/1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesine tabi sandıkları",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 176,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi ile 24/5/1983 tarihli ve 2829 sayılı Sosyal Güvenlik Kurumlarına Tabi Olarak Geçen Hizmetlerin Birleştirilmesi Hakkında Kanun",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 177,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "itibaren başlatılmak üzere 31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve 506 sayılı Kanunun geçici 20 nci maddesi hükümlerine göre bağlanır.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 178,
+  "karar": "sahte",
+  "neden": "Kaynak, 'ilgili kanundaki yerine işlenmiştir' biçiminde mevzuat.gov.tr'nin editoryal notudur, normatif bir atıf değildir; 2813 m. 24 ayrıca 'Madde 23 ilâ 25 – (Mülga: 5/11/2008-5809/66 md.)' aralığında mülga olduğundan 'madde yok' etiketi de yanlıştır.",
+  "alinti_atif": "(5/4/1983 tarih ve 2813 sayılı Telsiz Kanununun 24 üncü maddesinin birinci fıkrasının birinci cümlesinin değiştirilmesine dair olup, ilgili kanundaki yerine işlenmiştir.)",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 179,
+  "karar": "sahte",
+  "neden": "'Bu Kanunun ek 3 üncü maddesi' 2985'in kendi Ek Madde 3'üdür (sözleşmeli personel çalıştırılması); 506'ya madde atfı yok, 506 yalnızca 'Sosyal Sigortalar Kanununa tâbi olarak' ifadesinde anılıyor.",
+  "alinti_atif": "Geçici 5 inci maddeye göre 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu ile ilişkilendirilenlerin İdarede 506 sayılı Sosyal Sigortalar Kanununa tâbi olarak bu Kanunun ek 3 üncü maddesinin üçüncü fıkrası uyarınca sözleşmeli personel statüsünde geçen hizmet süreleri",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 180,
+  "karar": "sahte",
+  "neden": "Atıf yapılan asıl hüküm 298 sayılı Kanunun 14 üncü maddesinin 4 ve 11 numaralı bentleridir (298 m. 14'te mevcut); 2839 m. 45 yalnızca değişikliğin kaynağı olarak anılıyor ve 2839.txt'te 'Madde 44 ila 61 – (… 298 sayılı … Kanunun … maddelerinde değişiklik yapılmasına dair olup … yerlerine işlenmişlerdir.)' aralıklı başlığı içinde yer alıyor.",
+  "alinti_atif": "seçime katılma hakkı kazanacak partilerde 2839 sayılı Milletvekili Seçimi Kanununun 45 inci maddesi ile değişen 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanunun 14 üncü maddesinin 4 ve 11 numaralı bentlerinde sözü edilen büyük kongresini yapmış olmaları şartı aranmaz.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 181,
+  "karar": "gercek_yollamali",
+  "neden": "Etiket yanlış: 506 m. 78, 506'daki 'Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)' aralıklı başlığı içinde mülga; yürürlükteki 2925 m. 31 hâlâ bu maddeye bağlanıyor. 5510 m. 104/1 genel yollaması var ama karşılık maddeyi göstermiyor (5510 m. 82 'Günlük kazanç sınırları' karşılık olabilir; 2925 m. 31 metni güncellenmemiş).",
+  "alinti_atif": "Bu Kanunun 30 uncu maddesi uyarınca alınacak primlerin hesabında esas tutulacak günlük kazanç, 506 sayılı Sosyal Sigortalar Kanununun 78 inci maddesinde belirlenen prime esas kazancın alt sınırıdır.",
+  "alinti_mulga": "Madde 1 ilâ 96 – (Mülga: 31/5/2006-5510/106 md.)",
+  "mulga_eden": "5510 m. 106",
+  "yollama": {
+   "hukum": "5510 m. 104/1",
+   "alinti": "17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, 17/10/1983 tarihli ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara yapılan atıflar ile ilgili mevzuatında emeklilik, malûllük, vazife malûllük ve sosyal sigorta haklarına, yardımlarına ve yükümlülüklerine, iştirakçiliğe ve sigortalılığa, dul, yetim ve hak sahipliği şartlarına, emekli ikramiyesine, ek ödemelere, sağlık hizmetleri veya tedavi bedellerinin ödenmesine ilişkin yapılan atıflar bu Kanunun ilgili maddelerine yapılmış sayılır."
+  }
+ },
+ {
+  "id": 182,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "Bu Kanuna tabi olarak geçen hizmet süreleri ile; a) 506 sayılı Sosyal Sigortalar Kanununa ve aynı Kanunun Geçici 20 nci maddesinde belirtilen emekli sandıklarına",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 183,
+  "karar": "gercek_yollamasiz",
+  "neden": "4502 Geçici m. 6, 4502.txt'te 'Geçici Madde 6 – (Mülga: 5/11/2008-5809/66 md.)' olarak mülga; 2813 Geçici m. 8 (5809/67 ile aynı gün eklenmiş) bu mülga maddeyi tarihsel bir ölçüt olarak anıyor, yani atıf mülga maddeye gidiyor. 5809 m. 65/1 yollaması yalnızca 406 ve 2813'e yapılan atıfları kapsıyor, 4502'ye yapılanları değil; düşük öncelikli, geçici nitelikte bir hüküm.",
+  "alinti_atif": "4502 sayılı Kanunun geçici 6 ncı maddesi uyarınca Telekomünikasyon Kurumunun faaliyete başladığının Resmi Gazetede ilan edildiği tarihten önce, Telsiz Genel Müdürlüğünde genel müdür yardımcısı, daire başkanı, şube müdürü, başmüfettiş ve müfettiş kadrolarında görev yapmaktayken",
+  "alinti_mulga": "Geçici Madde 6 – (Mülga: 5/11/2008-5809/66 md.)",
+  "mulga_eden": "5809 m. 66/3",
+  "yollama": null
+ },
+ {
+  "id": 184,
+  "karar": "sahte",
+  "neden": "'14 üncü madde' 2629'un kendi m. 14'üdür (şehitlik ve engellilik tazminat miktarı); 2330 sayılı Kanunun m. 14'üne atıf yok, 2330 yalnızca 'hükümlerine göre görev yaparken' ifadesinde anılıyor.",
+  "alinti_atif": "3/11/1980 tarih ve 2330 sayılı Kanun hükümlerine göre görev yaparken bu Kanunun 13 üncü maddesindeki faaliyetlerinden dolayı şehit olanlar veya engelli hâle gelenler 14 üncü maddeye göre şehitlik ve engellilik tazminatı alırlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 185,
+  "karar": "sahte",
+  "neden": "'Bu Kanunun 75 inci maddesi' 5393'ün kendi m. 75'idir ('Diğer kuruluşlarla ilişkiler'); 5366 sayılı Kanuna madde atfı yok, 5366 yalnızca 'yenileme alanı ilan edilen alanlar' için anılıyor.",
+  "alinti_atif": "5366 sayılı Kanuna göre yenileme alanı ilan edilen alanlarda veya bu Kanunun 75 inci maddesine göre kamu kurum ve kuruluşları ile protokol yapmaları hâlinde",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 186,
+  "karar": "sahte",
+  "neden": "'76 ncı ve 83 üncü maddeler' 6458'in kendi maddeleridir (uluslararası koruma başvuru sahibi ve statü sahibi kimlik belgeleri); 5901 sayılı Kanuna madde atfı yalnızca 'm. 28' içindir.",
+  "alinti_atif": "f) 5901 sayılı Kanunun 28 inci maddesi kapsamında olanlar g) 76 ncı ve 83 üncü maddelerin birinci fıkraları kapsamında belge sahibi olanlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 187,
+  "karar": "sahte",
+  "neden": "'76 ncı ve 83 üncü maddeler' 6458'in kendi maddeleridir (uluslararası koruma başvuru sahibi ve statü sahibi kimlik belgeleri); 5901 sayılı Kanuna madde atfı yalnızca 'm. 28' içindir.",
+  "alinti_atif": "f) 5901 sayılı Kanunun 28 inci maddesi kapsamında olanlar g) 76 ncı ve 83 üncü maddelerin birinci fıkraları kapsamında belge sahibi olanlar",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 188,
+  "karar": "sahte",
+  "neden": "'120 nci madde' 213 sayılı Kanunun kendi m. 120'sidir ('Düzeltme yetkisi ve reddiyat'); 6183 sayılı Kanuna madde atfı yok, 6183 yalnızca tecil faizi oranı için anılıyor.",
+  "alinti_atif": "tebliğ edildiği tarihe kadar geçen süre için aynı dönemde 6183 sayılı Kanuna göre belirlenen tecil faizi oranında hesaplanan faiz ile birlikte, 120 nci madde hükümlerine göre mükellefe red ve iade edilir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 189,
+  "karar": "sahte",
+  "neden": "'120 nci madde' 213 sayılı Kanunun kendi m. 120'sidir ('Düzeltme yetkisi ve reddiyat'); 6183 sayılı Kanuna madde atfı yok, 6183 yalnızca tecil faizi oranı için anılıyor.",
+  "alinti_atif": "tebliğ edildiği tarihe kadar geçen süre için aynı dönemde 6183 sayılı Kanuna göre belirlenen tecil faizi oranında hesaplanan faiz, 120 nci madde hükümlerine göre red ve iadesi gereken vergi ile birlikte mükellefe ödenir.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 190,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "Kanunla kurulan emekli sandıkları ile 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesinde belirtilen sandıklar tarafından, kendilerine zat aylığı bağlananlara aylıkları dışında, kanunları veya statüleri gereğince verilen emekli, dul, yetim ve evlilik ikramiyeleri",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 191,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "(506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesinde belirtilen sandıklar tarafından ödenen tazminat, yardım ve toptan ödemeler en yüksek Devlet memuruna çalışılan süreye bağlı olarak ödenen tutardan fazla ise aradaki fark ücret olarak vergiye tabi tutulur.",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 192,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "Kanunla kurulan emekli sandıkları ile 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesinde belirtilen sandıklara ödenen aidat ve primler;",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 193,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "Kanunla kurulmuş sosyal güvenlik kurumları, 17.7.1964 tarihli ve 506 sayılı Kanu nun geçici 20 nci maddesi kapsamında kurulan sandıklar ve 13.7.1967 tarihli ve 903 sayılı Kanun ile değişik 743 sayılı Türk Kanunu Medenîsi hükümleri kapsamında kurulan vakıflar hariç olmak üzere",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ },
+ {
+  "id": 194,
+  "karar": "sahte",
+  "neden": "Atıf 506 sayılı Kanunun Geçici 20 nci maddesine yapılıyor; bu madde 506.txt'te 'Geçici Madde 20 – Bankalar, sigorta ve reasürans şirketleri…' olarak var ve mülga değil (5510 m. 106'nın 1) bendi de geçici 20 nci maddeyi kaldırma kapsamı dışında bırakıyor). Ayrıştırıcı 'geçici' önekini atlayıp düz 20'yi aramış.",
+  "alinti_atif": "dernek, vakıf, 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi kapsamındakiler hariç olmak üzere sandık, tüzel kişiliği haiz meslek kuruluşu veya sair ticaret şirketleri",
+  "alinti_mulga": "",
+  "mulga_eden": null,
+  "yollama": null
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "aciklama": "scripts/gen_hukuk.py içindeki çıkarım işlevleri için elle yazılmış girdi -> beklenen sonuç. Metinler uydurmadır (gerçek hüküm alıntısı değildir); beklenen değerler elle hesaplanmıştır.",
+ "anahtar": [
+  ["14", ["madde", 14, 0]],
+  ["14/A", ["madde", 14, 1]],
+  ["8/Ç", ["madde", 8, 4]],
+  ["41/İ", ["madde", 41, 12]],
+  ["10/I", ["madde", 10, 11]],
+  ["EK 3", ["ek", 3, 0]],
+  ["GEÇİCİ 2", ["gecici", 2, 0]],
+  ["GEÇICI 2", ["gecici", 2, 0]],
+  ["Madde", null]
+ ],
+ "atif": [
+  {"ad": "ek madde öneki korunur", "kaynak": "1000",
+   "metin": "Süreler 5434 sayılı Kanunun ek 68 inci ve ek 73 üncü maddelerinde belirtilen esaslara göre hesaplanır.",
+   "beklenen": [[["kanun", 5434], null], [["kanun", 5434], ["ek", 68, 0]], [["kanun", 5434], ["ek", 73, 0]]]},
+  {"ad": "iki basamaklı KHK numarası ve türü", "kaynak": "1000",
+   "metin": "90 sayılı Ödünç Para Verme İşleri Hakkında Kanun Hükmünde Kararname kapsamında faaliyet gösterenler.",
+   "beklenen": [[["khk", 90], null]]},
+  {"ad": "Türkçe harfli ek", "kaynak": "1000",
+   "metin": "Bu hususta 5395 sayılı Kanunun 41/İ maddesi uygulanır.",
+   "beklenen": [[["kanun", 5395], null], [["kanun", 5395], ["madde", 41, 12]]]},
+  {"ad": "bu Kanunun geçici maddesi", "kaynak": "7000",
+   "metin": "Bu Kanunun geçici 2 nci maddesi saklıdır.",
+   "beklenen": [[["kanun", 7000], ["gecici", 2, 0]]]},
+  {"ad": "ad ile atıf (scan.NAMES)", "kaynak": "2004",
+   "metin": "Türk Ceza Kanununun 522 nci maddesi hükmü uygulanır.",
+   "beklenen": [[["kanun", 5237], null], [["kanun", 5237], ["madde", 522, 0]]]},
+  {"ad": "sayılı cetvel atıf sayılmaz", "kaynak": "1000",
+   "metin": "Kadrolar 2 sayılı cetvelde gösterilmiştir.",
+   "beklenen": []},
+  {"ad": "Anayasa maddesi", "kaynak": "1000",
+   "metin": "Anayasanın 90 ıncı maddesi uyarınca onaylanan antlaşmalar.",
+   "beklenen": [[["anayasa", 2709], ["madde", 90, 0]]]},
+  {"ad": "aralık yalnız uçlarıyla çıkarılır (bilinen sınırlılık)", "kaynak": "1000",
+   "metin": "832 sayılı Sayıştay Kanununun 30-37 nci maddelerinde yer alan hükümler uygulanmaz.",
+   "beklenen": [[["kanun", 832], null], [["kanun", 832], ["madde", 30, 0]], [["kanun", 832], ["madde", 37, 0]]]}
+ ],
+ "madde_durumu": [
+  ["(Mülga: 31/5/2006-5510/106 md.)", "mulga"],
+  ["(30/12/1987 – KHK – 306/5 md. İle gelen madde hükmü olup madde numarası teselsül ettirilmiştir; Değişik: 24/11/1994 – 4049/7 md. ; Mülga: 31/5/2006-5510/106 md.)", "mulga"],
+  ["(İptal: Anayasa Mahkemesinin 1/1/2010 tarihli ve E.: 2009/1, K.: 2010/1 sayılı Kararı ile.)", "iptal"],
+  ["(Değişik: 1/1/2010-1234/5 md.) Bu Kanunun amacı, kamu düzenini korumak ve hükümlerin uygulanmasını sağlamaktır.", "yururlukte"],
+  ["(Mülga birinci fıkra: 1/1/2010-1234/5 md.) (2) İkinci fıkra metni yürürlükte olan uzun bir hükümdür ve devam eder.", "yururlukte"]
+ ],
+ "aralik": [
+  ["   Geçici\nMadde 1 ilâ 7 – (Mülga: 21/4/2005 – 5335/29 md.)", ["Geçici", 1, 7]],
+  ["    Madde 53 – 54 –\n(Mülga: 31/5/2006-5510/106 md.)", [null, 53, 54]],
+  ["   Madde 15-110- (Mülga: 22/5/2003/4857/120 md.)", [null, 15, 110]],
+  ["   Madde 12 – (Mülga: 1/1/2000-1/1 md.)", null]
+ ],
+ "dayanak": [
+  ["6100 m.447(2)", "6100 m. 447/2"],
+  ["6495 m.102/2", "6495 m. 102/2"],
+  ["5607 Geçici m. 1", "5607 Geçici m. 1"]
+ ]
+}

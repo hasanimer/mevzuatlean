@@ -1,0 +1,518 @@
+[
+ {
+  "id": 935,
+  "kaynak_kanun": "1319",
+  "kaynak_madde": "41",
+  "hedef_kanun": "213",
+  "hedef_madde": "62",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "eti ile ilgili hükmü ve 3653 sayılı Kanunun 7 nci maddesi, 3. 213 sayılı Vergi Usul Kanununun 50, 51, 53, ila 62, 77 ve 78 inci maddeleri, 4. Özel kanunların bina ve arazi vergilerine ilişkin muafl",
+  "etiketler": []
+ },
+ {
+  "id": 936,
+  "kaynak_kanun": "2577",
+  "kaynak_madde": "63",
+  "hedef_kanun": "213",
+  "hedef_madde": "412",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "ad",
+  "baglam": " Vergi Usul Kanununun Vergi uyuşmazlıklarına ilişkin 379 ila 412 nci madde hükümleri, bu Kanunla kurulan vergi mahkemelerinin göreve b",
+  "etiketler": []
+ },
+ {
+  "id": 985,
+  "kaynak_kanun": "5015",
+  "kaynak_madde": "11",
+  "hedef_kanun": "406",
+  "hedef_madde": "11",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "tim hatları ve bunların ayrılmaz parçası olan diğer tesisler hakkında 406 sayılı Telgraf ve Telefon Kanununun 11 inci maddesi hükmü uygulanmaz. ",
+  "etiketler": []
+ },
+ {
+  "id": 1000,
+  "kaynak_kanun": "5510",
+  "kaynak_madde": "EK 15",
+  "hedef_kanun": "442",
+  "hedef_madde": "74",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " 442 sayılı Kanunun 74 üncü maddesinin ikinci fıkrası gereğince güvenlik korucusu olarak görevlend",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1001,
+  "kaynak_kanun": "6136",
+  "kaynak_madde": "GEÇICI 9",
+  "hedef_kanun": "442",
+  "hedef_madde": "74",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " (...) [17] 442 sayılı Köy Kanununun 74 üncü maddesine göre, mülki amirlerce gönüllü korucu olarak tespit edilen k",
+  "etiketler": []
+ },
+ {
+  "id": 1017,
+  "kaynak_kanun": "5395",
+  "kaynak_madde": "GEÇICI 2",
+  "hedef_kanun": "492",
+  "hedef_madde": "41/H",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "anununun Bir Maddesinin Yürürlükten Kaldırılması Hakkında Kanunun 2 nci maddesinde, uzman ve öğretmenlere ise 41/H maddesinde belirtilen esaslara göre ücret ödenir. Bu iş ve işlemler iç",
+  "etiketler": []
+ },
+ {
+  "id": 1018,
+  "kaynak_kanun": "5736",
+  "kaynak_madde": "4",
+  "hedef_kanun": "492",
+  "hedef_madde": "2/A",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " Tazminat Verilmesi ile 492 sayılı Harçlar Kanununun Bir Maddesinin Yürürlükten Kaldırılması Hakkında Kanunun 2/A maddesi uyarınca 15/5/2004-15/7/2006 tarihleri arasında yapılan öde",
+  "etiketler": []
+ },
+ {
+  "id": 1021,
+  "kaynak_kanun": "193",
+  "kaynak_madde": "23",
+  "hedef_kanun": "506",
+  "hedef_madde": "20",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ğı yetkilidir.); [20] 11. Kanunla kurulan emekli sandıkları ile 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesinde belirtilen sandıklar tarafından ödenen emekli, maluliyet, d",
+  "etiketler": []
+ },
+ {
+  "id": 1022,
+  "kaynak_kanun": "193",
+  "kaynak_madde": "23",
+  "hedef_kanun": "506",
+  "hedef_madde": "20",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ar tarafından ödenen emekli, maluliyet, dul ve yetim aylıkları (506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesinde belirtilen sandıklar tarafından ödenen aylıkların toplamı, ",
+  "etiketler": []
+ },
+ {
+  "id": 1072,
+  "kaynak_kanun": "991",
+  "kaynak_madde": "EK 2",
+  "hedef_kanun": "506",
+  "hedef_madde": "63",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ştıkları sürece, emekli aylıkları kesilir. Bu durumda olanlar hakkında 506 sayılı Sosyal Sigortalar Kanununun 63 üncü maddesine göre işlem yapılır. Yukarıdaki fıkralarda yazılı kimseleri ",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1019,
+  "kaynak_kanun": "1136",
+  "kaynak_madde": "190",
+  "hedef_kanun": "506",
+  "hedef_madde": "140",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "sirayeti hakkında bir hüküm sözleşmeye konulamaz. 17.7.1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun 140 ıncı maddesi hükmü barolar hakkında uygulanmaz. ",
+  "etiketler": []
+ },
+ {
+  "id": 1020,
+  "kaynak_kanun": "1475",
+  "kaynak_madde": "14",
+  "hedef_kanun": "506",
+  "hedef_madde": "60",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "klardan yaşlılık, emeklilik veya malullük aylığı yahut toptan ödeme almak amacıyla; [2] 5. 506 Sayılı Kanunun 60 ıncı maddesinin birinci fıkrasının (A) bendinin (a) ve (b) alt bentlerinde ",
+  "etiketler": []
+ },
+ {
+  "id": 1023,
+  "kaynak_kanun": "3308",
+  "kaynak_madde": "25",
+  "hedef_kanun": "506",
+  "hedef_madde": "23",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ğitim okul ve kurumlarında alan eğitimine başlayan öğrenciler hakkında 506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz. Ayrıca bunlara aynı Kanuna göre işgör",
+  "etiketler": []
+ },
+ {
+  "id": 1024,
+  "kaynak_kanun": "3308",
+  "kaynak_madde": "25",
+  "hedef_kanun": "506",
+  "hedef_madde": "24",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ğitim okul ve kurumlarında alan eğitimine başlayan öğrenciler hakkında 506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz. Ayrıca bunlara aynı Kanuna göre işgör",
+  "etiketler": []
+ },
+ {
+  "id": 1025,
+  "kaynak_kanun": "3308",
+  "kaynak_madde": "25",
+  "hedef_kanun": "506",
+  "hedef_madde": "35",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ğitim okul ve kurumlarında alan eğitimine başlayan öğrenciler hakkında 506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz. Ayrıca bunlara aynı Kanuna göre işgör",
+  "etiketler": []
+ },
+ {
+  "id": 1026,
+  "kaynak_kanun": "3308",
+  "kaynak_madde": "25",
+  "hedef_kanun": "506",
+  "hedef_madde": "42",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ğitim okul ve kurumlarında alan eğitimine başlayan öğrenciler hakkında 506 sayılı Sosyal Sigortalar Kanununun 23, 24, 35 ve 42 nci maddeleri hükümleri uygulanmaz. Ayrıca bunlara aynı Kanuna göre işgör",
+  "etiketler": []
+ },
+ {
+  "id": 1027,
+  "kaynak_kanun": "4247",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "2",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ve faizlerinin % 58'ini, 506 sayılı Kanunun Ek 24 üncü maddesine göre sosyal yardım zammı borçları bulunan ve 2 nci madde dışında kalan diğer kuruluşlar, sosyal yardım zammı borçlar",
+  "etiketler": []
+ },
+ {
+  "id": 1028,
+  "kaynak_kanun": "4247",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "80",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "de ödenmeyen primler ile ilgili olarak 1 Ocak 1997 tarihinden itibaren 506 sayılı Sosyal Sigortalar Kanununun 80 inci maddesinin hükümleri uygulanır. ",
+  "etiketler": []
+ },
+ {
+  "id": 1029,
+  "kaynak_kanun": "4572",
+  "kaynak_madde": "8",
+  "hedef_kanun": "506",
+  "hedef_madde": "24",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "kooperatif ve birlikler hakkında da uygulanır. 17.7.1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun ek 24 üncü maddesi ve bu Kanun kapsamındaki kooperatif ve birliklerin denetim ",
+  "etiketler": []
+ },
+ {
+  "id": 1030,
+  "kaynak_kanun": "4632",
+  "kaynak_madde": "EK 2",
+  "hedef_kanun": "506",
+  "hedef_madde": "20",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " bentlerine göre çalışmaya başlayanlar ile 17/7/1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi kapsamında kurulmuş olan sandıkların iştirakçisi olarak çal",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1031,
+  "kaynak_kanun": "4632",
+  "kaynak_madde": "EK 2",
+  "hedef_kanun": "506",
+  "hedef_madde": "20",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " çerçevesinde belirlenen prime esas kazancının yüzde üçüne karşılık gelen tutardır. 506 sayılı Kanunun geçici 20 nci maddesi kapsamında kurulmuş olan sandıkların iştirakçisi olan çalış",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1032,
+  "kaynak_kanun": "4632",
+  "kaynak_madde": "EK 2",
+  "hedef_kanun": "506",
+  "hedef_madde": "20",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "r kuruluşça yerine getirilmesine karar verebilir. Bankalar, Sosyal Güvenlik Kurumu, 506 sayılı Kanunun geçici 20 nci maddesi kapsamındaki sandıklar ile bunların ilgili bulundukları kur",
+  "etiketler": [
+   "gecici_ek_kaynak"
+  ]
+ },
+ {
+  "id": 1033,
+  "kaynak_kanun": "4958",
+  "kaynak_madde": "57",
+  "hedef_kanun": "506",
+  "hedef_madde": "3",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "talar Kurumu Kanununun geçici 7 nci maddesi hariç, diğer maddeleri ile 506 sayılı Sosyal Sigortalar Kanununun 3 üncü maddesinin (I) numaralı fıkrasının (I) ve (L) bendi ve (II) numaralı f",
+  "etiketler": []
+ },
+ {
+  "id": 1034,
+  "kaynak_kanun": "4958",
+  "kaynak_madde": "57",
+  "hedef_kanun": "506",
+  "hedef_madde": "130",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "n 3 üncü maddesinin (I) numaralı fıkrasının (I) ve (L) bendi ve (II) numaralı fıkrasının (A) ve (D) bentleri, 130 uncu maddesinin ikinci fıkrası, ek 15 inci maddesi ve 4447 sayılı İşsizlik ",
+  "etiketler": []
+ },
+ {
+  "id": 1035,
+  "kaynak_kanun": "5073",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "76",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "stek ödemesi tutarları gelir ve aylıklara eklenerek bulunacak gelir ve aylıklar ile 506 sayılı Kanunun geçici 76 ncı maddesine göre yapılan telafi edici ödemeler 2004 yılı Ocak ayı ödeme",
+  "etiketler": []
+ },
+ {
+  "id": 1036,
+  "kaynak_kanun": "5073",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "82",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "rtalılar ile ölen sigortalıların hak sahiplerine bağlanacak aylıklar, 506 sayılı Kanunun 55, 61, 67 ve geçici 82 nci maddelerine göre 2004 yılı Ocak ayı itibarıyla hesaplanan aylık tutarla",
+  "etiketler": []
+ },
+ {
+  "id": 1037,
+  "kaynak_kanun": "5073",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "38",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "(b) ve (c) bentleri uygulanmak suretiyle bağlanacak gelir ve aylıkların artırılmasında, 506 sayılı Kanunun ek 38 inci maddesi hükümleri; 2004 yılında malullük veya yaşlılık aylığı bağla",
+  "etiketler": []
+ },
+ {
+  "id": 1038,
+  "kaynak_kanun": "5073",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "82",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " bağlanması talebinde bulunan sigortalılar ile ölen sigortalıların hak sahiplerinin 506 sayılı Kanunun geçici 82 nci maddesine göre 2004 yılı Ocak ayı itibarıyla hesaplanan aylıkları içi",
+  "etiketler": []
+ },
+ {
+  "id": 1039,
+  "kaynak_kanun": "5073",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "44",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "anç hesabına giren son takvim ayı 2004 yılına ait olanların gelirlerinin artırılmasında 506 sayılı Kanunun ek 44 üncü maddesi hükümleri uygulanmaz. ",
+  "etiketler": []
+ },
+ {
+  "id": 1040,
+  "kaynak_kanun": "5073",
+  "kaynak_madde": "17",
+  "hedef_kanun": "506",
+  "hedef_madde": "60",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " 506 sayılı Kanunun 60 ıncı maddesinin (C) bendinin son paragrafı, 24.12.2003 tarihli ve 5027 sayı",
+  "etiketler": []
+ },
+ {
+  "id": 1041,
+  "kaynak_kanun": "5282",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "76",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ı Tarım İşçileri Sosyal Sigortalar Kanununa göre: a) Bağlanan gelir ve aylıklar ile 506 sayılı Kanunun geçici 76 ncı maddesine göre yapılan telafi edici ödemeler, 2004 yılı Aralık ayı öd",
+  "etiketler": []
+ },
+ {
+  "id": 1042,
+  "kaynak_kanun": "5282",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "82",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "rtalılar ile ölen sigortalıların hak sahiplerine bağlanacak aylıklar, 506 sayılı Kanunun 55, 61, 67 ve geçici 82 nci maddelerine göre 2005 yılı Ocak ayı itibarıyla hesaplanan aylık tutarla",
+  "etiketler": []
+ },
+ {
+  "id": 1043,
+  "kaynak_kanun": "5282",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "38",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "(b) ve (c) bentleri uygulanmak suretiyle bağlanacak gelir ve aylıkların artırılmasında, 506 sayılı Kanunun ek 38 inci maddesi hükümleri; 2005 yılında malûllük veya yaşlılık aylığı bağla",
+  "etiketler": []
+ },
+ {
+  "id": 1044,
+  "kaynak_kanun": "5282",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "82",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " bağlanması talebinde bulunan sigortalılar ile ölen sigortalıların hak sahiplerinin 506 sayılı Kanunun geçici 82 nci maddesine göre 2005 yılı Ocak ayı itibarıyla hesaplanan aylıkları içi",
+  "etiketler": []
+ },
+ {
+  "id": 1045,
+  "kaynak_kanun": "5282",
+  "kaynak_madde": "1",
+  "hedef_kanun": "506",
+  "hedef_madde": "44",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "anç hesabına giren son takvim ayı 2005 yılına ait olanların gelirlerinin artırılmasında 506 sayılı Kanunun ek 44 üncü maddesi hükümleri uygulanmaz. ",
+  "etiketler": []
+ },
+ {
+  "id": 1046,
+  "kaynak_kanun": "5283",
+  "kaynak_madde": "9",
+  "hedef_kanun": "506",
+  "hedef_madde": "33",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "arafından belirlenecek sağlık kurum ve kuruluşlarına yapılmış sayılır. 506 sayılı Sosyal Sigortalar Kanununun 33 üncü maddesinin (C) bendi ile 123 üncü maddesinin ikinci fıkrası ve Sosyal ",
+  "etiketler": []
+ },
+ {
+  "id": 1047,
+  "kaynak_kanun": "5283",
+  "kaynak_madde": "9",
+  "hedef_kanun": "506",
+  "hedef_madde": "123",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "um ve kuruluşlarına yapılmış sayılır. 506 sayılı Sosyal Sigortalar Kanununun 33 üncü maddesinin (C) bendi ile 123 üncü maddesinin ikinci fıkrası ve Sosyal Sigortalar Kurumunun sağlık hizmet",
+  "etiketler": []
+ },
+ {
+  "id": 1048,
+  "kaynak_kanun": "5378",
+  "kaynak_madde": "50",
+  "hedef_kanun": "506",
+  "hedef_madde": "37",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " a) 17.7.1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununun ek 37 nci maddesi, b) 29.6.1956 tarihli ve 6762 sayılı Türk Ticaret Kanununun",
+  "etiketler": []
+ },
+ {
+  "id": 1049,
+  "kaynak_kanun": "5454",
+  "kaynak_madde": "2",
+  "hedef_kanun": "506",
+  "hedef_madde": "76",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "ı Tarım İşçileri Sosyal Sigortalar Kanununa göre; a) Bağlanan gelir ve aylıklar ile 506 sayılı Kanunun geçici 76 ncı maddesine göre yapılan telafi edici ödemeler, 2006 yılı Ocak ayı ödem",
+  "etiketler": []
+ },
+ {
+  "id": 1050,
+  "kaynak_kanun": "5454",
+  "kaynak_madde": "2",
+  "hedef_kanun": "506",
+  "hedef_madde": "82",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "rtalılar ile ölen sigortalıların hak sahiplerine bağlanacak aylıklar, 506 sayılı Kanunun 55, 61, 67 ve geçici 82 nci maddelerine göre 2006 yılı Ocak ayı itibarıyla hesaplanan aylık tutarla",
+  "etiketler": []
+ },
+ {
+  "id": 1051,
+  "kaynak_kanun": "5454",
+  "kaynak_madde": "2",
+  "hedef_kanun": "506",
+  "hedef_madde": "38",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "(b) ve (c) bentleri uygulanmak suretiyle bağlanacak gelir ve aylıkların artırılmasında, 506 sayılı Kanunun ek 38 inci maddesi hükümleri; 2006 yılında malûllük veya yaşlılık aylığı bağla",
+  "etiketler": []
+ },
+ {
+  "id": 1052,
+  "kaynak_kanun": "5454",
+  "kaynak_madde": "2",
+  "hedef_kanun": "506",
+  "hedef_madde": "82",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": " bağlanması talebinde bulunan sigortalılar ile ölen sigortalıların hak sahiplerinin 506 sayılı Kanunun geçici 82 nci maddesine göre 2006 yılı Ocak ayı itibarıyla hesaplanan aylıkları içi",
+  "etiketler": []
+ },
+ {
+  "id": 1053,
+  "kaynak_kanun": "5454",
+  "kaynak_madde": "2",
+  "hedef_kanun": "506",
+  "hedef_madde": "44",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "anç hesabına giren son takvim ayı 2006 yılına ait olanların gelirlerinin artırılmasında 506 sayılı Kanunun ek 44 üncü maddesi hükümleri uygulanmaz. ",
+  "etiketler": []
+ },
+ {
+  "id": 1054,
+  "kaynak_kanun": "5510",
+  "kaynak_madde": "102",
+  "hedef_kanun": "506",
+  "hedef_madde": "20",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "irinci fıkrasının (a) bendine göre sigortalılığı sona erenlere ilişkin bildirim ile 506 sayılı Kanunun geçici 20 nci maddesinde yer alan sandıklara, sandık iştirakçiliğinin başlama veya s",
+  "etiketler": []
+ },
+ {
+  "id": 1055,
+  "kaynak_kanun": "5510",
+  "kaynak_madde": "38",
+  "hedef_kanun": "506",
+  "hedef_madde": "20",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "hli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanununa, 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi kapsamındaki sandıklara veya bu Kanuna tâbi olarak malûllük",
+  "etiketler": []
+ },
+ {
+  "id": 1056,
+  "kaynak_kanun": "5510",
+  "kaynak_madde": "57",
+  "hedef_kanun": "506",
+  "hedef_madde": "20",
+  "tur": "hedef madde yok",
+  "atif_biçimi": "sayılı",
+  "baglam": "i ve 2926 sayılı ve 8/6/1949 tarihli ve 5434 sayılı kanunlara, 17/7/1964 tarihli ve 506 sayılı Kanunun geçici 20 nci maddesine tâbi sandıklara veya bu Kanuna göre ilk defa malûllük, yaşl",
+  "etiketler": []
+ }
+]

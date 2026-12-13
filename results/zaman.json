@@ -1,0 +1,497 @@
+{
+ "referans_tarihi": 20261210,
+ "tarih_biçimi": "aaaammgg; mülga tarihi = mülga edici hükmün yürürlüğe girdiği gün (0 = hiç mülga olmamış)",
+ "atif_yapan_dogum_notu": "Atıfı yapan hükmün doğum/değişiklik tarihi çıkarılmadı; dogduguGundeKopuk teoremi üretilmedi.",
+ "kayitlar": [
+  {
+   "bulgu": 1,
+   "durum": "kapsam_disi",
+   "teoremler": [],
+   "not": "CMK m. 250 mülga edildi (6352/105) ve aynı numarayla yeniden düzenlendi (7188/23): tek mülga tarihi modele uymaz"
+  },
+  {
+   "bulgu": 2,
+   "durum": "kapsam_disi",
+   "teoremler": [],
+   "not": "CMK m. 250 mülga edildi (6352/105) ve aynı numarayla yeniden düzenlendi (7188/23): tek mülga tarihi modele uymaz"
+  },
+  {
+   "bulgu": 3,
+   "durum": "kapsam_disi",
+   "teoremler": [],
+   "not": "CMK m. 250 mülga edildi (6352/105) ve aynı numarayla yeniden düzenlendi (7188/23): tek mülga tarihi modele uymaz"
+  },
+  {
+   "bulgu": 4,
+   "hedef_kanun": "3005",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z04_3005_k_bugun",
+    "Mevzuat.ZamanBulgular.z04_3005_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z04_3005_k_oncesi",
+    "Mevzuat.ZamanBulgular.z04_3005_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20050601,
+   "mulga_gun_kaynak": "5320 m. 18/1-(b): 1 Haziran 2005 tarihi itibarıyla",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 5,
+   "hedef_kanun": "4389",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z05_4389_k_bugun",
+    "Mevzuat.ZamanBulgular.z05_4389_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z05_4389_k_oncesi",
+    "Mevzuat.ZamanBulgular.z05_4389_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20051101,
+   "mulga_gun_kaynak": "5411 m. 168/A; 5411 m. 170: 168/A yayım tarihinde (RG 1/11/2005) yürürlüğe girer",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 6,
+   "hedef_kanun": "4926",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z06_4926_k_bugun",
+    "Mevzuat.ZamanBulgular.z06_4926_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z06_4926_k_oncesi",
+    "Mevzuat.ZamanBulgular.z06_4926_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20070331,
+   "mulga_gun_kaynak": "5607 m. 25 ve m. 26: yayımı tarihinde (RG 31/3/2007) yürürlüğe girer",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 7,
+   "hedef_kanun": "4389",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z07_4389_k_bugun",
+    "Mevzuat.ZamanBulgular.z07_4389_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z07_4389_k_oncesi",
+    "Mevzuat.ZamanBulgular.z07_4389_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20051101,
+   "mulga_gun_kaynak": "5411 m. 168/A; 5411 m. 170: 168/A yayım tarihinde (RG 1/11/2005) yürürlüğe girer",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 8,
+   "hedef_kanun": "1918",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z08_1918_k_bugun",
+    "Mevzuat.ZamanBulgular.z08_1918_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z08_1918_k_oncesi",
+    "Mevzuat.ZamanBulgular.z08_1918_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20030719,
+   "mulga_gun_kaynak": "4926 m. 38 ve m. 39: yayımı tarihinde (RG 19/7/2003) yürürlüğe girer (mevzuat.gov.tr 4926 metni; külliyatta 4926 dosyası boş)",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 9,
+   "hedef_kanun": "765",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z09_765_k_bugun",
+    "Mevzuat.ZamanBulgular.z09_765_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z09_765_k_oncesi",
+    "Mevzuat.ZamanBulgular.z09_765_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20050601,
+   "mulga_gun_kaynak": "5252 m. 12/b (765 sayılı Kanun yürürlükten kaldırılmıştır) ve m. 13/b (yürürlük 1 Haziran 2005)",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 9,
+   "hedef_kanun": "1412",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z09_1412_k_bugun",
+    "Mevzuat.ZamanBulgular.z09_1412_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z09_1412_k_oncesi",
+    "Mevzuat.ZamanBulgular.z09_1412_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20050601,
+   "mulga_gun_kaynak": "5320 m. 18/1-(a): 1 Haziran 2005 tarihi itibarıyla",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 10,
+   "hedef_kanun": "765",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z10_765_k_bugun",
+    "Mevzuat.ZamanBulgular.z10_765_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z10_765_k_oncesi",
+    "Mevzuat.ZamanBulgular.z10_765_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20050601,
+   "mulga_gun_kaynak": "5252 m. 12/b (765 sayılı Kanun yürürlükten kaldırılmıştır) ve m. 13/b (yürürlük 1 Haziran 2005)",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 11,
+   "hedef_kanun": "5651",
+   "madde": 9,
+   "desig": 900,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z11_5651_9_bugun",
+    "Mevzuat.ZamanBulgular.z11_5651_9_ilkgun",
+    "Mevzuat.ZamanBulgular.z11_5651_9_oncesi",
+    "Mevzuat.ZamanBulgular.z11_5651_9_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20241010,
+   "mulga_gun_kaynak": "mülga notu 2023/172; yürürlük: AYM 11/10/2023 E.2020/76 K.2023/172: karar RG'de yayımından 9 ay sonra (10/10/2024) yürürlük; 5651 sonundaki iptal tablosu",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 12,
+   "hedef_kanun": "5549",
+   "madde": 19,
+   "desig": 1900,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z12_5549_19_bugun",
+    "Mevzuat.ZamanBulgular.z12_5549_19_ilkgun",
+    "Mevzuat.ZamanBulgular.z12_5549_19_oncesi",
+    "Mevzuat.ZamanBulgular.z12_5549_19_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20180709,
+   "mulga_gun_kaynak": "mülga notu 2/7/2018-KHK-703/15; yürürlük: KHK/703 yürürlüğü: Cumhurbaşkanının göreve başladığı tarih (9/7/2018); 5549 sonundaki değişiklik tablosu",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 12,
+   "hedef_kanun": "5549",
+   "madde": 20,
+   "desig": 2000,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z12_5549_20_bugun",
+    "Mevzuat.ZamanBulgular.z12_5549_20_ilkgun",
+    "Mevzuat.ZamanBulgular.z12_5549_20_oncesi",
+    "Mevzuat.ZamanBulgular.z12_5549_20_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20180709,
+   "mulga_gun_kaynak": "mülga notu 2/7/2018-KHK-703/15; yürürlük: KHK/703 yürürlüğü: Cumhurbaşkanının göreve başladığı tarih (9/7/2018); 5549 sonundaki değişiklik tablosu",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 13,
+   "hedef_kanun": "5846",
+   "madde": 39,
+   "desig": 3900,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z13_5846_39_bugun",
+    "Mevzuat.ZamanBulgular.z13_5846_39_ilkgun",
+    "Mevzuat.ZamanBulgular.z13_5846_39_oncesi",
+    "Mevzuat.ZamanBulgular.z13_5846_39_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20010303,
+   "mulga_gun_kaynak": "mülga notu 21/2/2001-4630/36; yürürlük: 4630 yürürlük tarihi 3/3/2001 (5846 sonundaki değişiklik tablosu; satırda madde listesi yok, kanunun tümü)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 14,
+   "hedef_kanun": "2911",
+   "madde": 21,
+   "desig": 2100,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z14_2911_21_bugun",
+    "Mevzuat.ZamanBulgular.z14_2911_21_ilkgun",
+    "Mevzuat.ZamanBulgular.z14_2911_21_oncesi",
+    "Mevzuat.ZamanBulgular.z14_2911_21_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20020409,
+   "mulga_gun_kaynak": "mülga notu 26/3/2002-4748/7; yürürlük: 4748 yürürlük tarihi 9/4/2002 (2911 sonundaki tabloda 9, 17, 19, 21 sayılı maddeler)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 15,
+   "hedef_kanun": "5680",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z15_5680_k_bugun",
+    "Mevzuat.ZamanBulgular.z15_5680_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z15_5680_k_oncesi",
+    "Mevzuat.ZamanBulgular.z15_5680_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20040626,
+   "mulga_gun_kaynak": "5187 m. 30 ve m. 31: yayımı tarihinde (RG 26/6/2004) yürürlüğe girer",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 16,
+   "hedef_kanun": "2253",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z16_2253_k_bugun",
+    "Mevzuat.ZamanBulgular.z16_2253_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z16_2253_k_oncesi",
+    "Mevzuat.ZamanBulgular.z16_2253_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20050715,
+   "mulga_gun_kaynak": "5395 m. 48/1 ve m. 49/c: yayımı tarihinde (RG 15/7/2005) yürürlüğe girer",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 17,
+   "hedef_kanun": "5237",
+   "madde": 522,
+   "desig": 52200,
+   "atif_yapan_dogum": null,
+   "teoremler": [],
+   "durum": "kapsam_disi",
+   "not": "5237'de m. 522 hiç yok: hedefte mülga tarihi yoktur; zaman modeli uygulanmaz"
+  },
+  {
+   "bulgu": 18,
+   "hedef_kanun": "5237",
+   "madde": 565,
+   "desig": 56500,
+   "atif_yapan_dogum": null,
+   "teoremler": [],
+   "durum": "kapsam_disi",
+   "not": "5237'de m. 565 hiç yok: hedefte mülga tarihi yoktur; zaman modeli uygulanmaz"
+  },
+  {
+   "bulgu": 19,
+   "hedef_kanun": "1086",
+   "madde": null,
+   "desig": 0,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z19_1086_k_bugun",
+    "Mevzuat.ZamanBulgular.z19_1086_k_ilkgun",
+    "Mevzuat.ZamanBulgular.z19_1086_k_oncesi",
+    "Mevzuat.ZamanBulgular.z19_1086_k_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20111001,
+   "mulga_gun_kaynak": "6100 m. 450 (yürürlükten kaldırma) ve m. 451 (1/10/2011 tarihinde yürürlüğe girer)",
+   "mulga_turu": "kanun"
+  },
+  {
+   "bulgu": 20,
+   "hedef_kanun": "6102",
+   "madde": 428,
+   "desig": 42800,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z20_6102_428_bugun",
+    "Mevzuat.ZamanBulgular.z20_6102_428_ilkgun",
+    "Mevzuat.ZamanBulgular.z20_6102_428_oncesi",
+    "Mevzuat.ZamanBulgular.z20_6102_428_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20180310,
+   "mulga_gun_kaynak": "mülga notu 15/2/2018-7099/23; yürürlük: 7099 yürürlük tarihi 10/3/2018 (6102 sonundaki tabloda 40, 64, 428, 430, 431)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 21,
+   "hedef_kanun": "6102",
+   "madde": 341,
+   "desig": 34100,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z21_6102_341_bugun",
+    "Mevzuat.ZamanBulgular.z21_6102_341_ilkgun",
+    "Mevzuat.ZamanBulgular.z21_6102_341_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20120701,
+   "mulga_gun_kaynak": "mülga notu 26/6/2012-6335/43; yürürlük: 6335 yürürlük tarihi 1/7/2012 (6102 sonundaki tabloda 341 var)",
+   "mulga_turu": "madde",
+   "oncesi_uretilmedi": "hedef kanun 20120701 gününde yürürlüğe girdi; madde mülga gününden önce yürürlükte değildi, \"bir gün önce sağlam\" iddiası kurulmaz"
+  },
+  {
+   "bulgu": 22,
+   "hedef_kanun": "5411",
+   "madde": 72,
+   "desig": 7200,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z22_5411_72_bugun",
+    "Mevzuat.ZamanBulgular.z22_5411_72_ilkgun",
+    "Mevzuat.ZamanBulgular.z22_5411_72_oncesi",
+    "Mevzuat.ZamanBulgular.z22_5411_72_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20121230,
+   "mulga_gun_kaynak": "mülga notu 6/12/2012-6362/145; yürürlük: 6362 yürürlük tarihi 30/12/2012 (5411 sonundaki tabloda 33, 37, 72)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 23,
+   "hedef_kanun": "6831",
+   "madde": 73,
+   "desig": 7300,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z23_6831_73_bugun",
+    "Mevzuat.ZamanBulgular.z23_6831_73_ilkgun",
+    "Mevzuat.ZamanBulgular.z23_6831_73_oncesi",
+    "Mevzuat.ZamanBulgular.z23_6831_73_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20180428,
+   "mulga_gun_kaynak": "mülga notu 19/4/2018-7139/18; yürürlük: 7139 yürürlük tarihi 28/4/2018 (6831 sonundaki tabloda 73 var)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 24,
+   "hedef_kanun": "6831",
+   "madde": 71,
+   "desig": 7100,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z24_6831_71_bugun",
+    "Mevzuat.ZamanBulgular.z24_6831_71_ilkgun",
+    "Mevzuat.ZamanBulgular.z24_6831_71_oncesi",
+    "Mevzuat.ZamanBulgular.z24_6831_71_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20230405,
+   "mulga_gun_kaynak": "mülga notu 23/3/2023-7442/31; yürürlük: 7442 yürürlük tarihi 5/4/2023 (6831 sonundaki tabloda 71 var)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 25,
+   "hedef_kanun": "657",
+   "madde": 123,
+   "desig": 12300,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z25_657_123_bugun",
+    "Mevzuat.ZamanBulgular.z25_657_123_ilkgun",
+    "Mevzuat.ZamanBulgular.z25_657_123_oncesi",
+    "Mevzuat.ZamanBulgular.z25_657_123_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20110225,
+   "mulga_gun_kaynak": "mülga notu 13/2/2011-6111/117; yürürlük: 6111 yürürlük tarihi 25/2/2011 (657 sonundaki tablo)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 25,
+   "hedef_kanun": "657",
+   "madde": 136,
+   "desig": 13600,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z25_657_136_bugun",
+    "Mevzuat.ZamanBulgular.z25_657_136_ilkgun",
+    "Mevzuat.ZamanBulgular.z25_657_136_oncesi",
+    "Mevzuat.ZamanBulgular.z25_657_136_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20110225,
+   "mulga_gun_kaynak": "mülga notu 13/2/2011-6111/117; yürürlük: 6111 yürürlük tarihi 25/2/2011 (657 sonundaki tablo)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 26,
+   "hedef_kanun": "4857",
+   "madde": 65,
+   "desig": 6500,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z26_4857_65_bugun",
+    "Mevzuat.ZamanBulgular.z26_4857_65_ilkgun",
+    "Mevzuat.ZamanBulgular.z26_4857_65_oncesi",
+    "Mevzuat.ZamanBulgular.z26_4857_65_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20080526,
+   "mulga_gun_kaynak": "mülga notu 15/5/2008-5763/37; yürürlük: 5763 yürürlük tarihi 26/5/2008 (4857 sonundaki tabloda 3, 33, 65, 78 ... grubu)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 27,
+   "hedef_kanun": "2820",
+   "madde": 38,
+   "desig": 3800,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z27_2820_38_bugun",
+    "Mevzuat.ZamanBulgular.z27_2820_38_ilkgun",
+    "Mevzuat.ZamanBulgular.z27_2820_38_oncesi",
+    "Mevzuat.ZamanBulgular.z27_2820_38_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 19951028,
+   "mulga_gun_kaynak": "mülga notu 27/10/1995-4125/21; yürürlük: 4125 yürürlük tarihi 28/10/1995 (2820 sonundaki tabloda 38, 46)",
+   "mulga_turu": "madde"
+  },
+  {
+   "bulgu": 28,
+   "hedef_kanun": "1136",
+   "madde": 31,
+   "desig": 3100,
+   "atif_yapan_dogum": null,
+   "teoremler": [],
+   "durum": "tarih_dogrulanamadi",
+   "not": "1136 m. 31 notu \"Mülga: 28/11/2006-5558/1 md.\" ama dipnot [13]: 5558 m.1 ile düzenlenen hüküm AYM 15/10/2009 E.2007/16 K.2009/147 ile iptal edilmiş; hükmün bugünkü durumu ve mülga gününün geçerliliği külliyattan kesinleştirilemedi (5558 yürürlük tablosu 14/12/2006)"
+  },
+  {
+   "bulgu": 29,
+   "hedef_kanun": "2863",
+   "madde": 53,
+   "desig": 5300,
+   "atif_yapan_dogum": null,
+   "teoremler": [
+    "Mevzuat.ZamanBulgular.z29_2863_53_bugun",
+    "Mevzuat.ZamanBulgular.z29_2863_53_ilkgun",
+    "Mevzuat.ZamanBulgular.z29_2863_53_oncesi",
+    "Mevzuat.ZamanBulgular.z29_2863_53_beri"
+   ],
+   "durum": "uretildi",
+   "mulga_gun": 20180709,
+   "mulga_gun_kaynak": "mülga notu 2/7/2018-KHK-700/78; yürürlük: KHK/700 yürürlüğü: Cumhurbaşkanının göreve başladığı tarih (9/7/2018); 2863 sonundaki değişiklik tablosu",
+   "mulga_turu": "madde"
+  }
+ ]
+}

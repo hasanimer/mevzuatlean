@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="288" viewBox="0 0 1080 288" role="img" aria-labelledby="title desc">
+  <title id="title">MevzuatLean</title>
+  <desc id="desc">Türk mevzuatında atıf ve yürürlük denetimi. Birbirine bağlanan maddeler, açık kitap ve doğrulama işareti.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop stop-color="#101c35"/><stop offset=".7" stop-color="#1b3051"/><stop offset="1" stop-color="#243e60"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#94b7d5" opacity=".22"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1080" height="288" rx="22"/></clipPath>
+    <circle id="node" r="6" fill="#203553" stroke="#97b4d8" stroke-width="2.5"/>
+    <circle id="hot" r="7" fill="#f1c177" stroke="#263953" stroke-width="3"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="288" fill="url(#bg)"/>
+    <rect x="612" width="468" height="288" fill="url(#dots)"/>
+    <g stroke="#91b0d5" fill="none" opacity=".36" stroke-width="1.5">
+      <circle cx="864" cy="144" r="112"/><circle cx="864" cy="144" r="144" stroke-dasharray="3 7"/>
+      <circle cx="864" cy="144" r="202"/>
+      <path d="M611 205 680 112 738 172 789 72 864 144 927 28 978 104 1050 58 1110 82M680 112 713 28 789 72 816-10M738 172 783 246 864 144 971 230 978 104 1070 189 1110 147M713 28 927 28M783 246 910 297 971 230 1070 189M978 104 1056 306M783 246 673 318"/>
+    </g>
+    <g>
+      <use href="#node" x="680" y="112"/><use href="#node" x="713" y="28"/>
+      <use href="#node" x="789" y="72"/><use href="#node" x="927" y="28"/>
+      <use href="#node" x="783" y="246"/><use href="#node" x="971" y="230"/>
+      <use href="#node" x="1070" y="189"/>
+    </g>
+    <path d="M640 260 738 172 864 144 978 104 1050 58 1088 4" stroke="#efbd68" stroke-width="2.5" fill="none"/>
+    <use href="#hot" x="640" y="260"/><use href="#hot" x="738" y="172"/>
+    <use href="#hot" x="978" y="104"/><use href="#hot" x="1050" y="58"/>
+    <g transform="translate(792 72) scale(3)">
+      <rect x=".5" y=".5" width="47" height="47" rx="11" fill="#1b2a4a" stroke="#647698"/>
+      <path fill="#fffaf0" d="M7 12q9 0 15.5 5.5V38Q16 33 7 33zm34 0q-9 0-15.5 5.5V38Q32 33 41 33z"/>
+      <path d="m15 20 8 7L39 9" fill="none" stroke="#1b2a4a" stroke-width="8" stroke-linejoin="round"/>
+      <path d="m13.5 21 3-3 6.4 5.7L38 7h5L23.2 30z" fill="#efbd68"/>
+    </g>
+    <path stroke="#efbd68" stroke-width="3" d="M60 64h42"/>
+    <text x="118" y="70" font-family="Arial,sans-serif" font-size="17" font-weight="bold" letter-spacing="3" fill="#efcd91">TÜRK MEVZUATI</text>
+    <text x="55" y="166" font-family="Georgia,serif" font-size="84" font-weight="bold" letter-spacing="-4" fill="#fffaf0">Mevzuat<tspan dx="5" fill="#efbd68">Lean</tspan></text>
+    <text x="60" y="224" font-family="Arial,sans-serif" font-size="29" fill="#d5e2f4">Lean 4 ile atıf ve yürürlük denetimi</text>
+  </g>
+</svg>

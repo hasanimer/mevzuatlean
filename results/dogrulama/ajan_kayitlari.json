@@ -1,0 +1,698 @@
+{
+ "aciklama": "Sınıflandırma ajanlarının kaydı. Hermes Agent ana oturumunun delegate_task çağrılarından ve oturum veritabanından (~/.hermes/state.db, salt okunur) çıkarıldı: her ajana verilen görev ve bağlam metni birebir, ajanın modeli, akıl yürütme düzeyi, süresi ve çağrı sayısı. Tam oturum dökümleri depoda değildir (yazarın makinesindedir). Ajanlar yalnız bu projenin dosyalarını okudu ve yazdı. cikti_25..29 (kimlik 1141-1193) ajan değil ana oturum tarafından okundu: ana_oturum_okumalari. Legaluga MCP çağrıları: legaluga_cagrilari.",
+ "ana_oturum": {
+  "arac": "Hermes Agent v1.0.0 (2026.9.24)",
+  "model": "claude-sonnet-5-5",
+  "saglayici": "anthropic",
+  "oturum": "local-879b8a9f",
+  "basladi": "2026-12-10 22:15:14"
+ },
+ "ajan_sayisi": 26,
+ "partiler": [
+  {
+   "parti": "deleg_04fcb53f",
+   "gonderildi": "2026-12-11 00:45:38",
+   "tur": "kodlama",
+   "gorevler": [
+    {
+     "girdi": null,
+     "cikti": null,
+     "alt_ajan": "sa-0-06c2ce27",
+     "oturum": "20261211_004539_6dfceb",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "medium",
+     "basladi": "2026-12-11 00:45:39",
+     "bitti": "2026-12-11 01:07:38",
+     "api_cagrisi": 21,
+     "cikti_token": 14136,
+     "gorev": "Türk kanunlarının TÜMÜNÜ (yürürlükteki KANUN türü) mevzuat.gov.tr'den indirip mevcut atıf tarayıcısını bu külliyat üzerinde çalıştır ve doğrulanmamış ADAY listesi üret. Yeni dosyalar yalnızca ~/Developer/mevzuat-lean/scripts/tarama_tum.py, ~/Developer/mevzuat-lean/corpus/ (gitignored) ve ~/Developer/mevzuat-lean/results/adaylar_tum.json olsun. Başka dosyaya dokunma, commit/push yapma.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean (Lean 4 ile Türk mevzuatında mülga/kopuk atıf bulma; önce ~/Developer/AGENTS.md'yi oku, kurallar geçerli: yeni global kurulum yok, müvekkil verisi yok, Türkçe rapor). Mevcut araçlar: scripts/fetch.py (fetch(n) mevzuat.gov.tr MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=<no>&MevzuatTertip=5|3|4 ile metni düz yazıya çevirir), scripts/parse.py (parse/madde ayrıştırma; MEVZUAT_TXT ortam değişkeni metin klasörü), scripts/scan.py (load(n), scan(corpus) atıf çıkarır; aday = hedef madde mülga/yok veya mülga kanuna atıf). Elde 85 kanunun metni var: ~/Documents/Codex/ceza-atif/txt/<no>.txt (kopyalayıp kullan). Kanun numaraları listesi için Adalet Bakanlığı Bedesten servisi: POST https://bedesten.adalet.gov.tr/mevzuat/searchDocuments, başlıklar 'Content-Type: application/json' ve 'AdaletApplicationName: UyapMevzuat', gövde {\"data\":{\"pageSize\":20,\"pageNumber\":N,\"mevzuatTurList\":[\"KANUN\"],\"sortFields\":[\"RESMI_GAZETE_TARIHI\"],\"sortDirection\":\"desc\"},\"applicationName\":\"UyapMevzuat\",\"paging\":true} (pageSize 20 ve istekler arası 0,5-1 sn bekleme; art arda çağrıda hata/boş döner, yeniden dene). Gövdede 'phrase' alanı tam metin arar. Kanun listesinde mevzuatNo, mevzuatTertip alanları var; tertip 5 değilse fetch'e doğru tertibi ver. Eski mülga kanunlar: mevzuatTurList [\"MULGA\"], iframe MevzuatTur=5. Bilinen tuzaklar: bazı kanunlarda madde başlığı 'MADDE 59 .-' biçimindedir (parse.py düzeltildi); aralıklı mülga başlıklar ('Madde 53 – 55 –', 'MADDE 4 ila 7-') tek madde sayılmaz, bu kanunlarda 'hedef madde yok' adaylarını sahte say; değiştiren kanunlarda (örn. 6495) yürürlük maddeleri sahte aday üretir. Bütünüyle mülga kanunları saptamak için 'yürürlükten kaldırılmıştır' cümleli kaldıran maddeyi oku, yalnızca Bedesten 'YURURLUKTEN KALDIRILMIŞ HÜKÜMLERİ' kayıtlarına güvenme (kısmi mülgalıktır). Çıktı: results/adaylar_tum.json — her aday için kaynak kanun/madde, hedef kanun/madde, tür (hedef mülga / hedef yok / mülga kanuna atıf), bağlam cümlesi; sahte pozitifleri elemek için basit süzgeçler (aynı kanuna 'bu Kanun' atıfı, yürürlük/yürütme maddeleri, geçici/ek maddeler, değiştiren kanunlar) uygula ve her süzgecin kaç adayı elediğini raporla. Kanunlar için hız sınırlarına saygı göster (istekler arası ≥0,5 sn), indirmeyi dosya dosya kaydet ki yarıda kalırsa devam edilebilsin. Sonunda kaç kanun indirildi, kaç atıf çıkarıldı, kaç aday kaldı, en olası 30 adayı bağlamıyla ver. Adayları DOĞRULANMIŞ BULGU olarak sunma; doğrulama ayrı bir adım."
+    },
+    {
+     "girdi": null,
+     "cikti": null,
+     "alt_ajan": "sa-1-8887db5c",
+     "oturum": "20261211_004539_aafeef",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "medium",
+     "basladi": "2026-12-11 00:45:39",
+     "bitti": "2026-12-11 00:50:07",
+     "api_cagrisi": 37,
+     "cikti_token": 36020,
+     "gorev": "MevzuatLean Lean projesine, mevcut modeli bozmadan yeni bir 'zaman' modeli (DVNS Law'daki Storico.lean'ın Türkçe karşılığı) ekle: bir atıf belirli bir günde geçerli miydi, hangi günden beri kopuk. Yeni dosyalar yalnızca ~/Developer/mevzuat-lean/MevzuatLean/Zaman.lean, MevzuatLean/Gen/ZamanTeoremleri.lean, scripts/gen_zaman.py ve results/zaman.json olsun; MevzuatLean.lean ve lakefile.toml'a dokunma (ana oturum sonra bağlar). Commit/push yapma.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean (önce ~/Developer/AGENTS.md'yi oku; kurallar geçerli: yeni global kurulum yok, Türkçe rapor, kod adları İngilizce/Türkçe karışık mevcut stile uy). Lean yerelde KURULU DEĞİL ve elan'ı kurma; doğrulama GitHub Actions ile yapılır (ana oturum push eder). Bu yüzden yazdığın Lean kodunu çok dikkatli, mevcut MevzuatLean/Model.lean stiliyle (structure, inductive, DecidableEq, `decide +kernel` teoremleri, yapısal özyineleme, Lean 4.36 standart kütüphane) yaz ve her teoremin kanıtının kernel'de hesaplanabilir olduğundan emin ol. Referans: DVNS Law repo'sunun Storico.lean'ı klonlu duruyor: ~/.hermes/cache/scratch/dvns/DvnsLean/Storico.lean (ArticoloD, AttoD, RinvioD, esitoAl, natoRotto, rottoInVita; tarihler aaaammgg Nat, 0 = hiç mülga olmamış). Türk karşılığı: MaddeT (num, mulgaTarihi), KanunT (mulgaTarihi, maddeler listesi), AtifT (id, madde, gun), sonucAl, dogduguGundeKopuk, omruBoyuncaKopuk. Veri: 29 mevcut bulgunun hedef maddelerinin mülga tarihleri; kaynak ~/Developer/mevzuat-lean/results/bulgular.json ve metin külliyatı ~/Documents/Codex/ceza-atif/txt/<kanun_no>.txt (madde başındaki '(Mülga: 15/2/2018-7099/23 md.)' veya '(İptal: Anayasa Mahkemesinin 11/10/2023 tarihli ...)' notlarından mülga tarihi çıkar; bütünüyle mülga kanunların yürürlükten kalkış tarihleri için kaldıran kanunun metnine bak: 765→5237 (1/6/2005), 1412 ve 3005→5320 m.18 (1/6/2005), 4389→5411 (1/11/2005 yürürlük, kaldırma hükmü yürürlük tarihine göre doğrula), 4926→5607 (kaldıran maddenin yürürlük tarihi), 1918, 5680→5187 m.30, 2253→5395 m.48, 1086→6100 m.447). Tarihi kaynaktan doğrulayamadığın hiçbir değeri uydurma: o bulguyu 'tarih_dogrulanamadi' olarak işaretle ve teoremini üretme. Atıfı yapan hükmün KENDİ yürürlük/değişiklik tarihini bilmek de gerekir ('dogduguGundeKopuk' için); bunu çıkaramadığın bulgularda yalnızca 'bugün itibarıyla kopuk, X tarihinden beri' (hedef mülga tarihinden beri) teoremini üret ve atıfı yapanın doğum tarihini boş bırak, bunu açıkça not et. scripts/gen_zaman.py MEVZUAT_TXT ortam değişkenini kullansın (bkz. scripts/parse.py). Veri referans tarihi: 10 Aralık 2026 (20261210). Sonunda: kaç bulgu için tarih çıkarıldı, kaç teorem üretildi, hangileri doğrulanamadı, ve kodda Lean sözdizimi açısından en riskli yerler. Ana oturum bunları CI'da derleyecek; derlenmeme ihtimaline karşı her teoremi küçük, bağımsız yaz."
+    }
+   ]
+  },
+  {
+   "parti": "deleg_c9d89e19",
+   "gonderildi": "2026-12-11 01:10:59",
+   "tur": "siniflandirma",
+   "gorevler": [
+    {
+     "girdi": "girdi_1.json",
+     "cikti": "cikti_1.json",
+     "alt_ajan": "sa-0-07b0ed6e",
+     "oturum": "20261211_011059_e41853",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:11:00",
+     "bitti": "2026-12-11 01:34:38",
+     "api_cagrisi": 126,
+     "cikti_token": 198937,
+     "gorev": "results/dogrulama/girdi_1.json içindeki 55 aday atıfı (tür: 'hedef mülga') tek tek DOĞRULA ve results/dogrulama/cikti_1.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean (önce ~/Developer/AGENTS.md oku; yeni global kurulum yok, Türkçe yaz, commit/push YOK, yalnızca kendi çıktı dosyanı yaz). Amaç: Türk kanunlarında mülga veya karşılığı değişmiş hükümlere yapılan atıfları bulmak. Bir otomatik tarayıcı aday listesi çıkardı; adayların çoğu SAHTE pozitiftir (tarihçe/dipnot notları, kaldırma listeleri, değiştiren kanunun kendi madde numaraları, aralıklı liste, tarih-bazlı atıf, 'yürürlükte iken' gibi bilinçli geçiş bağlamları). Senin işin her adayı metinden okuyup karar vermek.\n\nVeri: tüm yürürlükteki kanunların düz metni corpus/<kanun_no>.txt (örn. corpus/5510.txt). Her aday: id, kaynak_kanun, kaynak_madde, hedef_kanun, hedef_madde, tur, baglam (kısa). Tamamen mülga eski kanunların listesi corpus/_mulga.json ({no,tertip,ad}); bunların metni corpus'ta YOK, gerekirse şöyle indir: curl -sL -m 60 -A 'Mozilla/5.0' 'https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=5&MevzuatNo=<no>&MevzuatTertip=<tertip>' (HTML; script/etiketleri sök, html.unescape; istekler arası ≥0,6 sn bekle). Madde başlığı biçimleri: 'Madde 12-', 'MADDE 12 –', 'Madde 59 .-'. Mülga madde: gövdesi '(Mülga: GG/AA/YYYY-NNNN/NN md.)' ya da '(İptal: Anayasa Mahkemesinin ...)' dışında boş.\n\nHer aday için yap: (1) kaynak maddenin metnini corpus/<kaynak_kanun>.txt içinde bul, atfın gerçekten hedef kanunun hedef maddesine yapıldığını doğrula (aynı kanun içi atıf, başka kanun, değiştiren madde künyesi olabilir). (2) Hedef maddenin gerçekten mülga/iptal olduğunu hedef kanunun metninden (madde başındaki not) doğrula ve mülga eden kanun/maddeyi not et. (3) Atfın bilinçli/geçiş bağlamında olup olmadığına bak ('yürürlükte iken', 'mülga ... uyarınca', 'önceki hâli', 'saklıdır' tarihçe). (4) Mülga edici kanunda veya kaynak kanunda bu atfı yeni hükme yönlendiren bir YOLLAMA hükmü (örn. 'Diğer kanunlarda ... atıflar ... yapılmış sayılır') var mı ara; varsa kanun/madde numarasını ve birebir alıntısını ver.\n\nÇıktı: results/dogrulama/cikti_1.json — bir JSON listesi, her aday için bir nesne: {\"id\": <aday id>, \"karar\": \"gercek_yollamasiz\" | \"gercek_yollamali\" | \"sahte\" | \"belirsiz\", \"neden\": \"1-2 cümle Türkçe\", \"alinti_atif\": \"kaynak kanun metninden BİREBİR alıntı (boşluk farkı önemsiz, 40-300 karakter) — atfı gösteren cümle\", \"alinti_mulga\": \"hedef kanun metninden (veya indirdiğin mülga metinden) BİREBİR alıntı — mülgalığı gösteren not/cümle\", \"mulga_eden\": \"örn. 7099/23\" veya null, \"yollama\": {\"hukum\": \"kanun no ve madde\", \"alinti\": \"birebir\"} veya null}. 'sahte' kararında alinti_mulga boş bırakılabilir ama alinti_atif ve neden gerekir. KESİN KURALLAR: hiçbir alıntı, tarih veya madde numarası UYDURMA; doğrulayamadığını 'belirsiz' yaz ve nedenini söyle. Alıntılar ana oturum tarafından kodla corpus dosyalarında aranacak; bulunamayan alıntıya sahip kayıt reddedilir. Tüm 55 adayı sonuçlandır; dosyayı bitirmeden önce JSON'un geçerli olduğunu python3 -c 'import json;json.load(open(...))' ile doğrula. Sonunda: kaç gercek_yollamasiz/gercek_yollamali/sahte/belirsiz, ve en kuvvetli 5 gerçek bulguyu (id, kaynak→hedef) bildir."
+    },
+    {
+     "girdi": "girdi_2.json",
+     "cikti": "cikti_2.json",
+     "alt_ajan": "sa-1-a070e56d",
+     "oturum": "20261211_011100_c7d7d6",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:11:00",
+     "bitti": "2026-12-11 01:37:48",
+     "api_cagrisi": 108,
+     "cikti_token": 222011,
+     "gorev": "results/dogrulama/girdi_2.json içindeki 44 aday atıfı (tür: 'mülga kanuna atıf') tek tek DOĞRULA ve results/dogrulama/cikti_2.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean (önce ~/Developer/AGENTS.md oku; yeni global kurulum yok, Türkçe yaz, commit/push YOK, yalnızca kendi çıktı dosyanı yaz). Amaç: Türk kanunlarında mülga veya karşılığı değişmiş hükümlere yapılan atıfları bulmak. Bir otomatik tarayıcı aday listesi çıkardı; adayların çoğu SAHTE pozitif olabilir (tarihçe/dipnot notları, kaldırma listeleri, 'yürürlükte iken'/'mülga ... uyarınca' gibi bilinçli geçiş bağlamları, değiştiren kanun künyesi). Senin işin her adayı metinden okuyup karar vermek.\n\nBu parçadaki aday türü 'mülga kanuna atıf': kaynak kanun, BÜTÜNÜYLE yürürlükten kalkmış bir eski kanuna (örn. 1412 CMUK, 765 TCK, 2499 eski SPK, 6762 eski TTK, 4077 eski Tüketici Kanunu, 1086 HUMK, 506 eski Sosyal Sigortalar) atıf yapıyor görünüyor. Dikkat: bazı hedef kanunlar bütünüyle değil KISMEN mülga olabilir (kısmen yürürlükteki bir eski kanun bütünüyle mülga sayılamaz); hedef kanunun gerçekten bütünüyle mülga olduğunu kaldıran hükmü okuyarak doğrula.\n\nVeri: tüm yürürlükteki kanunların düz metni corpus/<kanun_no>.txt (örn. corpus/5190.txt). Her aday: id, kaynak_kanun, kaynak_madde, hedef_kanun, hedef_madde, tur, baglam (kısa). Tamamen mülga eski kanunların listesi corpus/_mulga.json ({no,tertip,ad}); bunların metni corpus'ta YOK, gerekirse şöyle indir: curl -sL -m 60 -A 'Mozilla/5.0' 'https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=5&MevzuatNo=<no>&MevzuatTertip=<tertip>' (HTML; script/etiketleri sök, html.unescape; istekler arası ≥0,6 sn bekle). Madde başlığı biçimleri: 'Madde 12-', 'MADDE 12 –', 'Madde 59 .-'.\n\nHer aday için yap: (1) kaynak maddenin metnini corpus/<kaynak_kanun>.txt içinde bul, atfın gerçekten o hedef eski kanuna yapıldığını doğrula. (2) Hedef kanunun bütünüyle yürürlükten kaldırıldığını, kaldıran kanunun hükmünü (kanun no + madde) okuyarak doğrula (kaldıran kanun corpus'ta olabilir: 'yürürlükten kaldırılmıştır' + hedef kanun numarası ara). (3) Atfın bilinçli/geçiş bağlamında olup olmadığına bak. (4) Kaldıran kanunda ya da kaynak kanunda atfı yeni kanuna yönlendiren bir YOLLAMA hükmü (örn. 'Diğer mevzuatta ... Kanuna yapılan atıflar ... yapılmış sayılır') var mı ara; varsa kanun/madde ve birebir alıntı ver.\n\nÇıktı: results/dogrulama/cikti_2.json — bir JSON listesi, her aday için bir nesne: {\"id\": <aday id>, \"karar\": \"gercek_yollamasiz\" | \"gercek_yollamali\" | \"sahte\" | \"belirsiz\", \"neden\": \"1-2 cümle Türkçe\", \"alinti_atif\": \"kaynak kanun metninden BİREBİR alıntı (boşluk farkı önemsiz, 40-300 karakter) — atfı gösteren cümle\", \"alinti_mulga\": \"hedefin bütünüyle mülga olduğunu gösteren BİREBİR alıntı (kaldıran kanunun ilgili cümlesi, corpus dosyasından ya da indirdiğin metinden)\", \"mulga_eden\": \"örn. 6502 m. 87\" veya null, \"yollama\": {\"hukum\": \"kanun no ve madde\", \"alinti\": \"birebir\"} veya null}. 'sahte' kararında alinti_mulga boş bırakılabilir ama alinti_atif ve neden gerekir. KESİN KURALLAR: hiçbir alıntı, tarih veya madde numarası UYDURMA; doğrulayamadığını 'belirsiz' yaz ve nedenini söyle. Alıntılar ana oturum tarafından kodla corpus dosyalarında aranacak; bulunamayan alıntıya sahip kayıt reddedilir. Tüm 44 adayı sonuçlandır; dosyayı bitirmeden önce JSON'un geçerli olduğunu python3 -c 'import json;json.load(open(...))' ile doğrula. Sonunda: kaç gercek_yollamasiz/gercek_yollamali/sahte/belirsiz, ve en kuvvetli 5 gerçek bulguyu (id, kaynak→hedef) bildir."
+    },
+    {
+     "girdi": "girdi_3.json",
+     "cikti": "cikti_3.json",
+     "alt_ajan": "sa-2-65168e84",
+     "oturum": "20261211_011100_0138d9",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:11:01",
+     "bitti": "2026-12-11 01:57:51",
+     "api_cagrisi": 200,
+     "cikti_token": 354411,
+     "gorev": "results/dogrulama/girdi_3.json içindeki 44 aday atıfı (tür: 'mülga kanuna atıf') tek tek DOĞRULA ve results/dogrulama/cikti_3.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean (önce ~/Developer/AGENTS.md oku; yeni global kurulum yok, Türkçe yaz, commit/push YOK, yalnızca kendi çıktı dosyanı yaz). Amaç: Türk kanunlarında mülga veya karşılığı değişmiş hükümlere yapılan atıfları bulmak. Bir otomatik tarayıcı aday listesi çıkardı; adayların çoğu SAHTE pozitif olabilir (tarihçe/dipnot notları, kaldırma listeleri, 'yürürlükte iken'/'mülga ... uyarınca' gibi bilinçli geçiş bağlamları, değiştiren kanun künyesi). Senin işin her adayı metinden okuyup karar vermek.\n\nBu parçadaki aday türü 'mülga kanuna atıf': kaynak kanun, BÜTÜNÜYLE yürürlükten kalkmış bir eski kanuna (örn. 1412 CMUK, 765 TCK, 2499 eski SPK, 6762 eski TTK, 4077 eski Tüketici Kanunu, 1086 HUMK, 506 eski Sosyal Sigortalar) atıf yapıyor görünüyor. Dikkat: bazı hedef kanunlar bütünüyle değil KISMEN mülga olabilir (kısmen yürürlükteki bir eski kanun bütünüyle mülga sayılamaz); hedef kanunun gerçekten bütünüyle mülga olduğunu kaldıran hükmü okuyarak doğrula.\n\nVeri: tüm yürürlükteki kanunların düz metni corpus/<kanun_no>.txt (örn. corpus/5190.txt). Her aday: id, kaynak_kanun, kaynak_madde, hedef_kanun, hedef_madde, tur, baglam (kısa). Tamamen mülga eski kanunların listesi corpus/_mulga.json ({no,tertip,ad}); bunların metni corpus'ta YOK, gerekirse şöyle indir: curl -sL -m 60 -A 'Mozilla/5.0' 'https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=5&MevzuatNo=<no>&MevzuatTertip=<tertip>' (HTML; script/etiketleri sök, html.unescape; istekler arası ≥0,6 sn bekle). Madde başlığı biçimleri: 'Madde 12-', 'MADDE 12 –', 'Madde 59 .-'.\n\nHer aday için yap: (1) kaynak maddenin metnini corpus/<kaynak_kanun>.txt içinde bul, atfın gerçekten o hedef eski kanuna yapıldığını doğrula. (2) Hedef kanunun bütünüyle yürürlükten kaldırıldığını, kaldıran kanunun hükmünü (kanun no + madde) okuyarak doğrula (kaldıran kanun corpus'ta olabilir: 'yürürlükten kaldırılmıştır' + hedef kanun numarası ara). (3) Atfın bilinçli/geçiş bağlamında olup olmadığına bak. (4) Kaldıran kanunda ya da kaynak kanunda atfı yeni kanuna yönlendiren bir YOLLAMA hükmü (örn. 'Diğer mevzuatta ... Kanuna yapılan atıflar ... yapılmış sayılır') var mı ara; varsa kanun/madde ve birebir alıntı ver.\n\nÇıktı: results/dogrulama/cikti_3.json — bir JSON listesi, her aday için bir nesne: {\"id\": <aday id>, \"karar\": \"gercek_yollamasiz\" | \"gercek_yollamali\" | \"sahte\" | \"belirsiz\", \"neden\": \"1-2 cümle Türkçe\", \"alinti_atif\": \"kaynak kanun metninden BİREBİR alıntı (boşluk farkı önemsiz, 40-300 karakter) — atfı gösteren cümle\", \"alinti_mulga\": \"hedefin bütünüyle mülga olduğunu gösteren BİREBİR alıntı (kaldıran kanunun ilgili cümlesi, corpus dosyasından ya da indirdiğin metinden)\", \"mulga_eden\": \"örn. 6502 m. 87\" veya null, \"yollama\": {\"hukum\": \"kanun no ve madde\", \"alinti\": \"birebir\"} veya null}. 'sahte' kararında alinti_mulga boş bırakılabilir ama alinti_atif ve neden gerekir. KESİN KURALLAR: hiçbir alıntı, tarih veya madde numarası UYDURMA; doğrulayamadığını 'belirsiz' yaz ve nedenini söyle. Alıntılar ana oturum tarafından kodla corpus dosyalarında aranacak; bulunamayan alıntıya sahip kayıt reddedilir. Tüm 44 adayı sonuçlandır; dosyayı bitirmeden önce JSON'un geçerli olduğunu python3 -c 'import json;json.load(open(...))' ile doğrula. Sonunda: kaç gercek_yollamasiz/gercek_yollamali/sahte/belirsiz, ve en kuvvetli 5 gerçek bulguyu (id, kaynak→hedef) bildir."
+    },
+    {
+     "girdi": "girdi_4.json",
+     "cikti": "cikti_4.json",
+     "alt_ajan": "sa-3-913f82d0",
+     "oturum": "20261211_011101_127e8c",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:11:01",
+     "bitti": "2026-12-11 01:31:25",
+     "api_cagrisi": 70,
+     "cikti_token": 182677,
+     "gorev": "results/dogrulama/girdi_4.json içindeki 52 aday atıfı (tür: 'hedef madde yok') tek tek DOĞRULA ve results/dogrulama/cikti_4.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean (önce ~/Developer/AGENTS.md oku; yeni global kurulum yok, Türkçe yaz, commit/push YOK, yalnızca kendi çıktı dosyanı yaz). Amaç: Türk kanunlarında mülga veya karşılığı değişmiş hükümlere yapılan atıfları bulmak. Bir otomatik tarayıcı aday listesi çıkardı; adayların çoğu SAHTE pozitif olabilir.\n\nBu parçadaki aday türü 'hedef madde yok': kaynak kanun, hedef kanunda bulunmayan bir maddeye atıf yapıyor görünüyor. Bunun SAHTE olmasının tipik nedenleri: (a) ayrıştırıcı hedef kanundaki maddeyi bulamamış (aralıklı mülga başlıklar 'Madde 53 – 55 –', 'MADDE 4 ila 7-'; 'Ek madde', 'Geçici madde', 'mükerrer', '12/A' gibi numaralamalar; metnin başlık biçimi 'Madde 59 .-'); (b) atıf aslında başka bir kanuna (kaynak metindeki 'aynı Kanunun', 'Anayasanın', 'Türk Ceza Kanununun' gibi ifadelerden hedef yanlış çözülmüş); (c) atıf eski (mülga) bir kanuna ait numaradır (örn. hedef 506 = eski Sosyal Sigortalar Kanunu; 5237'ye yapılmış gibi görünen ama 765 sayılı eski TCK'nın madde numarası olan atıflar; 4458 vb.). Gerçek bulgu: hedef kanunda o madde GERÇEKTEN yok (hiç var olmamış veya numara yeniden kullanılmamış) ya da atıf mülga eski kanunun madde numarasına yapılmış ve yeni karşılığı belirsiz kalmış.\n\nVeri: tüm yürürlükteki kanunların düz metni corpus/<kanun_no>.txt (örn. corpus/5271.txt). Her aday: id, kaynak_kanun, kaynak_madde, hedef_kanun, hedef_madde, tur, baglam (kısa). Tamamen mülga eski kanunların listesi corpus/_mulga.json ({no,tertip,ad}); bunların metni corpus'ta YOK, gerekirse şöyle indir: curl -sL -m 60 -A 'Mozilla/5.0' 'https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=5&MevzuatNo=<no>&MevzuatTertip=<tertip>' (HTML; script/etiketleri sök, html.unescape; istekler arası ≥0,6 sn bekle). Madde başlığı biçimleri: 'Madde 12-', 'MADDE 12 –', 'Madde 59 .-'.\n\nHer aday için yap: (1) kaynak maddenin metnini corpus/<kaynak_kanun>.txt içinde bul; atfın tam olarak hangi kanunun hangi maddesine yapıldığını cümleden çıkar. (2) Hedef kanunun metninde o maddeyi ham metinde ara (farklı başlık biçimleri, 'ek', 'geçici', aralıklı başlık). Gerçekten yoksa bunu kanıtla (örn. hedef kanunun son madde numarası ve ilgili aralığın içeriği). (3) Atıf mülga eski kanunun numarasıysa hedef kanunun bütünüyle mülga olduğunu kaldıran hükümden doğrula ve yollama hükmü ara (örn. 'Diğer mevzuatta ... atıflar ... yapılmış sayılır').\n\nÇıktı: results/dogrulama/cikti_4.json — bir JSON listesi, her aday için bir nesne: {\"id\": <aday id>, \"karar\": \"gercek_yollamasiz\" | \"gercek_yollamali\" | \"sahte\" | \"belirsiz\", \"neden\": \"1-2 cümle Türkçe\", \"alinti_atif\": \"kaynak kanun metninden BİREBİR alıntı (boşluk farkı önemsiz, 40-300 karakter) — atfı gösteren cümle\", \"alinti_mulga\": \"gerçek bulguysa: hedefin yokluğunu/mülgalığını gösteren BİREBİR alıntı (varsa kaldıran cümle ya da hedef kanunun ilgili son madde başlığı metni); sahte ise boş bırakılabilir\", \"mulga_eden\": \"örn. 5510 m. 106\" veya null, \"yollama\": {\"hukum\": \"kanun no ve madde\", \"alinti\": \"birebir\"} veya null}. KESİN KURALLAR: hiçbir alıntı, tarih veya madde numarası UYDURMA; doğrulayamadığını 'belirsiz' yaz ve nedenini söyle. Alıntılar ana oturum tarafından kodla corpus dosyalarında aranacak; bulunamayan alıntıya sahip kayıt reddedilir. Tüm 52 adayı sonuçlandır; dosyayı bitirmeden önce JSON'un geçerli olduğunu python3 -c 'import json;json.load(open(...))' ile doğrula. Sonunda: kaç gercek_yollamasiz/gercek_yollamali/sahte/belirsiz, ve en kuvvetli 5 gerçek bulguyu (id, kaynak→hedef) bildir."
+    },
+    {
+     "girdi": "girdi_5.json",
+     "cikti": "cikti_5.json",
+     "alt_ajan": "sa-4-6e8ad7fa",
+     "oturum": "20261211_011101_6f872d",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:11:02",
+     "bitti": "2026-12-11 01:34:55",
+     "api_cagrisi": 90,
+     "cikti_token": 200505,
+     "gorev": "results/dogrulama/girdi_5.json içindeki 52 aday atıfı (tür: 'hedef madde yok') tek tek DOĞRULA ve results/dogrulama/cikti_5.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean (önce ~/Developer/AGENTS.md oku; yeni global kurulum yok, Türkçe yaz, commit/push YOK, yalnızca kendi çıktı dosyanı yaz). Amaç: Türk kanunlarında mülga veya karşılığı değişmiş hükümlere yapılan atıfları bulmak. Bir otomatik tarayıcı aday listesi çıkardı; adayların çoğu SAHTE pozitif olabilir.\n\nBu parçadaki aday türü 'hedef madde yok': kaynak kanun, hedef kanunda bulunmayan bir maddeye atıf yapıyor görünüyor. Bunun SAHTE olmasının tipik nedenleri: (a) ayrıştırıcı hedef kanundaki maddeyi bulamamış (aralıklı mülga başlıklar 'Madde 53 – 55 –', 'MADDE 4 ila 7-'; 'Ek madde', 'Geçici madde', 'mükerrer', '12/A' gibi numaralamalar; metnin başlık biçimi 'Madde 59 .-'); (b) atıf aslında başka bir kanuna (kaynak metindeki 'aynı Kanunun', 'Anayasanın', 'Türk Ceza Kanununun' gibi ifadelerden hedef yanlış çözülmüş); (c) atıf eski (mülga) bir kanuna ait numaradır (örn. hedef 506 = eski Sosyal Sigortalar Kanunu; 5237'ye yapılmış gibi görünen ama 765 sayılı eski TCK'nın madde numarası olan atıflar; 4458 vb.). Gerçek bulgu: hedef kanunda o madde GERÇEKTEN yok (hiç var olmamış veya numara yeniden kullanılmamış) ya da atıf mülga eski kanunun madde numarasına yapılmış ve yeni karşılığı belirsiz kalmış.\n\nVeri: tüm yürürlükteki kanunların düz metni corpus/<kanun_no>.txt (örn. corpus/5271.txt). Her aday: id, kaynak_kanun, kaynak_madde, hedef_kanun, hedef_madde, tur, baglam (kısa). Tamamen mülga eski kanunların listesi corpus/_mulga.json ({no,tertip,ad}); bunların metni corpus'ta YOK, gerekirse şöyle indir: curl -sL -m 60 -A 'Mozilla/5.0' 'https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=5&MevzuatNo=<no>&MevzuatTertip=<tertip>' (HTML; script/etiketleri sök, html.unescape; istekler arası ≥0,6 sn bekle). Madde başlığı biçimleri: 'Madde 12-', 'MADDE 12 –', 'Madde 59 .-'.\n\nHer aday için yap: (1) kaynak maddenin metnini corpus/<kaynak_kanun>.txt içinde bul; atfın tam olarak hangi kanunun hangi maddesine yapıldığını cümleden çıkar. (2) Hedef kanunun metninde o maddeyi ham metinde ara (farklı başlık biçimleri, 'ek', 'geçici', aralıklı başlık). Gerçekten yoksa bunu kanıtla (örn. hedef kanunun son madde numarası ve ilgili aralığın içeriği). (3) Atıf mülga eski kanunun numarasıysa hedef kanunun bütünüyle mülga olduğunu kaldıran hükümden doğrula ve yollama hükmü ara (örn. 'Diğer mevzuatta ... atıflar ... yapılmış sayılır').\n\nÇıktı: results/dogrulama/cikti_5.json — bir JSON listesi, her aday için bir nesne: {\"id\": <aday id>, \"karar\": \"gercek_yollamasiz\" | \"gercek_yollamali\" | \"sahte\" | \"belirsiz\", \"neden\": \"1-2 cümle Türkçe\", \"alinti_atif\": \"kaynak kanun metninden BİREBİR alıntı (boşluk farkı önemsiz, 40-300 karakter) — atfı gösteren cümle\", \"alinti_mulga\": \"gerçek bulguysa: hedefin yokluğunu/mülgalığını gösteren BİREBİR alıntı (varsa kaldıran cümle ya da hedef kanunun ilgili son madde başlığı metni); sahte ise boş bırakılabilir\", \"mulga_eden\": \"örn. 5510 m. 106\" veya null, \"yollama\": {\"hukum\": \"kanun no ve madde\", \"alinti\": \"birebir\"} veya null}. KESİN KURALLAR: hiçbir alıntı, tarih veya madde numarası UYDURMA; doğrulayamadığını 'belirsiz' yaz ve nedenini söyle. Alıntılar ana oturum tarafından kodla corpus dosyalarında aranacak; bulunamayan alıntıya sahip kayıt reddedilir. Tüm 52 adayı sonuçlandır; dosyayı bitirmeden önce JSON'un geçerli olduğunu python3 -c 'import json;json.load(open(...))' ile doğrula. Sonunda: kaç gercek_yollamasiz/gercek_yollamali/sahte/belirsiz, ve en kuvvetli 5 gerçek bulguyu (id, kaynak→hedef) bildir."
+    }
+   ]
+  },
+  {
+   "parti": "deleg_7bbc7c6c",
+   "gonderildi": "2026-12-11 01:50:59",
+   "tur": "siniflandirma",
+   "gorevler": [
+    {
+     "girdi": "girdi_6.json",
+     "cikti": "cikti_6.json",
+     "alt_ajan": "sa-0-75e4d63e",
+     "oturum": "20261211_015059_930aa4",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:00",
+     "bitti": "2026-12-11 02:08:47",
+     "api_cagrisi": 85,
+     "cikti_token": 152352,
+     "gorev": "results/dogrulama/girdi_6.json içindeki 48 aday atıfı (tür: 'hedef mülga') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_6.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_6.json) orada. K=6. Aday türü: hedef mülga. Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_7.json",
+     "cikti": "cikti_7.json",
+     "alt_ajan": "sa-1-1ae93b43",
+     "oturum": "20261211_015100_9c57aa",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:00",
+     "bitti": "2026-12-11 02:18:15",
+     "api_cagrisi": 79,
+     "cikti_token": 231794,
+     "gorev": "results/dogrulama/girdi_7.json içindeki 48 aday atıfı (tür: 'hedef mülga') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_7.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_7.json) orada. K=7. Aday türü: hedef mülga. Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_8.json",
+     "cikti": "cikti_8.json",
+     "alt_ajan": "sa-2-55cc6a51",
+     "oturum": "20261211_015100_2bb142",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:01",
+     "bitti": "2026-12-11 02:09:57",
+     "api_cagrisi": 99,
+     "cikti_token": 161737,
+     "gorev": "results/dogrulama/girdi_8.json içindeki 47 aday atıfı (tür: 'hedef mülga') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_8.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_8.json) orada. K=8. Aday türü: hedef mülga. Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_9.json",
+     "cikti": "cikti_9.json",
+     "alt_ajan": "sa-3-85404f55",
+     "oturum": "20261211_015101_dc14c9",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:01",
+     "bitti": "2026-12-11 01:59:08",
+     "api_cagrisi": 31,
+     "cikti_token": 73073,
+     "gorev": "results/dogrulama/girdi_9.json içindeki 47 aday atıfı (tür: 'hedef mülga') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_9.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_9.json) orada. K=9. Aday türü: hedef mülga. Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_10.json",
+     "cikti": "cikti_10.json",
+     "alt_ajan": "sa-4-a42b13a0",
+     "oturum": "20261211_015101_fc0ce7",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:02",
+     "bitti": "2026-12-11 02:06:49",
+     "api_cagrisi": 57,
+     "cikti_token": 136745,
+     "gorev": "results/dogrulama/girdi_10.json içindeki 47 aday atıfı (tür: 'hedef mülga') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_10.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_10.json) orada. K=10. Aday türü: hedef mülga. Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_11.json",
+     "cikti": "cikti_11.json",
+     "alt_ajan": "sa-5-50cb249a",
+     "oturum": "20261211_015102_bca685",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:02",
+     "bitti": "2026-12-11 02:14:34",
+     "api_cagrisi": 107,
+     "cikti_token": 196338,
+     "gorev": "results/dogrulama/girdi_11.json içindeki 47 aday atıfı (tür: 'hedef mülga') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_11.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_11.json) orada. K=11. Aday türü: hedef mülga. Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_12.json",
+     "cikti": "cikti_12.json",
+     "alt_ajan": "sa-6-a035b215",
+     "oturum": "20261211_015102_47ce56",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:03",
+     "bitti": "2026-12-11 02:10:49",
+     "api_cagrisi": 100,
+     "cikti_token": 173838,
+     "gorev": "results/dogrulama/girdi_12.json içindeki 47 aday atıfı (tür: 'hedef mülga') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_12.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_12.json) orada. K=12. Aday türü: hedef mülga. Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_13.json",
+     "cikti": "cikti_13.json",
+     "alt_ajan": "sa-7-0755626a",
+     "oturum": "20261211_015103_16c189",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:03",
+     "bitti": "2026-12-11 02:12:07",
+     "api_cagrisi": 100,
+     "cikti_token": 186675,
+     "gorev": "results/dogrulama/girdi_13.json içindeki 47 aday atıfı (tür: 'hedef mülga') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_13.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_13.json) orada. K=13. Aday türü: hedef mülga. Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_14.json",
+     "cikti": "cikti_14.json",
+     "alt_ajan": "sa-8-b43ece10",
+     "oturum": "20261211_015103_deeaaa",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:04",
+     "bitti": "2026-12-11 02:26:41",
+     "api_cagrisi": 122,
+     "cikti_token": 294521,
+     "gorev": "results/dogrulama/girdi_14.json içindeki 48 aday atıfı (tür: 'mülga kanuna atıf') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_14.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_14.json) orada. K=14. Aday türü: mülga kanuna atıf (hedef kanun bütünüyle mülga; metinleri corpus/mulga/<no>.txt içinde önceden indirildi). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_15.json",
+     "cikti": "cikti_15.json",
+     "alt_ajan": "sa-9-a8a8a6a2",
+     "oturum": "20261211_015104_63590e",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:04",
+     "bitti": "2026-12-11 02:11:22",
+     "api_cagrisi": 95,
+     "cikti_token": 166917,
+     "gorev": "results/dogrulama/girdi_15.json içindeki 48 aday atıfı (tür: 'mülga kanuna atıf') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_15.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_15.json) orada. K=15. Aday türü: mülga kanuna atıf (hedef kanun bütünüyle mülga; metinleri corpus/mulga/<no>.txt içinde önceden indirildi). Commit/push yok; başka dosyaya dokunma."
+    }
+   ]
+  },
+  {
+   "parti": "deleg_1b9b2661",
+   "gonderildi": "2026-12-11 01:51:36",
+   "tur": "siniflandirma",
+   "gorevler": [
+    {
+     "girdi": "girdi_16.json",
+     "cikti": "cikti_16.json",
+     "alt_ajan": "sa-0-d11c4fdb",
+     "oturum": "20261211_015137_220fc0",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:37",
+     "bitti": "2026-12-11 02:10:37",
+     "api_cagrisi": 84,
+     "cikti_token": 168790,
+     "gorev": "results/dogrulama/girdi_16.json içindeki 48 aday atıfı (tür: 'mülga kanuna atıf') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_16.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_16.json) orada. K=16. Aday türü: mülga kanuna atıf (hedef kanun bütünüyle mülga; metinleri corpus/mulga/<no>.txt içinde önceden indirildi). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_17.json",
+     "cikti": "cikti_17.json",
+     "alt_ajan": "sa-1-efd067f7",
+     "oturum": "20261211_015138_26879f",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:38",
+     "bitti": "2026-12-11 02:16:09",
+     "api_cagrisi": 83,
+     "cikti_token": 204688,
+     "gorev": "results/dogrulama/girdi_17.json içindeki 48 aday atıfı (tür: 'mülga kanuna atıf') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_17.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_17.json) orada. K=17. Aday türü: mülga kanuna atıf (hedef kanun bütünüyle mülga; metinleri corpus/mulga/<no>.txt içinde önceden indirildi). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_18.json",
+     "cikti": "cikti_18.json",
+     "alt_ajan": "sa-2-408b1524",
+     "oturum": "20261211_015138_e36c17",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:38",
+     "bitti": "2026-12-11 02:15:24",
+     "api_cagrisi": 91,
+     "cikti_token": 210736,
+     "gorev": "results/dogrulama/girdi_18.json içindeki 48 aday atıfı (tür: 'mülga kanuna atıf') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_18.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_18.json) orada. K=18. Aday türü: mülga kanuna atıf (hedef kanun bütünüyle mülga; metinleri corpus/mulga/<no>.txt içinde önceden indirildi). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_19.json",
+     "cikti": "cikti_19.json",
+     "alt_ajan": "sa-3-749b3fe4",
+     "oturum": "20261211_015138_2b2ebb",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:39",
+     "bitti": "2026-12-11 02:13:34",
+     "api_cagrisi": 77,
+     "cikti_token": 165914,
+     "gorev": "results/dogrulama/girdi_19.json içindeki 48 aday atıfı (tür: 'mülga kanuna atıf') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_19.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_19.json) orada. K=19. Aday türü: mülga kanuna atıf (hedef kanun bütünüyle mülga; metinleri corpus/mulga/<no>.txt içinde önceden indirildi). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_20.json",
+     "cikti": "cikti_20.json",
+     "alt_ajan": "sa-4-03e1680f",
+     "oturum": "20261211_015139_47c1e3",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:39",
+     "bitti": "2026-12-11 02:08:10",
+     "api_cagrisi": 57,
+     "cikti_token": 148015,
+     "gorev": "results/dogrulama/girdi_20.json içindeki 46 aday atıfı (tür: 'hedef madde yok') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_20.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_20.json) orada. K=20. Aday türü: hedef madde yok (atıf yapılan madde hedef kanun metninde bulunamadı; ayrıştırma hatası, yanlış hedef ve kısmen yürürlükteki eski kanunlar tipik sahte nedenleridir). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_21.json",
+     "cikti": "cikti_21.json",
+     "alt_ajan": "sa-5-9a638c93",
+     "oturum": "20261211_015139_ac3c7f",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:40",
+     "bitti": "2026-12-11 02:06:49",
+     "api_cagrisi": 73,
+     "cikti_token": 134947,
+     "gorev": "results/dogrulama/girdi_21.json içindeki 46 aday atıfı (tür: 'hedef madde yok') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_21.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_21.json) orada. K=21. Aday türü: hedef madde yok (atıf yapılan madde hedef kanun metninde bulunamadı; ayrıştırma hatası, yanlış hedef ve kısmen yürürlükteki eski kanunlar tipik sahte nedenleridir). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_22.json",
+     "cikti": "cikti_22.json",
+     "alt_ajan": "sa-6-19c686d0",
+     "oturum": "20261211_015140_5bea17",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:40",
+     "bitti": "2026-12-11 02:05:08",
+     "api_cagrisi": 58,
+     "cikti_token": 118742,
+     "gorev": "results/dogrulama/girdi_22.json içindeki 46 aday atıfı (tür: 'hedef madde yok') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_22.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_22.json) orada. K=22. Aday türü: hedef madde yok (atıf yapılan madde hedef kanun metninde bulunamadı; ayrıştırma hatası, yanlış hedef ve kısmen yürürlükteki eski kanunlar tipik sahte nedenleridir). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_23.json",
+     "cikti": "cikti_23.json",
+     "alt_ajan": "sa-7-61815b79",
+     "oturum": "20261211_015140_e55e7d",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:41",
+     "bitti": "2026-12-11 02:14:39",
+     "api_cagrisi": 84,
+     "cikti_token": 192935,
+     "gorev": "results/dogrulama/girdi_23.json içindeki 45 aday atıfı (tür: 'hedef madde yok') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_23.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_23.json) orada. K=23. Aday türü: hedef madde yok (atıf yapılan madde hedef kanun metninde bulunamadı; ayrıştırma hatası, yanlış hedef ve kısmen yürürlükteki eski kanunlar tipik sahte nedenleridir). Commit/push yok; başka dosyaya dokunma."
+    },
+    {
+     "girdi": "girdi_24.json",
+     "cikti": "cikti_24.json",
+     "alt_ajan": "sa-8-ed598b48",
+     "oturum": "20261211_015141_5a8955",
+     "model": "claude-sonnet-5-5",
+     "saglayici": "anthropic",
+     "akil_yurutme": "ultra",
+     "basladi": "2026-12-11 01:51:41",
+     "bitti": "2026-12-11 02:09:33",
+     "api_cagrisi": 72,
+     "cikti_token": 156290,
+     "gorev": "results/dogrulama/girdi_24.json içindeki 45 aday atıfı (tür: 'hedef madde yok') TALIMAT.md'ye göre DOĞRULA ve results/dogrulama/cikti_24.json dosyasına yaz.",
+     "baglam": "Proje: ~/Developer/mevzuat-lean. İLK İŞ: results/dogrulama/TALIMAT.md dosyasını tamamen oku ve harfiyen uygula; veri, karar sınıfları, sahte pozitif kalıpları, çıktı biçimi ve zorunlu alıntı kontrolü (python3 scripts/kanit_kontrol.py results/dogrulama/cikti_24.json) orada. K=24. Aday türü: hedef madde yok (atıf yapılan madde hedef kanun metninde bulunamadı; ayrıştırma hatası, yanlış hedef ve kısmen yürürlükteki eski kanunlar tipik sahte nedenleridir). Commit/push yok; başka dosyaya dokunma."
+    }
+   ]
+  }
+ ],
+ "ana_oturum_okumalari": [
+  {
+   "cikti": "cikti_25.json",
+   "kimlik": "1141-1143",
+   "kayit": 3,
+   "okuyan": "ana oturum (Hermes Agent, claude-sonnet-5-5)",
+   "yazan_mesajlar": [
+    14295
+   ],
+   "yazildi": [
+    "2026-12-11 02:09:45"
+   ],
+   "ilk_commit": "3345f08",
+   "ilk_commit_zamani": "2026-12-11 02:10:00"
+  },
+  {
+   "cikti": "cikti_26.json",
+   "kimlik": "1144-1150",
+   "kayit": 7,
+   "okuyan": "ana oturum (Hermes Agent, claude-sonnet-5-5)",
+   "yazan_mesajlar": [
+    15027
+   ],
+   "yazildi": [
+    "2026-12-11 03:01:28"
+   ],
+   "ilk_commit": "9907fb4",
+   "ilk_commit_zamani": "2026-12-11 03:05:37"
+  },
+  {
+   "cikti": "cikti_27.json",
+   "kimlik": "1151-1154",
+   "kayit": 4,
+   "okuyan": "ana oturum (Hermes Agent, claude-sonnet-5-5)",
+   "yazan_mesajlar": [
+    15329
+   ],
+   "yazildi": [
+    "2026-12-11 05:17:28"
+   ],
+   "ilk_commit": "f1a4778",
+   "ilk_commit_zamani": "2026-12-11 05:21:44"
+  },
+  {
+   "cikti": "cikti_28.json",
+   "kimlik": "1155-1169",
+   "kayit": 15,
+   "okuyan": "ana oturum (Hermes Agent, claude-sonnet-5-5)",
+   "yazan_mesajlar": [
+    15511,
+    15571
+   ],
+   "yazildi": [
+    "2026-12-11 12:04:52",
+    "2026-12-11 12:10:32"
+   ],
+   "ilk_commit": "5d19663",
+   "ilk_commit_zamani": "2026-12-11 12:25:16"
+  },
+  {
+   "cikti": "cikti_29.json",
+   "kimlik": "1170-1193",
+   "kayit": 24,
+   "okuyan": "ana oturum (Hermes Agent, claude-sonnet-5-5)",
+   "yazan_mesajlar": [
+    15709
+   ],
+   "yazildi": [
+    "2026-12-11 12:30:14"
+   ],
+   "ilk_commit": "f204b76",
+   "ilk_commit_zamani": "2026-12-11 12:32:37"
+  }
+ ],
+ "legaluga_cagrilari": {
+  "aciklama": "Hermes ana oturumu ve 26 alt ajanının Legaluga MCP sunucusuna yaptığı çağrılar (oturum veritabanından, tekilleştirilmiş: aynı zaman damgası, araç ve argüman bir sayılır; oturum kaydında yinelenen satırlar vardı). Claude Code oturum dosyalarında Legaluga çağrısı yoktur (taranan dosya: 1 ana oturum, 19 alt ajan). Codex pilot oturumlarına bakılmadı. Çağrılar mevzuat ve Anayasa Mahkemesi kararı arama ve alma çağrılarıdır; bulguların ana veri kaynağı mevzuat.gov.tr sitesidir.",
+  "tekil_cagri": 17,
+  "ham_kayit": 20,
+  "araca_gore": {
+   "mevzuat_ara": 9,
+   "mevzuat_madde_getir": 3,
+   "anayasa_ara": 3,
+   "anayasa_getir": 2
+  },
+  "oturuma_gore": {
+   "ana oturum": 9,
+   "alt ajan": 8
+  },
+  "kayitlar": [
+   {
+    "zaman": "2026-12-10 22:29:09",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "Adli Sicil",
+     "mevzuat_turu": "YONETMELIK",
+     "limit": 5
+    },
+    "oturum": "ana oturum"
+   },
+   {
+    "zaman": "2026-12-10 22:29:09",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "Ceza İnfaz Kurumları",
+     "mevzuat_turu": "YONETMELIK",
+     "limit": 5
+    },
+    "oturum": "ana oturum"
+   },
+   {
+    "zaman": "2026-12-10 22:30:40",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "Adli Kolluk Yönetmeliği",
+     "mevzuat_turu": "TUMU",
+     "limit": 5
+    },
+    "oturum": "ana oturum"
+   },
+   {
+    "zaman": "2026-12-10 22:30:40",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği",
+     "mevzuat_turu": "TUMU",
+     "limit": 5
+    },
+    "oturum": "ana oturum"
+   },
+   {
+    "zaman": "2026-12-11 01:16:37",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "6385",
+     "mevzuat_turu": "TUMU",
+     "limit": 5
+    },
+    "oturum": "alt ajan"
+   },
+   {
+    "zaman": "2026-12-11 01:16:37",
+    "arac": "mevzuat_madde_getir",
+    "arguman": {
+     "kanun_no": "687",
+     "madde_no": 10,
+     "mevzuat_turu": "KHK"
+    },
+    "oturum": "alt ajan"
+   },
+   {
+    "zaman": "2026-12-11 01:17:26",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "217",
+     "mevzuat_turu": "MULGA",
+     "limit": 10
+    },
+    "oturum": "alt ajan"
+   },
+   {
+    "zaman": "2026-12-11 01:17:26",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "Devlet Personel Başkanlığı Kuruluş ve Görevleri Hakkında",
+     "mevzuat_turu": "TUMU",
+     "limit": 10
+    },
+    "oturum": "alt ajan"
+   },
+   {
+    "zaman": "2026-12-11 01:26:32",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "7163",
+     "limit": 10,
+     "mevzuat_turu": "TUMU"
+    },
+    "oturum": "alt ajan"
+   },
+   {
+    "zaman": "2026-12-11 01:26:32",
+    "arac": "mevzuat_ara",
+    "arguman": {
+     "ifade": "4954",
+     "limit": 10,
+     "mevzuat_turu": "TUMU"
+    },
+    "oturum": "alt ajan"
+   },
+   {
+    "zaman": "2026-12-11 02:05:02",
+    "arac": "mevzuat_madde_getir",
+    "arguman": {
+     "kanun_no": "4389",
+     "madde_no": 22,
+     "mevzuat_turu": "MULGA",
+     "tertip": "5"
+    },
+    "oturum": "alt ajan"
+   },
+   {
+    "zaman": "2026-12-11 02:05:02",
+    "arac": "mevzuat_madde_getir",
+    "arguman": {
+     "kanun_no": "3984",
+     "madde_no": 31,
+     "mevzuat_turu": "MULGA",
+     "tertip": "5"
+    },
+    "oturum": "alt ajan"
+   },
+   {
+    "zaman": "2026-12-11 15:06:00",
+    "arac": "anayasa_ara",
+    "arguman": {
+     "arama": "Biyogüvenlik 703 sayılı Kanun Hükmünde Kararname 206 yürürlükten kaldırma",
+     "karar_tipi": "NormDenetimi",
+     "tarih_baslangic": "2023-12-01",
+     "tarih_bitis": "2023-12-31",
+     "sayfa_boyutu": 10
+    },
+    "oturum": "ana oturum"
+   },
+   {
+    "zaman": "2026-12-11 15:06:12",
+    "arac": "anayasa_ara",
+    "arguman": {
+     "arama": "2021/125 2023/213",
+     "karar_tipi": "NormDenetimi",
+     "eslesme": "tum_sozcukler",
+     "tarih_baslangic": "2023-12-01",
+     "tarih_bitis": "2023-12-31",
+     "sayfa_boyutu": 10
+    },
+    "oturum": "ana oturum"
+   },
+   {
+    "zaman": "2026-12-11 15:06:23",
+    "arac": "anayasa_getir",
+    "arguman": {
+     "karar_id": "83177347-e32a-8c81-afba-7807da1c0937",
+     "karar_tipi": "NormDenetimi"
+    },
+    "oturum": "ana oturum"
+   },
+   {
+    "zaman": "2026-12-11 15:16:06",
+    "arac": "anayasa_ara",
+    "arguman": {
+     "arama": "703 sayılı Kanun Hükmünde Kararname yürürlükten kaldırılması iptal",
+     "karar_tipi": "NormDenetimi",
+     "sayfa_boyutu": 40,
+     "eslesme": "tum_sozcukler"
+    },
+    "oturum": "ana oturum"
+   },
+   {
+    "zaman": "2026-12-11 15:16:19",
+    "arac": "anayasa_getir",
+    "arguman": {
+     "karar_id": "4bc65a47-2e25-9bd9-b96a-ef0f5323b065",
+     "karar_tipi": "NormDenetimi"
+    },
+    "oturum": "ana oturum"
+   }
+  ]
+ }
+}

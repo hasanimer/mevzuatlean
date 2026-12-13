@@ -1,0 +1,603 @@
+{
+ "aciklama": "scripts/aym_iptal_denetimi.py betiğinin işaretlediği kayıtların hedef kanun metninden okunması. Soru: hedef maddenin (ya da kanunun) yürürlükten kaldırılması Anayasa Mahkemesince iptal edilmiş mi? Birinci okuma: iki alt ajan (Claude Haiku 5.5, Claude Code), 47 kayıt. İkinci okuma: birinci okumanın sonucunu görmeyen bir alt ajan (Claude Sonnet 5.5), 20 kayıt. Okumalar dil modeli okumasıdır; yazar tarafından sistematik okunmadı. Bu dosya karar değiştirmez; results/dogrulanan.json ve results/bulgular.json aynı kalır.",
+ "ozet": {
+  "okunan": 47,
+  "karar": {
+   "kapsam_disi": 46,
+   "belirsiz": 1
+  },
+  "ikinci_okuma": 20,
+  "uyusmayan": [
+   {
+    "kume": "hat_oncesi",
+    "id": 28,
+    "birinci": "belirsiz",
+    "ikinci": "iptal_kapsaminda"
+   }
+  ]
+ },
+ "kacan_kalip": {
+  "neden": "Aday 116 reddedilen kümededir; betik yalnız kabul ve hat öncesi kayıtları tarar, 116'yı regresyonda sınar: hedef 7163 külliyatta yok (corpus/7163.txt ve corpus/mulga/7163.txt yok) olduğundan A ve B çalışmaz, C ise KHK 703 m. 125'in iptalini 'kaldırılması iptal' ya da '7163' yakınında değil, madde satırındaki '[1]' işaretine bağlı sonda duran 'Bu maddede yapılan düzenleme; ... Kararı ile iptal edilmiştir' dipnotunda (703.txt:2803) taşıdığından, 'iptal edilm' çevresindeki 300 karakterde 7163 geçmez (7163 satır 862'de, 1900+ satır uzakta).",
+  "onerilen_desen": "Kaldıran metinde işaretten dipnota izleme: r'(?:MADDE|Madde)\\s+(\\d+)\\s*-\\s*[^\\[]{0,400}?\\b{HEDEF}\\s+sayılı[^\\[]{0,400}?yürürlükten\\s+kaldırılmıştır\\.\\s*\\[(\\d+)\\]' ile işareti yakala, sonra r'\\[\\2\\]\\s+Bu\\s+(?:madde|bent|fıkra)\\w*\\s+yapılan\\s+düzenleme[^\\[]{0,250}?iptal\\s+edilmiştir' dipnotunu ara (kısa biçim: r'yürürlükten kaldırılmıştır\\.\\s*\\[(\\d+)\\]' + r'\\[\\1\\]\\s+Bu maddede yapılan düzenleme[^\\[]*iptal edilmiştir'); sinyal D olarak eklenir.",
+  "iptal_edilen_kaldirmalar": [
+   {
+    "kanun": "7163 (Türkiye ve Orta-Doğu Amme İdaresi Enstitüsü Teşkilat Kanunu)",
+    "alinti": "MADDE 125- 25/6/1958 tarihli ve 7163 sayılı Türkiye ve Orta-Doğu Amme İdaresi Enstitüsü Teşkilat Kanunu yürürlükten kaldırılmıştır. [1]  ||  [1] Bu maddede yapılan düzenleme; 5/6/2024 tarihli ve 32567 sayılı Resmî Gazete’de yayımlanan Anayasa Mahkemesi’nin 7/12/2023 tarihli ve E.:2021/125, K.:2023/213 sayılı Kararı ile iptal edilmiştir.",
+    "dosya_satir": "corpus/khk/703.txt:861-864 ve 2803-2806"
+   }
+  ],
+  "kabulde_hedef_olanlar": []
+ },
+ "kayitlar": [
+  {
+   "kume": "hat_oncesi",
+   "id": 9,
+   "hedef": "765 m. 243",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "m.243 değişik, mülga değil; mevcut iptal cümleleri (satır 9465, 10793, 19027) başka madde ve ibarelere ait.",
+   "alinti": "Madde 243 – (Değişik: 5/1/1961 - 235/2 md.)",
+   "dosya_satir": "corpus/mulga/765.txt:15772",
+   "gerekce": "Hedef madde yürürlükte; kaldırılmasına ait iptal yok. Kaydın 765/1 ile eşleşmesi dipnot okumasından değil, pencere eşleşmesinden kaynaklanıyor.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 243 'tüm metni 5252 sayılı Kanunla yürürlükten kaldırılan' bölümde (başlık satır 11201); B penceresi 'iptal edilmiş olan pulları' sözcük rastlantısıdır, mulga_eden '765/1' hatalı.",
+    "dosya_satir": "corpus/mulga/765.txt:15772"
+   }
+  },
+  {
+   "kume": "hat_oncesi",
+   "id": 12,
+   "hedef": "5549 m. 19",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Aynı kayıt 573 ile: dipnot [1] (satır 880) başka bir bende ait; m.19 değil.",
+   "alinti": "MADDE 19 –(Mülga: 2/7/2018-KHK-703/15 ... ibaresi iptal edilmiştir.",
+   "dosya_satir": "corpus/5549.txt:441 ve :880",
+   "gerekce": "m.19 mülga KHK-703/15'e bağlı; bu KHK'nın iptali yok.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "Kayıt 573 ile aynı hedef; kaldırma iptal edilmemiş.",
+    "dosya_satir": "corpus/5549.txt:441"
+   }
+  },
+  {
+   "kume": "hat_oncesi",
+   "id": 21,
+   "hedef": "6102 m. 341",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Aynı kayıt 587 ile: m.341'in kaldırılması iptal edilmemiş; dipnot [13] ve diğerleri başka ibareler.",
+   "alinti": "MADDE 341- (Mülga: 26/6/2012-6335/43 md.)",
+   "dosya_satir": "corpus/6102.txt:5943",
+   "gerekce": "Dipnot imi yok; 6335/43'e ait iptal bulunmuyor.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 341 6335/43 ile mülga; 6335 ile 'iptal' birlikte geçen dipnot yok.",
+    "dosya_satir": "corpus/6102.txt:5943"
+   }
+  },
+  {
+   "kume": "hat_oncesi",
+   "id": 25,
+   "hedef": "657 m. 123",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Aynı kayıt 598 ile: m.123'ün kaldırılması iptal edilmemiş.",
+   "alinti": "123 – (Mülga: 13/2/2011 - 6111/117 md.)",
+   "dosya_satir": "corpus/657.txt:4300",
+   "gerekce": "Başlıkta dipnot yok; iptal cümleleri başka ibarelere ait.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 123 6111/117 ile mülga, satırda iptal notu yok; [113] satır 2414'teki m. 48 içindir.",
+    "dosya_satir": "corpus/657.txt:4299"
+   }
+  },
+  {
+   "kume": "hat_oncesi",
+   "id": 28,
+   "hedef": "1136 m. 31",
+   "karar": "belirsiz",
+   "iptal_edilen": "Belirsiz: dipnot [13] (satır 6160-6163) '5558 sayılı Kanunun 1 inci maddesiyle düzenlenen bu hüküm' iptal ediyor; bu not satır 782'de m.28'e bağlı.",
+   "alinti": "Madde 31 – (Yeniden düzenleme : 2/5/2001 - 4667/20 md.; Mülga: 28/11/2006-5558/1 md.) 13",
+   "dosya_satir": "corpus/1136.txt:804 ve :6160-6163 ve :782",
+   "gerekce": "m.31 mülga notunda köşeli parantezli dipnot yok, yalnız çıplak '13' var; [13] satır 782'de m.28'e bağlı. 'Bu hüküm' hangi maddeye ait, metinden kesin çıkmıyor.",
+   "ikinci_okuma": {
+    "karar": "iptal_kapsaminda",
+    "gerekce": "Madde 31'in Mülga: 5558/1 notunun hemen yanında dipnot işareti '13' (m. 28'de '[13]') var ve [13], 5558/1 ile düzenlenen hükmün AYM ile iptal edildiğini söylüyor; dipnot 'kaldırılması' sözcüğünü kullanmıyor, bu yüzden yazarca teyit edilmeli.",
+    "dosya_satir": "corpus/1136.txt:804"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 2,
+   "hedef": "4628 m. 11",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dipnot [11] (satır 2326-2328): 'bu fıkraların yürürlükten kaldırılması' iptal; fıkralar m.5'e ait (KHK/703/168), m.11'e değil.",
+   "alinti": "Madde 11 – (Mülga: 14/3/2013-6446/30 md.)",
+   "dosya_satir": "corpus/4628.txt:1062 ve :2326-2328",
+   "gerekce": "İptal m.5'in fıkralarını kapsıyor (dipnot imi satır 165). m.11'in 6446/30 ile kaldırılmasına ilişkin iptal yok.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "Hedef m. 11 6446/30 ile kaldırılmış, madde satırında dipnot işareti yok; iptal dipnotu [11] m. 5'in fıkralarına bağlı (dosya satır 165).",
+    "dosya_satir": "corpus/4628.txt:1062"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 29,
+   "hedef": "5434 m. 104",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); hedef Madde 104'ün kaldırılmasını iptal etmez.",
+   "alinti": "(Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:1141",
+   "gerekce": "Madde 104 satır 1141'de 5510/106 ile mülga; dosyada bu kaldırılmayı iptal eden cümle yok. Pencerede geçen 'iptal' sözcükleri Geçici 210 metnindeki genel 'iptal edilmiş olanlar' ifadesi ve Geçici 211 notudur.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "Dosyada tek 'Madde 104' Geçici Madde 104'tür (satır 2676 'Geçici'); 5510/106 ile mülga, satırda iptal notu yok.",
+    "dosya_satir": "corpus/5434.txt:2677"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 36,
+   "hedef": "657 m. 226",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "m.226'nın (Mülga: 13/2/2011-6111/117) kaldırılması iptal edilmemiş; iptal cümleleri (örn. dipnot [113]) başka ibarelere ait.",
+   "alinti": "226 – (Mülga: 13/2/2011 - 6111/117 md.)",
+   "dosya_satir": "corpus/657.txt:6884",
+   "gerekce": "m.226 başlığında dipnot imi yok. Dipnot [113] (satır 17843-17848) 'milli savunmaya karşı suçlar…' ibaresini iptal eder."
+  },
+  {
+   "kume": "tarama",
+   "id": 37,
+   "hedef": "4733 m. 5",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "m.5'in mülga notu (KHK-696/82, 7079/77) için AYM iptali yok; dipnot [29] (satır 1612) 'iadesi ile' ibaresini iptal ediyor.",
+   "alinti": "Madde 5 - (Mülga: 20/11/2017-KHK-696/82 md.; Aynen kabul: 1/2/2018-7079/77 md.)",
+   "dosya_satir": "corpus/4733.txt:165 ve :1378-1392, :1612",
+   "gerekce": "m.5 dipnot [6] (satır 1378-1392) KHK-696/82 değişikliklerini anlatır, iptal içermez. Satır 1612 başka bir fıkraya ait.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 5 696/82 ve 7079/77 ile mülga, satırda iptal notu yok; dosyadaki iptaller başka madde ve ibareler içindir.",
+    "dosya_satir": "corpus/4733.txt:165"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 48,
+   "hedef": "2954 m. 31",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dipnot [12] (satır 925, 1969-1970): 'bu bendin yürürlükten kaldırılması' iptal edilmiş; bend (i) m.50 içinde, m.31 değil.",
+   "alinti": "31 – (Mülga:2/7/2018-KHK-703/95 md.)",
+   "dosya_satir": "corpus/2954.txt:625 ve :1969-1970",
+   "gerekce": "İptal, aynı KHK-703/95 ile mülga edilen m.50 bendinin kaldırılmasına ait. m.31'in kaldırılması iptal edilmemiş.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "Hedef m. 31 satırında dipnot yok; iptal edilenler m. 47, Geçici m. 14 ve m. 50'nin bir bendidir, m. 31 değil.",
+    "dosya_satir": "corpus/2954.txt:624"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 253,
+   "hedef": "1219 m. 33",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 28 birinci fıkrasındaki “…milli savunmaya karşı suçlar…” ibaresinin iptali (dipnot [10], satır 3801-3802); Madde 33'ün kaldırılmasıyla ilgisi yok.",
+   "alinti": "33 – (Mülga: 11/12/2010-6088/2 md.)",
+   "dosya_satir": "corpus/1219.txt:546",
+   "gerekce": "Madde 33, 6088/2 ile mülga; pencerede geçen iptal Madde 28'deki bir ibareye ait (işaret satır 461). Hedef maddenin kaldırılmasını iptal eden cümle yok.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 33 6088/2 ile mülga; iptal dipnotu m. 28'e bağlı (satır 461).",
+    "dosya_satir": "corpus/1219.txt:545"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 254,
+   "hedef": "1219 m. 37",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 28 birinci fıkrasındaki “…milli savunmaya karşı suçlar…” ibaresinin iptali (dipnot [10], satır 3801-3802); Madde 37'nin kaldırılmasıyla ilgisi yok.",
+   "alinti": "37 – (Mülga: 11/12/2010-6088/2 md.)",
+   "dosya_satir": "corpus/1219.txt:579",
+   "gerekce": "Madde 37, 6088/2 ile mülga; pencerede geçen iptal Madde 28'deki bir ibareye ait. Hedef maddenin kaldırılmasını iptal eden cümle yok."
+  },
+  {
+   "kume": "tarama",
+   "id": 255,
+   "hedef": "1219 m. 49",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 45 birinci fıkrasındaki “…milli savunmaya karşı suçlar…” ibaresinin iptali (dipnot [13], satır 3827-3828); Madde 49'un kaldırılmasıyla ilgisi yok.",
+   "alinti": "49 –     (Mülga:2/1/2014-6514/26 md.)",
+   "dosya_satir": "corpus/1219.txt:731",
+   "gerekce": "Madde 49, 6514/26 ile mülga; pencerede geçen iptal Madde 45'teki bir ibareye ait (işaret satır 657). Hedef maddenin kaldırılmasını iptal eden cümle yok."
+  },
+  {
+   "kume": "tarama",
+   "id": 256,
+   "hedef": "1219 m. 53",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 45 birinci fıkrasındaki “…milli savunmaya karşı suçlar…” ibaresinin iptali (dipnot [13], satır 3827-3828); Madde 53'ün kaldırılmasıyla ilgisi yok.",
+   "alinti": "Madde 53 – (Mülga:2/1/2014-6514/26\nmd.)",
+   "dosya_satir": "corpus/1219.txt:768-769",
+   "gerekce": "Madde 53, 6514/26 ile mülga; pencerede geçen iptal Madde 45'teki bir ibareye ait. Hedef maddenin kaldırılmasını iptal eden cümle yok."
+  },
+  {
+   "kume": "tarama",
+   "id": 350,
+   "hedef": "2954 m. 6",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dipnot [12] (satır 1969-1970) m.50(i) bendinin kaldırılmasını iptal ediyor; m.6 ile ilgisi yok.",
+   "alinti": "Madde 6 – (Mülga:4/12/1984 - 3093/7 md.)",
+   "dosya_satir": "corpus/2954.txt:1392 ve :1969-1970",
+   "gerekce": "m.6'nın mülga notu 3093/7'ye bağlı; iptal cümlesi 3984/36 ile ilgili değil ve m.6'ya bağlı dipnot yok.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 6 1994 tarihli 3984/36 ile mülga ve dipnot [1] yalnız bunu açıklıyor; AYM dipnotları başka maddeler için.",
+    "dosya_satir": "corpus/2954.txt:229"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 360,
+   "hedef": "298 m. 84",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 51/A ya da yakın bir maddeye ait dipnot [20]'deki “2 nci fıkranın (d) bendi dışında” ibaresinin iptali (satır 6825); Madde 84'ün kaldırılmasıyla ilgisi yok.",
+   "alinti": "Madde 84 – (Mülga: 8/4/2010-5980/32 md.)",
+   "dosya_satir": "corpus/298.txt:2586",
+   "gerekce": "Madde 84, 5980/32 ile mülga (satır 2586). Dosyada bu kaldırmayı iptal eden cümle yok; pencerede geçen iptal dipnot [20]'ye aittir ve Madde 84'e bağlı değildir.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 84 5980/32 ile mülga; iptal dipnotları başka maddeler için.",
+    "dosya_satir": "corpus/298.txt:2586"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 363,
+   "hedef": "298 m. 84",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 51/A ya da yakın bir maddeye ait dipnot [20]'deki “2 nci fıkranın (d) bendi dışında” ibaresinin iptali (satır 6825); Madde 84'ün kaldırılmasıyla ilgisi yok.",
+   "alinti": "Madde 84 – (Mülga: 8/4/2010-5980/32 md.)",
+   "dosya_satir": "corpus/298.txt:2586",
+   "gerekce": "Madde 84, 5980/32 ile mülga (satır 2586). Dosyada bu kaldırmayı iptal eden cümle yok; pencerede geçen iptal dipnot [20]'ye aittir ve Madde 84'e bağlı değildir."
+  },
+  {
+   "kume": "tarama",
+   "id": 474,
+   "hedef": "4046 m. 4",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dipnot [6] (satır 2594-2597): 666 sayılı KHK ile yapılan bir fıkra düzenlemesinin 2012/205 kararıyla iptali; m.4 değil (dipnot imi satır 286, m.6 bloğu).",
+   "alinti": "Madde 4 – (Mülga: 2/7/2018-KHK-703/85 md.)",
+   "dosya_satir": "corpus/4046.txt:249 ve :2594-2597",
+   "gerekce": "m.4'ün mülga notu dipnotsuz. Dipnot [7] KHK-703/85'in m.6 fıkrasını değiştirdiğini anlatır, m.4'ün kaldırılmasını değil.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 4 703/85 ile mülga ve satırda iptal notu yok; [6] m. 6 altıncı fıkra içindir (satır 286).",
+    "dosya_satir": "corpus/4046.txt:249"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 477,
+   "hedef": "4046 m. 4",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Aynı: dipnot [6] (satır 2594-2597) m.4 ile ilgili değil; iptal, 666 KHK'nın fıkra düzenlemesine ait.",
+   "alinti": "Madde 4 – (Mülga: 2/7/2018-KHK-703/85 md.)",
+   "dosya_satir": "corpus/4046.txt:249 ve :2594-2597",
+   "gerekce": "m.4 mülga notu dipnotsuz; iptal cümlesi m.4 'e bağlı değil.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "Kayıt 474 ile aynı hedef madde; hedefin kaldırılması iptal edilmemiş.",
+    "dosya_satir": "corpus/4046.txt:249"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 481,
+   "hedef": "4059 m. 2",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dipnot [15] ve [16] (satır 770-783): 'bu maddenin yürürlükten kaldırılması' iptali Geçici Madde 12 ve 14'e ait, m.2'ye değil.",
+   "alinti": "Madde 2 – (Mülga: 2/7/2018-KHK-703/16 md.)",
+   "dosya_satir": "corpus/4059.txt:142 ve :770-783",
+   "gerekce": "m.2 mülga notu dipnotsuz. İptal, 703/16 ile mülga edilen Geçici Madde 12 ve 14'ün kaldırılmasını konu alıyor (satır 312, 324).",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 2 satırında dipnot işareti yok; [15] Geçici m. 12'ye, [16] Geçici m. 14'e bağlı (satır 312, 324).",
+    "dosya_satir": "corpus/4059.txt:142"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 509,
+   "hedef": "442 m. 24",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 7 metnindeki genel “Sadece muhtar seçimi iptal edilmişse” ifadesi (satır 1958); AYM iptali değil, Madde 24 ile ilgisiz.",
+   "alinti": "24 – (Mülga: 18/7/1963 - 286/3 md.)",
+   "dosya_satir": "corpus/442.txt:668",
+   "gerekce": "Madde 24, 286/3 ile mülga (satır 668). Pencerenin 'iptal' sözcüğü seçim iptali hakkında Madde 7 metninde geçen genel bir hükümdür; kaldırılmayı iptal eden AYM cümlesi yok."
+  },
+  {
+   "kume": "tarama",
+   "id": 514,
+   "hedef": "4634 m. 8",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dipnot [4] (satır 966-969): 'suretlerini alabilir' ve 'teknolojik imkân' ibareleri iptal; anchor satır 215, m.8'e ait değil.",
+   "alinti": "Madde 8 – (Mülga: 20/11/2017-KHK-696/74 md.; Aynen kabul: 1/2/2018-7079/69 md.)",
+   "dosya_satir": "corpus/4634.txt:363 ve :966-969",
+   "gerekce": "m.8 mülga notunda dipnot yok. İptal ibareleri başka bir maddeye ait; m.8'in kaldırılmasıyla ilgili değil.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "Hedef m. 8 (Şeker Kurulu) 696/74'le mülga; iptal edilen 'Geçici Madde 8' ayrı bir hükümdür (satır 548).",
+    "dosya_satir": "corpus/4634.txt:363"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 547,
+   "hedef": "5434 m. 55",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 55'in kaldırılmasını iptal etmez.",
+   "alinti": "Madde 55  –  (Mülga:\n31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:658-659",
+   "gerekce": "Madde 55 satır 658-659'da 5510/106 ile mülga; kaldırılmayı iptal eden cümle dosyada yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 549,
+   "hedef": "5434 m. 102",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 102'nin kaldırılmasını iptal etmez.",
+   "alinti": "(Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:1109",
+   "gerekce": "Madde 102 satır 1109'da 5510/106 ile mülga; kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 573,
+   "hedef": "5549 m. 19",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Hedef m.19 KHK-703/15 ile mülga; dipnot [1] (satır 880) yükümlü tanımının (d) bendindeki 'serbest avukatlar' ibaresini iptal ediyor, m.19'u değil.",
+   "alinti": "MADDE 19 –(Mülga: 2/7/2018-KHK-703/15 ... olmak üzere serbest avukatlar…” ibaresi iptal edilmiştir.",
+   "dosya_satir": "corpus/5549.txt:441 ve :880",
+   "gerekce": "Mülga notu KHK-703/15'e bağlı ve bu KHK'nın iptali yok. Dipnot [1] başka bir bentteki ibareye ait.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 19 703/15 ile mülga, satırda iptal notu yok; dosyadaki iptal dipnotları [1] (m. 2) ve [14] (m. 24) başka maddeler için.",
+    "dosya_satir": "corpus/5549.txt:441"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 574,
+   "hedef": "5549 m. 20",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Hedef m.20'yi kaldıran hükmün ya da m.20'nin kendisinin iptali yok; iptal cümlesi m.2(d) ibaresine ait.",
+   "alinti": "MADDE 20 – (Mülga: 2/7/2018-KHK-703/15 md.)",
+   "dosya_satir": "corpus/5549.txt:479 ve :880",
+   "gerekce": "m.20 mülga notu dipnotsuz; m.20'ye bağlı iptal cümlesi bulunmuyor.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "m. 20 703/15 ile mülga, satırda iptal notu yok; dosyadaki iptal dipnotları [1] (m. 2) ve [14] (m. 24) başka maddeler için.",
+    "dosya_satir": "corpus/5549.txt:479"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 584,
+   "hedef": "6085 m. 79",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dipnot [5] (satır 2989-2991): 'bu fıkranın yürürlükten kaldırılması' iptali m.18(2)'ye ait (KHK/703/139); m.79 'un kaldırılması değil.",
+   "alinti": "MADDE 79 – (1) (İptal: Anayasa Mahkemesi’nin 28/2/2013 tarihli ve E.: 2011/21 K.: 2013/36 sayılı Kararı ile.)",
+   "dosya_satir": "corpus/6085.txt:2360 ve :670, :2989-2991",
+   "gerekce": "m.79 AYM tarafından iptal edilmiş ama yürürlükten kaldırılmış değil; sorulan kaldırılmanın iptali değil. Dipnot [5] m.18(2)'ye bağlı.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "Hedef m. 79'u kaldıran şey AYM'nin kendi iptalidir; 'kaldırılmasının iptali' dipnotu m. 18/2 (satır 670) içindir.",
+    "dosya_satir": "corpus/6085.txt:2360"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 587,
+   "hedef": "6102 m. 341",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "m.341'in kaldırılması iptal edilmemiş; dipnot [13] (satır 519, 27223-27225) 'disiplin işleri' ibaresini iptal ediyor.",
+   "alinti": "MADDE 341- (Mülga: 26/6/2012-6335/43 md.)",
+   "dosya_satir": "corpus/6102.txt:5943",
+   "gerekce": "m.341'in gövdesinde dipnot imi yok. Ona bağlı bir iptal cümlesi bulunmuyor; 6335/43'ün iptali de yok."
+  },
+  {
+   "kume": "tarama",
+   "id": 598,
+   "hedef": "657 m. 123",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "m.123'ün kaldırılması iptal edilmemiş; iptal cümleleri başka ibarelere ait.",
+   "alinti": "123 – (Mülga: 13/2/2011 - 6111/117 md.)",
+   "dosya_satir": "corpus/657.txt:4300",
+   "gerekce": "m.123 başlığında dipnot imi yok; 6111/117 notuna bağlı bir iptal cümlesi bulunmuyor."
+  },
+  {
+   "kume": "tarama",
+   "id": 1079,
+   "hedef": "5434 m. 32",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 32'nin kaldırılmasını iptal etmez.",
+   "alinti": "31 ilâ     34  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:188",
+   "gerekce": "Madde 32, 31-34 grubunun mülga notu kapsamında (satır 188, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1084,
+   "hedef": "5434 m. 32",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 32'nin kaldırılmasını iptal etmez.",
+   "alinti": "31 ilâ     34  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:188",
+   "gerekce": "Madde 32, 31-34 grubunun mülga notu kapsamında (satır 188, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1085,
+   "hedef": "5434 m. 36",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 36'nın kaldırılmasını iptal etmez.",
+   "alinti": "35 ilâ     38  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:201",
+   "gerekce": "Madde 36, 35-38 grubunun mülga notu kapsamında (satır 201, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1086,
+   "hedef": "5434 m. 32",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 32'nin kaldırılmasını iptal etmez.",
+   "alinti": "31 ilâ     34  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:188",
+   "gerekce": "Madde 32, 31-34 grubunun mülga notu kapsamında (satır 188, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1087,
+   "hedef": "5434 m. 67",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 67'nin kaldırılmasını iptal etmez.",
+   "alinti": "Madde 66 – 67 –\n(Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:826-827",
+   "gerekce": "Madde 67, 66-67 grubunun mülga notu kapsamında (satır 826-827, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1088,
+   "hedef": "5434 m. 32",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 32'nin kaldırılmasını iptal etmez.",
+   "alinti": "31 ilâ     34  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:188",
+   "gerekce": "Madde 32, 31-34 grubunun mülga notu kapsamında (satır 188, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1089,
+   "hedef": "5434 m. 68",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 68'in kaldırılmasını iptal etmez.",
+   "alinti": "(Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:838",
+   "gerekce": "Madde 68, 68-71 grubunun mülga notu kapsamında (satır 837-838, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1090,
+   "hedef": "5434 m. 73",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Pencerenin dayanağı Madde 70 ikinci fıkrasındaki iptal notudur (satır 1765-1766, 22/6/2023 tarihli E:2022/110); Madde 73'ün kaldırılmasını iptal etmez.",
+   "alinti": "(Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:886",
+   "gerekce": "Main Madde 73, 73-76 grubunun mülga notu kapsamında (satır 885-886). Ek Madde 73 (satır 1807, 4359/6) ise yürürlükte görünüyor; iki madde ayrı, hedef belirsiz değil. Pencerenin iptali hedef maddeye değil Madde 70'e ait."
+  },
+  {
+   "kume": "tarama",
+   "id": 1093,
+   "hedef": "5434 m. 32",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 32'nin kaldırılmasını iptal etmez.",
+   "alinti": "31 ilâ     34  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:188",
+   "gerekce": "Madde 32, 31-34 grubunun mülga notu kapsamında (satır 188, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1094,
+   "hedef": "5434 m. 36",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 36'nın kaldırılmasını iptal etmez.",
+   "alinti": "35 ilâ     38  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:201",
+   "gerekce": "Madde 36, 35-38 grubunun mülga notu kapsamında (satır 201, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1095,
+   "hedef": "5434 m. 31",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 31'in kaldırılmasını iptal etmez.",
+   "alinti": "31 ilâ     34  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:188",
+   "gerekce": "Madde 31, 31-34 grubunun mülga notu kapsamında (satır 188, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1096,
+   "hedef": "5434 m. 68",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 68'in kaldırılmasını iptal etmez.",
+   "alinti": "(Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:838",
+   "gerekce": "Madde 68, 68-71 grubunun mülga notu kapsamında (satır 837-838, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1106,
+   "hedef": "5434 m. 31",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 31'in kaldırılmasını iptal etmez.",
+   "alinti": "31 ilâ     34  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:188",
+   "gerekce": "Madde 31, 31-34 grubunun mülga notu kapsamında (satır 188, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1107,
+   "hedef": "5434 m. 31",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Dosyadaki iptal cümlesi Geçici Madde 211 notundadır (satır 3426); Madde 31'in kaldırılmasını iptal etmez.",
+   "alinti": "31 ilâ     34  –  (Mülga: 31/5/2006-5510/106 md.)",
+   "dosya_satir": "corpus/5434.txt:188",
+   "gerekce": "Madde 31, 31-34 grubunun mülga notu kapsamında (satır 188, 5510/106); kaldırılmayı iptal eden cümle yok. Pencere Geçici 211 notunu yakalamış."
+  },
+  {
+   "kume": "tarama",
+   "id": 1157,
+   "hedef": "2709 m. 121",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 9 dipnotundaki (dipnot [9], satır 5580-5584) “bütün işlemlerinde” ibaresine eklenen ibarenin iptali; Madde 121'in kaldırılmasıyla ilgisi yok.",
+   "alinti": "(Mülga: 21/1/2017-6771/16 md.)",
+   "dosya_satir": "corpus/2709.txt:2938",
+   "gerekce": "Madde 121, 21/1/2017 tarihli 6771/16 ile mülga. Dosyada 6771/16 kaldırmasını iptal eden bir cümle yok; pencerenin iptali Madde 9'a ait.",
+   "ikinci_okuma": {
+    "karar": "kapsam_disi",
+    "gerekce": "Anayasa m. 121 6771/16 ile mülga, satırda iptal notu yok; B penceresindeki iptal başka maddeye ait.",
+    "dosya_satir": "corpus/2709.txt:2937"
+   }
+  },
+  {
+   "kume": "tarama",
+   "id": 1158,
+   "hedef": "2709 m. 91",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 9 dipnotundaki (dipnot [9], satır 5580-5584) “bütün işlemlerinde” ibaresine eklenen ibarenin iptali; Madde 91'in kaldırılmasıyla ilgisi yok.",
+   "alinti": "(Mülga: 21/1/2017-6771/16 md.)",
+   "dosya_satir": "corpus/2709.txt:2213",
+   "gerekce": "Madde 91, 6771/16 ile mülga (satır 2213). Dosyada bu kaldırmayı iptal eden cümle yok; pencerenin iptali Madde 9'a ait."
+  },
+  {
+   "kume": "tarama",
+   "id": 1159,
+   "hedef": "2709 m. 162",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 9 dipnotundaki (dipnot [9], satır 5580-5584) “bütün işlemlerinde” ibaresine eklenen ibarenin iptali; Madde 162'nin kaldırılmasıyla ilgisi yok.",
+   "alinti": "(Mülga: 21/1/2017-6771/16 md.)",
+   "dosya_satir": "corpus/2709.txt:4111",
+   "gerekce": "Madde 162, 6771/16 ile mülga (satır 4111). Dosyada bu kaldırmayı iptal eden cümle yok; pencerenin iptali Madde 9'a ait."
+  },
+  {
+   "kume": "tarama",
+   "id": 1163,
+   "hedef": "2709 m. 120",
+   "karar": "kapsam_disi",
+   "iptal_edilen": "Madde 9 dipnotundaki (dipnot [9], satır 5580-5584) “bütün işlemlerinde” ibaresine eklenen ibarenin iptali; Madde 120'nin kaldırılmasıyla ilgisi yok.",
+   "alinti": "(Mülga: 21/1/2017-6771/16 md.)",
+   "dosya_satir": "corpus/2709.txt:2930",
+   "gerekce": "Madde 120, 6771/16 ile mülga (satır 2930). Dosyada bu kaldırmayı iptal eden cümle yok; pencerenin iptali Madde 9'a ait."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="228" viewBox="0 0 880 228" role="img">
+<rect x="0.5" y="0.5" width="879" height="227" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="24.0" y="36.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start">Hat: 911 kanundan 260 Lean teoremine</text>
+<text x="24.0" y="56.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Her adım bir öncekini daraltır. Sayılar gerçek koşudan; üstteki etiket işi kimin yaptığını gösterir.</text>
+<rect x="24.0" y="76.0" width="122.0" height="116.0" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="33.0" y="85.0" width="50.8" height="18.0" rx="9.0" fill="#0969da"/>
+<text x="58.4" y="97.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">Python</text>
+<text x="85.0" y="144.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#1f2328" text-anchor="middle">911</text>
+<text x="85.0" y="164.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#1f2328" text-anchor="middle">kanun metni</text>
+<text x="85.0" y="180.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="middle">887 tanesi okundu</text>
+<path d="M153.0,128.0 l6,6 l-6,6" fill="none" stroke="#59636e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="166.0" y="76.0" width="122.0" height="116.0" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="175.0" y="85.0" width="50.8" height="18.0" rx="9.0" fill="#0969da"/>
+<text x="200.4" y="97.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">Python</text>
+<text x="227.0" y="144.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#1f2328" text-anchor="middle">15.618</text>
+<text x="227.0" y="164.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#1f2328" text-anchor="middle">madde atfı</text>
+<text x="227.0" y="180.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="middle">metinlerden çıkarıldı</text>
+<path d="M295.0,128.0 l6,6 l-6,6" fill="none" stroke="#59636e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="308.0" y="76.0" width="122.0" height="116.0" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="317.0" y="85.0" width="50.8" height="18.0" rx="9.0" fill="#0969da"/>
+<text x="342.4" y="97.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">Python</text>
+<text x="369.0" y="144.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#1f2328" text-anchor="middle">2.957</text>
+<text x="369.0" y="164.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#1f2328" text-anchor="middle">ham aday</text>
+<text x="369.0" y="180.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="middle">hedefi mülga ya da yok</text>
+<path d="M437.0,128.0 l6,6 l-6,6" fill="none" stroke="#59636e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450.0" y="76.0" width="122.0" height="116.0" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="459.0" y="85.0" width="74.0" height="18.0" rx="9.0" fill="#bc4c00"/>
+<text x="496.0" y="97.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">Model okur</text>
+<text x="511.0" y="144.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#1f2328" text-anchor="middle">1.230</text>
+<text x="511.0" y="164.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#1f2328" text-anchor="middle">aday okundu</text>
+<text x="511.0" y="180.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="middle">süzgeçten geçenler</text>
+<path d="M579.0,128.0 l6,6 l-6,6" fill="none" stroke="#59636e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="592.0" y="76.0" width="122.0" height="116.0" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="601.0" y="85.0" width="85.6" height="18.0" rx="9.0" fill="#1a7f37"/>
+<text x="643.8" y="97.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">Kod doğrular</text>
+<text x="653.0" y="144.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#1f2328" text-anchor="middle">277</text>
+<text x="653.0" y="164.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#1f2328" text-anchor="middle">bulgu</text>
+<text x="653.0" y="180.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="middle">alıntılar birebir bulundu</text>
+<path d="M721.0,128.0 l6,6 l-6,6" fill="none" stroke="#59636e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="734.0" y="76.0" width="122.0" height="116.0" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="743.0" y="85.0" width="91.4" height="18.0" rx="9.0" fill="#8250df"/>
+<text x="788.7" y="97.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">Lean kanıtlar</text>
+<text x="795.0" y="144.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#1f2328" text-anchor="middle">260</text>
+<text x="795.0" y="164.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#1f2328" text-anchor="middle">teorem</text>
+<text x="795.0" y="180.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="middle">derlendi, sorry yok</text>
+<text x="24.0" y="216.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#59636e" text-anchor="start">Aday sayısı 1.230: 2.957 ham adaydan etiket politikasıyla seçilenler. Teoremsiz 17 bulgu: hedef yanlış çözülmüş ya da ek/geçici madde.</text>
+</svg>
