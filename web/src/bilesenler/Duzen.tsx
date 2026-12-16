@@ -132,30 +132,38 @@ export default function Duzen() {
       <a href="#ana-icerik" className="gecis-atla" onClick={(e) => { e.preventDefault(); ana.current?.focus() }}>
         Ana içeriğe geç
       </a>
-      <header className="border-b border-cizgi bg-yuzey">
-        <div className="mx-auto max-w-6xl px-4 py-3 lg:py-4 flex items-center justify-between gap-2">
-          <NavLink to="/" className="inline-flex items-center gap-2 sm:gap-3 no-underline text-metin hover:text-metin">
-            <img src={import.meta.env.BASE_URL + 'mevzuatlean.svg'} alt="" width="48" height="48" className="size-8 min-[360px]:size-9 sm:size-12" />
+      <header className="sticky top-0 z-40 ust-cam border-b border-cizgi">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 py-2.5 lg:py-3 flex items-center justify-between gap-3">
+          <NavLink to="/" className="group inline-flex items-center gap-2.5 sm:gap-3 no-underline text-metin hover:text-metin">
+            <img
+              src={import.meta.env.BASE_URL + 'mevzuatlean.svg'}
+              alt=""
+              width="44"
+              height="44"
+              className="size-8 min-[360px]:size-9 sm:size-10 rounded-lg shadow-xs motion-safe:transition-transform group-hover:-translate-y-0.5"
+            />
             <span>
-              <span className="block font-serif text-xl min-[360px]:text-2xl sm:text-[1.8rem] leading-tight font-bold tracking-tight text-lacivert">
+              <span className="block font-serif text-xl min-[360px]:text-2xl sm:text-[1.6rem] leading-none font-semibold tracking-tight text-lacivert">
                 Mevzuat<span className="text-bordo">Lean</span>
               </span>
-              <span className="hidden sm:block text-sm text-soluk">Türk Mevzuatı Atıf ve Yürürlük Denetimi</span>
+              <span className="hidden sm:block font-mono text-[0.68rem] uppercase tracking-[0.09em] text-soluk mt-1">
+                Türk Mevzuatı Atıf ve Yürürlük Denetimi
+              </span>
             </span>
           </NavLink>
-          <div className="flex items-center gap-1 text-sm">
-            <div className="hidden lg:flex items-center border-r border-cizgi pr-3 mr-3">
+          <div className="flex items-center gap-1.5 text-sm">
+            <div className="hidden lg:flex items-center gap-0.5 border-r border-cizgi pr-3 mr-2">
               {BAGLANTILAR.filter(([yol]) => yardimci(yol)).map(([yol, ad]) =>
                 <MenuBaglantisi key={yol} yol={yol} ad={ad} />)}
             </div>
-            <fieldset className="flex rounded-full border border-cizgi bg-zemin p-1">
+            <fieldset className="flex rounded-full border border-cizgi bg-yuzey p-0.5 shadow-2xs">
               <legend className="sr-only">Renk teması</legend>
               {(['acik', 'sistem', 'koyu'] as const).map(secenek => (
                 <label key={secenek} className="cursor-pointer" title={TEMA_AD[secenek]}>
                   <input className="peer sr-only" type="radio" name="tema" value={secenek}
                     aria-label={TEMA_AD[secenek]} checked={tema === secenek}
                     onChange={() => temaDegistir(secenek)} />
-                  <span className="flex size-8 min-[360px]:size-9 sm:size-10 items-center justify-center rounded-full text-soluk hover:text-metin hover:bg-yuzey-2 peer-checked:bg-lacivert peer-checked:text-yuzey peer-checked:shadow-sm peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-odak motion-safe:transition-colors">
+                  <span className="flex size-8 sm:size-9 items-center justify-center rounded-full text-soluk hover:text-metin hover:bg-yuzey-2 peer-checked:bg-lacivert peer-checked:text-zemin peer-checked:shadow-xs peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-odak motion-safe:transition-colors">
                     <Simge ad={secenek} />
                   </span>
                 </label>
@@ -165,7 +173,7 @@ export default function Duzen() {
         </div>
         <nav
           aria-label="Ana gezinme"
-          className="mx-auto max-w-6xl px-4 pb-2"
+          className="border-t border-cizgi/70"
           onKeyDown={(e) => {
             if (e.key === 'Escape' && menuAcik) {
               setMenuAcik(false)
@@ -173,53 +181,56 @@ export default function Duzen() {
             }
           }}
         >
-          {/* Dar ekranda bütün sekmeler tek satıra sığmaz: "Menü" düğmesi dikey listeyi açar. */}
-          <button
-            ref={menuDugmesi}
-            type="button"
-            className="lg:hidden w-full flex items-center gap-2 text-sm min-h-11 px-3 rounded-lg bg-yuzey-2"
-            aria-expanded={menuAcik}
-            aria-controls="ana-menu"
-            onClick={() => setMenuAcik((a) => !a)}
-          >
-            <Simge ad={menuAcik ? 'kapat' : 'menu'} />
-            <span className="font-semibold">Menü</span>
-            {etkin && <span className="ml-auto text-soluk">{etkin[1]}</span>}
-          </button>
-          <ul
-            id="ana-menu"
-            className={`${menuAcik ? 'grid' : 'hidden'} sm:grid-cols-2 lg:flex lg:justify-between gap-1 text-sm list-none p-0 m-0 pt-2 lg:pt-0`}
-          >
-            {BAGLANTILAR.filter(([yol]) => menuAcik || !yardimci(yol)).map(([yol, ad]) => (
-              <li key={yol} className={yardimci(yol) ? 'lg:hidden' : undefined}>
-                <MenuBaglantisi yol={yol} ad={ad} kapat={() => setMenuAcik(false)} />
-              </li>
-            ))}
-          </ul>
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 py-1.5">
+            {/* Dar ekranda bütün sekmeler tek satıra sığmaz: "Menü" düğmesi dikey listeyi açar. */}
+            <button
+              ref={menuDugmesi}
+              type="button"
+              className="lg:hidden w-full flex items-center gap-2 text-sm min-h-11 px-3 rounded-lg bg-yuzey border border-cizgi"
+              aria-expanded={menuAcik}
+              aria-controls="ana-menu"
+              onClick={() => setMenuAcik((a) => !a)}
+            >
+              <Simge ad={menuAcik ? 'kapat' : 'menu'} />
+              <span className="font-semibold">Menü</span>
+              {etkin && <span className="ml-auto text-xs font-mono uppercase tracking-wider text-soluk">{etkin[1]}</span>}
+            </button>
+            <ul
+              id="ana-menu"
+              className={`${menuAcik ? 'grid' : 'hidden'} sm:grid-cols-2 lg:flex lg:items-center lg:gap-1 text-sm list-none p-0 m-0 pt-2 lg:pt-0`}
+            >
+              {BAGLANTILAR.filter(([yol]) => menuAcik || !yardimci(yol)).map(([yol, ad]) => (
+                <li key={yol} className={yardimci(yol) ? 'lg:hidden' : undefined}>
+                  <MenuBaglantisi yol={yol} ad={ad} kapat={() => setMenuAcik(false)} />
+                </li>
+              ))}
+            </ul>
+          </div>
         </nav>
       </header>
-      <main id="ana-icerik" ref={ana} tabIndex={-1} className="flex-1 mx-auto w-full max-w-6xl px-4 py-6 outline-none">
+      <main id="ana-icerik" ref={ana} tabIndex={-1} className="flex-1 mx-auto w-full max-w-6xl px-4 sm:px-6 py-7 sm:py-9 outline-none">
         <Outlet context={{ commit: meta.durum === 'mevcut' ? meta.veri.commit : null }} />
       </main>
-      <footer className="border-t border-cizgi bg-yuzey text-sm text-soluk">
-        <div className="mx-auto max-w-6xl px-4 py-5 grid gap-2 md:grid-cols-2">
-          <p className="m-0">
+      <footer className="border-t border-cizgi bg-yuzey/80 text-sm text-soluk mt-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 py-7 grid gap-4 md:grid-cols-2 items-center">
+          <p className="m-0 leading-relaxed">
             Bu araştırma hukuki görüş sunmaz. Bulguları <a href="https://www.mevzuat.gov.tr/">Mevzuat Bilgi Sistemi</a> ve{' '}
             <a href="https://www.resmigazete.gov.tr/">Resmî Gazete</a> üzerinden doğrulayın.
           </p>
-          <p className="m-0 md:text-right">
-            Kod MIT, veri CC BY 4.0.{' '}
+          <p className="m-0 md:text-right font-mono text-xs leading-relaxed">
+            Kod MIT · Veri CC BY 4.0
             {meta.durum === 'mevcut' && (
               <>
-                Veri üretimi: <span className="sayi">{zamanBicim(meta.veri.uretim_zamani)}</span>
+                <br />
+                Veri üretimi: <span className="sayi text-metin">{zamanBicim(meta.veri.uretim_zamani)}</span>
                 {meta.veri.commit && (
                   <>
-                    {' '}· commit <code className="font-mono">{meta.veri.commit.slice(0, 7)}</code>
+                    {' '}· <code className="font-mono text-metin">{meta.veri.commit.slice(0, 7)}</code>
                   </>
                 )}
                 {' '}·{' '}
                 <a href={meta.veri.github} rel="noopener noreferrer">
-                  GitHub
+                  GitHub ↗
                 </a>
               </>
             )}

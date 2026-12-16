@@ -85,35 +85,68 @@ export default function KanunAramaKutusu({ buyuk = false, ilkDeger = '' }: { buy
   }
   return (
     <form role="search" onSubmit={gonder} className="relative">
-      <label htmlFor={`${kimlik}-girdi`} className={buyuk ? 'block font-serif text-lg mb-1' : 'block text-sm text-soluk mb-1'}>
+      <label
+        htmlFor={`${kimlik}-girdi`}
+        className={
+          buyuk
+            ? 'block font-mono text-xs uppercase tracking-[0.09em] text-soluk mb-2'
+            : 'block text-sm font-medium text-soluk mb-1.5'
+        }
+      >
         {buyuk ? 'Kanun, CBK, yönetmelik veya madde ara' : 'Kanun veya madde ara'}
       </label>
-      <div className="flex gap-2">
-        <input
-          id={`${kimlik}-girdi`}
-          type="search"
-          role="combobox"
-          aria-expanded={listeAcik}
-          aria-controls={listeAcik ? `${kimlik}-liste` : undefined}
-          aria-describedby={`${kimlik}-durum`}
-          aria-autocomplete="list"
-          aria-activedescendant={listeAcik ? `${kimlik}-s${secili}` : undefined}
-          autoComplete="off"
-          spellCheck={false}
-          value={q}
-          onChange={(e) => {
-            setQ(e.target.value)
-            setAcik(true)
-            setSecili(0)
-            setGonderildi(false)
-          }}
-          onFocus={() => setAcik(true)}
-          onBlur={() => setAcik(false)}
-          onKeyDown={tus}
-          placeholder="Ad, numara veya kısaltma"
-          className={`flex-1 min-w-0 border border-cizgi-guclu bg-yuzey px-3 ${buyuk ? 'py-3 text-lg' : 'py-2'} rounded-sm`}
-        />
-        <button type="submit" className="px-4 bg-lacivert text-zemin rounded-sm font-semibold hover:opacity-90">
+      <div
+        className={`flex items-stretch rounded-xl border border-cizgi-guclu bg-yuzey shadow-xs focus-within:border-lacivert-acik focus-within:ring-2 focus-within:ring-lacivert-acik/20 transition-all ${
+          buyuk ? 'p-1.5 gap-2' : 'p-1 gap-1.5'
+        }`}
+      >
+        <div className="relative flex-1 flex items-center min-w-0">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.9"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className={`pointer-events-none shrink-0 text-soluk ${buyuk ? 'ml-3 size-5' : 'ml-2.5 size-4'}`}
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.8-3.8" />
+          </svg>
+          <input
+            id={`${kimlik}-girdi`}
+            type="search"
+            role="combobox"
+            aria-expanded={listeAcik}
+            aria-controls={listeAcik ? `${kimlik}-liste` : undefined}
+            aria-describedby={`${kimlik}-durum`}
+            aria-autocomplete="list"
+            aria-activedescendant={listeAcik ? `${kimlik}-s${secili}` : undefined}
+            autoComplete="off"
+            spellCheck={false}
+            value={q}
+            onChange={(e) => {
+              setQ(e.target.value)
+              setAcik(true)
+              setSecili(0)
+              setGonderildi(false)
+            }}
+            onFocus={() => setAcik(true)}
+            onBlur={() => setAcik(false)}
+            onKeyDown={tus}
+            placeholder="Ad, numara veya kısaltma (ör. 6098, TBK 344, CBK 1)"
+            className={`flex-1 min-w-0 border-0 bg-transparent text-metin placeholder:text-soluk/70 focus:outline-none ${
+              buyuk ? 'px-3 py-2.5 text-base sm:text-lg' : 'px-2.5 py-1.5 text-sm'
+            }`}
+          />
+        </div>
+        <button
+          type="submit"
+          className={`shrink-0 bg-lacivert text-zemin rounded-lg font-semibold hover:bg-lacivert-acik transition-colors cursor-pointer ${
+            buyuk ? 'px-5 py-2.5 text-sm sm:text-base' : 'px-4 py-1.5 text-sm'
+          }`}
+        >
           Ara
         </button>
       </div>
@@ -128,7 +161,7 @@ export default function KanunAramaKutusu({ buyuk = false, ilkDeger = '' }: { buy
             )}
           </p>
         ) : arama.tur === 'kanun' && (
-          <p className="mt-1 mb-0">
+          <p className="mt-2 mb-0 inline-flex items-center gap-1.5 text-xs font-mono bg-lacivert-zemin text-lacivert px-2.5 py-1 rounded-md">
             Anlaşılan: {arama.kisaltma ? `${arama.kisaltma} = ` : ''}
             {arama.kanunNo} sayılı kanun{arama.madde ? `, ${maddeEtiketi(arama.madde)}` : ''}
           </p>
@@ -139,7 +172,7 @@ export default function KanunAramaKutusu({ buyuk = false, ilkDeger = '' }: { buy
           id={`${kimlik}-liste`}
           role="listbox"
           aria-label="Arama sonuçları"
-          className="absolute z-20 left-0 right-0 mt-1 bg-yuzey border border-cizgi-guclu shadow-sm max-h-80 overflow-auto list-none p-0 m-0"
+          className="absolute z-30 left-0 right-0 mt-2 bg-yuzey border border-cizgi-guclu rounded-xl shadow-lg max-h-80 overflow-auto list-none p-1.5 m-0"
         >
           {sonuclar.map((k, i) => (
             <li
@@ -150,32 +183,47 @@ export default function KanunAramaKutusu({ buyuk = false, ilkDeger = '' }: { buy
               aria-selected={i === secili}
               onMouseDown={(e) => e.preventDefault()}
               onClick={() => sec(k)}
-              className={`px-3 py-2 cursor-pointer border-b border-cizgi last:border-b-0 ${i === secili ? 'bg-yuzey-2 shadow-[inset_4px_0_0_var(--lacivert)]' : ''}`}
+              className={`px-3 py-2.5 cursor-pointer rounded-lg transition-colors ${
+                i === secili ? 'bg-yuzey-2 shadow-[inset_3px_0_0_var(--lacivert)]' : 'hover:bg-yuzey-2/60'
+              }`}
             >
               {'yol' in k ? <>
-                <strong>CBK {k.no} {maddeEtiketi(k.madde)}</strong> · {adBicim(k.ad)}
+                <div className="flex items-center gap-2">
+                  <span className="font-mono text-[0.68rem] uppercase tracking-wider px-1.5 py-0.5 rounded bg-lacivert-zemin text-lacivert font-semibold">CBK</span>
+                  <strong>CBK {k.no} {maddeEtiketi(k.madde)}</strong>
+                </div>
+                <span className="block text-xs text-soluk mt-0.5">{adBicim(k.ad)}</span>
               </> : 'kimlik' in k ? <>
-                <span>{adBicim(k.ad)}</span>
-                <span className="block text-xs text-soluk">Yönetmelik · {k.kimlik} · {k.kurum}</span>
+                <div className="flex items-center gap-2">
+                  <span className="font-mono text-[0.68rem] uppercase tracking-wider px-1.5 py-0.5 rounded bg-yuzey-2 text-soluk font-semibold">Yönetmelik</span>
+                  <span className="font-medium">{adBicim(k.ad)}</span>
+                </div>
+                <span className="block text-xs text-soluk mt-0.5">Yönetmelik · {k.kimlik} · {k.kurum}</span>
               </> : <>
-              <span className="sayi font-semibold">{k.no}</span>{' '}
-              <span>{k.ad ? adBicim(k.ad) : <span className="text-soluk">(adı bu veride yok)</span>}</span>
-              {'madde' in arama && arama.madde && <strong> · {maddeEtiketi(arama.madde)}</strong>}
-              <span className="block text-xs text-soluk">
-                {k.tertip ? `${k.tertip}. tertip · ` : ''}
-                {KANUN_DURUMU[k.durum] ?? k.durum}
-                {k.kisaltma.length > 0 && ` · ${k.kisaltma.join(', ')}`}
-              </span>
+                <div className="flex items-baseline gap-1.5 flex-wrap">
+                  <span className="font-mono sayi font-semibold text-lacivert">{k.no}</span>
+                  <span className="font-medium">{k.ad ? adBicim(k.ad) : <span className="text-soluk">(adı bu veride yok)</span>}</span>
+                  {'madde' in arama && arama.madde && <strong className="text-bordo"> · {maddeEtiketi(arama.madde)}</strong>}
+                </div>
+                <span className="block text-xs text-soluk mt-0.5">
+                  {k.tertip ? `${k.tertip}. tertip · ` : ''}
+                  {KANUN_DURUMU[k.durum] ?? k.durum}
+                  {k.kisaltma.length > 0 && ` · ${k.kisaltma.join(', ')}`}
+                </span>
               </>}
             </li>
           ))}
         </ul>
       )}
       {buyuk && (
-        <p className="flex flex-wrap items-center gap-x-2 text-sm text-soluk mt-1 mb-0">
-          Örnekler
+        <p className="flex flex-wrap items-center gap-2 text-xs text-soluk mt-3 mb-0">
+          <span className="font-mono uppercase tracking-wider text-[0.7rem]">Örnekler</span>
           {ORNEKLER.map(({ ad, yol }) => (
-            <Link key={yol} to={yol} className="inline-flex min-h-11 items-center px-1 underline">
+            <Link
+              key={yol}
+              to={yol}
+              className="inline-flex min-h-8 items-center px-2.5 py-1 rounded-full border border-cizgi bg-yuzey hover:border-lacivert-acik hover:bg-lacivert-zemin/50 font-mono text-xs text-lacivert no-underline transition-colors"
+            >
               {ad}
             </Link>
           ))}

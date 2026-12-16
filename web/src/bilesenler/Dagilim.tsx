@@ -26,8 +26,8 @@ export default function Dagilim({
   const enBuyuk = Math.max(1, ...satirlar.map((s) => s.sayi))
   const fark = beklenenToplam !== undefined && beklenenToplam !== null && satirlar.length > 0 && beklenenToplam !== toplam
   return (
-    <figure className="m-0">
-      <figcaption className="font-serif text-lg font-semibold mb-2">{baslik}</figcaption>
+    <figure className="m-0 kart-yuzey p-5 flex flex-col">
+      <figcaption className="font-serif text-lg sm:text-xl font-medium mb-3.5 text-metin">{baslik}</figcaption>
       {satirlar.length === 0 ? (
         <p className="text-soluk italic">Veri yok.</p>
       ) : (
@@ -41,30 +41,41 @@ export default function Dagilim({
           </thead>
           <tbody>
             {satirlar.map((s) => (
-              <tr key={s.ad} className="align-middle">
-                <th scope="row" className="text-left font-normal py-1 pr-3 w-[45%]">
+              <tr key={s.ad} className="align-middle hover:bg-yuzey-2/45 transition-colors">
+                <th scope="row" className="text-left font-normal py-1.5 pr-3 w-[44%] rounded-l-md">
                   {s.renk && (
-                    <span aria-hidden="true" className="inline-block w-2.5 h-2.5 mr-2 align-middle" style={{ background: s.renk }} />
+                    <span
+                      aria-hidden="true"
+                      className="inline-block size-2.5 rounded-full mr-2 align-middle"
+                      style={{ background: s.renk }}
+                    />
                   )}
-                  {s.ad}
+                  <span className="text-metin">{s.ad}</span>
                 </th>
-                <td className="py-1 pr-2 w-[40%]">
-                  <span aria-hidden="true" className="block h-2.5 bg-lacivert/70" style={{ width: `${(100 * s.sayi) / enBuyuk}%`, background: s.renk }} />
+                <td className="py-1.5 pr-3 w-[36%]">
+                  <span aria-hidden="true" className="block h-2.5 rounded-full bg-yuzey-2 overflow-hidden">
+                    <span
+                      className="block h-full rounded-full bg-lacivert-acik/80"
+                      style={{ width: `${(100 * s.sayi) / enBuyuk}%`, background: s.renk }}
+                    />
+                  </span>
                 </td>
-                <td className="py-1 text-right sayi whitespace-nowrap">
+                <td className="py-1.5 text-right sayi whitespace-nowrap rounded-r-md font-medium">
                   {sayiBicim(s.sayi)}{' '}
-                  <span className="text-soluk text-xs">(%{toplam ? ((100 * s.sayi) / toplam).toLocaleString('tr-TR', { maximumFractionDigits: 1 }) : 0})</span>
+                  <span className="text-soluk text-xs font-normal">
+                    (%{toplam ? ((100 * s.sayi) / toplam).toLocaleString('tr-TR', { maximumFractionDigits: 1 }) : 0})
+                  </span>
                 </td>
               </tr>
             ))}
           </tbody>
           <tfoot>
-            <tr className="border-t border-cizgi">
-              <th scope="row" className="text-left font-semibold py-1 pr-3">
+            <tr className="border-t border-cizgi-guclu">
+              <th scope="row" className="text-left font-semibold pt-2.5 pb-1 pr-3 text-metin">
                 Toplam
               </th>
               <td />
-              <td className="py-1 text-right sayi font-semibold whitespace-nowrap" data-testid="dagilim-toplam">
+              <td className="pt-2.5 pb-1 text-right sayi font-semibold whitespace-nowrap text-lacivert" data-testid="dagilim-toplam">
                 {sayiBicim(toplam)}
               </td>
             </tr>
@@ -72,11 +83,11 @@ export default function Dagilim({
         </table>
       )}
       {fark && (
-        <p className="text-xs text-bordo mt-2 mb-0">
+        <p className="text-xs text-bordo mt-2.5 mb-0">
           Bu tablonun toplamı ({sayiBicim(toplam)}) ana sayaçtan ({sayiBicim(beklenenToplam)}) farklıdır.
         </p>
       )}
-      {aciklama && <p className="text-xs text-soluk mt-2 mb-0">{aciklama}</p>}
+      {aciklama && <p className="text-xs text-soluk mt-3 mb-0 leading-relaxed">{aciklama}</p>}
     </figure>
   )
 }

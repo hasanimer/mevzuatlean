@@ -40,10 +40,10 @@ function Vurgulu({ metin, no, maddeler }: { metin: string; no: string | null; ma
 
 function Bolum({ id, baslik, children }: { id: string; baslik: string; children: ReactNode }) {
   return (
-    <section aria-labelledby={id} className="border-t border-cizgi pt-4">
-      <h2 id={id} className="text-xl mt-0 mb-2">
-        {baslik}
-      </h2>
+    <section aria-labelledby={id} className="pt-2">
+      <div className="bolum-cizgi-baslik">
+        <h2 id={id}>{baslik}</h2>
+      </div>
       {children}
     </section>
   )
@@ -51,9 +51,13 @@ function Bolum({ id, baslik, children }: { id: string; baslik: string; children:
 
 function Etiket({ ad, deger, vurgulu }: { ad: string; deger: ReactNode; vurgulu?: boolean }) {
   return (
-    <div className={`px-3 py-2 border ${vurgulu ? 'border-bordo bg-bordo-zemin' : 'border-cizgi bg-yuzey'}`}>
-      <dt className="text-xs text-soluk">{ad}</dt>
-      <dd className="m-0 text-sm font-semibold">{deger}</dd>
+    <div
+      className={`px-3.5 py-2.5 rounded-xl border shadow-2xs ${
+        vurgulu ? 'border-bordo/40 border-t-2 border-t-bordo bg-bordo-zemin/45' : 'border-cizgi bg-yuzey'
+      }`}
+    >
+      <dt className="font-mono text-[0.68rem] uppercase tracking-wider text-soluk">{ad}</dt>
+      <dd className="m-0 mt-0.5 text-sm font-semibold text-metin">{deger}</dd>
     </div>
   )
 }
@@ -76,17 +80,17 @@ function HukumKutusu({
   bos: string
 }) {
   return (
-    <div className="border border-cizgi bg-yuzey p-4 min-w-0">
-      <p className="text-xs uppercase tracking-wide text-soluk m-0">{rol}</p>
-      <h3 className="text-lg mt-1 mb-1">
+    <div className="kart-yuzey p-5 min-w-0">
+      <p className="font-mono text-[0.68rem] uppercase tracking-[0.11em] text-bordo font-semibold m-0">{rol}</p>
+      <h3 className="text-lg sm:text-xl mt-1.5 mb-1">
         {kanun.id ? <Link to={`/kanun/${kanun.id}`}>{kanunEtiketi(kanun)}</Link> : kanunEtiketi(kanun)}
       </h3>
-      <p className="text-sm m-0 mb-2">
+      <p className="text-sm m-0 mb-3 pb-2.5 border-b border-cizgi/80">
         {madde ? (
           kanun.id && hukum ? (
-            <Link to={`/kanun/${kanun.id}/m/${encodeURIComponent(hukum.madde)}`}>{maddeEtiketi(hukum.madde)}</Link>
+            <Link to={`/kanun/${kanun.id}/m/${encodeURIComponent(hukum.madde)}`} className="font-medium">{maddeEtiketi(hukum.madde)}</Link>
           ) : (
-            <span>{madde.includes(',') ? `m. ${madde}` : maddeEtiketi(madde)}</span>
+            <span className="font-medium">{madde.includes(',') ? `m. ${madde}` : maddeEtiketi(madde)}</span>
           )
         ) : (
           <span className="text-soluk">Kanun düzeyinde atıf (madde belirtilmemiş)</span>
@@ -95,12 +99,12 @@ function HukumKutusu({
         {hukum?.baslik && <span className="text-soluk"> · {hukum.baslik}</span>}
       </p>
       {hukum ? (
-        <div className="hukum-metni font-serif leading-relaxed text-[0.98rem] max-h-[28rem] overflow-auto pr-1">
+        <div className="hukum-metni font-serif leading-relaxed text-[1.01rem] max-h-[28rem] overflow-auto pr-1.5">
           {hukum.metin.split('\n\n').map((p, i) => (
             <p key={i}>{vurguNo !== undefined ? <Vurgulu metin={p} no={vurguNo ?? null} maddeler={vurguMaddeler ?? []} /> : p}</p>
           ))}
-          {hukum.kisaltildi && <p className="text-soluk text-xs">Metin kısaltıldı; tamamı kanun sayfasında.</p>}
-          <p className="text-xs text-soluk font-sans">
+          {hukum.kisaltildi && <p className="text-soluk text-xs font-sans">Metin kısaltıldı; tamamı kanun sayfasında.</p>}
+          <p className="text-xs text-soluk font-sans pt-2 border-t border-cizgi/60">
             Metin, projenin mevzuat.gov.tr'den indirdiği kopyadan alındı (dosya: <code className="font-mono">{hukum.kaynak}</code>).
           </p>
         </div>
@@ -116,11 +120,13 @@ type TeoremAyrinti = Teorem & { onerme_dogal?: string; kanit_disi?: string[]; mo
 function TeoremKart({ t }: { t: TeoremAyrinti }) {
   const maddeler = t.onerme_dogal ? t.onerme_dogal.split(/\s*∧\s*/).filter(Boolean) : []
   return (
-    <li className="border border-cizgi bg-yuzey p-3">
+    <li className="kart-yuzey p-4 border-l-3 border-l-[var(--inceleme)]">
       {maddeler.length > 0 && (
         <>
-          <p className="m-0 text-sm font-semibold">Denetlenen önerme (düz Türkçe)</p>
-          <ul className="pl-5 mt-1 mb-2 text-sm">
+          <p className="m-0 font-mono text-[0.7rem] uppercase tracking-wider text-[var(--inceleme)] font-semibold">
+            Denetlenen önerme (düz Türkçe)
+          </p>
+          <ul className="pl-5 mt-1.5 mb-3 text-sm space-y-1">
             {maddeler.map((m, i) => (
               <li key={i}>{m}</li>
             ))}
@@ -128,18 +134,18 @@ function TeoremKart({ t }: { t: TeoremAyrinti }) {
         </>
       )}
       <p className="m-0 text-sm">
-        <code className="font-mono break-all">{t.ad}</code>{' '}
-        <span className="text-soluk">({t.tur === 'tarama' ? 'eski model' : t.tur.startsWith('hukuk') ? 'genişletilmiş model' : t.tur.replace(/_/g, ' ')})</span>
+        <code className="font-mono break-all px-1.5 py-0.5 rounded bg-yuzey-2 text-metin">{t.ad}</code>{' '}
+        <span className="text-soluk text-xs">({t.tur === 'tarama' ? 'eski model' : t.tur.startsWith('hukuk') ? 'genişletilmiş model' : t.tur.replace(/_/g, ' ')})</span>
       </p>
       {t.dosya && (
-        <p className="m-0 text-xs">
+        <p className="m-0 mt-1 text-xs">
           <TeoremBaglantisi url={t.url}>{t.dosya}#L{t.satir}</TeoremBaglantisi>
         </p>
       )}
       {t.onerme && (
-        <details className="mt-2 text-sm">
-          <summary className="cursor-pointer">Lean önermesi (biçimsel metin)</summary>
-          <pre className="text-xs bg-yuzey-2 p-2 mt-2 mb-0 overflow-x-auto whitespace-pre-wrap break-words font-mono">{t.onerme}</pre>
+        <details className="mt-2.5 text-sm">
+          <summary className="cursor-pointer font-medium text-lacivert-acik hover:text-bordo">Lean önermesi (biçimsel metin)</summary>
+          <pre className="text-xs bg-zemin border border-cizgi rounded-lg p-3 mt-2 mb-0 overflow-x-auto whitespace-pre-wrap break-words font-mono leading-relaxed">{t.onerme}</pre>
         </details>
       )}
       {t.not && <p className="text-sm text-bordo mt-1 mb-0">{t.not}</p>}

@@ -46,53 +46,81 @@ export default function KayitTablosu({
   if (!kayitlar.length) return <p className="text-soluk italic">{bos ?? 'Kayıt yok.'}</p>
   const vurgu = new Set(vurgulu)
   return (
-    <div className="overflow-x-auto">
+    <div className="overflow-x-auto kart-yuzey">
       {/* En küçük genişlik: dar ekranda sütunlar sözcük ortasından bölünmesin, tablo yatay kaysın. */}
       <table className="w-full min-w-[42rem] text-sm border-collapse">
-        {baslik && <caption className="text-left font-serif text-base font-semibold pb-2">{baslik}</caption>}
+        {baslik && (
+          <caption className="text-left font-serif text-base font-semibold px-4 pt-3.5 pb-2.5 border-b border-cizgi bg-yuzey">
+            {baslik}
+          </caption>
+        )}
         <thead>
-          <tr className="border-b border-cizgi-guclu text-left">
-            <th scope="col" className="py-1.5 pr-3">Kimlik</th>
-            <th scope="col" className="py-1.5 pr-3">Atfı yapan</th>
-            <th scope="col" className="py-1.5 pr-3">Atıf yapılan</th>
-            <th scope="col" className="py-1.5 pr-3">Sorun</th>
-            <th scope="col" className="py-1.5 pr-3">Yollama</th>
-            <th scope="col" className="py-1.5 pr-3">Lean</th>
-            <th scope="col" className="py-1.5">İnsan incelemesi</th>
+          <tr className="border-b border-cizgi-guclu bg-yuzey-2/60 text-left font-mono text-[0.72rem] uppercase tracking-wider text-soluk">
+            <th scope="col" className="py-2.5 pl-4 pr-3 font-semibold">Kimlik</th>
+            <th scope="col" className="py-2.5 pr-3 font-semibold">Atfı yapan</th>
+            <th scope="col" className="py-2.5 pr-3 font-semibold">Atıf yapılan</th>
+            <th scope="col" className="py-2.5 pr-3 font-semibold">Sorun</th>
+            <th scope="col" className="py-2.5 pr-3 font-semibold">Yollama</th>
+            <th scope="col" className="py-2.5 pr-3 font-semibold">Lean</th>
+            <th scope="col" className="py-2.5 pr-4 font-semibold">İnsan incelemesi</th>
           </tr>
         </thead>
         <tbody>
           {kayitlar.map((k) => (
-            <tr key={k.kimlik} className={`border-b border-cizgi align-top ${vurgu.has(k.kimlik) ? 'bg-yuzey-2' : ''}`}>
-              <th scope="row" className={`py-1.5 pr-3 font-normal whitespace-nowrap ${vurgu.has(k.kimlik) ? 'border-l-2 border-l-lacivert-acik pl-1.5' : ''}`}>
-                <Link to={`/bulgu/${k.kimlik}`} className="font-mono">
+            <tr
+              key={k.kimlik}
+              className={`border-b border-cizgi/80 last:border-b-0 align-top transition-colors hover:bg-yuzey-2/40 ${
+                vurgu.has(k.kimlik) ? 'bg-lacivert-zemin/45' : ''
+              }`}
+            >
+              <th
+                scope="row"
+                className={`py-2.5 pl-4 pr-3 font-normal whitespace-nowrap ${
+                  vurgu.has(k.kimlik) ? 'border-l-3 border-l-lacivert-acik' : ''
+                }`}
+              >
+                <Link to={`/bulgu/${k.kimlik}`} className="font-mono font-medium">
                   {k.kimlik}
                 </Link>
-                {vurgu.has(k.kimlik) && <span className="block text-xs text-soluk">{vurguEtiketi}</span>}
+                {vurgu.has(k.kimlik) && (
+                  <span className="block font-mono text-[0.68rem] text-lacivert mt-0.5">{vurguEtiketi}</span>
+                )}
               </th>
-              <td className="py-1.5 pr-3">
-                {k.kaynak.no ? <span className="sayi">{k.kaynak.no}</span> : <span title={k.kaynak.ad ?? ''}>yönetmelik</span>}
+              <td className="py-2.5 pr-3">
+                {k.kaynak.no ? <span className="sayi font-semibold">{k.kaynak.no}</span> : <span title={k.kaynak.ad ?? ''}>yönetmelik</span>}
                 {k.kaynak.madde && <span className="text-soluk"> m. {k.kaynak.madde}</span>}
-                {k.kaynak.ad && <span className="block text-xs text-soluk">{adBicim(k.kaynak.ad).slice(0, 70)}</span>}
+                {k.kaynak.ad && <span className="block text-xs text-soluk mt-0.5">{adBicim(k.kaynak.ad).slice(0, 70)}</span>}
               </td>
-              <td className="py-1.5 pr-3">
-                <span className="sayi">{k.hedef.no ?? '?'}</span>
+              <td className="py-2.5 pr-3">
+                <span className="sayi font-semibold">{k.hedef.no ?? '?'}</span>
                 {k.hedef.madde && <span className="text-soluk"> m. {k.hedef.madde}</span>}
-                {k.hedef.ad && <span className="block text-xs text-soluk">{adBicim(k.hedef.ad).slice(0, 70)}</span>}
+                {k.hedef.ad && <span className="block text-xs text-soluk mt-0.5">{adBicim(k.hedef.ad).slice(0, 70)}</span>}
               </td>
-              <td className="py-1.5 pr-3">{k.tur_ad}</td>
-              <td className="py-1.5 pr-3">{yollamaYazi(k.yollama_var)}</td>
-              <td className="py-1.5 pr-3">
+              <td className="py-2.5 pr-3">{k.tur_ad}</td>
+              <td className="py-2.5 pr-3">
+                <span
+                  className={`inline-block rounded-full px-2 py-0.5 text-xs font-medium ${
+                    k.yollama_var === false
+                      ? 'bg-bordo-zemin text-bordo'
+                      : k.yollama_var === true
+                        ? 'bg-lacivert-zemin text-lacivert'
+                        : 'bg-yuzey-2 text-soluk'
+                  }`}
+                >
+                  {yollamaYazi(k.yollama_var)}
+                </span>
+              </td>
+              <td className="py-2.5 pr-3">
                 {k.teorem_sayisi > 0 ? (
                   <span>
-                    {k.sonuc ? SONUC_KISA[k.sonuc] ?? k.sonuc : 'teorem var'}
-                    <span className="block text-xs text-soluk sayi">{k.teorem_sayisi} teorem</span>
+                    <span className="font-medium">{k.sonuc ? SONUC_KISA[k.sonuc] ?? k.sonuc : 'teorem var'}</span>
+                    <span className="block font-mono text-[0.7rem] text-soluk sayi mt-0.5">{k.teorem_sayisi} teorem</span>
                   </span>
                 ) : (
                   <span className="text-soluk">yok</span>
                 )}
               </td>
-              <td className="py-1.5">{k.insan}</td>
+              <td className="py-2.5 pr-4">{k.insan}</td>
             </tr>
           ))}
         </tbody>
