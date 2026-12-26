@@ -81,10 +81,10 @@ export default function Yontem() {
   const meta = useVeri<Meta>('meta.json')
   const m = meta.durum === 'mevcut' ? (meta.veri as MetaEk) : null
   return (
-    <article className="space-y-6 max-w-3xl">
+    <article className="space-y-10 max-w-[46rem]">
       <header>
-        <h1 className="text-3xl mt-0 mb-2">Yöntem ve sınırlılıklar</h1>
-        <p className="text-soluk mt-0">
+        <h1 className="text-3xl">Yöntem ve sınırlılıklar</h1>
+        <p>
           Bir atfın nasıl bulguya dönüştüğünü ve kanıtın sınırlarını inceleyin. Depoya erişiminiz varsa <a href={`${GH}/docs/YONTEM.md`} rel="noopener noreferrer" target="_blank">yöntem belgesine</a> ve{' '}
           <a href={`${GH}/README.md`} rel="noopener noreferrer" target="_blank">README</a> dosyasına da bakabilirsiniz.
         </p>
@@ -165,32 +165,32 @@ export default function Yontem() {
         </h2>
         <dl className="space-y-2">
           <dt className="font-semibold">Sorunlu atıf adayı</dt>
-          <dd className="m-0 text-soluk">Mülga ya da metinde bulunmayan bir hükme yapılmış ve dil modeli okumasında gerçek sayılmış atıf. İnsan doğrulaması yoksa aday kalır.</dd>
+          <dd className="m-0">Mülga ya da metinde bulunmayan bir hükme yapılmış ve dil modeli okumasında gerçek sayılmış atıf. İnsan doğrulaması yoksa aday kalır.</dd>
           <dt className="font-semibold">Yollama</dt>
-          <dd className="m-0 text-soluk">
+          <dd className="m-0">
             Eski bir kanunu kaldıran yeni kanunun, eski kanuna yapılan atıfları kendi maddelerine yönlendiren genel hükmü
             (ör. 5510 sayılı Kanun m. 104).
           </dd>
           <dt className="font-semibold">Yollama hükmüyle karşılanan / karşılığı bulunamayan atıf</dt>
-          <dd className="m-0 text-soluk">
+          <dd className="m-0">
             Dil modeli okumasında genel bir yollama hükmü bulunan atıflar “karşılanan”, okumada ve yollama taramasında
             yollama hükmü tespit edilemeyenler “karşılığı bulunamayan” sayılır. İkincisi yollama hükmü olmadığının
             kanıtlandığı anlamına gelmez.
           </dd>
           <dt className="font-semibold">Lean önermesi bağlanan kayıt</dt>
-          <dd className="m-0 text-soluk">
+          <dd className="m-0">
             Kendisi için yukarıdaki türden bir Lean önermesi üretilmiş kayıt. Önerme atfın hukuki sonucunu değil, yalnız
             ayrıştırılmış metindeki durumu kanıtlar. Bu sayfayı üreten betik Lean derlemesini (lake build) ayrıca denetlemez.
           </dd>
           <dt className="font-semibold">Genişletilmiş model</dt>
-          <dd className="m-0 text-soluk">
+          <dd className="m-0">
             Kayıt sayfalarında “genişletilmiş model” diye anılan ikinci Lean modeli (MevzuatLean.Hukuk). Eski modelden
             farklı olarak ek, geçici ve harfli maddeleri, yürürlük olaylarını, yollama kayıtlarını ve kaynak maddenin atıf
             listesini de ifade eder. İki model arasında Lean düzeyinde bir bağ yoktur; ikisi aynı kayıtlardan beslenir. Bu
             yüzden aynı kayıtta iki modelin sonucu farklı olabilir (ör. eski modelde “madde yok”, yenisinde “mülga”).
           </dd>
           <dt className="font-semibold">Dil modeli okuması ve insan incelemesi</dt>
-          <dd className="m-0 text-soluk">İkisi ayrı alanlardır. Sitede hiçbir dil modeli okuması insan incelemesi olarak gösterilmez.</dd>
+          <dd className="m-0">İkisi ayrı alanlardır. Sitede hiçbir dil modeli okuması insan incelemesi olarak gösterilmez.</dd>
         </dl>
       </section>
       <p>

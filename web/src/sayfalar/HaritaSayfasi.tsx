@@ -33,14 +33,14 @@ function SeciliPanel({ gorunum, d, kapat }: { gorunum: HaritaGorunumu; d: Dugum;
           {satirlar.map((k) => {
             const kd = gorunum.dugumler.get(k[yon === 0 ? 1 : 0])!
             return (
-              <li key={kd.id} className={`py-1 px-2 border-l-2 ${k[3] > 0 ? 'border-bordo' : 'border-cizgi'}`}>
+              <li key={kd.id} className="py-1.5 pr-2">
                 <Link to={`/kanun/${kd.id}`}>{kd.no} {adBicim(kd.ad)}</Link>
                 <span className="block text-soluk sayi">
                   {sayiBicim(k[2])} atıf
                   {k[3] > 0 && <span className="text-bordo"> · {sayiBicim(k[3])} sorunlu kayıt</span>}
                 </span>
-                <span aria-hidden className="block bg-yuzey-2 h-1 mt-1">
-                  <span className="block bg-lacivert-acik h-full" style={{ width: (100 * k[2] / enCok) + '%' }} />
+                <span aria-hidden className="block h-1.5 mt-1">
+                  <span className="block bg-[var(--notr-dolgu)] h-full" style={{ width: (100 * k[2] / enCok) + '%' }} />
                 </span>
               </li>
             )
@@ -50,13 +50,13 @@ function SeciliPanel({ gorunum, d, kapat }: { gorunum: HaritaGorunumu; d: Dugum;
     )
   }
   return (
-    <section ref={panel} aria-labelledby="secili-baslik" className="border border-lacivert bg-yuzey p-3 space-y-2">
+    <section ref={panel} aria-labelledby="secili-baslik" className="border-t-2 border-lacivert pt-3 space-y-2">
       <div className="flex justify-between items-start gap-2">
         <h2 id="secili-baslik" className="text-lg m-0">
-          <span className="block font-sans text-xs text-soluk font-normal mb-1">Seçili kanun</span>{' '}
+          <span className="block text-sm text-soluk font-normal">Seçili kanun</span>{' '}
           {d.no} {adBicim(d.ad)}
         </h2>
-        <button type="button" onClick={kapat} className="text-sm underline shrink-0 py-1" aria-label="Seçimi kaldır">
+        <button type="button" onClick={kapat} className="metin-dugme shrink-0 py-0" aria-label="Seçimi kaldır">
           Kapat
         </button>
       </div>
@@ -91,11 +91,11 @@ function Baglantilar({ gorunum }: { gorunum: HaritaGorunumu }) {
     <div className="space-y-2">
       {kenarlar.length > SAYFA_BOYUTU && (
         <div className="flex flex-wrap items-center gap-3 text-sm">
-          <button type="button" className="border border-cizgi-guclu rounded-sm px-3 py-2 disabled:opacity-50" disabled={!sayfa} onClick={() => setSayfa(sayfa - 1)}>
+          <button type="button" className="dugme" disabled={!sayfa} onClick={() => setSayfa(sayfa - 1)}>
             Önceki
           </button>
           <span className="sayi" role="status">{sayiBicim(bas + 1)}–{sayiBicim(son)} / {sayiBicim(kenarlar.length)}</span>
-          <button type="button" className="border border-cizgi-guclu rounded-sm px-3 py-2 disabled:opacity-50" disabled={son === kenarlar.length} onClick={() => setSayfa(sayfa + 1)}>
+          <button type="button" className="dugme" disabled={son === kenarlar.length} onClick={() => setSayfa(sayfa + 1)}>
             Sonraki
           </button>
         </div>
@@ -186,15 +186,15 @@ function Harita({ veri }: { veri: AgVerisi }) {
 
   return (
     <>
-      <div className="grid gap-4 lg:grid-cols-[1fr_20rem]">
+      <div className="grid gap-x-12 gap-y-6 lg:grid-cols-[1fr_20rem]">
         <aside className="space-y-3 lg:col-start-2 lg:row-start-1" aria-label="Harita denetimleri">
           <form onSubmit={ara}>
             <label htmlFor="harita-ara" className="block text-sm font-semibold mb-1">
               Haritada bul
             </label>
-            <div className="flex gap-2">
-              <input ref={arama} id="harita-ara" type="search" required onChange={() => setIleti('')} placeholder="Ör. 657, TCK, Vergi Usul" className="flex-1 min-w-0 border border-cizgi-guclu bg-yuzey px-3 py-2 rounded-sm" />
-              <button type="submit" className="px-4 py-2 bg-lacivert text-zemin rounded-sm font-semibold">
+            <div className="flex">
+              <input ref={arama} id="harita-ara" type="search" required onChange={() => setIleti('')} placeholder="Ör. 657, TCK, Vergi Usul" className="alan flex-1" />
+              <button type="submit" className="dugme dugme-dolu">
                 Bul
               </button>
             </div>
@@ -210,11 +210,11 @@ function Harita({ veri }: { veri: AgVerisi }) {
             <input className="size-4" type="checkbox" checked={yalnizSorunlu} onChange={(e) => setYalnizSorunlu(e.target.checked)} />
             Yalnız sorunlu bağlantıları göster
           </label>
-          <details className="border border-cizgi rounded-sm bg-yuzey p-2 text-sm">
+          <details className="text-sm">
             <summary className="cursor-pointer font-semibold py-1">
               Hukuk alanları ({alanSayi.size - gizli.size}/{alanSayi.size})
             </summary>
-            <p className="text-xs text-soluk my-1">Alanlar otomatik belirlenir. Sayılar tüm ağdaki kanun sayısını gösterir.</p>
+            <p className="text-sm text-soluk my-1">Alanlar otomatik belirlenir. Sayılar tüm ağdaki kanun sayısını gösterir.</p>
             <ul className="list-none p-0 m-0">
               {[...alanSayi.entries()].sort((a, b) => b[1] - a[1]).map(([a, n]) => (
                 <li key={a}>
@@ -228,7 +228,7 @@ function Harita({ veri }: { veri: AgVerisi }) {
               ))}
             </ul>
           </details>
-          {filtreli && <button type="button" className="text-sm underline py-1" onClick={filtreleriTemizle}>Filtreleri temizle</button>}
+          {filtreli && <button type="button" className="metin-dugme" onClick={filtreleriTemizle}>Filtreleri temizle</button>}
         </aside>
 
         <div className="min-w-0 space-y-2 lg:col-start-1 lg:row-start-1">
@@ -237,35 +237,35 @@ function Harita({ veri }: { veri: AgVerisi }) {
             {sayiBicim(dugumler.size)} kanun · {sayiBicim(kenarlar.length)} bağlantı · {sayiBicim(kenarlar.filter((k) => k[3] > 0).length)} sorunlu bağlantı
           </p>
           {!kenarlar.length && (
-            <p className="bg-uyari-zemin p-3 text-sm m-0">
+            <p className="bg-yuzey-2 p-3 text-sm m-0">
               {kanun ? 'Seçili kanunun bu filtrelere uyan bağlantısı yok.' : 'Bu filtrelere uyan bağlantı yok.'} Filtreleri değiştirin veya temizleyin.
             </p>
           )}
-          <button type="button" className="border border-cizgi-guclu bg-yuzey px-3 py-2 text-sm rounded-sm"
+          <button type="button" className="dugme"
             onClick={() => ayrintiSec(!ayrintili)}>{ayrintili ? 'Sade görünüme dön' : 'Ayrıntılı ağı ve tabloyu aç'}</button>
-          {!ayrintili && kenarlar.length > 0 && <div className="border border-cizgi bg-yuzey p-4">
-            <h2 className="text-xl mt-0">{kanun ? kanun.no + ' · ' + adBicim(kanun.ad) : 'Bir kanun seçin'}</h2>
+          {!ayrintili && kenarlar.length > 0 && <div className="border-t-2 border-lacivert pt-3 mt-5">
+            <h2 className="text-xl">{kanun ? kanun.no + ' · ' + adBicim(kanun.ad) : 'Bir kanun seçin'}</h2>
             {!kanun ? <>
               <p className="text-sm text-soluk">Aşağıda toplam atıf sayısı en yüksek altı kanun var. Başka bir kanunu adıyla veya numarasıyla arayabilirsiniz.</p>
               {enBagli.slice(0, 6).map(d => <button key={d.id} type="button" onClick={() => setSecili(d.id)}
-                className="block w-full text-left border-t border-cizgi py-3 px-2 hover:bg-yuzey-2">
+                className="block w-full text-left border-t border-cizgi py-3 hover:bg-yuzey-2">
                 <strong className="text-lacivert">{d.no} · {adBicim(d.ad)}</strong>
-                <span className="flex flex-wrap gap-2 mt-1 text-sm">
-                  <span className="atif-yonu [--aksan:var(--gelen)]">↙ {sayiBicim(d.gelen)} atıf alıyor</span>
-                  <span className="atif-yonu [--aksan:var(--giden)]">↗ {sayiBicim(d.giden)} atıf yapıyor</span>
+                <span className="flex flex-wrap gap-x-6 mt-1 text-sm">
+                  <span className="yon [--aksan:var(--gelen)]">{sayiBicim(d.gelen)} atıf alıyor</span>
+                  <span className="yon [--aksan:var(--giden)]">{sayiBicim(d.giden)} atıf yapıyor</span>
                 </span>
               </button>)}
             </> : <>
               <p className="text-sm text-soluk">Her yönde en çok beş bağlantı gösterilir. Başka bir kanuna geçmek için adını seçin.</p>
-              <div className="grid sm:grid-cols-2 gap-4">
+              <div className="grid sm:grid-cols-2 gap-x-10 gap-y-6 mt-4">
                 {([1, 0] as const).map(yon => {
                   const liste = kenarlar.filter(k => k[yon] === kanun.id).sort((a,b) => b[2] - a[2])
                   return <div key={yon} className={yon ? 'atif-sutunu [--aksan:var(--gelen)]' : 'atif-sutunu [--aksan:var(--giden)]'}>
-                    <h3 className="text-base text-lacivert">{yon ? 'Bu kanuna atıf yapanlar' : 'Bu kanunun atıf yaptıkları'} ({liste.length})</h3>
+                    <h3 className="text-base">{yon ? 'Bu kanuna atıf yapanlar' : 'Bu kanunun atıf yaptıkları'} ({liste.length})</h3>
                     {liste.slice(0, 5).map(k => {
                       const d = dugumler.get(k[yon ? 0 : 1])!
                       return <button key={d.id} type="button" onClick={() => setSecili(d.id)}
-                        className="block w-full text-left text-sm border-t border-cizgi p-2 hover:bg-yuzey-2">
+                        className="block w-full text-left text-sm border-t border-cizgi py-2.5 hover:bg-yuzey-2">
                         {d.no} · {adBicim(d.ad)}
                         <strong className="block mt-1">{sayiBicim(k[2])} atıf
                           {k[3] > 0 && <span className="text-bordo"> · {k[3]} sorunlu kayıt</span>}
@@ -275,7 +275,7 @@ function Harita({ veri }: { veri: AgVerisi }) {
                   </div>
                 })}
               </div>
-              <button type="button" className="underline mt-3 text-sm" onClick={() => setSecili(null)}>Kanun listesine dön</button>
+              <button type="button" className="metin-dugme mt-3" onClick={() => setSecili(null)}>Kanun listesine dön</button>
             </>}
           </div>}
           {ayrintili && <>
@@ -367,13 +367,13 @@ export default function HaritaSayfasi() {
   return (
     <div className="space-y-4">
       <header>
-        <h1 className="text-3xl mt-0 mb-2">Mevzuat haritası</h1>
-        <nav aria-label="Harita görünümü" className="flex flex-wrap gap-x-4 gap-y-2 mb-3 [&_a[aria-current]]:font-bold [&_a[aria-current]]:underline">
-          <Link className="[--aksan:var(--gelen)]" aria-current={kanun ? 'page' : undefined} to="/harita">Kanun ağı</Link>
-          <Link className="[--aksan:var(--giden)]" aria-current={id !== null && inceleme === null ? 'page' : undefined} to="/harita?yonetmelik=">Yönetmelik ağı</Link>
-          <Link className="[--aksan:var(--inceleme)]" aria-current={inceleme !== null ? 'page' : undefined} to="/harita?inceleme=">İnceleme grafı</Link>
+        <h1 className="text-3xl">Mevzuat haritası</h1>
+        <nav aria-label="Harita görünümü" className="sekmeler mt-4 mb-4">
+          <Link aria-current={kanun ? 'page' : undefined} to="/harita">Kanun ağı</Link>
+          <Link aria-current={id !== null && inceleme === null ? 'page' : undefined} to="/harita?yonetmelik=">Yönetmelik ağı</Link>
+          <Link aria-current={inceleme !== null ? 'page' : undefined} to="/harita?inceleme=">İnceleme grafı</Link>
         </nav>
-        <p className="text-soluk m-0">{inceleme !== null ? 'Bir bulgu seçin. Metinleri ve inceleme kayıtlarını görmek için düğümleri açın.'
+        <p className="m-0">{inceleme !== null ? 'Bir bulgu seçin. Metinleri ve inceleme kayıtlarını görmek için düğümleri açın.'
           : id !== null ? 'Bir yönetmelik seçin. Bağlantılardan başka bir yönetmeliğe geçebilir veya kanun sayfasını açabilirsiniz.'
           : 'Bir kanunun hangi kanunlara atıf yaptığını ve hangilerinden atıf aldığını inceleyin.'}</p>
       </header>

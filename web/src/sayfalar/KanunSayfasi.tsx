@@ -1,13 +1,14 @@
 import { Ilgili } from './YonetmelikAgi'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { guvenliKimlik, useVeri, useYenilenebilirVeri } from '../lib/veri'
 import type { KanunAyrinti, KanunMetni, KanunOzet, KayitOzet, KenarSatiri } from '../lib/tipler'
 import { VeriYok, Yukleniyor, Yuklemeli } from '../bilesenler/Durum'
 import TeoremBaglantisi from '../bilesenler/TeoremBaglantisi'
+import MaddeListesi, { OkumaCubugu } from '../bilesenler/MaddeListesi'
 import KayitTablosu, { AtifSayimiNotu, KANUN_DURUMU, KANUN_DURUMU_ACIKLAMA, yollamaYazi } from '../bilesenler/KayitTablosu'
 import { adBicim, maddeEtiketi, sayiBicim, tarihBicim } from '../lib/bicim'
-import { alanAdi, alanRengi } from '../lib/alanlar'
+import { alanAdi } from '../lib/alanlar'
 import { atifVurgula } from '../lib/vurgu'
 import { maddeAnahtari } from '../lib/arama'
 import { AYM_KARAR, etiket } from '../lib/etiketler'
@@ -46,32 +47,32 @@ function KenarTablosu({
       <table className="w-full text-sm border-collapse">
         <thead>
           <tr className="border-b border-cizgi-guclu text-left">
-            <th scope="col" className="py-1 pr-2">{yon === 'giden' ? 'Atıf yapılan kanun' : 'Atıf yapan kanun'}</th>
-            <th scope="col" className="py-1 pr-2 text-right">Atıf</th>
-            <th scope="col" className="py-1 text-right">Sorunlu kayıt</th>
+            <th scope="col" className="py-2 pr-4">{yon === 'giden' ? 'Atıf yapılan kanun' : 'Atıf yapan kanun'}</th>
+            <th scope="col" className="py-2 pr-4 text-right">Atıf</th>
+            <th scope="col" className="py-2 text-right">Sorunlu kayıt</th>
           </tr>
         </thead>
         <tbody>
           {gorunen.map(([id, n, p]) => {
             const k = kanunlar.get(id)
             return (
-              <tr key={id} className={`border-b border-cizgi ${p > 0 ? 'border-l-2 border-l-bordo' : ''}`}>
-                <th scope="row" className="py-1 pr-2 font-normal text-left">
+              <tr key={id} className="border-b border-cizgi align-top">
+                <th scope="row" className="py-2 pr-4 font-normal text-left">
                   <Link to={`/kanun/${id}`}>
                     <span className="sayi">{k?.no ?? id}</span> sayılı{' '}
                     {k?.ad ? adBicim(k.ad).slice(0, 80) : <span className="text-soluk">(adı bu veride yok)</span>}
                   </Link>
                   {k && k.durum !== 'yururlukte' && <span className="text-xs text-soluk"> · {(KANUN_DURUMU[k.durum] ?? k.durum).toLocaleLowerCase('tr')}</span>}
                 </th>
-                <td className="py-1 pr-2 text-right sayi">{sayiBicim(n)}</td>
-                <td className={`py-1 text-right sayi ${p > 0 ? 'text-bordo font-semibold' : 'text-soluk'}`}>{sayiBicim(p)}</td>
+                <td className="py-2 pr-4 text-right sayi">{sayiBicim(n)}</td>
+                <td className={`py-2 text-right sayi ${p > 0 ? 'text-bordo font-semibold' : 'text-soluk'}`}>{sayiBicim(p)}</td>
               </tr>
             )
           })}
         </tbody>
       </table>
       {satirlar.length > 12 && (
-        <button type="button" className="mt-2 text-sm underline text-lacivert-acik" onClick={() => setHepsi((h) => !h)} aria-expanded={hepsi}>
+        <button type="button" className="metin-dugme mt-1" onClick={() => setHepsi((h) => !h)} aria-expanded={hepsi}>
           {hepsi ? 'Daha az göster' : `Bütün ${sayiBicim(satirlar.length)} kanunu göster`}
         </button>
       )}
@@ -91,7 +92,7 @@ function kayitHedefi(r: KayitOzet): string {
 }
 
 /** Paragrafta, verilen kayıtların atıf ifadelerini vurgular (birden çok kaydın vurgusu birleştirilir). */
-function vurguluParagraf(p: string, kayitlar: KayitOzet[], kanunNo: string): React.ReactNode {
+function vurguluParagraf(p: string, kayitlar: KayitOzet[], kanunNo: string): ReactNode {
   if (!kayitlar.length) return p
   const isaret = new Array<boolean>(p.length).fill(false)
   for (const r of kayitlar) {
@@ -102,7 +103,7 @@ function vurguluParagraf(p: string, kayitlar: KayitOzet[], kanunNo: string): Rea
     }
   }
   if (!isaret.some(Boolean)) return p
-  const out: React.ReactNode[] = []
+  const out: ReactNode[] = []
   let bas = 0
   for (let i = 1; i <= p.length; i++) {
     if (i === p.length || isaret[i] !== isaret[bas]) {
@@ -116,8 +117,8 @@ function vurguluParagraf(p: string, kayitlar: KayitOzet[], kanunNo: string): Rea
 
 function KayitSatiri({ r, yon }: { r: KayitOzet; yon: 'kendi' | 'gelen' }) {
   return (
-    <li className="py-1">
-      <Link to={`/bulgu/${r.kimlik}`} className="font-mono">
+    <li className="py-2">
+      <Link to={`/bulgu/${r.kimlik}`}>
         {r.kimlik}
       </Link>
       {': '}
@@ -155,9 +156,9 @@ function MaddeAtiflari({
   return (
     <section
       aria-labelledby="madde-atif-baslik"
-      className={`mt-4 border-l-4 pl-3 py-2 text-sm ${bos ? 'border-cizgi-guclu' : 'border-bordo bg-uyari-zemin'}`}
+      className={`mt-8 border-t-2 pt-3 text-sm ${bos ? 'border-cizgi' : 'border-bordo'}`}
     >
-      <h4 id="madde-atif-baslik" className="m-0 mb-1 font-sans text-sm font-semibold">
+      <h4 id="madde-atif-baslik" className="text-base">
         {bos ? `${maddeEtiketi(madde)} için sorunlu atıf kaydı yok` : `${maddeEtiketi(madde)} ile ilgili sorunlu atıflar`}
       </h4>
       {bos ? (
@@ -169,7 +170,7 @@ function MaddeAtiflari({
         <>
           {kendi.length > 0 && (
             <>
-              <p className="m-0 mt-1 font-semibold">Bu maddenin metnindeki atıflar ({sayiBicim(kendi.length)})</p>
+              <p className="mt-2 mb-0 font-semibold text-lacivert">Bu maddenin metnindeki atıflar ({sayiBicim(kendi.length)})</p>
               <ul className="list-none p-0 m-0">
                 {kendi.map((r) => (
                   <KayitSatiri key={r.kimlik} r={r} yon="kendi" />
@@ -179,7 +180,7 @@ function MaddeAtiflari({
           )}
           {gelen.length > 0 && (
             <>
-              <p className="m-0 mt-1 font-semibold">Başka hükümlerin bu maddeye yaptığı atıflar ({sayiBicim(gelen.length)})</p>
+              <p className="mt-2 mb-0 font-semibold text-lacivert">Başka hükümlerin bu maddeye yaptığı atıflar ({sayiBicim(gelen.length)})</p>
               <ul className="list-none p-0 m-0">
                 {gelen.map((r) => (
                   <KayitSatiri key={r.kimlik} r={r} yon="gelen" />
@@ -187,7 +188,7 @@ function MaddeAtiflari({
               </ul>
             </>
           )}
-          <p className="m-0 mt-1 text-xs text-soluk">
+          <p className="mt-2 mb-0 text-soluk">
             Kayıtlar otomatik tarama ve yapay zekâ (dil modeli) okumasıyla üretilmiştir; bir hukukçu tarafından incelenmemiştir.
             {kendi.length > 0 && ' Madde metnindeki vurgu, atıf ifadesinin kodla bulunduğu yeri gösterir.'}
           </p>
@@ -203,12 +204,15 @@ function MaddeGoruntuleyici({
   kaynakKayit,
   hedefKayit,
   kayitDurumu,
+  kunye,
 }: {
   kanun: KanunDosyasi
   madde: string | null
   kaynakKayit: KayitOzet[]
   hedefKayit: KayitOzet[]
   kayitDurumu: 'yukleniyor' | 'hata' | 'mevcut'
+  /** Künye madde metninin altında durur: metin ilk ekranda görünsün. */
+  kunye: ReactNode
 }) {
   const metin = useVeri<KanunMetni>(kanun.metin ? `metin/${kanun.id}.json` : null)
   const git = useNavigate()
@@ -228,15 +232,18 @@ function MaddeGoruntuleyici({
 
   if (!kanun.metin) {
     return (
-      <VeriYok>
-        Bu kanunun madde metni web paketine alınmadı (metin yalnız kayıtlarda geçen ve kısaltma sözlüğündeki kanunlar için
-        üretilir).{kanun.url && ' Resmî metin için mevzuat.gov.tr bağlantısını kullanın.'}
-        {kanun.id === '1111' && <> <a href="https://www.lexpera.com.tr/mevzuat/kanunlar/askerlik-kanunu-1111">LEXPERA’da mülga Askerlik Kanunu’nu inceleyin.</a></>}
-      </VeriYok>
+      <div className="space-y-8 max-w-[42rem]">
+        <p className="m-0">
+          Bu kanunun madde metni web paketine alınmadı (metin yalnız kayıtlarda geçen ve kısaltma sözlüğündeki kanunlar için
+          üretilir).{kanun.url && ' Resmî metin için mevzuat.gov.tr bağlantısını kullanın.'}
+          {kanun.id === '1111' && <> <a href="https://www.lexpera.com.tr/mevzuat/kanunlar/askerlik-kanunu-1111">LEXPERA’da mülga Askerlik Kanunu’nu inceleyin.</a></>}
+        </p>
+        {kunye}
+      </div>
     )
   }
   if (metin.durum === 'yukleniyor') return <Yukleniyor ne="Madde metni" />
-  if (metin.durum !== 'mevcut') return <VeriYok>Madde metni dosyası bulunamadı.</VeriYok>
+  if (metin.durum !== 'mevcut') return <div className="space-y-8"><VeriYok>Madde metni dosyası bulunamadı.</VeriYok>{kunye}</div>
   const maddeler = metin.veri.maddeler
   const i = madde ? maddeler.findIndex((m) => m.m === madde) : -1
   const secili = i >= 0 ? maddeler[i] : null
@@ -270,13 +277,16 @@ function MaddeGoruntuleyici({
     maddeyeGit(anahtar)
   }
 
-  return (
-    <div className="space-y-3">
-      <form onSubmit={gonder} className="flex flex-wrap items-end gap-2">
-        <div>
-          <label htmlFor="madde-girdi" className="block text-sm text-soluk">
-            Maddeye git
-          </label>
+  const yol = (m: string) => `/kanun/${kanun.id}/m/${encodeURIComponent(m)}`
+  const onceki = i > 0 ? maddeler[i - 1] : null
+  const sonraki = i >= 0 && i < maddeler.length - 1 ? maddeler[i + 1] : null
+
+  const form = (
+      <form onSubmit={gonder}>
+        <label htmlFor="madde-girdi" className="block text-sm font-semibold mb-1.5">
+          Maddeye git
+        </label>
+        <div className="flex">
           <input
             id="madde-girdi"
             value={girdi}
@@ -287,30 +297,83 @@ function MaddeGoruntuleyici({
             aria-invalid={Boolean(uyari)}
             aria-describedby={uyari ? 'madde-uyari' : undefined}
             placeholder="ör. 210, ek 3, geçici 2"
-            className="border border-cizgi-guclu bg-yuzey px-2 py-1 rounded-sm w-48"
+            className="alan flex-1"
           />
+          <button type="submit" className="dugme border-l-0">
+            Göster
+          </button>
         </div>
-        <button type="submit" className="px-3 py-1 border border-cizgi-guclu rounded-sm bg-yuzey-2">
-          Göster
-        </button>
         {uyari && (
-          <div id="madde-uyari" role="alert" className="w-full text-sm text-bordo">
+          <div id="madde-uyari" role="alert" className="mt-2 text-sm text-bordo">
             {uyari.metin}{' '}
             {onerilen && (
-              <button type="button" className="py-2 underline text-lacivert-acik" onClick={() => maddeyeGit(onerilen)}>
+              <button type="button" className="metin-dugme" onClick={() => maddeyeGit(onerilen)}>
                 {maddeEtiketi(onerilen)} metnini aç
               </button>
             )}
           </div>
         )}
-        <span className="text-xs text-soluk">
-          {metin.veri.kismi
-            ? `Web paketinde ${sayiBicim(maddeler.length)} madde var (${sayiBicim(metin.veri.toplam_madde) ?? '?'} başlıktan yalnız kayıtlarda geçenler).`
-            : `${sayiBicim(maddeler.length)} madde başlığı ayrıştırıldı.`}
-        </span>
       </form>
+  )
+  const kapsamNotu = (
+    <p className="text-sm text-soluk mt-2 mb-0">
+      {metin.veri.kismi
+        ? `Web paketinde ${sayiBicim(maddeler.length)} madde var (${sayiBicim(metin.veri.toplam_madde) ?? '?'} başlıktan yalnız kayıtlarda geçenler).`
+        : `${sayiBicim(maddeler.length)} madde başlığı ayrıştırıldı.`}
+      {maddeler.some((m) => m.mulga) && ' Mülga maddeler üstü çizili gösterilir.'}
+    </p>
+  )
+
+  return (
+    <div className="okuyucu">
+      <MaddeListesi
+        maddeler={maddeler}
+        secili={secili?.m ?? null}
+        yol={yol}
+        baslik={metin.veri.kismi ? 'Paketteki maddeler' : 'Bütün maddeler'}
+        form={form}
+        not={kapsamNotu}
+      />
+      <div>
+      {madde && !secili && (
+        <p role="alert" className="text-bordo mt-0 mb-6 max-w-[42rem]">
+          {metin.veri.kismi
+            ? `${maddeEtiketi(madde)} bu kanunun web paketindeki maddeler arasında yok (paket yalnız kayıtlarda geçen maddeleri içerir). Tam metin için resmî kaynağa bakın.`
+            : `${maddeEtiketi(madde)} bu kanunun ayrıştırılmış metninde bulunamadı. Madde mülga olup metinden çıkarılmış ya da ayrıştırıcı başlığı tanımamış olabilir (mükerrer ve aralıklı başlıklar ayrıştırılmaz).`}
+        </p>
+      )}
+      {secili && (
+        <article id={`madde-${secili.m}`} aria-labelledby="secili-madde-baslik" className="mb-10 max-w-[43rem]">
+          <OkumaCubugu konum={`${kanun.no} ${maddeEtiketi(secili.m)}`} ad={adBicim(kanun.ad)} onceki={onceki} sonraki={sonraki} yol={yol} />
+          <h3 ref={baslik} tabIndex={-1} id="secili-madde-baslik" className="madde-baslik mt-5 mb-3">
+            {maddeEtiketi(secili.m)}
+            {secili.b && <span className="font-normal"> · {secili.b}</span>}
+            {secili.mulga && <> <span className="mulga-rozet">mülga</span></>}
+          </h3>
+          <div className="hukum-metni">
+            {govde.length ? govde.map((p, j) => <p key={j}>{vurguluParagraf(p, kendi, kanun.no)}</p>) : <p className="text-soluk">Metin boş.</p>}
+          </div>
+          {sonrakiBaslik.length > 0 && (
+            <div className="text-sm text-soluk border-t border-cizgi mt-5 pt-3">
+              <span>Sonraki bölümün başlığı (madde metnine dâhil değildir; ayrıştırıcı maddeye eklemiştir):</span>{' '}
+              {sonrakiBaslik.join(' · ')}
+            </div>
+          )}
+          {kayitDurumu === 'mevcut' ? (
+            <MaddeAtiflari madde={secili.m} kendi={kendi} gelen={gelen} />
+          ) : (
+            <p className="mt-4 mb-0 text-sm text-soluk">
+              {kayitDurumu === 'yukleniyor' ? 'Maddeye ait atıflar yükleniyor…' : 'Bu maddenin atıfları kontrol edilemedi.'}
+            </p>
+          )}
+          <nav aria-label="Madde gezinmesi (alt)" className="flex flex-wrap justify-between gap-3 mt-8 yazdirma-gizle">
+            {onceki ? <Link className="dugme" to={yol(onceki.m)}>← {maddeEtiketi(onceki.m)}</Link> : <span />}
+            {sonraki ? <Link className="dugme" to={yol(sonraki.m)}>{maddeEtiketi(sonraki.m)} →</Link> : <span />}
+          </nav>
+        </article>
+      )}
       {metin.veri.kismi && (
-        <p className="text-sm border-l-2 border-cizgi-guclu pl-3 m-0">
+        <p className="text-sm text-soluk mt-0 mb-8 max-w-[42rem]">
           Bu kanunun web paketinde yalnız sorunlu atıf kayıtlarında geçen maddeleri var. Tam metin için
           {kanun.url ? (
             <>
@@ -325,65 +388,60 @@ function MaddeGoruntuleyici({
           bakın.
         </p>
       )}
-      {madde && !secili && (
-        <p role="alert" className="text-bordo">
-          {metin.veri.kismi
-            ? `${maddeEtiketi(madde)} bu kanunun web paketindeki maddeler arasında yok (paket yalnız kayıtlarda geçen maddeleri içerir). Tam metin için resmî kaynağa bakın.`
-            : `${maddeEtiketi(madde)} bu kanunun ayrıştırılmış metninde bulunamadı. Madde mülga olup metinden çıkarılmış ya da ayrıştırıcı başlığı tanımamış olabilir (mükerrer ve aralıklı başlıklar ayrıştırılmaz).`}
-        </p>
-      )}
-      {secili && (
-        <article id={`madde-${secili.m}`} className="madde-hedef p-4" aria-labelledby="secili-madde-baslik">
-          <h3 ref={baslik} tabIndex={-1} id="secili-madde-baslik" className="mt-0 mb-1 text-lg scroll-mt-8">
-            {maddeEtiketi(secili.m)}
-            {secili.b && <span className="font-normal text-soluk"> · {secili.b}</span>}
-            {secili.mulga && <span className="ml-2 text-xs font-sans uppercase tracking-wide text-bordo border border-bordo px-1">mülga</span>}
-          </h3>
-          <div className="hukum-metni font-serif text-[1.05rem] leading-relaxed">
-            {govde.length ? govde.map((p, j) => <p key={j}>{vurguluParagraf(p, kendi, kanun.no)}</p>) : <p className="text-soluk">Metin boş.</p>}
-          </div>
-          {sonrakiBaslik.length > 0 && (
-            <div className="text-sm text-soluk border-t border-dashed border-cizgi-guclu mt-2 pt-1">
-              <span className="text-xs">Sonraki bölümün başlığı (madde metnine dâhil değildir; ayrıştırıcı maddeye eklemiştir):</span>{' '}
-              {sonrakiBaslik.join(' · ')}
-            </div>
-          )}
-          {kayitDurumu === 'mevcut' ? (
-            <MaddeAtiflari madde={secili.m} kendi={kendi} gelen={gelen} />
-          ) : (
-            <p className="mt-4 mb-0 text-sm text-soluk">
-              {kayitDurumu === 'yukleniyor' ? 'Maddeye ait atıflar yükleniyor…' : 'Bu maddenin atıfları kontrol edilemedi.'}
-            </p>
-          )}
-          <nav aria-label="Madde gezinmesi" className="flex justify-between text-sm mt-3">
-            {i > 0 ? <Link to={`/kanun/${kanun.id}/m/${encodeURIComponent(maddeler[i - 1].m)}`}>← {maddeEtiketi(maddeler[i - 1].m)}</Link> : <span />}
-            {i < maddeler.length - 1 ? <Link to={`/kanun/${kanun.id}/m/${encodeURIComponent(maddeler[i + 1].m)}`}>{maddeEtiketi(maddeler[i + 1].m)} →</Link> : <span />}
-          </nav>
-        </article>
-      )}
-      <details>
-        <summary className="cursor-pointer text-sm">{metin.veri.kismi ? 'Paketteki maddeler' : 'Bütün maddeler'} (mülga olanlar işaretli)</summary>
-        <ul className="flex flex-wrap gap-x-3 gap-y-1 list-none p-0 mt-2 text-sm">
-          {maddeler.map((m) => (
-            <li key={m.m}>
-              <Link to={`/kanun/${kanun.id}/m/${encodeURIComponent(m.m)}`} className={m.mulga ? 'text-bordo line-through' : ''}>
-                {m.m}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </details>
+      {kunye}
+      </div>
     </div>
   )
 }
 
-function Bolum({ id, baslik, children }: { id: string; baslik: string; children: React.ReactNode }) {
+function Kunye({ k }: { k: KanunDosyasi }) {
   return (
-    <section aria-labelledby={id} className="border-t border-cizgi pt-4">
-      <h2 id={id} className="text-xl mt-0">
-        {baslik}
-      </h2>
-      {children}
+    <section aria-labelledby="b-kunye" className="border-t-2 border-lacivert pt-3 max-w-[43rem]">
+      <h2 id="b-kunye" className="text-lg mb-3">Künye</h2>
+      <dl className="kunye-listesi">
+        <dt>Durum</dt>
+        <dd>
+          {KANUN_DURUMU[k.durum] ?? k.durum}
+          {KANUN_DURUMU_ACIKLAMA[k.durum] && <span className="text-soluk"> · {KANUN_DURUMU_ACIKLAMA[k.durum]}</span>}
+          {k.durum_kaynagi && <span className="text-soluk"> (dayanak: {k.durum_kaynagi})</span>}
+        </dd>
+        <dt>Tertip</dt>
+        <dd>{k.tertip ?? 'bilinmiyor'}</dd>
+        <dt>Kabul tarihi</dt>
+        <dd className="sayi">{tarihBicim(k.kunye.kabul_tarihi) ?? 'veri yok'}</dd>
+        <dt>Resmî Gazete</dt>
+        <dd className="sayi">
+          {k.kunye.rg_tarihi ? `${tarihBicim(k.kunye.rg_tarihi)}${k.kunye.rg_bitis ? " – " + tarihBicim(k.kunye.rg_bitis) : ""}, sayı ${k.kunye.rg_sayi}` : 'veri yok'}
+        </dd>
+        {k.kunye.dustur && <><dt>Düstur</dt><dd>{k.kunye.dustur}</dd></>}
+        <dt>Hukuk alanı</dt>
+        <dd>
+          {alanAdi(k.alan)} <span className="text-soluk">(otomatik)</span>
+        </dd>
+        <dt>Madde</dt>
+        <dd className="sayi">
+          {k.madde_sayisi !== null ? `${sayiBicim(k.madde_sayisi)} başlık, ${sayiBicim(k.mulga_madde_sayisi) ?? '?'} mülga` : 'veri yok'}
+        </dd>
+        <dt>Resmî metin</dt>
+        <dd>
+          {k.url ? (
+            <a href={k.url} rel="noopener noreferrer" target="_blank">
+              mevzuat.gov.tr’de açın
+            </a>
+          ) : (
+            'bağlantı yok (külliyat dışı ya da mülga)'
+          )}
+        </dd>
+      </dl>
+    </section>
+  )
+}
+
+function Bolum({ id, baslik, dikey, children }: { id: string; baslik: string; dikey?: boolean; children: ReactNode }) {
+  return (
+    <section aria-labelledby={id} className={dikey ? 'bolum dikey' : 'bolum'}>
+      <h2 id={id}>{baslik}</h2>
+      <div>{children}</div>
     </section>
   )
 }
@@ -440,53 +498,22 @@ export default function KanunSayfasi() {
         const vurguKaynak = mAnahtar ? kaynakKayit.filter((r) => r.kaynak.madde && maddeKarsilastir(r.kaynak.madde) === mAnahtar).map((r) => r.kimlik) : []
         const vurguHedef = mAnahtar ? disaridanKayit.filter((r) => r.hedef.maddeler.some((x) => maddeKarsilastir(x) === mAnahtar)).map((r) => r.kimlik) : []
         return (
-          <article className="space-y-6">
-            <header>
-              <p className="text-sm text-soluk m-0">
-                <Link to="/kanun">Kanun kontrolü</Link> / {k.no}
+          <article>
+            <header className="mb-7">
+              <p className="text-sm text-soluk m-0 mb-1">
+                <Link to="/kanun" className="inline-block py-1">Kanun kontrolü</Link> / {k.no}
                 {madde && <> / {maddeEtiketi(madde)}</>}
               </p>
-              <h1 className="text-3xl mt-1 mb-2">
+              <h1 className={`${madde ? 'text-2xl' : 'text-3xl'} m-0 max-w-[26em]`}>
                 <span className="sayi">{k.no}</span> sayılı {k.ad ? adBicim(k.ad) : 'düzenleme (adı bilinmiyor)'}
               </h1>
-              <dl className="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm m-0">
-                <dt className="text-soluk">Durum</dt>
-                <dd className="m-0">
-                  {KANUN_DURUMU[k.durum] ?? k.durum}
-                  {KANUN_DURUMU_ACIKLAMA[k.durum] && <span className="text-soluk"> · {KANUN_DURUMU_ACIKLAMA[k.durum]}</span>}
-                  {k.durum_kaynagi && <span className="text-soluk"> (dayanak: {k.durum_kaynagi})</span>}
-                </dd>
-                <dt className="text-soluk">Tertip</dt>
-                <dd className="m-0">{k.tertip ?? 'bilinmiyor'}</dd>
-                <dt className="text-soluk">Kabul tarihi</dt>
-                <dd className="m-0 sayi">{tarihBicim(k.kunye.kabul_tarihi) ?? 'veri yok'}</dd>
-                <dt className="text-soluk">Resmî Gazete</dt>
-                <dd className="m-0 sayi">
-                  {k.kunye.rg_tarihi ? `${tarihBicim(k.kunye.rg_tarihi)}${k.kunye.rg_bitis ? " – " + tarihBicim(k.kunye.rg_bitis) : ""}, sayı ${k.kunye.rg_sayi}` : 'veri yok'}
-                </dd>
-                {k.kunye.dustur && <><dt className="text-soluk">Düstur</dt><dd className="m-0">{k.kunye.dustur}</dd></>}
-                <dt className="text-soluk">Hukuk alanı</dt>
-                <dd className="m-0">
-                  <span aria-hidden="true" className="inline-block w-2.5 h-2.5 mr-1.5" style={{ background: alanRengi(k.alan) }} />
-                  {alanAdi(k.alan)} <span className="text-soluk">(otomatik)</span>
-                </dd>
-                <dt className="text-soluk">Madde</dt>
-                <dd className="m-0 sayi">
-                  {k.madde_sayisi !== null ? `${sayiBicim(k.madde_sayisi)} başlık, ${sayiBicim(k.mulga_madde_sayisi) ?? '?'} mülga` : 'veri yok'}
-                </dd>
-                <dt className="text-soluk">Resmî metin</dt>
-                <dd className="m-0">
-                  {k.url ? (
-                    <a href={k.url} rel="noopener noreferrer" target="_blank">
-                      mevzuat.gov.tr’de açın
-                    </a>
-                  ) : (
-                    'bağlantı yok (külliyat dışı ya da mülga)'
-                  )}
-                </dd>
-              </dl>
+              <p className="text-sm text-soluk mt-1 mb-0">
+                <strong className={k.durum === 'mulga' ? 'text-bordo' : undefined}>{KANUN_DURUMU[k.durum] ?? k.durum}</strong>
+                {k.kunye.rg_tarihi && <span className="sayi"> · RG {tarihBicim(k.kunye.rg_tarihi)}</span>}
+                {k.url && <> · <a href={k.url} rel="noopener noreferrer" target="_blank" className="inline-block py-1">Resmî metin</a></>}
+              </p>
               {ayniNo.length > 0 && (
-                <p className="mt-3 text-sm border-l-2 border-bordo pl-3">
+                <p className="mt-3 mb-0 text-sm max-w-[46rem]">
                   Aynı numaralı başka düzenleme var:{' '}
                   {ayniNo.map((x, i) => (
                     <span key={x.id}>
@@ -501,28 +528,30 @@ export default function KanunSayfasi() {
               )}
             </header>
 
-            <Bolum id="b-madde" baslik="Madde metni">
+            <section aria-labelledby="b-madde" className="mb-12">
+              <h2 id="b-madde" className="sr-only">Madde metni</h2>
               <MaddeGoruntuleyici
                 kanun={k}
                 madde={madde}
                 kaynakKayit={kaynakKayit}
                 hedefKayit={hedefKayit}
                 kayitDurumu={kayitDurumu}
+                kunye={<Kunye k={k} />}
               />
-            </Bolum>
+            </section>
 
             <Bolum id="b-sorunlu" baslik="Sorunlu atıflar">
               {kayitDurumu === 'yukleniyor' ? (
                 <Yukleniyor ne="Atıf kayıtları" />
               ) : kayitDurumu === 'hata' ? (
-                <div role="alert" className="border-l-4 border-bordo bg-uyari-zemin mt-2 px-3 py-2 text-sm">
+                <div role="alert" className="text-sm">
                   <strong>Atıf kayıtları yüklenemedi.</strong> Sorunlu atıf olup olmadığı şu anda gösterilemiyor.{' '}
-                  <button type="button" className="underline font-semibold text-lacivert-acik py-2" onClick={yenidenDene}>
+                  <button type="button" className="metin-dugme" onClick={yenidenDene}>
                     Yeniden dene
                   </button>
                 </div>
               ) : (
-                <div className="space-y-5">
+                <div className="space-y-8">
                   <KayitTablosu
                     kayitlar={kaynakKayit}
                     baslik="Bu kanunun metnindeki sorunlu atıflar"
@@ -548,15 +577,15 @@ export default function KanunSayfasi() {
               )}
             </Bolum>
 
-            <div className="grid gap-6 md:grid-cols-2">
-              <Bolum id="b-giden" baslik="Kanunun yaptığı atıflar">
+            <div className="grid gap-x-12 md:grid-cols-2">
+              <Bolum dikey id="b-giden" baslik="Kanunun yaptığı atıflar">
                 <KenarTablosu satirlar={k.giden_kenarlar} yon="giden" kanunlar={kanunMap} />
                 <p className="text-xs text-soluk">
                   Kanunun kendi maddelerine yaptığı atıf: {sayiBicim(k.ic_atif)} (tabloya girmez).
                 </p>
                 <AtifSayimiNotu />
               </Bolum>
-              <Bolum id="b-gelen" baslik="Kanuna yapılan atıflar">
+              <Bolum dikey id="b-gelen" baslik="Kanuna yapılan atıflar">
                 <KenarTablosu satirlar={k.gelen_kenarlar} yon="gelen" kanunlar={kanunMap} />
                 <AtifSayimiNotu />
               </Bolum>
@@ -596,7 +625,7 @@ export default function KanunSayfasi() {
                 <ul className="text-sm pl-5 space-y-2">
                   {k.yollamalar.map((y, i) => (
                     <li key={i}>
-                      <Link to={`/bulgu/${y.kimlik}`} className="font-mono">
+                      <Link to={`/bulgu/${y.kimlik}`}>
                         {y.kimlik}
                       </Link>{' '}
                       ({y.rol === 'kaynak' ? 'bu kanunun atfı' : 'bu kanuna atıf'}): <strong>{y.hukum ?? 'hüküm belirtilmemiş'}</strong>
@@ -615,7 +644,7 @@ export default function KanunSayfasi() {
                   <ul className="flex flex-wrap gap-x-4 gap-y-1 list-none p-0 text-sm m-0">
                     {k.ek_okuma.map((e) => (
                       <li key={`${e.id}-${e.rol}`}>
-                        <span className="font-mono">{e.id}</span> ({e.rol === 'kaynak' ? 'bu kanunun atfı' : 'bu kanuna atıf'})
+                        {e.id} ({e.rol === 'kaynak' ? 'bu kanunun atfı' : 'bu kanuna atıf'})
                       </li>
                     ))}
                   </ul>
@@ -638,7 +667,7 @@ export default function KanunSayfasi() {
                 <ul className="text-sm pl-5">
                   {k.aym.map((a, i) => (
                     <li key={i}>
-                      <Link to={`/bulgu/${a.kimlik}`} className="font-mono">
+                      <Link to={`/bulgu/${a.kimlik}`}>
                         {a.kimlik}
                       </Link>
                       : {a.hedef} · okuma sonucu: <strong>{etiket(AYM_KARAR, a.karar)}</strong>
@@ -656,7 +685,7 @@ export default function KanunSayfasi() {
                 <ul className="text-sm pl-5 space-y-1">
                   {k.teoremler.slice(0, 60).map((t, i) => (
                     <li key={i}>
-                      <Link to={`/bulgu/${t.kimlik}`} className="font-mono">
+                      <Link to={`/bulgu/${t.kimlik}`}>
                         {t.kimlik}
                       </Link>{' '}
                       <TeoremBaglantisi url={t.url}>{t.ad}</TeoremBaglantisi>

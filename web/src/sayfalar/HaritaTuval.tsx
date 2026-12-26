@@ -190,18 +190,18 @@ export default function HaritaTuval({
     <div className="relative">
       <div
         ref={kap}
-        className="w-full h-[48svh] min-h-[300px] lg:h-[62vh] lg:min-h-[420px] border border-cizgi bg-yuzey"
+        className="w-full h-[48svh] min-h-[300px] lg:h-[62vh] lg:min-h-[420px] border border-cizgi-guclu bg-yuzey"
         role="img"
         aria-label={`Kanunlar arası atıf ağı: ${gorunum.dugumler.size} kanun, ${gorunum.kenarlar.length} bağlantı. Ayrıntılar için haritanın altındaki tabloları kullanın.`}
       />
       <div className="absolute top-2 right-2 flex flex-col gap-1" role="group" aria-label="Yakınlaştırma">
-        <button type="button" className="w-9 h-9 border border-cizgi-guclu bg-yuzey text-lg" aria-label="Yakınlaştır" onClick={() => sigma.current?.getCamera().zoomIn({ duration: sure })}>
+        <button type="button" className="size-11 border border-cizgi-guclu bg-yuzey text-lg" aria-label="Yakınlaştır" onClick={() => sigma.current?.getCamera().zoomIn({ duration: sure })}>
           +
         </button>
-        <button type="button" className="w-9 h-9 border border-cizgi-guclu bg-yuzey text-lg" aria-label="Uzaklaştır" onClick={() => sigma.current?.getCamera().zoomOut({ duration: sure })}>
+        <button type="button" className="size-11 border border-cizgi-guclu bg-yuzey text-lg" aria-label="Uzaklaştır" onClick={() => sigma.current?.getCamera().zoomOut({ duration: sure })}>
           −
         </button>
-        <button type="button" className="w-9 h-9 border border-cizgi-guclu bg-yuzey text-xs" aria-label="Görünümü sıfırla" onClick={() => sigma.current?.getCamera().reset({ duration: sure })}>
+        <button type="button" className="size-11 border border-cizgi-guclu bg-yuzey text-xs" aria-label="Görünümü sıfırla" onClick={() => sigma.current?.getCamera().reset({ duration: sure })}>
           ⟲
         </button>
       </div>

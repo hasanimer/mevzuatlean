@@ -41,7 +41,7 @@ function EkOkumaTablosu({ kayitlar }: { kayitlar: EkOkumaKaydi[] }) {
           <label htmlFor="ek-sonuc" className="block text-soluk">
             Sonuç
           </label>
-          <select id="ek-sonuc" value={sonuc} onChange={(e) => setSonuc(e.target.value)} className="border border-cizgi-guclu bg-yuzey px-2 py-1 rounded-sm">
+          <select id="ek-sonuc" value={sonuc} onChange={(e) => setSonuc(e.target.value)} className="alan max-w-full">
             <option value="kabul">{SONUC_AD.kabul}</option>
             <option value="red">{SONUC_AD.red}</option>
             <option value="kaniti_tutmayan">{SONUC_AD.kaniti_tutmayan}</option>
@@ -52,7 +52,7 @@ function EkOkumaTablosu({ kayitlar }: { kayitlar: EkOkumaKaydi[] }) {
           <label htmlFor="ek-kume" className="block text-soluk">
             Aday kümesi
           </label>
-          <select id="ek-kume" value={kume} onChange={(e) => setKume(e.target.value)} className="border border-cizgi-guclu bg-yuzey px-2 py-1 rounded-sm">
+          <select id="ek-kume" value={kume} onChange={(e) => setKume(e.target.value)} className="alan max-w-full">
             <option value="hepsi">Hepsi</option>
             <option value="genis">{KUME_AD.genis}</option>
           </select>
@@ -69,44 +69,44 @@ function EkOkumaTablosu({ kayitlar }: { kayitlar: EkOkumaKaydi[] }) {
             <caption className="sr-only">Ek okuma turu kayıtları (dil modeli okuması; insan incelemesi değildir)</caption>
             <thead>
               <tr className="border-b border-cizgi-guclu text-left">
-                <th scope="col" className="py-1.5 pr-2">Kimlik</th>
-                <th scope="col" className="py-1.5 pr-2">Atfı yapan</th>
-                <th scope="col" className="py-1.5 pr-2">Atıf yapılan</th>
-                <th scope="col" className="py-1.5 pr-2">Tür</th>
-                <th scope="col" className="py-1.5 pr-2">Dil modeli kararı</th>
-                <th scope="col" className="py-1.5 pr-2">İkinci okuma</th>
-                <th scope="col" className="py-1.5">İnsan</th>
+                <th scope="col" className="py-2 pr-4">Kimlik</th>
+                <th scope="col" className="py-2 pr-4">Atfı yapan</th>
+                <th scope="col" className="py-2 pr-4">Atıf yapılan</th>
+                <th scope="col" className="py-2 pr-4">Tür</th>
+                <th scope="col" className="py-2 pr-4">Dil modeli kararı</th>
+                <th scope="col" className="py-2 pr-4">İkinci okuma</th>
+                <th scope="col" className="py-2">İnsan</th>
               </tr>
             </thead>
             <tbody>
               {gorunen.map((r) => (
                 <tr key={r.id} className="border-b border-cizgi align-top">
-                  <th scope="row" className="py-1.5 pr-2 font-mono font-normal text-left">
+                  <th scope="row" className="py-2 pr-4 font-normal text-left">
                     {r.id}
                   </th>
-                  <td className="py-1.5 pr-2">
+                  <td className="py-2 pr-4">
                     {r.kaynak_tur === 'KANUN' && r.kaynak_no ? <Link to={`/kanun/${r.kaynak_no}`}>{kaynakEtiketi(r)}</Link> : kaynakEtiketi(r)}
                     {r.kaynak_madde && <span className="text-soluk"> m. {r.kaynak_madde}</span>}
                   </td>
-                  <td className="py-1.5 pr-2">
+                  <td className="py-2 pr-4">
                     {r.hedef_tur === 'kanun' && r.hedef_no ? <Link to={`/kanun/${r.hedef_no}`}>{r.hedef_no}</Link> : hedefEtiketi(r.hedef_tur, r.hedef_no)}
                     {r.hedef_madde && <span> m. {r.hedef_madde}</span>}
                   </td>
-                  <td className="py-1.5 pr-2">{r.tur}</td>
-                  <td className="py-1.5 pr-2">
+                  <td className="py-2 pr-4">{r.tur}</td>
+                  <td className="py-2 pr-4">
                     {etiket(YZ_KARAR, r.karar, r.karar_ad)}
                     <details>
                       <summary className="cursor-pointer text-xs text-soluk">Gerekçe ve alıntılar</summary>
                       <div className="text-xs space-y-1 mt-1">
                         {r.neden && <p className="m-0">{r.neden}</p>}
-                        {r.alinti_atif && <blockquote className="m-0 border-l-2 border-bordo pl-2 font-serif">{r.alinti_atif}</blockquote>}
-                        {r.alinti_mulga && <blockquote className="m-0 border-l-2 border-cizgi-guclu pl-2 font-serif">{r.alinti_mulga}</blockquote>}
+                        {r.alinti_atif && <blockquote className="m-0 font-serif text-base">{r.alinti_atif}</blockquote>}
+                        {r.alinti_mulga && <blockquote className="m-0 font-serif text-base">{r.alinti_mulga}</blockquote>}
                         {r.yollama?.hukum && <p className="m-0">Yollama: {r.yollama.hukum}</p>}
                         {r.kanit_sorunu && r.kanit_sorunu.length > 0 && <p className="m-0 text-bordo">Kanıt sorunu: {r.kanit_sorunu.join('; ')}</p>}
                       </div>
                     </details>
                   </td>
-                  <td className="py-1.5 pr-2">
+                  <td className="py-2 pr-4">
                     {r.iki_okuma_uyumu === 'gorus_ayriligi' ? (
                       <span className="text-bordo">{IKI_OKUMA_UYUMU.gorus_ayriligi}</span>
                     ) : r.iki_okuma_uyumu === 'uyusuyor' ? (
@@ -124,13 +124,13 @@ function EkOkumaTablosu({ kayitlar }: { kayitlar: EkOkumaKaydi[] }) {
                       </details>
                     )}
                   </td>
-                  <td className="py-1.5">{r.insan_dogrulama}</td>
+                  <td className="py-2">{r.insan_dogrulama}</td>
                 </tr>
               ))}
             </tbody>
           </table>
           {suzulen.length > 40 && (
-            <button type="button" className="mt-2 text-sm underline text-lacivert-acik" onClick={() => setHepsi((h) => !h)} aria-expanded={hepsi}>
+            <button type="button" className="metin-dugme mt-1" onClick={() => setHepsi((h) => !h)} aria-expanded={hepsi}>
               {hepsi ? 'Daha az göster' : `Bütün ${sayiBicim(suzulen.length)} kaydı göster`}
             </button>
           )}
@@ -156,25 +156,25 @@ function GenisTablosu({ veri }: { veri: GenisDosyasi }) {
           <caption className="sr-only">Kanun dışı normlarda doğrulanmamış adaylar</caption>
           <thead>
             <tr className="border-b border-cizgi-guclu text-left">
-              <th scope="col" className="py-1.5 pr-2">Kimlik</th>
-              <th scope="col" className="py-1.5 pr-2">Atfı yapan belge</th>
-              <th scope="col" className="py-1.5 pr-2">Atıf yapılan</th>
-              <th scope="col" className="py-1.5 pr-2">Aday türü</th>
-              <th scope="col" className="py-1.5">Durum</th>
+              <th scope="col" className="py-2 pr-4">Kimlik</th>
+              <th scope="col" className="py-2 pr-4">Atfı yapan belge</th>
+              <th scope="col" className="py-2 pr-4">Atıf yapılan</th>
+              <th scope="col" className="py-2 pr-4">Aday türü</th>
+              <th scope="col" className="py-2">Durum</th>
             </tr>
           </thead>
           <tbody>
             {gorunen.map((a) => (
               <tr key={a.kimlik} className="border-b border-cizgi align-top">
-                <th scope="row" className="py-1.5 pr-2 font-mono font-normal text-left">
+                <th scope="row" className="py-2 pr-4 font-normal text-left">
                   {a.kimlik}
                 </th>
-                <td className="py-1.5 pr-2">
+                <td className="py-2 pr-4">
                   {etiket(BELGE_TURU, a.kaynak_tur)} {a.kaynak_no}
                   {a.kaynak_ad && <span className="block text-soluk">{adBicim(a.kaynak_ad).slice(0, 90)}</span>}
                   {a.kaynak_madde && <span className="text-soluk">m. {a.kaynak_madde}</span>}
                 </td>
-                <td className="py-1.5 pr-2">
+                <td className="py-2 pr-4">
                   {a.hedef_tur === 'kanun' && a.hedef_no ? <Link to={`/kanun/${a.hedef_no}`}>{a.hedef_no}</Link> : hedefEtiketi(a.hedef_tur, a.hedef_no)}
                   {a.hedef_madde && <> m. {a.hedef_madde}</>}
                   {a.baglam && (
@@ -184,17 +184,17 @@ function GenisTablosu({ veri }: { veri: GenisDosyasi }) {
                     </details>
                   )}
                 </td>
-                <td className="py-1.5 pr-2">
+                <td className="py-2 pr-4">
                   {a.tur}
                   {a.etiketler.length > 0 && <span className="block text-xs text-soluk">{etiketListesi(GENIS_ETIKET, a.etiketler)}</span>}
                 </td>
-                <td className="py-1.5 text-soluk">{a.dogrulama}</td>
+                <td className="py-2 text-soluk">{a.dogrulama}</td>
               </tr>
             ))}
           </tbody>
         </table>
         {suzulen.length > 40 && (
-          <button type="button" className="mt-2 text-sm underline text-lacivert-acik" onClick={() => setHepsi((h) => !h)} aria-expanded={hepsi}>
+          <button type="button" className="metin-dugme mt-1" onClick={() => setHepsi((h) => !h)} aria-expanded={hepsi}>
             {hepsi ? 'Daha az göster' : `Bütün ${sayiBicim(suzulen.length)} adayı göster`}
           </button>
         )}
@@ -209,15 +209,15 @@ export default function EkKatmanlar() {
   return (
     <div className="space-y-10">
       <header>
-        <h1 className="text-3xl mt-0 mb-2">Ek katmanlar</h1>
-        <p className="text-soluk mt-0 max-w-prose">
+        <h1 className="text-3xl">Ek katmanlar</h1>
+        <p className="max-w-[42em]">
           Bu sayfadaki kayıtlar ana bulgu kümesine (ML-A, ML-H) ve ana sayfadaki sayaçlara <strong>eklenmez</strong>. Ek okuma
           turu yapay zekâ (dil modeli) okumasıdır; geniş tarama adayları hiç okunmamıştır. İkisi de insan incelemesi
           değildir.
         </p>
       </header>
 
-      <section aria-labelledby="ek-okuma-baslik" className="space-y-3">
+      <section aria-labelledby="ek-okuma-baslik" className="bolum-ana space-y-3">
         <h2 id="ek-okuma-baslik" className="text-xl mt-0">
           Ek okuma turu <span className="text-base font-normal text-soluk">(yapay zekâ okuması, ek tur)</span>
         </h2>
@@ -234,9 +234,9 @@ export default function EkKatmanlar() {
               </>
             ) : (
               <>
-                <p className="text-sm max-w-prose border-l-2 border-bordo pl-3">{d.not}</p>
+                <p className="max-w-[46rem]">{d.not}</p>
                 {d.ozet && (
-                  <dl className="grid gap-3 grid-cols-2 sm:grid-cols-5 m-0 text-sm">
+                  <dl className="grid gap-x-6 gap-y-4 grid-cols-2 sm:grid-cols-5 my-6 text-sm">
                     {(
                       [
                         ['Aday', d.ozet.aday],
@@ -246,9 +246,9 @@ export default function EkKatmanlar() {
                         ['Alıntısı tutmayan', d.ozet.kaniti_tutmayan],
                       ] as [string, number][]
                     ).map(([ad, n]) => (
-                      <div key={ad} className="border-t-2 border-lacivert pt-1">
-                        <dt className="text-soluk">{ad}</dt>
-                        <dd className="m-0 font-serif text-xl sayi">{sayiBicim(n) ?? 'veri yok'}</dd>
+                      <div key={ad} className="flex flex-col">
+                        <dt className="order-last text-soluk">{ad}</dt>
+                        <dd className="m-0 text-2xl font-bold text-lacivert leading-tight sayi">{sayiBicim(n) ?? 'veri yok'}</dd>
                       </div>
                     ))}
                   </dl>
@@ -260,7 +260,7 @@ export default function EkKatmanlar() {
         </Yuklemeli>
       </section>
 
-      <section aria-labelledby="genis-baslik" className="space-y-3">
+      <section aria-labelledby="genis-baslik" className="bolum-ana space-y-3">
         <h2 id="genis-baslik" className="text-xl mt-0">
           Kanun dışı normlarda adaylar <span className="text-base font-normal text-soluk">(doğrulanmamış)</span>
         </h2>
@@ -270,7 +270,7 @@ export default function EkKatmanlar() {
               <HenuzUretilmedi ne="Geniş tarama adayları" dosya={g.kaynak} />
             ) : (
               <>
-                <p className="text-sm max-w-prose border-l-2 border-bordo pl-3">
+                <p className="max-w-[46rem]">
                   Bu adaylar doğrulanmamıştır: hiçbiri okunmadı ve hiçbiri bir hukukçu tarafından incelenmedi. Üretim:{' '}
                   {zamanBicim(g.uretim_zamani) ?? 'veri yok'}. Toplam aday: {sayiBicim(g.toplam) ?? 'veri yok'}; eleme kurallarından geçen:{' '}
                   {sayiBicim(g.politika_sonrasi_kalan) ?? 'veri yok'}.

@@ -34,9 +34,9 @@ export function Ilgili({ no }: { no: string }) {
     gruplar.set(x.id, [...(gruplar.get(x.id) ?? []), etiket])
   }
   return <details onToggle={e => ac(e.currentTarget.open)} className="border-t border-cizgi py-4">
-    <summary className="text-lg font-semibold cursor-pointer">İlgili yönetmelikler ({gruplar.size})</summary>
+    <summary className="text-lg">İlgili yönetmelikler ({gruplar.size})</summary>
     <p className="text-sm">Eşleştirme kanun numarasına dayanır. Tertip ayrımı yapılmadı.</p>
-    {acik && <Yuklemeli y={y}>{() => <ul>{[...gruplar].map(([id, bilgiler]) => <li key={id}>
+    {acik && <Yuklemeli y={y}>{() => <ul className="pl-5 space-y-1">{[...gruplar].map(([id, bilgiler]) => <li key={id}>
       <Link to={'/yonetmelik/' + id}>{adBicim(belgeler.get(id)?.ad) || id}</Link> · {bilgiler.join(' · ')}
     </li>)}</ul>}</Yuklemeli>}
   </details>
@@ -60,13 +60,13 @@ export function AtifAgi({ b, belgeler, harita = false }: {
     const gorunen = satirlar.filter(x => !filtre || x.tur === filtre).sort((a, b) => b.sayi - a.sayi)
     return <div>
       <strong>{baslik} ({gorunen.length})</strong>
-      <ul className="list-none p-0 mt-2 space-y-2">
-        {gorunen.slice(0, adet).map(x => <li key={x.tur + x.id} className="flex gap-3 justify-between border-l-2 border-cizgi-guclu bg-yuzey p-3">
+      <ul className="mt-2">
+        {gorunen.slice(0, adet).map(x => <li key={x.tur + x.id} className="flex gap-4 justify-between border-t border-cizgi py-2.5">
           {x.yol ? <Link to={x.yol}>{x.ad}</Link> : x.ad}
           <span className="sayi text-soluk shrink-0">{x.sayi} atıf</span>
         </li>)}
       </ul>
-      {gorunen.length > adet && <button className="underline" onClick={() => artir(adet + 20)}>Daha fazla göster</button>}
+      {gorunen.length > adet && <button type="button" className="metin-dugme" onClick={() => artir(adet + 20)}>Daha fazla göster</button>}
     </div>
   }
   return <Yuklemeli y={ag} ne="Yönetmelik ağı">{veri => {
@@ -82,7 +82,7 @@ export function AtifAgi({ b, belgeler, harita = false }: {
       <p className="text-sm text-soluk">Yönetmelik içi atıf · {a.ic_atif}  /  Çözülemeyen · {a.cozulemeyen}</p>
       <AtifAkisi gelen={gelen} giden={giden} ad={adBicim(b.ad)} yol={'/yonetmelik/' + b.kimlik}
         filtre={filtre} sec={tur => { sec(tur); artir(6) }} />
-      <div className="grid md:grid-cols-2 gap-4 text-sm">
+      <div className="grid md:grid-cols-2 gap-x-12 gap-y-8 text-sm">
         {liste('Atıf yapanlar', gelen)}
         {liste('Atıf yapılanlar', giden)}
       </div>
@@ -96,9 +96,9 @@ export function YonetmelikHaritasi({ id }: { id: string }) {
   const b = belgeler.get(id)
   const secenekler = ara(q).slice(0, 8)
   return <Yuklemeli y={y} ne="Yönetmelikler">{() => <>
-    <input type="search" className="w-full border border-cizgi-guclu bg-yuzey p-2" aria-label="Haritada yönetmelik ara"
+    <input type="search" className="alan w-full max-w-[52rem]" aria-label="Haritada yönetmelik ara"
       placeholder="Yönetmelik adı, kurum veya kimlik" value={q} onChange={e => sorgula(e.target.value)} />
-    {(q || !id) && <ul>{secenekler.map(x => <li key={x.kimlik}>
+    {(q || !id) && <ul className="[&_a]:inline-block [&_a]:py-1.5">{secenekler.map(x => <li key={x.kimlik}>
       <Link to={'/harita?yonetmelik=' + x.kimlik} onClick={() => sorgula('')}>{adBicim(x.ad)} · {x.kimlik}</Link>
     </li>)}</ul>}
     {q && !secenekler.length && <VeriYok>Eşleşme bulunamadı.</VeriYok>}

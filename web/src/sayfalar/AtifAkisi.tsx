@@ -10,7 +10,7 @@ export interface Baglanti {
 }
 
 const renkler: Record<string, string> = {
-  Kanun: 'var(--lacivert-acik)', Yönetmelik: '#398977', KHK: '#b57932', CBK: 'var(--bordo)',
+  Kanun: 'var(--tur-kanun)', Yönetmelik: 'var(--tur-yonetmelik)', KHK: 'var(--tur-khk)', CBK: 'var(--tur-cbk)',
 }
 
 function grupla(liste: Baglanti[]) {
@@ -62,23 +62,23 @@ export function AtifAkisi({ gelen, giden, ad, yol, filtre, sec }: {
   const sag = grupla(giden)
   const olcek = Math.min(38 / Math.max(1, ...sol.concat(sag).map(([, n]) => n)),
     96 / Math.max(1, toplam(sol), toplam(sag)))
-  return <figure className="mx-0 mt-0 mb-5 bg-yuzey border border-cizgi p-3 sm:p-5">
+  return <figure className="mx-0 mt-0 mb-8 border-t-2 border-lacivert pt-4">
     <div className="grid items-center gap-y-3 lg:pt-6 lg:grid-cols-[1fr_28%_1fr]">
       <div>
-        <div className="text-xs text-soluk font-semibold mb-2 lg:-mt-6 lg:h-4">Gelen · {sayiBicim(toplam(sol))} atıf →</div>
+        <div className="text-sm text-soluk font-semibold mb-2 lg:-mt-6 lg:h-4">Gelen · {sayiBicim(toplam(sol))} atıf →</div>
         <Kanat gruplar={sol} gelen olcek={olcek} filtre={filtre} sec={sec} />
       </div>
-      <div className="bg-yuzey-2 lg:min-h-24 grid items-center border-x-4 border-lacivert text-center p-4 font-serif text-lg font-semibold">
+      <div className="bg-yuzey-2 lg:min-h-24 grid items-center text-center p-4 text-lg font-bold leading-snug">
         <Link to={yol}>{ad}</Link>
       </div>
       <div>
-        <div className="text-xs text-soluk font-semibold mb-2 lg:-mt-6 lg:h-4 lg:text-right">Giden · {sayiBicim(toplam(sag))} atıf →</div>
+        <div className="text-sm text-soluk font-semibold mb-2 lg:-mt-6 lg:h-4 lg:text-right">Giden · {sayiBicim(toplam(sag))} atıf →</div>
         <Kanat gruplar={sag} gelen={false} olcek={olcek} filtre={filtre} sec={sec} />
       </div>
     </div>
     <figcaption className="text-sm text-soluk border-t border-cizgi mt-4 pt-3">
       Şerit kalınlığı atıf sayısıyla orantılıdır. Aşağıdaki listeyi süzmek için bir mevzuat türü seçin.
-      {filtre && <button className="underline ml-2" onClick={() => sec('')}>{filtre} filtresini kaldır</button>}
+      {filtre && <button type="button" className="metin-dugme ml-2 py-0" onClick={() => sec('')}>{filtre} filtresini kaldır</button>}
     </figcaption>
   </figure>
 }

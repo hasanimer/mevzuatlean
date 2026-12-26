@@ -23,9 +23,9 @@ function Graf({ kimlik, yol, dugumler, eksikler }: {
     const d = dugumler[i]
     return <button type="button" aria-label={d.baslik + ' ' + d.ozet} aria-pressed={i === secili} aria-controls="inceleme-detay"
       className={`w-full text-left border p-3 sm:p-4 wrap-anywhere hover:bg-yuzey-2 ${i === secili
-        ? 'border-lacivert bg-yuzey-2 ring-1 ring-lacivert' : 'border-cizgi bg-yuzey'}`}
+        ? 'border-lacivert bg-yuzey-2 outline-1 outline-lacivert' : 'border-cizgi-guclu'}`}
       onClick={() => sec(i)}>
-      <span className="block text-xs text-soluk mb-1">{d.baslik}</span>
+      <span className="block text-sm text-soluk mb-0.5">{d.baslik}</span>
       <strong className={d.uyari ? 'text-bordo' : 'text-lacivert'}>{d.ozet}</strong>
     </button>
   }
@@ -45,7 +45,7 @@ function Graf({ kimlik, yol, dugumler, eksikler }: {
       <span className="text-soluk md:hidden">İnceleme kayıtları</span>
       {dugum(3)}{dugum(4)}{dugum(5)}
     </div>
-    <section id="inceleme-detay" aria-live="polite" className="p-4 bg-yuzey border-l-2 border-bordo wrap-anywhere">
+    <section id="inceleme-detay" aria-live="polite" className="border-t-2 border-lacivert pt-3 wrap-anywhere max-w-[48rem]">
       <h3 className="mt-0 text-lg">{aktif.baslik} · {aktif.ozet}</h3>
       {aktif.icerik}
     </section>
@@ -131,7 +131,7 @@ export default function IncelemeGrafi({ kimlik }: { kimlik: string }) {
   const ornekler = [kayitlar.find(x => x.kume === 'tarama')?.kimlik, kayitlar.find(x => x.kume === 'hat_oncesi')?.kimlik, bulgular[0]?.id]
   return <>
     <label className="block text-sm font-semibold">İncelenecek kayıt
-      <select className="block w-full min-w-0 max-w-full bg-yuzey border border-cizgi-guclu p-2 mt-1 font-normal"
+      <select className="alan block w-full max-w-[52rem] mt-1.5 font-normal"
         value={kimlik} onChange={e => git('/harita?inceleme=' + e.target.value)}>
         <option value="">Kayıt seçin</option>
         {['tarama', 'hat_oncesi'].map(k => <optgroup key={k} label={k === 'tarama' ? 'Kanun taraması' : 'İlk inceleme'}>

@@ -40,24 +40,18 @@ function Vurgulu({ metin, no, maddeler }: { metin: string; no: string | null; ma
 
 function Bolum({ id, baslik, children }: { id: string; baslik: string; children: ReactNode }) {
   return (
-    <section aria-labelledby={id} className="pt-2">
-      <div className="bolum-cizgi-baslik">
-        <h2 id={id}>{baslik}</h2>
-      </div>
-      {children}
+    <section aria-labelledby={id} className="bolum">
+      <h2 id={id}>{baslik}</h2>
+      <div>{children}</div>
     </section>
   )
 }
 
 function Etiket({ ad, deger, vurgulu }: { ad: string; deger: ReactNode; vurgulu?: boolean }) {
   return (
-    <div
-      className={`px-3.5 py-2.5 rounded-xl border shadow-2xs ${
-        vurgulu ? 'border-bordo/40 border-t-2 border-t-bordo bg-bordo-zemin/45' : 'border-cizgi bg-yuzey'
-      }`}
-    >
-      <dt className="font-mono text-[0.68rem] uppercase tracking-wider text-soluk">{ad}</dt>
-      <dd className="m-0 mt-0.5 text-sm font-semibold text-metin">{deger}</dd>
+    <div>
+      <dt className="text-sm text-soluk">{ad}</dt>
+      <dd className={`m-0 font-semibold leading-snug ${vurgulu ? 'text-bordo' : 'text-lacivert'}`}>{deger}</dd>
     </div>
   )
 }
@@ -80,12 +74,12 @@ function HukumKutusu({
   bos: string
 }) {
   return (
-    <div className="kart-yuzey p-5 min-w-0">
-      <p className="font-mono text-[0.68rem] uppercase tracking-[0.11em] text-bordo font-semibold m-0">{rol}</p>
-      <h3 className="text-lg sm:text-xl mt-1.5 mb-1">
+    <div className="border-t-2 border-lacivert pt-3">
+      <p className="text-sm text-soluk m-0">{rol}</p>
+      <h3 className="text-lg mt-0.5 mb-1">
         {kanun.id ? <Link to={`/kanun/${kanun.id}`}>{kanunEtiketi(kanun)}</Link> : kanunEtiketi(kanun)}
       </h3>
-      <p className="text-sm m-0 mb-3 pb-2.5 border-b border-cizgi/80">
+      <p className="text-sm m-0 mb-4">
         {madde ? (
           kanun.id && hukum ? (
             <Link to={`/kanun/${kanun.id}/m/${encodeURIComponent(hukum.madde)}`} className="font-medium">{maddeEtiketi(hukum.madde)}</Link>
@@ -99,12 +93,12 @@ function HukumKutusu({
         {hukum?.baslik && <span className="text-soluk"> · {hukum.baslik}</span>}
       </p>
       {hukum ? (
-        <div className="hukum-metni font-serif leading-relaxed text-[1.01rem] max-h-[28rem] overflow-auto pr-1.5">
+        <div className="hukum-metni text-[1.0625rem] md:max-h-[32rem] overflow-auto pr-2">
           {hukum.metin.split('\n\n').map((p, i) => (
             <p key={i}>{vurguNo !== undefined ? <Vurgulu metin={p} no={vurguNo ?? null} maddeler={vurguMaddeler ?? []} /> : p}</p>
           ))}
-          {hukum.kisaltildi && <p className="text-soluk text-xs font-sans">Metin kısaltıldı; tamamı kanun sayfasında.</p>}
-          <p className="text-xs text-soluk font-sans pt-2 border-t border-cizgi/60">
+          {hukum.kisaltildi && <p className="text-soluk text-sm font-sans">Metin kısaltıldı; tamamı kanun sayfasında.</p>}
+          <p className="text-sm text-soluk font-sans pt-3 border-t border-cizgi">
             Metin, projenin mevzuat.gov.tr'den indirdiği kopyadan alındı (dosya: <code className="font-mono">{hukum.kaynak}</code>).
           </p>
         </div>
@@ -120,10 +114,10 @@ type TeoremAyrinti = Teorem & { onerme_dogal?: string; kanit_disi?: string[]; mo
 function TeoremKart({ t }: { t: TeoremAyrinti }) {
   const maddeler = t.onerme_dogal ? t.onerme_dogal.split(/\s*∧\s*/).filter(Boolean) : []
   return (
-    <li className="kart-yuzey p-4 border-l-3 border-l-[var(--inceleme)]">
+    <li className="border-t border-cizgi py-4">
       {maddeler.length > 0 && (
         <>
-          <p className="m-0 font-mono text-[0.7rem] uppercase tracking-wider text-[var(--inceleme)] font-semibold">
+          <p className="m-0 text-sm font-semibold text-lacivert">
             Denetlenen önerme (düz Türkçe)
           </p>
           <ul className="pl-5 mt-1.5 mb-3 text-sm space-y-1">
@@ -134,24 +128,24 @@ function TeoremKart({ t }: { t: TeoremAyrinti }) {
         </>
       )}
       <p className="m-0 text-sm">
-        <code className="font-mono break-all px-1.5 py-0.5 rounded bg-yuzey-2 text-metin">{t.ad}</code>{' '}
-        <span className="text-soluk text-xs">({t.tur === 'tarama' ? 'eski model' : t.tur.startsWith('hukuk') ? 'genişletilmiş model' : t.tur.replace(/_/g, ' ')})</span>
+        <code className="font-mono break-all">{t.ad}</code>{' '}
+        <span className="text-soluk">({t.tur === 'tarama' ? 'eski model' : t.tur.startsWith('hukuk') ? 'genişletilmiş model' : t.tur.replace(/_/g, ' ')})</span>
       </p>
       {t.dosya && (
-        <p className="m-0 mt-1 text-xs">
+        <p className="m-0 mt-1 text-sm">
           <TeoremBaglantisi url={t.url}>{t.dosya}#L{t.satir}</TeoremBaglantisi>
         </p>
       )}
       {t.onerme && (
         <details className="mt-2.5 text-sm">
-          <summary className="cursor-pointer font-medium text-lacivert-acik hover:text-bordo">Lean önermesi (biçimsel metin)</summary>
-          <pre className="text-xs bg-zemin border border-cizgi rounded-lg p-3 mt-2 mb-0 overflow-x-auto whitespace-pre-wrap break-words font-mono leading-relaxed">{t.onerme}</pre>
+          <summary>Lean önermesi (biçimsel metin)</summary>
+          <pre className="text-sm bg-yuzey-2 p-3 mt-2 mb-0 overflow-x-auto whitespace-pre-wrap break-words font-mono leading-relaxed">{t.onerme}</pre>
         </details>
       )}
       {t.not && <p className="text-sm text-bordo mt-1 mb-0">{t.not}</p>}
       {(t.kanit_disi?.length || t.model_varsayimlari?.length) && (
         <details className="mt-2 text-sm">
-          <summary className="cursor-pointer">Teoremin kanıtlamadıkları ve model varsayımları</summary>
+          <summary>Teoremin kanıtlamadıkları ve model varsayımları</summary>
           {t.kanit_disi && (
             <>
               <p className="font-semibold mb-1">Kanıt dışı</p>
@@ -192,7 +186,7 @@ function DenetimGorunumu({ d }: { d: DenetimOzeti }) {
               <dd className="m-0">
                 {q.cevap ? kodlariCevir(q.cevap) : 'Veri yok.'}
                 {(q.dayanak || q.kesinlik) && (
-                  <span className="block text-xs text-soluk">
+                  <span className="block text-sm text-soluk">
                     {q.kesinlik && <>Dayanağı: {etiket(KESINLIK, q.kesinlik)}. </>}
                     {kodlariCevir(q.dayanak)}
                   </span>
@@ -219,7 +213,7 @@ function DenetimGorunumu({ d }: { d: DenetimOzeti }) {
         )}
         {diger.length > 0 && (
           <details className="mt-2">
-            <summary className="cursor-pointer">Öteki {diger.length} kategori</summary>
+            <summary>Öteki {diger.length} kategori</summary>
             <ul className="pl-5 mt-1">
               {diger.map((c) => (
                 <li key={c.anahtar}>
@@ -231,7 +225,7 @@ function DenetimGorunumu({ d }: { d: DenetimOzeti }) {
           </details>
         )}
       </div>
-      <p className="text-xs text-soluk m-0">
+      <p className="text-sm text-soluk m-0">
         Kaynak: <code className="font-mono">{d.kaynak}</code>. Kategoriler otomatik kurallarla üretilir; “aday” sonuçlar insan
         doğrulaması gerektirir.
       </p>
@@ -264,19 +258,19 @@ function Kisaca({ k }: { k: KayitDosyasi }) {
   return (
     <section
       aria-labelledby="b-kisaca"
-      className={`border-l-4 px-4 py-3 ${yollamali ? 'border-lacivert bg-yuzey' : 'border-bordo bg-bordo-zemin'}`}
+      className={`border-t-2 pt-3 ${yollamali ? 'border-lacivert' : 'border-bordo'}`}
     >
       <h2 id="b-kisaca" className="text-lg mt-0 mb-1">
         Kısaca
       </h2>
-      <p className="m-0 max-w-prose">{cumleler.join(' ')}</p>
+      <p className="mt-1 mb-0 font-serif text-lg leading-normal max-w-[42em]">{cumleler.join(' ')}</p>
       {k.resmi_kaynaklar.length > 0 ? (
         <p className="mt-2 mb-0 text-sm">
           Resmî metin (mevzuat.gov.tr):{' '}
           {k.resmi_kaynaklar.map((r, i) => (
             <span key={`${r.url}#${i}`}>
               {i > 0 && ' · '}
-              <a href={r.url} rel="noopener noreferrer" target="_blank">
+              <a href={r.url} rel="noopener noreferrer" target="_blank" className="inline-block py-1">
                 {r.ad}
               </a>
             </span>
@@ -326,28 +320,28 @@ export default function BulguSayfasi() {
               ? ' (yollama hükmü tespit edilemedi)'
               : ''
         return (
-          <article className="space-y-6">
-            <header className="space-y-4">
+          <article>
+            <header className="space-y-6 mb-8">
               <div>
                 <p className="text-sm text-soluk m-0">
-                  Bulgu / <span className="font-mono">{k.kimlik}</span> ·{' '}
+                  Bulgu / {k.kimlik} ·{' '}
                   {k.kume === 'tarama' ? 'tam külliyat taraması' : 'ilk elle derlenen liste (hat öncesi)'}
                 </p>
-                <h1 className="text-2xl md:text-3xl mt-1 mb-0">
+                <h1 className="text-3xl mt-1 mb-0">
                   <span className="sayi">{k.kaynak.no ?? 'Yönetmelik'}</span>
                   {k.kaynak.madde_gosterim && <> {maddeEtiketi(k.kaynak.madde)}</>} → <span className="sayi">{k.hedef.no ?? '?'}</span>
                   {hedefMaddeGosterim && <> m. {hedefMaddeGosterim}</>}
-                  <span className={`block text-lg font-normal mt-1 ${yollamali ? 'text-soluk' : 'text-bordo'}`}>
+                  <span className={`block text-xl font-normal tracking-normal mt-1.5 ${yollamali ? 'text-soluk' : 'text-bordo'}`}>
                     {k.tur_ad}
                     {nitelik}
                   </span>
                 </h1>
               </div>
 
-              <Link className="inline-block" to={'/harita?inceleme=' + k.kimlik}>İnceleme grafını aç →</Link>
               <Kisaca k={k} />
+              <Link className="dugme" to={'/harita?inceleme=' + k.kimlik}>İnceleme grafını aç →</Link>
 
-              <dl className="grid gap-2 grid-cols-2 md:grid-cols-5 m-0">
+              <dl className="grid gap-x-6 gap-y-4 grid-cols-2 md:grid-cols-5 border-t border-cizgi pt-4">
                 <Etiket ad="Sorun türü (aday)" deger={k.tur_ad} vurgulu={!yollamali} />
                 <Etiket ad="Biçimsel denetim (Lean)" deger={leanDegeri(k)} />
                 <Etiket ad="Genel yollama" deger={yollamaDurumu(k.yollama_var)} />
@@ -358,7 +352,7 @@ export default function BulguSayfasi() {
                 <Etiket ad="Hukukçu incelemesi" deger={insan.durum} vurgulu={insan.durum === 'incelenmedi' && !yollamali} />
               </dl>
               <details className="text-sm">
-                <summary className="cursor-pointer">“Biçimsel denetim (Lean)”, “eski model” ve “genişletilmiş model” ne demek?</summary>
+                <summary>“Biçimsel denetim (Lean)”, “eski model” ve “genişletilmiş model” ne demek?</summary>
                 <div className="mt-2 max-w-prose space-y-2">
                   <p className="m-0">
                     Lean, bir bilgisayar kanıt aracıdır. Burada yalnız kanun metninden çıkarılan durumu denetler: atıf metinde var mı,
@@ -384,7 +378,7 @@ export default function BulguSayfasi() {
                 ).map(([id, ad], i) => (
                   <span key={id}>
                     {i > 0 && ' · '}
-                    <a href={`#${id}`} onClick={(e) => bolumeGit(e, id)}>
+                    <a href={`#${id}`} className="inline-block py-1" onClick={(e) => bolumeGit(e, id)}>
                       {ad}
                     </a>
                   </span>
@@ -392,15 +386,15 @@ export default function BulguSayfasi() {
               </nav>
             </header>
 
-            <section aria-labelledby="b-hukumler" className="border-t border-cizgi pt-4">
-              <h2 id="b-hukumler" className="text-xl mt-0 mb-2">
+            <section aria-labelledby="b-hukumler" className="mb-10">
+              <h2 id="b-hukumler" className="text-xl">
                 Kaynak ve hedef hüküm
               </h2>
               {k.ozet && (
                 <div className="mb-4">
                   <p className="mt-0 mb-1 max-w-prose">{k.ozet}</p>
                   {yz?.gerekce && yz.gerekce !== k.ozet && <p className="mt-0 mb-1 max-w-prose">{yz.gerekce}</p>}
-                  <p className="text-xs text-soluk m-0">
+                  <p className="text-sm text-soluk m-0">
                     {yz ? 'Açıklama: yapay zekâ (dil modeli) okumasının gerekçesi.' : 'Açıklama: ilk elle derlenen listedeki not.'}
                   </p>
                 </div>
@@ -415,12 +409,12 @@ export default function BulguSayfasi() {
                 </p>
               )}
               {k.alinti_atif && (
-                <blockquote className={`m-0 mb-4 border-l-4 pl-4 font-serif text-lg leading-relaxed ${yollamali ? 'border-cizgi-guclu' : 'border-bordo'}`}>
+                <blockquote className="mt-5 mb-8 font-serif text-xl leading-normal max-w-[38em]">
                   <Vurgulu metin={k.alinti_atif} no={k.hedef.no} maddeler={k.hedef.maddeler} />
-                  <footer className="text-xs text-soluk font-sans mt-1">Atıf cümlesi (kanun metninde birebir bulunduğu kodla denetlendi). Vurgu: atıf ifadesi.</footer>
+                  <footer className="text-sm text-soluk font-sans mt-2">Atıf cümlesi (kanun metninde birebir bulunduğu kodla denetlendi). Vurgu: atıf ifadesi.</footer>
                 </blockquote>
               )}
-              <div className="grid gap-4 md:grid-cols-2">
+              <div className="grid gap-x-12 gap-y-8 md:grid-cols-2">
                 <HukumKutusu
                   rol="Atfı yapan hüküm"
                   kanun={k.kaynak}
@@ -445,7 +439,7 @@ export default function BulguSayfasi() {
             </section>
 
             <Bolum id="b-yollama" baslik="Yollama hükmü, kaldırma ve öncelik">
-              <div className="grid gap-6 md:grid-cols-2 text-sm">
+              <div className="grid gap-x-10 gap-y-6 md:grid-cols-2 text-sm">
                 <div className="space-y-2">
                   <h3 className="text-base mt-0 mb-1">Yollama hükmü</h3>
                   {k.yollama && (k.yollama.hukum || k.yollama.alinti) ? (
@@ -455,7 +449,7 @@ export default function BulguSayfasi() {
                           <strong>{k.yollama.hukum}</strong>
                         </p>
                       )}
-                      {k.yollama.alinti && <blockquote className="m-0 border-l-2 border-cizgi-guclu pl-3 font-serif">{k.yollama.alinti}</blockquote>}
+                      {k.yollama.alinti && <blockquote className="m-0 font-serif text-base">{k.yollama.alinti}</blockquote>}
                     </>
                   ) : (
                     <VeriYok>
@@ -471,7 +465,7 @@ export default function BulguSayfasi() {
                       </p>
                       {k.yollama_taramasi.cumleler.length > 0 && (
                         <details className="mt-1">
-                          <summary className="cursor-pointer">Bulunan atıf cümleleri ({k.yollama_taramasi.cumle_sayisi})</summary>
+                          <summary>Bulunan atıf cümleleri ({k.yollama_taramasi.cumle_sayisi})</summary>
                           <ul className="pl-5">
                             {k.yollama_taramasi.cumleler.map((c, i) => (
                               <li key={i} className="font-serif">
@@ -489,7 +483,7 @@ export default function BulguSayfasi() {
                   ) : karsilikSorusu ? (
                     <p className="m-0">
                       {karsilikSorusu.cevap ?? 'Veri yok.'}
-                      {karsilikSorusu.kesinlik && <span className="block text-xs text-soluk">Dayanağı: {etiket(KESINLIK, karsilikSorusu.kesinlik)}</span>}
+                      {karsilikSorusu.kesinlik && <span className="block text-sm text-soluk">Dayanağı: {etiket(KESINLIK, karsilikSorusu.kesinlik)}</span>}
                     </p>
                   ) : (
                     <VeriYok>Yeni karşılık hükmü tespit edilmedi ya da kaydedilmedi.</VeriYok>
@@ -510,7 +504,7 @@ export default function BulguSayfasi() {
                           <span className="text-soluk">({k.kaldirma.tarih_turu ?? 'tarih türü belirtilmemiş'})</span>
                         </p>
                       )}
-                      {k.alinti_mulga && <blockquote className="m-0 border-l-2 border-cizgi-guclu pl-3 font-serif">{k.alinti_mulga}</blockquote>}
+                      {k.alinti_mulga && <blockquote className="m-0 font-serif text-base">{k.alinti_mulga}</blockquote>}
                     </>
                   ) : (
                     <VeriYok>Kaldıran düzenleme kaydı yok.</VeriYok>
@@ -541,7 +535,7 @@ export default function BulguSayfasi() {
                     </ul>
                   )}
                   {k.denetim?.oncelik?.sinirlilik?.map((g, i) => (
-                    <p key={i} className="m-0 text-xs text-soluk">
+                    <p key={i} className="m-0 text-sm text-soluk">
                       {g}
                     </p>
                   ))}
@@ -551,19 +545,19 @@ export default function BulguSayfasi() {
 
             <Bolum id="b-zaman" baslik="Zaman çizelgesi">
               {k.zaman_cizelgesi.length ? (
-                <ol className="list-none p-0 m-0 border-l-2 border-cizgi-guclu">
+                <ol className="m-0 ml-1 border-l border-cizgi-guclu">
                   {k.zaman_cizelgesi.map((o, i) => (
                     <li key={i} className="relative pl-4 pb-3">
                       <span aria-hidden="true" className={`absolute -left-[5px] top-1.5 w-2 h-2 ${o.rol === 'ilga' ? 'bg-bordo' : 'bg-lacivert'}`} />
                       <span className="sayi font-semibold">{tarihBicim(o.tarih)}</span> · {olayYazi(o.olay)}
-                      <span className="block text-xs text-soluk">{o.kaynak}</span>
+                      <span className="block text-sm text-soluk">{o.kaynak}</span>
                     </li>
                   ))}
                 </ol>
               ) : (
                 <VeriYok />
               )}
-              <p className="text-xs text-soluk">
+              <p className="text-sm text-soluk">
                 {k.atif_olusturma_tarihi_notu
                   ? `Atfın yazıldığı tarih: ${k.atif_olusturma_tarihi_notu.replace(/\.?$/, '.')} `
                   : 'Atfı yapan hükmün yürürlüğe giriş tarihi çıkarılmadı. '}
@@ -583,8 +577,8 @@ export default function BulguSayfasi() {
               </Bolum>
             )}
 
-            <details id="b-teknik" className="border-t border-cizgi pt-4">
-              <summary className="cursor-pointer text-xl font-serif">Teknik ayrıntılar</summary>
+            <details id="b-teknik" className="border-t border-cizgi pt-3">
+              <summary className="text-lg">Teknik ayrıntılar</summary>
               <div className="space-y-6 mt-4">
                 <section aria-labelledby="b-denetim">
                   <h3 id="b-denetim" className="text-lg mt-0 mb-2">
@@ -616,7 +610,7 @@ export default function BulguSayfasi() {
                   <h3 id="b-insan" className="text-lg mt-0 mb-2">
                     Okuma ve inceleme kaydı
                   </h3>
-                  <dl className="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm m-0">
+                  <dl className="kunye-listesi">
                     <dt className="text-soluk">Hukukçu incelemesi</dt>
                     <dd className="m-0">
                       {insan.durum}
@@ -648,7 +642,7 @@ export default function BulguSayfasi() {
                       </>
                     )}
                   </dl>
-                  <p className="text-xs text-soluk">
+                  <p className="text-sm text-soluk">
                     Yapay zekâ okuması ile hukukçu incelemesi ayrı tutulur. İnceleme kayıtları{' '}
                     <code className="font-mono">inceleme/kayitlar.jsonl</code> dosyasından okunur.
                   </p>
@@ -669,7 +663,7 @@ export default function BulguSayfasi() {
               </div>
             </details>
 
-            <p className="text-xs text-soluk">
+            <p className="text-sm text-soluk">
               Kalıcı bağlantı:{' '}
               <code className="font-mono kirilabilir">
                 {typeof window !== 'undefined' ? `${window.location.origin}${window.location.pathname}` : ''}#/bulgu/{k.kimlik}

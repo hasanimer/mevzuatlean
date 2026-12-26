@@ -13,6 +13,15 @@ Aşağıdaki projelerin lisans dosyaları, incelenen commit'teki hâliyle aynen 
 
 Kanun metinleri mevzuat.gov.tr, Resmî Gazete, TBMM ve bakanlık sitelerinden alınmıştır. 5846 sayılı Fikir ve Sanat Eserleri Kanununun 31 inci maddesi uyarınca kanun ve resmî düzenlemeler serbestçe çoğaltılabilir; külliyat depoya konmaz, yalnız sha256 manifesti yayımlanır.
 
+## Yazı tipleri
+
+Web arayüzü iki yazı tipini kendi alan adından sunar. Dosyalar değiştirilmemiştir; lisans metinleri [`web/public/yazitipi/`](web/public/yazitipi) klasöründedir ve siteyle birlikte yayımlanır.
+
+| Yazı tipi | Lisans |
+|---|---|
+| Hanken Grotesk | SIL Open Font License 1.1 ([metin](web/public/yazitipi/HankenGrotesk-OFL.txt)) |
+| Source Serif 4 | SIL Open Font License 1.1 ([metin](web/public/yazitipi/SourceSerif4-OFL.txt)) |
+
 ## DVNS Law: MIT bildirimi (aynen)
 
 ```

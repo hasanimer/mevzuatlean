@@ -1,6 +1,7 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode, type RefObject } from 'react'
 import { Link, useLocation, useNavigate, useNavigationType, useParams } from 'react-router-dom'
 import { VeriYok, Yukleniyor, Yuklemeli } from '../bilesenler/Durum'
+import MaddeListesi, { OkumaCubugu } from '../bilesenler/MaddeListesi'
 import TeoremBaglantisi from '../bilesenler/TeoremBaglantisi'
 import { katla } from '../lib/arama'
 import { adBicim, maddeEtiketi, maddeEtiketiCumle, sayiBicim, tarihBicim } from '../lib/bicim'
@@ -91,7 +92,7 @@ function KonumIzi({ no, madde }: { no: string; madde?: string }) {
 }
 
 function RgSatiri({ belge }: { belge: Cbk }) {
-  return <p className="text-sm text-soluk mt-0">
+  return <p className="text-sm text-soluk mt-1 mb-0">
     Resmî Gazete {tarihBicim(belge.tarih) || '—'} / {belge.sayi || '—'}
     {belge.url && <> · <a href={belge.url} target="_blank" rel="noopener noreferrer">
       mevzuat.gov.tr'de resmî metni aç<span aria-hidden="true"> ↗</span>{DIS}</a></>}
@@ -134,22 +135,22 @@ function MaddeFormu({ no, maddeler, madde }: { no: string; maddeler: Madde[]; ma
     maddeyeGit(c.anahtar)
   }
 
-  return <form onSubmit={gonder} className="flex flex-wrap items-end gap-2">
-    <div>
-      <label htmlFor="cbk-madde-girdi" className="block text-sm text-soluk">Maddeye git</label>
+  return <form onSubmit={gonder} className="max-w-[24rem]">
+    <label htmlFor="cbk-madde-girdi" className="block text-sm font-semibold mb-1.5">Maddeye git</label>
+    <div className="flex">
       <input id="cbk-madde-girdi" value={girdi}
         onChange={e => { setGirdi(e.target.value); setUyari(null) }}
         aria-invalid={Boolean(uyari)} aria-describedby={uyari ? 'cbk-madde-uyari' : undefined}
-        placeholder="ör. 5, 14/A, geçici 2" className="border border-soluk bg-yuzey px-2 py-1 rounded-sm w-48" />
+        placeholder="ör. 5, 14/A, geçici 2" className="alan flex-1" />
+      <button type="submit" className="dugme border-l-0">Göster</button>
     </div>
-    <button type="submit" className="px-3 py-1 border border-soluk rounded-sm bg-yuzey-2">Göster</button>
-    {uyari && <div id="cbk-madde-uyari" role="alert" className="w-full text-sm text-bordo">
+    {uyari && <div id="cbk-madde-uyari" role="alert" className="mt-2 text-sm text-bordo">
       {uyari.metin}{' '}
-      {onerilen && <button type="button" className="py-2 underline text-lacivert-acik" onClick={() => maddeyeGit(onerilen)}>
+      {onerilen && <button type="button" className="metin-dugme" onClick={() => maddeyeGit(onerilen)}>
         {maddeEtiketi(onerilen)} metnini aç
       </button>}
     </div>}
-    <span className="text-xs text-soluk">{sayiBicim(maddeler.length)} madde ayrıştırıldı.</span>
+    <p className="text-sm text-soluk mt-2 mb-0">{sayiBicim(maddeler.length)} madde ayrıştırıldı.</p>
   </form>
 }
 
@@ -173,7 +174,7 @@ function ilgiliSirala(satirlar: IlgiliSatir[]): IlgiliSatir[] {
 }
 
 function DahaFazla({ kalan, onClick }: { kalan: number; onClick: () => void }) {
-  return <button type="button" className="mt-2 text-sm underline text-lacivert-acik" onClick={onClick}>
+  return <button type="button" className="metin-dugme mt-1" onClick={onClick}>
     Daha fazla göster (kalan {sayiBicim(kalan)})
   </button>
 }
@@ -239,8 +240,8 @@ function KararnameYonetmelikleri({ ilgili, no }: { ilgili: Metin['ilgili']; no: 
   const satirlar = useMemo(() => ilgiliSirala(Object.entries(ilgili)), [ilgili])
   const [acik, ac] = useState(false)
   const { bekliyor, ad } = useYonetmelikAdlari(satirlar, acik)
-  return <section aria-labelledby="cbk-yonetmelik-baslik">
-    <h2 id="cbk-yonetmelik-baslik" className="text-xl">
+  return <section aria-labelledby="cbk-yonetmelik-baslik" className="bolum">
+    <h2 id="cbk-yonetmelik-baslik">
       İlgili yönetmelikler{satirlar.length > 0 && ` (${sayiBicim(satirlar.length)})`}
     </h2>
     {satirlar.length === 0
@@ -263,8 +264,8 @@ function MaddeYonetmelikleri({ ilgili, no, madde }: { ilgili: Metin['ilgili']; n
   }, [ilgili, madde])
   const birlikte = useMemo(() => [...dogrudan, ...belge], [dogrudan, belge])
   const { bekliyor, ad } = useYonetmelikAdlari(birlikte, true)
-  return <section aria-labelledby="cbk-madde-dayanak">
-    <h2 id="cbk-madde-dayanak" className="text-lg">Bu maddeyi dayanak gösteren yönetmelikler ({sayiBicim(dogrudan.length)})</h2>
+  return <section aria-labelledby="cbk-madde-dayanak" className="bolum">
+    <h2 id="cbk-madde-dayanak">Bu maddeyi dayanak gösteren yönetmelikler ({sayiBicim(dogrudan.length)})</h2>
     {bekliyor ? <Yukleniyor ne="Yönetmelik adları" /> : <>
       {dogrudan.length === 0
         ? <p className="text-sm text-soluk">Bu maddeyi dayanak gösteren yönetmelik bulunamadı.</p>
@@ -279,7 +280,7 @@ function MaddeYonetmelikleri({ ilgili, no, madde }: { ilgili: Metin['ilgili']; n
 
 function KanitAciklamasi({ veri }: { veri: Metin }) {
   const gun = veriGunuBicim(veri.veri_gunu)
-  return <p className="text-xs text-soluk">
+  return <p className="text-sm text-soluk max-w-[46rem]">
     Lean, modeldeki atıf kaydını ve hedef maddenin dizindeki durumunu doğrular. Hukuki geçerlilik ayrıca değerlendirilmelidir.
     Yalnız modele alınabilen atıflar gösterilir; KHK hedefleri sitede metin olmadığı için bağlantısızdır.
     {(veri.disarida_sayi ?? 0) > 0 && ` Bu kararnamede ${sayiBicim(veri.disarida_sayi)} atıf modele alınamadı.`}
@@ -296,22 +297,22 @@ function KanitKarti({ t, j, no, maddeGorunumu, metinde }: {
 }) {
   const yol = hedefYolu(t)
   const etiket = hedefEtiketi(t)
-  return <li id={'kanit-' + j} tabIndex={-1} className="border-l-4 border-cizgi-guclu pl-3 py-2 text-sm">
+  return <li id={'kanit-' + j} tabIndex={-1} className="border-t border-cizgi py-3 text-sm max-w-[46rem]">
     <div>
       {maddeGorunumu
         ? <span className="font-semibold mr-1">K{j + 1}</span>
         : <><Link to={cbkYolu(no, t.madde)}>{maddeEtiketi(t.madde)}</Link> · </>}
-      <q className="font-serif">{t.alinti}</q>
+      <q className="font-serif text-base">{t.alinti}</q>
     </div>
     <div>
       {etiket && <>Hedef: {yol ? <Link to={yol}>{etiket}</Link> : etiket}</>}
-      <span className={'text-xs border border-cizgi-guclu px-1' + (etiket ? ' ml-1' : '')}>{durumEtiketi(t.durum)}</span>
+      <span className={t.durum === 'mulga' ? 'text-bordo' : 'text-soluk'}>{etiket && ' · '}<span>{durumEtiketi(t.durum)}</span></span>
     </div>
     <details>
-      <summary className="text-xs text-soluk cursor-pointer">Lean teoremi</summary>
-      <TeoremBaglantisi url={t.url ?? null}><span className="text-xs kirilabilir">{t.teorem}</span></TeoremBaglantisi>
+      <summary className="font-normal text-soluk">Lean teoremi</summary>
+      <TeoremBaglantisi url={t.url ?? null}><span className="text-sm kirilabilir">{t.teorem}</span></TeoremBaglantisi>
     </details>
-    {maddeGorunumu && metinde && <button type="button" className="text-xs underline text-lacivert-acik"
+    {maddeGorunumu && metinde && <button type="button" className="metin-dugme py-1"
       onClick={() => odakla('atif-' + j)}>Metinde göster</button>}
   </li>
 }
@@ -321,15 +322,15 @@ function KararnameKanitlari({ veri, no }: { veri: Metin; no: string }) {
   const kanitlar = veri.teoremler ?? []
   const [acik, ac] = useState(false)
   const [adet, artir, liste] = useSayfa(15, no)
-  return <section aria-labelledby="cbk-kanit-baslik">
-    <h2 id="cbk-kanit-baslik" className="text-xl">Lean ile doğrulanan atıflar ({sayiBicim(kanitlar.length)})</h2>
+  return <section aria-labelledby="cbk-kanit-baslik" className="bolum">
+    <h2 id="cbk-kanit-baslik">Lean ile doğrulanan atıflar ({sayiBicim(kanitlar.length)})</h2>
     <KanitAciklamasi veri={veri} />
     {kanitlar.length === 0
       ? <p className="text-sm text-soluk">Bu kararnamede Lean ile doğrulanmış atıf yok.</p>
       : <details onToggle={e => ac(e.currentTarget.open)}>
         <summary className="cursor-pointer">Kanıtları göster</summary>
         {acik && <>
-          <ol ref={liste} className="list-none p-0 m-0 space-y-2">
+          <ol ref={liste} className="m-0">
             {kanitlar.slice(0, adet).map((t, j) =>
               <KanitKarti key={j} t={t} j={j} no={no} maddeGorunumu={false} metinde={false} />)}
           </ol>
@@ -345,13 +346,13 @@ function MaddeKanitlari({ veri, no, kanitlar, metinde }: {
   kanitlar: Teorem[]
   metinde: Set<number>
 }) {
-  return <section aria-labelledby="cbk-madde-kanit">
-    <h2 id="cbk-madde-kanit" className="text-lg">Bu maddedeki doğrulanmış atıflar ({sayiBicim(kanitlar.length)})</h2>
+  return <section aria-labelledby="cbk-madde-kanit" className="bolum">
+    <h2 id="cbk-madde-kanit">Bu maddedeki doğrulanmış atıflar ({sayiBicim(kanitlar.length)})</h2>
     {kanitlar.length === 0
       ? <p className="text-sm text-soluk">Bu maddede Lean ile doğrulanmış atıf yok.</p>
       : <>
         <KanitAciklamasi veri={veri} />
-        <ol className="list-none p-0 m-0 space-y-2">
+        <ol className="m-0">
           {kanitlar.map((t, j) => <KanitKarti key={j} t={t} j={j} no={no} maddeGorunumu metinde={metinde.has(j)} />)}
         </ol>
       </>}
@@ -363,7 +364,7 @@ interface Aralik { bas: number; son: number; j: number }
 const PARAGRAF_SINIFI: Partial<Record<ParagrafTuru, string>> = {
   bent: 'pl-5',
   altbent: 'pl-10',
-  not: 'text-sm text-soluk font-sans',
+  not: 'text-base text-soluk font-sans',
 }
 
 /** Paragrafı alıntı vurgularına ve dipnot işaretlerine böler. */
@@ -375,7 +376,7 @@ function vurgulu(p: string, araliklar: Aralik[]): ReactNode[] {
     sonuc.push(<mark key={'m' + a.j} id={'atif-' + a.j} tabIndex={-1} className="atif-vurgu">
       {dipnotlu(p.slice(a.bas, a.son), 'v' + a.j + '-')}
     </mark>)
-    sonuc.push(<button key={'b' + a.j} type="button" className="align-super text-xs underline text-lacivert-acik ml-0.5"
+    sonuc.push(<button key={'b' + a.j} type="button" className="align-super font-sans text-xs underline ml-0.5 px-1"
       onClick={() => odakla('kanit-' + a.j)}>
       K{a.j + 1}<span className="sr-only"> (Lean ile doğrulanan atıf; kanıta git)</span>
     </button>)
@@ -414,47 +415,44 @@ function MaddeKarti({ m, parcalar, baslik }: {
   const b = baslikTemiz(m.b)
   const { mulga, paragraflar, sonrakiBolum, dipnotlar } = parcalar
   const isaretVar = paragraflar.some(x => /\[\d+\]/.test(x.p))
-  return <article className="madde-hedef p-4" aria-labelledby="cbk-madde-baslik">
-    <h2 ref={baslik} tabIndex={-1} id="cbk-madde-baslik" className="mt-0 mb-1 text-lg scroll-mt-8">
+  return <article aria-labelledby="cbk-madde-baslik">
+    <h2 ref={baslik} tabIndex={-1} id="cbk-madde-baslik" className="madde-baslik mt-5 mb-3">
       {maddeEtiketi(m.m)}
-      {b && <span className="font-normal text-soluk"> · {b}</span>}
-      {mulga && <span className="ml-2 text-xs font-sans uppercase tracking-wide text-bordo border border-bordo px-1">
-        {mulga === 'iptal' ? 'AYM iptali' : 'mülga'}
-      </span>}
+      {b && <span className="font-normal"> · {b}</span>}
+      {mulga && <> <span className="mulga-rozet">{mulga === 'iptal' ? 'AYM iptali' : 'mülga'}</span></>}
     </h2>
-    <div className="hukum-metni font-serif text-[1.05rem] leading-relaxed">
+    <div className="hukum-metni">
       {paragraflar.length
         ? paragraflar.map((x, j) => <p key={j} className={PARAGRAF_SINIFI[x.tur]}>{vurgulu(x.p, x.araliklar)}</p>)
         : <p className="text-soluk">Metin boş.</p>}
     </div>
-    {sonrakiBolum && <div className="text-sm text-soluk border-t border-dashed border-cizgi-guclu mt-2 pt-1">
-      <span className="text-xs">Sonraki bölümün başlığı (madde metnine dâhil değildir; ayrıştırıcı maddeye eklemiştir):</span>{' '}
+    {sonrakiBolum && <div className="text-sm text-soluk border-t border-cizgi mt-5 pt-3">
+      <span>Sonraki bölümün başlığı (madde metnine dâhil değildir; ayrıştırıcı maddeye eklemiştir):</span>{' '}
       {bolumBasligi(sonrakiBolum)}
     </div>}
     {dipnotlar.length > 0 && <details className="text-sm text-soluk mt-2" onToggle={e => dipnotAc(e.currentTarget.open)}>
       <summary className="cursor-pointer">Kararnamenin dipnotları ({sayiBicim(dipnotlar.length)})</summary>
       {dipnotAcik && <>
-        <p className="text-xs">Resmî metin dipnotları kararnamenin sonunda toplar; ayrıştırıcı onları bu maddeye eklemiştir. Köşeli parantezli numaralar bu dipnotlara karşılık gelir.</p>
+        <p>Resmî metin dipnotları kararnamenin sonunda toplar; ayrıştırıcı onları bu maddeye eklemiştir. Köşeli parantezli numaralar bu dipnotlara karşılık gelir.</p>
         {dipnotlar.map((p, j) => <p key={j}>{p}</p>)}
       </>}
     </details>}
-    {dipnotlar.length === 0 && isaretVar && <p className="text-xs text-soluk mt-2 mb-0">
+    {dipnotlar.length === 0 && isaretVar && <p className="text-sm text-soluk mt-3 mb-0">
       Köşeli parantezli numaralar resmî metnin dipnotlarıdır; dipnot metni için resmî metne bakın.
     </p>}
   </article>
 }
 
-function MaddeGezinmesi({ no, maddeler, i, konum }: { no: string; maddeler: Madde[]; i: number; konum: 'üst' | 'alt' }) {
+function MaddeGezinmesi({ no, maddeler, i }: { no: string; maddeler: Madde[]; i: number }) {
   const onceki = i > 0 ? maddeler[i - 1] : null
   const sonraki = i + 1 < maddeler.length ? maddeler[i + 1] : null
-  return <nav aria-label={`Madde gezinmesi (${konum})`}
-    className={'flex justify-between gap-4 text-sm' + (konum === 'alt' ? ' mt-3 border-t border-cizgi pt-2' : '')}>
+  return <nav aria-label="Madde gezinmesi (alt)" className="grid grid-cols-2 sm:grid-cols-[1fr_auto_1fr] items-center gap-3 mt-8 yazdirma-gizle">
     {onceki
-      ? <Link to={cbkYolu(no, onceki.m)} title={baslikTemiz(onceki.b) ?? undefined}><span aria-hidden="true">← </span>{maddeEtiketi(onceki.m)}</Link>
+      ? <Link className="dugme justify-self-start" to={cbkYolu(no, onceki.m)} title={baslikTemiz(onceki.b) ?? undefined}><span aria-hidden="true">← </span>{maddeEtiketi(onceki.m)}</Link>
       : <span />}
-    <Link to={cbkYolu(no)} state={{ geldigi: maddeler[i].m }}>CBK {no} madde listesi</Link>
+    <Link className="order-last sm:order-none col-span-2 sm:col-span-1 justify-self-center text-sm py-2" to={cbkYolu(no)} state={{ geldigi: maddeler[i].m }}>CBK {no} madde listesi</Link>
     {sonraki
-      ? <Link to={cbkYolu(no, sonraki.m)} title={baslikTemiz(sonraki.b) ?? undefined}>{maddeEtiketi(sonraki.m)}<span aria-hidden="true"> →</span></Link>
+      ? <Link className="dugme justify-self-end" to={cbkYolu(no, sonraki.m)} title={baslikTemiz(sonraki.b) ?? undefined}>{maddeEtiketi(sonraki.m)}<span aria-hidden="true"> →</span></Link>
       : <span />}
   </nav>
 }
@@ -524,8 +522,8 @@ function MaddeDizini({ veri, no }: { veri: Metin; no: string }) {
     : `${sayiBicim(gosterilen)} madde gösteriliyor`)
 
   const liste = useMemo(() => gruplar.map((g, i) => <div key={i}>
-    {g.baslik && <h3 className="text-sm uppercase tracking-wide text-soluk mt-4">{bolumBasligi(g.baslik)}</h3>}
-    <ul className="list-none p-0 m-0 text-sm grid gap-x-6 gap-y-1 sm:grid-cols-2">
+    {g.baslik && <h3 className="text-base mt-6 mb-1">{bolumBasligi(g.baslik)}</h3>}
+    <ul className="m-0 text-sm grid gap-x-10 sm:grid-cols-2 [&_a]:inline-block [&_a]:py-1.5">
       {g.maddeler.map(x => {
         const mulga = x.mulga ?? ayrimlar.get(x.m)?.mulga
         const b = baslikTemiz(x.b)
@@ -537,18 +535,18 @@ function MaddeDizini({ veri, no }: { veri: Metin; no: string }) {
             <span className="sayi font-semibold">{maddeEtiketi(x.m)}</span>{b && ' ' + b}
             {mulga && <span className="sr-only"> (mülga)</span>}
           </Link>
-          {rozet && <span className="text-xs text-soluk"> · {rozet}</span>}
+          {rozet && <span className="text-soluk"> · {rozet}</span>}
         </li>
       })}
     </ul>
   </div>), [gruplar, ayrimlar, yonSayi, kanitSayi, no])
 
-  return <section aria-labelledby="cbk-maddeler">
-    <h2 id="cbk-maddeler" className="text-xl mb-3">Maddeler ({sayiBicim(maddeler.length)})</h2>
-    <div className="flex flex-wrap gap-x-5 gap-y-2 items-end text-sm [&_input[type=checkbox]]:mr-1.5">
+  return <section aria-labelledby="cbk-maddeler" className="bolum bolum-ana">
+    <h2 id="cbk-maddeler">Maddeler ({sayiBicim(maddeler.length)})</h2>
+    <div className="flex flex-wrap gap-x-6 gap-y-3 items-end text-sm [&_input[type=checkbox]]:mr-1.5">
       <div>
-        <label htmlFor="cbk-baslik-suz" className="block text-soluk mb-1">Başlıkta ara</label>
-        <input id="cbk-baslik-suz" type="search" value={suz} className="border border-soluk bg-yuzey px-2 py-1 rounded-sm"
+        <label htmlFor="cbk-baslik-suz" className="block font-semibold mb-1.5">Başlıkta ara</label>
+        <input id="cbk-baslik-suz" type="search" value={suz} className="alan"
           onChange={e => { setSuz(e.target.value); if (e.target.value.trim()) setAcik(true) }} />
       </div>
       <label><input type="checkbox" checked={yonetmelikli}
@@ -587,15 +585,19 @@ function Detay({ belge, madde }: { belge: Cbk; madde?: string }) {
   const m = veri.durum === 'mevcut' && madde ? veri.veri.maddeler.find(x => x.m === madde) : undefined
   // CBK 1 m. 539'da 633 paragraf var: ayrım ve vurgu hesabı yalnız madde değişince yapılır.
   const parcalar = useMemo(() => (m ? maddeParcala(m, kanitlar) : null), [m, kanitlar])
+  // Madde sütununda başlık ve mülga işareti; 800 maddelik kararnamede her çizimde yeniden hesaplanmaz.
+  const liste = useMemo(
+    () => (veri.durum === 'mevcut' && madde ? veri.veri.maddeler.map(x => ({ m: x.m, b: baslikTemiz(x.b), mulga: x.mulga ?? maddeAyir(x.p).mulga })) : []),
+    [veri, Boolean(madde)])
   const ad = adBicim(belge.ad)
 
-  return <article className="space-y-5 [&_a]:underline">
+  return <article>
     <KonumIzi no={no} madde={madde} />
     <div>
       {madde
-        ? <><h1 className="text-2xl mt-0 mb-1">CBK {no} {maddeEtiketi(madde)}</h1>
+        ? <><h1 className="text-3xl mt-2 mb-1">CBK {no} {maddeEtiketi(madde)}</h1>
           <p className="text-soluk mt-0 line-clamp-1" title={ad}>{ad}</p></>
-        : <><h1 className="text-2xl mt-0 mb-1">CBK {no}</h1>
+        : <><h1 className="text-3xl mt-2 mb-1">CBK {no}</h1>
           <p className="text-soluk mt-0 max-w-prose line-clamp-3" title={ad}>{ad}</p></>}
       <RgSatiri belge={belge} />
     </div>
@@ -611,8 +613,8 @@ function Detay({ belge, madde }: { belge: Cbk; madde?: string }) {
           y > 0 && `${sayiBicim(y)} ilgili yönetmelik`,
         ])
         return <>
-          {ozet && <p className="text-sm">{ozet}</p>}
-          {form}
+          {ozet && <p className="text-sm mt-1">{ozet}</p>}
+          {form && <div className="mt-6 mb-10">{form}</div>}
           {maddeler.length > 0
             ? <MaddeDizini veri={v} no={no} />
             : <VeriYok>Yerel madde metni yok. Resmî kaynağa bakın.</VeriYok>}
@@ -621,21 +623,23 @@ function Detay({ belge, madde }: { belge: Cbk; madde?: string }) {
         </>
       }
       const i = maddeler.findIndex(x => x.m === madde)
+      const yol = (x: string) => cbkYolu(no, x)
       return <>
-        {form}
-        {!m || !parcalar
-          ? <>
-            <p role="alert" className="text-bordo">{bulunamadiMetni(madde)}</p>
-            <p><Link to={cbkYolu(no)}>CBK {no} madde listesi</Link></p>
-          </>
-          : <>
-            <div>
-              <MaddeGezinmesi no={no} maddeler={maddeler} i={i} konum="üst" />
-              <div className="mt-3"><MaddeKarti key={m.m} m={m} parcalar={parcalar} baslik={baslik} /></div>
-              <MaddeGezinmesi no={no} maddeler={maddeler} i={i} konum="alt" />
+        <div className="okuyucu mt-7 mb-12">
+          {form && <MaddeListesi maddeler={liste} secili={m?.m ?? null} yol={yol} baslik="Maddeler" form={form} />}
+          {!m || !parcalar
+            ? <div>
+              <p role="alert" className="text-bordo m-0">{bulunamadiMetni(madde)}</p>
+              <p><Link to={cbkYolu(no)}>CBK {no} madde listesi</Link></p>
             </div>
-            <MaddeKanitlari veri={v} no={no} kanitlar={kanitlar} metinde={parcalar.metinde} />
-          </>}
+            : <div className="max-w-[43rem]">
+              <OkumaCubugu konum={`CBK ${no} ${maddeEtiketi(m.m)}`} onceki={liste[i - 1] ?? null} sonraki={liste[i + 1] ?? null} yol={yol}
+                liste={{ yol: cbkYolu(no), ad: `CBK ${no} madde listesi`, durum: { geldigi: m.m } }} />
+              <MaddeKarti key={m.m} m={m} parcalar={parcalar} baslik={baslik} />
+              <MaddeGezinmesi no={no} maddeler={maddeler} i={i} />
+            </div>}
+        </div>
+        {m && parcalar && <MaddeKanitlari veri={v} no={no} kanitlar={kanitlar} metinde={parcalar.metinde} />}
         <MaddeYonetmelikleri ilgili={ilgili} no={no} madde={madde} />
       </>
     }}</Yuklemeli>
@@ -690,19 +694,19 @@ function Liste({ liste }: { liste: Cbk[] }) {
   const duyuru = useGecikmeli(eslesen.length === 0 && baslikSonuc.length === 0
     ? 'Eşleşen kararname yok; numara (ör. 1), Resmî Gazete yılı ya da adın bir sözcüğüyle arayın.'
     : temiz ? `“${temiz}” için ${sayiBicim(eslesen.length)} kararname${baslikDuyuru}` : `${sayiBicim(eslesen.length)} kararname`)
-  return <div className="[&_a]:underline">
-    <h1 className="text-3xl mt-0 mb-2">Cumhurbaşkanlığı kararnameleri</h1>
-    <p className="text-soluk mt-0 max-w-prose">
+  return <div>
+    <h1 className="text-3xl">Cumhurbaşkanlığı kararnameleri</h1>
+    <p className="max-w-[40em]">
       Dizindeki {sayiBicim(liste.length)} kararnamenin {sayiBicim(liste.filter(x => x.adet).length)} tanesini madde madde
       inceleyebilirsiniz. Bir maddeyi açarak ilgili yönetmeliklere ve varsa Lean kanıtlarına ulaşın.
     </p>
-    <label htmlFor="cbk-ara" className="block text-sm text-soluk mt-6">Kararname ara</label>
+    <label htmlFor="cbk-ara" className="block text-sm font-semibold mt-6 mb-1.5">Kararname ara</label>
     <input id="cbk-ara" type="search" aria-describedby="cbk-ara-ipucu" value={q} onChange={e => ara(e.target.value)}
-      className="w-full bg-yuzey border border-soluk rounded-sm p-3" />
+      className="alan w-full max-w-[52rem] h-14 px-4 text-lg" />
     <p id="cbk-ara-ipucu" className="text-sm text-soluk mt-1">
       Ad, numara, Resmî Gazete yılı ya da sayısı; maddeye gitmek için "CBK 1 m. 254" yazın.
     </p>
-    <fieldset className="flex flex-wrap gap-x-5 gap-y-2 text-sm border-0 p-0 m-0 mt-3 items-center [&_input[type=checkbox]]:mr-1.5">
+    <fieldset className="flex flex-wrap gap-x-5 gap-y-2 text-sm mt-4 items-center [&_input[type=checkbox]]:mr-1.5">
       <legend className="sr-only">Süzgeç ve sıralama</legend>
       <label><input type="checkbox" checked={metinli} onChange={e => setMetinli(e.target.checked)} /> Yalnız madde metni olanlar</label>
       <label><input type="checkbox" checked={ilgili} onChange={e => setIlgili(e.target.checked)} /> Yalnız ilgili yönetmeliği olanlar</label>
@@ -710,13 +714,13 @@ function Liste({ liste }: { liste: Cbk[] }) {
       <span>
         <label htmlFor="cbk-sirala">Sırala</label>{' '}
         <select id="cbk-sirala" value={siralama} onChange={e => setSiralama(e.target.value as Siralama)}
-          className="border border-soluk rounded-sm bg-yuzey px-2 py-1">
+          className="alan ml-1">
           {SIRALAMA.map(([d, ad]) => <option key={d} value={d}>{ad}</option>)}
         </select>
       </span>
     </fieldset>
-    <p role="status" className="text-sm text-soluk mt-4 mb-1">{duyuru}</p>
-    <ul className="list-none p-0">
+    <p role="status" className="mt-6 mb-2 font-semibold text-lacivert">{duyuru}</p>
+    <ul className="m-0">
       {eslesen.map(x => {
         const rg = x.tarih || x.sayi ? `RG ${tarihBicim(x.tarih) || '—'} / ${x.sayi || '—'}` : null
         const alt = birlestir([
@@ -726,7 +730,7 @@ function Liste({ liste }: { liste: Cbk[] }) {
           (x.teorem ?? 0) > 0 && `${sayiBicim(x.teorem)} doğrulanmış atıf`,
         ])
         return <li key={x.no} className="border-t border-cizgi py-3">
-          <h2 className="text-base m-0 font-semibold">
+          <h2 className="text-base font-semibold">
             <Link to={x.yol}><span className="sayi">CBK {x.no}</span>{x.madde && ' ' + maddeEtiketi(x.madde)} · {adBicim(x.ad)}</Link>
           </h2>
           <div className="text-sm text-soluk mt-1">
@@ -738,7 +742,7 @@ function Liste({ liste }: { liste: Cbk[] }) {
       })}
     </ul>
     {baslikSonuc.length > 0 && <section aria-labelledby="cbk-baslik-sonuc">
-      <h2 id="cbk-baslik-sonuc" className="text-base mt-6">Madde başlığında ({sayiBicim(baslikSonuc.length)})</h2>
+      <h2 id="cbk-baslik-sonuc" className="text-lg mt-8">Madde başlığında ({sayiBicim(baslikSonuc.length)})</h2>
       <ul className="list-none p-0 m-0 space-y-1">
         {baslikSonuc.map(x => <li key={x.no + '/' + x.madde}>
           <Link to={x.yol}><span className="sayi">CBK {x.no}</span> {maddeEtiketi(x.madde)} · {x.baslik}</Link>

@@ -29,7 +29,7 @@ function KopyalaDugmesi({ metin, ad }: { metin: string; ad: string }) {
     <span className="inline-flex items-center gap-2">
       <button
         type="button"
-        className="text-sm border border-cizgi-guclu px-2.5 py-1 rounded-sm bg-yuzey-2 hover:bg-yuzey"
+        className="dugme"
         onClick={() => {
           if (!navigator.clipboard) {
             setIleti('Tarayıcı kopyalamaya izin vermedi; metni seçip kopyalayın.')
@@ -81,16 +81,16 @@ function AtifBolumu({ m }: { m: Meta }) {
         doldurulmuştur.
       </p>
       <div>
-        <h3 className="text-base font-sans font-semibold m-0 mb-1">Metin içinde (APA biçimine yakın)</h3>
-        <p className="kirilabilir text-sm font-serif border-l-2 border-cizgi-guclu pl-3 m-0">{metin}</p>
-        <div className="mt-1">
+        <h3 className="text-base mb-1.5">Metin içinde (APA biçimine yakın)</h3>
+        <p className="kirilabilir font-serif bg-yuzey-2 p-4 m-0">{metin}</p>
+        <div className="mt-2">
           <KopyalaDugmesi metin={metin} ad="Atıf metnini" />
         </div>
       </div>
       <div>
-        <h3 className="text-base font-sans font-semibold m-0 mb-1">BibTeX</h3>
-        <pre className="text-xs font-mono bg-yuzey-2 border border-cizgi p-3 m-0 whitespace-pre-wrap kirilabilir">{bibtex}</pre>
-        <div className="mt-1">
+        <h3 className="text-base mb-1.5">BibTeX</h3>
+        <pre className="text-sm font-mono bg-yuzey-2 p-4 m-0 whitespace-pre-wrap kirilabilir">{bibtex}</pre>
+        <div className="mt-2">
           <KopyalaDugmesi metin={bibtex} ad="BibTeX kaydını" />
         </div>
       </div>
@@ -124,10 +124,10 @@ function AtifBolumu({ m }: { m: Meta }) {
 export default function VeriIndir() {
   const meta = useVeri<Meta>('meta.json')
   return (
-    <div className="space-y-8">
+    <div className="space-y-10 max-w-[60rem]">
       <header>
-        <h1 className="text-3xl mt-0 mb-2">Veri indirme</h1>
-        <p className="text-soluk mt-0 max-w-prose">
+        <h1 className="text-3xl">Veri indirme</h1>
+        <p className="max-w-[42em]">
           Dosyalar, sitede gördüğünüz verilerle aynı sürümden üretilir. “İncelenmedi” işaretli kayıtlar otomatik tarama ve dil modeli okumasından geçmiş, henüz bir kişi tarafından değerlendirilmemiştir.
         </p>
       </header>
@@ -137,7 +137,7 @@ export default function VeriIndir() {
           const ref = m.commit ?? 'main'
           return (
           <>
-            <section aria-labelledby="i-ozet" className="border border-cizgi bg-yuzey p-4 text-sm space-y-1">
+            <section aria-labelledby="i-ozet" className="text-sm bg-yuzey-2 p-4">
               <h2 id="i-ozet" className="text-lg m-0">
                 Bu verinin sürümü ve lisansı
               </h2>
@@ -158,40 +158,40 @@ export default function VeriIndir() {
               <table className="w-full text-sm border-collapse">
                 <thead>
                   <tr className="border-b border-cizgi-guclu text-left">
-                    <th scope="col" className="py-1.5 pr-3">Dosya</th>
-                    <th scope="col" className="py-1.5 pr-3">Biçim</th>
-                    <th scope="col" className="py-1.5 pr-3">İçerik</th>
-                    <th scope="col" className="py-1.5 text-right">Boyut</th>
+                    <th scope="col" className="py-2 pr-3">Dosya</th>
+                    <th scope="col" className="py-2 pr-3">Biçim</th>
+                    <th scope="col" className="py-2 pr-3">İçerik</th>
+                    <th scope="col" className="py-2 text-right">Boyut</th>
                   </tr>
                 </thead>
                 <tbody>
                   {m.indirmeler.map((d) => (
                     <tr key={d.dosya} className="border-b border-cizgi">
-                      <th scope="row" className="py-1.5 pr-3 font-normal text-left">
+                      <th scope="row" className="py-2 pr-3 font-normal text-left">
                         <a href={veriYolu(d.dosya)} download>
                           {d.dosya.replace('indir/', '')}
                         </a>
                       </th>
-                      <td className="py-1.5 pr-3">{d.bicim}</td>
-                      <td className="py-1.5 pr-3 text-soluk">{d.aciklama}</td>
-                      <td className="py-1.5 text-right sayi">{baytBicim(d.bayt)}</td>
+                      <td className="py-2 pr-3">{d.bicim}</td>
+                      <td className="py-2 pr-3 text-soluk">{d.aciklama}</td>
+                      <td className="py-2 text-right sayi">{baytBicim(d.bayt)}</td>
                     </tr>
                   ))}
                   <tr className="border-b border-cizgi">
-                    <th scope="row" className="py-1.5 pr-3 font-normal text-left">
+                    <th scope="row" className="py-2 pr-3 font-normal text-left">
                       <a href={`${GH}/tree/${ref}/MevzuatLean`} rel="noopener noreferrer" target="_blank">
                         Lean kaynak dosyaları
                       </a>
                     </th>
-                    <td className="py-1.5 pr-3">Lean 4</td>
-                    <td className="py-1.5 pr-3 text-soluk">
+                    <td className="py-2 pr-3">Lean 4</td>
+                    <td className="py-2 pr-3 text-soluk">
                       GitHub’daki MevzuatLean/ dizini; zip için{' '}
                       <a href={m.commit ? `${GH}/archive/${m.commit}.zip` : `${GH}/archive/refs/heads/main.zip`} rel="noopener noreferrer">
                         deponun arşivi
                       </a>
                       .
                     </td>
-                    <td className="py-1.5 text-right">—</td>
+                    <td className="py-2 text-right">—</td>
                   </tr>
                 </tbody>
               </table>

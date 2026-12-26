@@ -43,96 +43,66 @@ export default function KayitTablosu({
   vurgulu?: string[]
   vurguEtiketi?: string
 }) {
-  if (!kayitlar.length) return <p className="text-soluk italic">{bos ?? 'Kayıt yok.'}</p>
+  if (!kayitlar.length) return <p className="text-soluk m-0">{bos ?? 'Kayıt yok.'}</p>
   const vurgu = new Set(vurgulu)
+  // Dar ekranda satırlar ızgaraya döner; display değişince kaybolan tablo anlamı rollerle korunur.
   return (
-    <div className="overflow-x-auto kart-yuzey">
-      {/* En küçük genişlik: dar ekranda sütunlar sözcük ortasından bölünmesin, tablo yatay kaysın. */}
-      <table className="w-full min-w-[42rem] text-sm border-collapse">
-        {baslik && (
-          <caption className="text-left font-serif text-base font-semibold px-4 pt-3.5 pb-2.5 border-b border-cizgi bg-yuzey">
-            {baslik}
-          </caption>
-        )}
-        <thead>
-          <tr className="border-b border-cizgi-guclu bg-yuzey-2/60 text-left font-mono text-[0.72rem] uppercase tracking-wider text-soluk">
-            <th scope="col" className="py-2.5 pl-4 pr-3 font-semibold">Kimlik</th>
-            <th scope="col" className="py-2.5 pr-3 font-semibold">Atfı yapan</th>
-            <th scope="col" className="py-2.5 pr-3 font-semibold">Atıf yapılan</th>
-            <th scope="col" className="py-2.5 pr-3 font-semibold">Sorun</th>
-            <th scope="col" className="py-2.5 pr-3 font-semibold">Yollama</th>
-            <th scope="col" className="py-2.5 pr-3 font-semibold">Lean</th>
-            <th scope="col" className="py-2.5 pr-4 font-semibold">İnsan incelemesi</th>
+    <table role="table" className="kayit-tablo">
+      {baslik && <caption>{baslik}</caption>}
+      <thead role="rowgroup">
+        <tr role="row">
+          <th role="columnheader" scope="col">Kimlik</th>
+          <th role="columnheader" scope="col">Atfı yapan</th>
+          <th role="columnheader" scope="col">Atıf yapılan</th>
+          <th role="columnheader" scope="col">Sorun</th>
+          <th role="columnheader" scope="col">Yollama</th>
+          <th role="columnheader" scope="col">Lean</th>
+          <th role="columnheader" scope="col">İnsan incelemesi</th>
+        </tr>
+      </thead>
+      <tbody role="rowgroup">
+        {kayitlar.map((k) => (
+          <tr role="row" key={k.kimlik} className={vurgu.has(k.kimlik) ? 'secili' : undefined}>
+            <th role="rowheader" scope="row">
+              <Link to={`/bulgu/${k.kimlik}`}>{k.kimlik}</Link>
+              {vurgu.has(k.kimlik) && <span className="block text-xs font-normal text-metin">{vurguEtiketi}</span>}
+            </th>
+            <td role="cell" data-b="Atfı yapan">
+              {k.kaynak.no ? <strong className="sayi">{k.kaynak.no}</strong> : <span title={k.kaynak.ad ?? ''}>yönetmelik</span>}
+              {k.kaynak.madde && <> m. {k.kaynak.madde}</>}
+              {k.kaynak.ad && <span className="block text-soluk">{adBicim(k.kaynak.ad).slice(0, 70)}</span>}
+            </td>
+            <td role="cell" data-b="Atıf yapılan">
+              <strong className="sayi">{k.hedef.no ?? '?'}</strong>
+              {k.hedef.madde && <> m. {k.hedef.madde}</>}
+              {k.hedef.ad && <span className="block text-soluk">{adBicim(k.hedef.ad).slice(0, 70)}</span>}
+            </td>
+            <td role="cell" data-b="Sorun">{k.tur_ad}</td>
+            <td role="cell" data-b="Yollama">
+              <span className={k.yollama_var === false ? 'text-bordo' : k.yollama_var === true ? undefined : 'text-soluk'}>{yollamaYazi(k.yollama_var)}</span>
+            </td>
+            <td role="cell" data-b="Lean">
+              {k.teorem_sayisi > 0 ? (
+                <>
+                  {k.sonuc ? SONUC_KISA[k.sonuc] ?? k.sonuc : 'teorem var'}
+                  <span className="block text-soluk sayi">{k.teorem_sayisi} teorem</span>
+                </>
+              ) : (
+                <span className="text-soluk">yok</span>
+              )}
+            </td>
+            <td role="cell" data-b="İnsan incelemesi">{k.insan}</td>
           </tr>
-        </thead>
-        <tbody>
-          {kayitlar.map((k) => (
-            <tr
-              key={k.kimlik}
-              className={`border-b border-cizgi/80 last:border-b-0 align-top transition-colors hover:bg-yuzey-2/40 ${
-                vurgu.has(k.kimlik) ? 'bg-lacivert-zemin/45' : ''
-              }`}
-            >
-              <th
-                scope="row"
-                className={`py-2.5 pl-4 pr-3 font-normal whitespace-nowrap ${
-                  vurgu.has(k.kimlik) ? 'border-l-3 border-l-lacivert-acik' : ''
-                }`}
-              >
-                <Link to={`/bulgu/${k.kimlik}`} className="font-mono font-medium">
-                  {k.kimlik}
-                </Link>
-                {vurgu.has(k.kimlik) && (
-                  <span className="block font-mono text-[0.68rem] text-lacivert mt-0.5">{vurguEtiketi}</span>
-                )}
-              </th>
-              <td className="py-2.5 pr-3">
-                {k.kaynak.no ? <span className="sayi font-semibold">{k.kaynak.no}</span> : <span title={k.kaynak.ad ?? ''}>yönetmelik</span>}
-                {k.kaynak.madde && <span className="text-soluk"> m. {k.kaynak.madde}</span>}
-                {k.kaynak.ad && <span className="block text-xs text-soluk mt-0.5">{adBicim(k.kaynak.ad).slice(0, 70)}</span>}
-              </td>
-              <td className="py-2.5 pr-3">
-                <span className="sayi font-semibold">{k.hedef.no ?? '?'}</span>
-                {k.hedef.madde && <span className="text-soluk"> m. {k.hedef.madde}</span>}
-                {k.hedef.ad && <span className="block text-xs text-soluk mt-0.5">{adBicim(k.hedef.ad).slice(0, 70)}</span>}
-              </td>
-              <td className="py-2.5 pr-3">{k.tur_ad}</td>
-              <td className="py-2.5 pr-3">
-                <span
-                  className={`inline-block rounded-full px-2 py-0.5 text-xs font-medium ${
-                    k.yollama_var === false
-                      ? 'bg-bordo-zemin text-bordo'
-                      : k.yollama_var === true
-                        ? 'bg-lacivert-zemin text-lacivert'
-                        : 'bg-yuzey-2 text-soluk'
-                  }`}
-                >
-                  {yollamaYazi(k.yollama_var)}
-                </span>
-              </td>
-              <td className="py-2.5 pr-3">
-                {k.teorem_sayisi > 0 ? (
-                  <span>
-                    <span className="font-medium">{k.sonuc ? SONUC_KISA[k.sonuc] ?? k.sonuc : 'teorem var'}</span>
-                    <span className="block font-mono text-[0.7rem] text-soluk sayi mt-0.5">{k.teorem_sayisi} teorem</span>
-                  </span>
-                ) : (
-                  <span className="text-soluk">yok</span>
-                )}
-              </td>
-              <td className="py-2.5 pr-4">{k.insan}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+        ))}
+      </tbody>
+    </table>
   )
 }
 
 /** Kanunlar arası atıf tablolarının nasıl okunacağı; "Atıf 0, sorunlu kayıt 1" satırlarını açıklar. */
 export function AtifSayimiNotu() {
   return (
-    <details className="text-xs text-soluk mt-1">
+    <details className="text-sm text-soluk mt-1">
       <summary className="cursor-pointer">Bu tablo nasıl okunur?</summary>
       <div className="mt-1 space-y-1">
         <p className="m-0">

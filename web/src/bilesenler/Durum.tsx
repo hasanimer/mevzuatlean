@@ -11,7 +11,7 @@ export function Yukleniyor({ ne = 'Veri' }: { ne?: string }) {
 
 export function HenuzUretilmedi({ ne, dosya }: { ne: string; dosya?: string | null }) {
   return (
-    <div className="border border-dashed border-cizgi-guclu bg-uyari-zemin px-4 py-3 text-sm" role="note">
+    <div className="bg-yuzey-2 px-4 py-3 text-sm" role="note">
       <strong>{ne}: henüz üretilmedi.</strong>{' '}
       {dosya ? (
         <>
@@ -26,7 +26,7 @@ export function HenuzUretilmedi({ ne, dosya }: { ne: string; dosya?: string | nu
 }
 
 export function VeriYok({ children }: { children?: ReactNode }) {
-  return <p className="text-soluk italic m-0">{children ?? 'Veri yok.'}</p>
+  return <p className="text-soluk m-0">{children ?? 'Veri yok.'}</p>
 }
 
 export function Hata({ ileti }: { ileti: string }) {

@@ -3,7 +3,6 @@ import { sayiBicim } from '../lib/bicim'
 export interface Satir {
   ad: string
   sayi: number
-  renk?: string
 }
 
 /**
@@ -26,10 +25,10 @@ export default function Dagilim({
   const enBuyuk = Math.max(1, ...satirlar.map((s) => s.sayi))
   const fark = beklenenToplam !== undefined && beklenenToplam !== null && satirlar.length > 0 && beklenenToplam !== toplam
   return (
-    <figure className="m-0 kart-yuzey p-5 flex flex-col">
-      <figcaption className="font-serif text-lg sm:text-xl font-medium mb-3.5 text-metin">{baslik}</figcaption>
+    <figure className="m-0">
+      <figcaption className="text-lg font-bold text-lacivert mb-2">{baslik}</figcaption>
       {satirlar.length === 0 ? (
-        <p className="text-soluk italic">Veri yok.</p>
+        <p className="text-soluk">Veri yok.</p>
       ) : (
         <table className="w-full text-sm border-collapse">
           <thead className="sr-only">
@@ -41,28 +40,21 @@ export default function Dagilim({
           </thead>
           <tbody>
             {satirlar.map((s) => (
-              <tr key={s.ad} className="align-middle hover:bg-yuzey-2/45 transition-colors">
-                <th scope="row" className="text-left font-normal py-1.5 pr-3 w-[44%] rounded-l-md">
-                  {s.renk && (
-                    <span
-                      aria-hidden="true"
-                      className="inline-block size-2.5 rounded-full mr-2 align-middle"
-                      style={{ background: s.renk }}
-                    />
-                  )}
-                  <span className="text-metin">{s.ad}</span>
+              <tr key={s.ad} className="align-middle">
+                <th scope="row" className="text-left font-normal py-1.5 pr-3 w-[46%] leading-snug">
+                  {s.ad}
                 </th>
                 <td className="py-1.5 pr-3 w-[36%]">
-                  <span aria-hidden="true" className="block h-2.5 rounded-full bg-yuzey-2 overflow-hidden">
+                  <span aria-hidden="true" className="block h-4">
                     <span
-                      className="block h-full rounded-full bg-lacivert-acik/80"
-                      style={{ width: `${(100 * s.sayi) / enBuyuk}%`, background: s.renk }}
+                      className="block h-full min-w-0.5 bg-[var(--notr-dolgu)]"
+                      style={{ width: `${(100 * s.sayi) / enBuyuk}%` }}
                     />
                   </span>
                 </td>
-                <td className="py-1.5 text-right sayi whitespace-nowrap rounded-r-md font-medium">
+                <td className="py-1.5 text-right sayi whitespace-nowrap font-semibold text-lacivert">
                   {sayiBicim(s.sayi)}{' '}
-                  <span className="text-soluk text-xs font-normal">
+                  <span className="text-soluk font-normal">
                     (%{toplam ? ((100 * s.sayi) / toplam).toLocaleString('tr-TR', { maximumFractionDigits: 1 }) : 0})
                   </span>
                 </td>
@@ -83,11 +75,11 @@ export default function Dagilim({
         </table>
       )}
       {fark && (
-        <p className="text-xs text-bordo mt-2.5 mb-0">
+        <p className="text-sm text-bordo mt-2.5 mb-0">
           Bu tablonun toplamı ({sayiBicim(toplam)}) ana sayaçtan ({sayiBicim(beklenenToplam)}) farklıdır.
         </p>
       )}
-      {aciklama && <p className="text-xs text-soluk mt-3 mb-0 leading-relaxed">{aciklama}</p>}
+      {aciklama && <p className="text-sm text-soluk mt-3 mb-0">{aciklama}</p>}
     </figure>
   )
 }
