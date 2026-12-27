@@ -21,6 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(ROOT, 'results')
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 import duyarlilik as DU  # noqa: E402  (BILINEN ve eslesir)
+from web_veri_uret import kanun_adi  # noqa: E402
 
 OKUNAMAZ = re.compile(r'[\x00-\x08\x0b\x0c\x0e-\x1f]')
 
@@ -80,7 +81,7 @@ def adlar(gerekli):
         p = os.path.join(ROOT, 'corpus', dosya)
         if os.path.exists(p):
             for k in json.load(open(p)):
-                ad.setdefault(str(k['no']), tr_baslik(k['ad']))
+                ad.setdefault(str(k['no']), tr_baslik(kanun_adi(k['ad'])))
     eksik = sorted(n for n in gerekli if n not in ad)
     ad.update(metinden_adlar(eksik))
     return ad

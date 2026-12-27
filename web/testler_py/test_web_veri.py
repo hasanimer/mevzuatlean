@@ -156,6 +156,21 @@ def test_madde_metni_657_210(cikti):
     assert any('cenaze' in p.lower() for p in md['210']['p'])
 
 
+def test_kanun_adi():
+    f = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['kanun_adi']
+    ek = ' YÜRÜRLÜKTEN KALDIRILMIŞ HÜKÜMLERİ'
+    for ham, beklenen in [
+        ('TÜRK CEZA KANUNUNUN', 'TÜRK CEZA KANUNU'),
+        ('CEZALARIN İNFAZI HAKKINDA KANUNUN', 'CEZALARIN İNFAZI HAKKINDA KANUN'),
+        ('TÜRK KANUNU MEDENİSİNİN', 'TÜRK KANUNU MEDENİSİ'),
+        ("TÜRKİYE CUMHURİYETİ ANAYASASI´NIN", 'TÜRKİYE CUMHURİYETİ ANAYASASI'),
+    ]:
+        assert f(ham + ek) == beklenen
+    # Adında "kaldırılması" geçen öteki kanunlara dokunulmaz.
+    ad = 'UYGULANMA İMKANI KALMAMIŞ OLAN KANUNLARIN YÜRÜRLÜKTEN KALDIRILMASI HAKKINDA KANUN'
+    assert f(ad) == ad
+
+
 def test_baslik_dipnotsuz():
     f = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['baslik_dipnotsuz']
     for ham, beklenen in [

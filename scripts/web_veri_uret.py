@@ -257,6 +257,16 @@ def kanun_listesi():
     return kan, mul
 
 
+def kanun_adi(ad):
+    """Mülga listesindeki "TÜRK CEZA KANUNUNUN YÜRÜRLÜKTEN KALDIRILMIŞ HÜKÜMLERİ" gibi adlardan kanunun kendi adı."""
+    m = re.fullmatch(r"(.+?)\s+YÜRÜRLÜKTEN\s+KALDIRIL(?:MIŞ|AN)\s+HÜKÜMLERİ", bosluk(ad))
+    if not m:
+        return ad
+    kok = re.sub(r"KANUNU[´'’]?NUN$", 'KANUNU', m.group(1))
+    kok = re.sub(r'\b(HAKKINDA|HAKKINDAKİ|DAİR|İLİŞKİN) KANUNUN$', r'\1 KANUN', kok)
+    return re.sub(r"(?<=[IİUÜ])[´'’]?N[IİUÜ]N$", '', re.sub(r'\bKANUNUN$', 'KANUNU', kok))
+
+
 def baslik_bilgisi(metin):
     """Külliyat dosyasının başındaki künye: kabul tarihi, Resmî Gazete tarih/sayı, tertip."""
     b = bosluk(metin[:4000])
@@ -882,7 +892,7 @@ def main():
         if len(mulga_kayit.get(no, [])) == 1:
             m = mulga_kayit[no][0]
             if not ('KARARNAME' in tr_ust(m['ad']) and 'KABUL' not in tr_ust(m['ad'])):
-                ad, ter = m['ad'], m['tertip']
+                ad, ter = kanun_adi(m['ad']), m['tertip']
         # Askerlik Kanunu, kullanıcının sağladığı ilk sayfa (s. 831).
         if no == '1111':
             ad, ter = 'ASKERLİK KANUNU', '3'
