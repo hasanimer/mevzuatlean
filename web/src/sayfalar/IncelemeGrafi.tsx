@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { VeriYok, Yuklemeli } from '../bilesenler/Durum'
+import SayfaDipnotlari from '../bilesenler/SayfaDipnotlari'
 import TeoremBaglantisi from '../bilesenler/TeoremBaglantisi'
 import { adBicim, maddeEtiketi } from '../lib/bicim'
 import { etiket, HAT_ONCESI_DURUM, YZ_KARAR, yollamaDurumu } from '../lib/etiketler'
@@ -80,6 +81,7 @@ function KanunGrafi({ k }: { k: KayitAyrinti }) {
         {k.kaynak.id && <Link to={'/kanun/' + k.kaynak.id}>Kaynak kanunu aç</Link>}</> },
     { baslik: 'Atıf yapılan hüküm', ozet: hedef + (k.hedef.madde_gosterim ? ' m. ' + k.hedef.madde_gosterim : ''),
       icerik: <>{adBicim(k.hedef.ad) || k.hedef.serbest_metin}<p>{k.tur_ad}</p>{k.hedef_hukum?.metin}
+        <SayfaDipnotlari notlar={k.hedef_hukum?.dipnotlar} />
         {k.hedef.id && k.hedef.tur !== 'khk' && <p><Link to={'/kanun/' + k.hedef.id}>Hedef kaydı aç</Link></p>}</> },
     { baslik: 'Değişiklik ve yollama', ozet: k.mulga_eden || 'Yollama ' + yollamaDurumu(k.yollama_var),
       icerik: <>{k.alinti_mulga}<p>Yollama {yollamaDurumu(k.yollama_var)}. {k.yollama?.hukum}</p>{k.yollama?.alinti}</> },

@@ -190,6 +190,8 @@ def test_harfsiz_satir_baslik_sayilmaz():
         assert bir['p'][-1] == 'Son cümle.' and iki['b'] is None
         bir, iki = dene(sayfa, 'Cenaze giderleri:')  # başlık sayfa sonundan önce kalmışsa tanınır
         assert bir['p'] == ['Birinci hüküm.'] and iki['b'] == 'Cenaze giderleri'
+    bir, iki = dene('\n\n ', 'mahkûm edilir. (1)')  # dipnot işaretiyle biten cümle başlık değildir
+    assert bir['p'][-1] == 'mahkûm edilir. (1)' and iki['b'] is None
     bir, iki = dene('\n\n Cenaze giderleri: \n\n ')
     assert bir['p'][-1] == 'fazlası' and iki['b'] == 'Cenaze giderleri'
 
@@ -209,6 +211,23 @@ def test_sayfa_numarasi_metinden_atilir():
     assert dene('A.' + SAYFA_SONU.format(3600) + 'B.') == ['A.', '3600', 'B.']
     # Sayfa sonu düzeni hiç yoksa ardışık sayılar da metindir.
     assert dene('A.\n\n 1 \n\n 2 \n\n 3 \n\n B.') == ['A.', '1', '2', '3', 'B.']
+
+
+def test_sayfa_alti_dipnotlari_ayrilir():
+    ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
+    s14, s15 = SAYFA_SONU.format(14), SAYFA_SONU.format(15)
+
+    def dene(govde):
+        return ayikla(f'\nMadde 1 – {govde}\n\nMadde 2 – Son hüküm.\n')[0]
+
+    m = dene('Cümlenin başı\n\n ———————— \n\n (1) Birinci not.\n\n ( 2) İkinci not.' + s14 + 'cümlenin sonu.' + s15 + 'C.')
+    assert m['p'] == ['Cümlenin başı', 'cümlenin sonu.', 'C.'] and m['d'] == ['(1) Birinci not.', '( 2) İkinci not.']
+    # Notun ardından madde bendi sürüyorsa hiçbiri ayrılmaz.
+    m = dene('A:\n\n ———————— \n\n (1) Not.\n\n d) Bent.' + s14 + 'e) Bent.' + s15 + 'C.')
+    assert m['p'] == ['A:', '————————', '(1) Not.', 'd) Bent.', 'e) Bent.', 'C.'] and 'd' not in m
+    # Çizgi altındaki çizelge ve sayfa sonuna bağlanmayan not metinde kalır.
+    m = dene('A.\n\n ———————— \n\n Kanun Tarihi' + s14 + 'B.' + s15 + 'C.\n\n ———————— \n\n (1) Not.')
+    assert m['p'] == ['A.', '————————', 'Kanun Tarihi', 'B.', 'C.', '————————', '(1) Not.'] and 'd' not in m
 
 
 @pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')

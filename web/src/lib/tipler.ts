@@ -130,6 +130,8 @@ export interface MaddeMetni {
   m: string
   b: string | null
   p: string[]
+  /** Basılı metinde sayfa altında duran, madde metninin arasına girmiş dipnotlar. */
+  d?: string[]
   mulga: boolean
 }
 
@@ -177,6 +179,7 @@ export interface Hukum {
   metin: string
   kisaltildi: boolean
   kaynak: string
+  dipnotlar?: string[]
 }
 
 export interface ZamanOlayi {

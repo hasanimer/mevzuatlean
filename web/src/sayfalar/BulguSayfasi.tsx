@@ -3,6 +3,7 @@ import { useEffect, type MouseEvent, type ReactNode } from 'react'
 import { useVeri } from '../lib/veri'
 import type { DenetimOzeti, Hukum, KayitAyrinti, Teorem } from '../lib/tipler'
 import { VeriYok, Yuklemeli } from '../bilesenler/Durum'
+import SayfaDipnotlari from '../bilesenler/SayfaDipnotlari'
 import TeoremBaglantisi from '../bilesenler/TeoremBaglantisi'
 import { atifVurgula } from '../lib/vurgu'
 import { kanunEtiketi, maddeEtiketi, tarihBicim } from '../lib/bicim'
@@ -97,6 +98,7 @@ function HukumKutusu({
           {hukum.metin.split('\n\n').map((p, i) => (
             <p key={i}>{vurguNo !== undefined ? <Vurgulu metin={p} no={vurguNo ?? null} maddeler={vurguMaddeler ?? []} /> : p}</p>
           ))}
+          <SayfaDipnotlari notlar={hukum.dipnotlar} />
           {hukum.kisaltildi && <p className="text-soluk text-sm font-sans">Metin kısaltıldı; tamamı kanun sayfasında.</p>}
           <p className="text-sm text-soluk font-sans pt-3 border-t border-cizgi">
             Metin, projenin mevzuat.gov.tr'den indirdiği kopyadan alındı (dosya: <code className="font-mono">{hukum.kaynak}</code>).

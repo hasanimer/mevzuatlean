@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } 
 import { guvenliKimlik, useVeri, useYenilenebilirVeri } from '../lib/veri'
 import type { KanunAyrinti, KanunMetni, KanunOzet, KayitOzet, KenarSatiri } from '../lib/tipler'
 import { VeriYok, Yukleniyor, Yuklemeli } from '../bilesenler/Durum'
+import SayfaDipnotlari from '../bilesenler/SayfaDipnotlari'
 import TeoremBaglantisi from '../bilesenler/TeoremBaglantisi'
 import MaddeListesi, { OkumaCubugu } from '../bilesenler/MaddeListesi'
 import KayitTablosu, { AtifSayimiNotu, KANUN_DURUMU, KANUN_DURUMU_ACIKLAMA, yollamaYazi } from '../bilesenler/KayitTablosu'
@@ -353,6 +354,7 @@ function MaddeGoruntuleyici({
           <div className="hukum-metni">
             {govde.length ? govde.map((p, j) => <p key={j}>{vurguluParagraf(p, kendi, kanun.no)}</p>) : <p className="text-soluk">Metin boş.</p>}
           </div>
+          <SayfaDipnotlari notlar={secili.d} />
           {sonrakiBaslik.length > 0 && (
             <div className="text-sm text-soluk border-t border-cizgi mt-5 pt-3">
               <span>Sonraki bölümün başlığı (madde metnine dâhil değildir; ayrıştırıcı maddeye eklemiştir):</span>{' '}
