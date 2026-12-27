@@ -23,9 +23,9 @@ const SONUC_KISA: Record<string, string> = {
   maddeYok: 'madde yok',
 }
 
-export function yollamaYazi(v: boolean | null): string {
+export function yollamaYazi(v: boolean | null, insan?: string): string {
   if (v === true) return 'var'
-  if (v === false) return 'tespit edilemedi'
+  if (v === false) return insan === 'Yollama bulundu' ? 'taramada tespit edilemedi' : 'tespit edilemedi'
   return 'belirsiz'
 }
 
@@ -79,7 +79,7 @@ export default function KayitTablosu({
             </td>
             <td role="cell" data-b="Sorun">{k.tur_ad}</td>
             <td role="cell" data-b="Yollama">
-              <span className={k.yollama_var === false ? 'text-bordo' : k.yollama_var === true ? undefined : 'text-soluk'}>{yollamaYazi(k.yollama_var)}</span>
+              <span className={k.yollama_var === false ? 'text-bordo' : k.yollama_var === true ? undefined : 'text-soluk'}>{yollamaYazi(k.yollama_var, k.insan)}</span>
             </td>
             <td role="cell" data-b="Lean">
               {k.teorem_sayisi > 0 ? (

@@ -138,7 +138,7 @@ function KayitSatiri({ r, yon }: { r: KayitOzet; yon: 'kendi' | 'gelen' }) {
         </>
       )}{' '}
       <span className="block text-soluk">
-        Sorun: {r.tur_ad} · Yollama hükmü: {yollamaYazi(r.yollama_var)} · İnsan incelemesi: {r.insan}
+        Sorun: {r.tur_ad} · Yollama hükmü: {yollamaYazi(r.yollama_var, r.insan)} · İnsan incelemesi: {r.insan}
       </span>
     </li>
   )

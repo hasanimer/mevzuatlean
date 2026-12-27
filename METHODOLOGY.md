@@ -82,12 +82,13 @@ Her kayıt için cevap, dayanak ve kesinlik düzeyi yazılır.
 | O0 | Yanlış pozitif | İnsan incelemesinin son durumu "Yanlış pozitif" ve görüş ayrılığı yok. Yapay zekâ incelemesi bu düzeyi veremez. |
 | O1 | Belirsiz | Projenin kararı belirsiz ya da `kaldirma_sonradan_iptal` aday. |
 | O2 | Tarihsel/geçiş hükmü | `gecis_hukmu` aday. |
+| O7 | Düşük | Yollama taramada tespit edilemedi; ama insan incelemesinin son durumu "Yollama bulundu" ve görüş ayrılığı yok. O3 ve O4'ten önce uygulanır; yapay zekâ incelemesi sayılmaz. Tarama sonucu ve tarama sayıları değişmez. |
 | O3 | Kritik | Yollama tespit edilemedi; atıf cümlesi kodla doğrulandı; atıf cümlesinde, "N sayılı <ad> Kanun" kalıpları, ceza kanunlarının adları (Meşhut Suçların Muhakeme Usulü Kanunu dâhil) ve "Ceza İnfaz Kurumu", "Ceza ve Tevkifevi" gibi kurum adları çıkarıldıktan sonra suç/ceza (bütün çekim ekleriyle; "cezaevi" hariç)/hapis/kovuşturma/müsadere/güvenlik tedbiri/idari ya da adli para cezası sözcüğü geçiyor, ya da hedef bir ceza hukuku çekirdek kanunu (765, 5237, 1412, 5271, 647, 5275, 3005). Gerekçe: suç ve cezada kanunilik ilkesi bakımından kopuk atıf belirsizliği ağırlaşabilir. Hat öncesi kayıtlar özgün atıf cümlesi tutulmadığı için Kritik olamaz. |
 | O4 | Yüksek | Yollama tespit edilemedi (O3 dışında). |
 | O5 | Orta | Yollama var; ama model gerekçesine göre karşılık hüküm belirlenemedi ya da `yollama_zinciri` aday. |
 | O6 | Düşük | Yollama var ve O5 koşulları yok. |
 
-Dağılım (327 kayıt): Kritik 26, Yüksek 94, Orta 14, Düşük 158, Tarihsel/geçiş hükmü 9, Belirsiz 22, Yanlış pozitif 4. Yollamasız 112 tarama bulgusunun 26'sı Kritik, 79'u Yüksek, 5'i Tarihsel/geçiş hükmü, 2'si Yanlış pozitiftir.
+Dağılım (327 kayıt): Kritik 26, Yüksek 93, Orta 14, Düşük 159, Tarihsel/geçiş hükmü 9, Belirsiz 22, Yanlış pozitif 4. Yollamasız 112 tarama bulgusunun 26'sı Kritik, 78'i Yüksek, 1'i Düşük (ML-A1208, O7), 5'i Tarihsel/geçiş hükmü, 2'si Yanlış pozitiftir.
 
 Kritik kayıtların gerekçesi sözcük eşleşmesidir; hepsi aynı ağırlıkta değildir. 26 kaydın çoğunda atfı yapan hüküm bir suç ya da idari para cezası tanımlar ya da bir ceza hükmüne gönderme yapar (ör. ML-A608, ML-A868, ML-A253-257). Bazılarında yaptırım disiplin cezasıdır (ML-A588, ML-A583: Yüksek Haysiyet Divanına seçilme koşulu) ya da vergi cezalarının uzlaşmaya konu olmasıdır (ML-A736); bunlarda "suç ve cezada kanunilik" gerekçesi zayıftır. ML-A740'ta Kritik düzeyi hedefin ceza muhakemesi kanunu (3005) olmasından gelir. 13 Aralık 2026'da eklenen altı Kritik kayıttan dördü Askerî Ceza Kanununun mülga maddelerine (ML-A1202-1205), ikisi mülga 3005 sayılı Kanuna (ML-A1224, ML-A1225) gider.
 

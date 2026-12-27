@@ -14,7 +14,8 @@ Ne yapar:
        tespit_edilemedi  veri yetersiz; yöntem bu kayıtta uygulanamadı
      'yok' ile 'isaret_bulunmadi' ve 'tespit_edilemedi' arasındaki fark bilinçlidir: yanlış negatif riski olan her
      sonuç 'yok' sayılmaz.
-  2. Her kayıt için sekiz soruyu yanıtlar: cevap + dayanak + kesinlik (veriden / kural / model_okumasi / bilinmiyor).
+  2. Her kayıt için sekiz soruyu yanıtlar: cevap + dayanak + kesinlik (veriden / kural / model_okumasi /
+     insan_incelemesi / bilinmiyor).
   3. Gerekçeli inceleme önceliği verir (Kritik, Yüksek, Orta, Düşük, Tarihsel/geçiş hükmü, Belirsiz, Yanlış
      pozitif). Kurallar ONCELIK_KURALLARI içinde ve METHODOLOGY.md'de yazılıdır. Bu bir hukuki kesinlik değildir.
   4. İnsan doğrulama durumu inceleme/kayitlar.jsonl dosyasından okunur (scripts/inceleme.py yazar). Kayıt yoksa
@@ -41,7 +42,7 @@ VARSAYILAN_CIKTI = os.path.join(R, 'denetim', 'bulgu_denetimi.json')
 INCELEME_KAYITLARI = os.path.join(ROOT, 'inceleme', 'kayitlar.jsonl')
 
 DURUMLAR = ('var', 'aday', 'yok', 'isaret_bulunmadi', 'tespit_edilemedi')
-KESINLIKLER = ('veriden', 'kural', 'model_okumasi', 'bilinmiyor')
+KESINLIKLER = ('veriden', 'kural', 'model_okumasi', 'insan_incelemesi', 'bilinmiyor')
 ONCELIKLER = ('Kritik', 'Yüksek', 'Orta', 'Düşük', 'Tarihsel/geçiş hükmü', 'Belirsiz', 'Yanlış pozitif')
 
 KATEGORILER = [
@@ -1196,9 +1197,18 @@ def s4(r, b, kat):
     return C('Uygulanmaz: bu kayıtta iptal işareti yok.', 'Soru 3 ve AYM iptali kategorisi.', 'kural')
 
 
-def s5(r, b, kat):
+def insan_yollama_buldu(insan):
+    """İnsan incelemesinin son durumu "Yollama bulundu" mu? Yapay zekâ incelemesi ve görüş ayrılığı sayılmaz."""
+    return bool(insan) and insan.get('son_durum') == 'Yollama bulundu' and not insan.get('gorus_ayriligi')
+
+
+def s5(r, b, kat, insan=None):
     k = kat['yollamali_eski_kanun']
     yt = r.get('yollama_taramasi') or {}
+    if k['durum'] not in ('var', 'aday') and insan_yollama_buldu(insan):
+        return C('Var: hukukçu incelemesi yollama hükmü buldu; otomatik taramada tespit edilememişti.',
+                 'inceleme/kayitlar.jsonl; hüküm ve kaynak inceleme gerekçesindedir. Tarama: ' + k['dayanak'],
+                 'insan_incelemesi')
     if k['durum'] == 'var':
         return C(f"Var: {r['yollama']['hukum']} (yollama hükmü tespit edildi).", k['dayanak'], 'veriden')
     if k['durum'] == 'aday':
@@ -1257,6 +1267,8 @@ ONCELIK_KURALLARI = [
     ('O0', 'Yanlış pozitif', 'İnsan incelemesinin son durumu "Yanlış pozitif" ve görüş ayrılığı yok.'),
     ('O1', 'Belirsiz', 'Projenin kararı belirsiz ya da kaldırmanın sonradan iptali kategorisi aday.'),
     ('O2', 'Tarihsel/geçiş hükmü', 'Geçiş hükmü kategorisi aday (kaynak geçici madde ya da gerekçede geçiş niteliği).'),
+    ('O7', 'Düşük', 'Yollama taramada tespit edilemedi; insan incelemesinin son durumu "Yollama bulundu" ve görüş '
+                    'ayrılığı yok (O3 ve O4\'ten önce uygulanır).'),
     ('O3', 'Kritik', 'Yollama tespit edilemedi; atıf cümlesi kodla doğrulandı; atıf cümlesinde (kanun adları dışında) '
                      'suç/ceza/yaptırım sözcüğü geçiyor ya da hedef bir ceza hukuku çekirdek kanunu.'),
     ('O4', 'Yüksek', 'Yollama tespit edilemedi (O3 dışında).'),
@@ -1294,6 +1306,10 @@ def oncelik_belirle(r, kat, insan):
         return {'duzey': 'Belirsiz', 'kural': 'O1', 'gerekce': g, 'sinirlilik': sinir}
     if kat['gecis_hukmu']['durum'] == 'aday':
         return {'duzey': 'Tarihsel/geçiş hükmü', 'kural': 'O2', 'gerekce': [kat['gecis_hukmu']['dayanak']],
+                'sinirlilik': sinir}
+    if _yollamasiz(r) and insan_yollama_buldu(insan):
+        return {'duzey': 'Düşük', 'kural': 'O7',
+                'gerekce': ['Taramada yollama hükmü tespit edilememişti; hukukçu incelemesi yollama hükmü buldu.'],
                 'sinirlilik': sinir}
     if _yollamasiz(r):
         yaptirim = []
@@ -1342,7 +1358,7 @@ def kaydi_denetle(r, b):
                          else 'results/zaman.json', kald[2]),
         's3_kaldirma_iptali': s3(r, b, kat),
         's4_iptal_yururluk': s4(r, b, kat),
-        's5_yollama': s5(r, b, kat),
+        's5_yollama': s5(r, b, kat, insan),
         's6_karsilik_hukum': s6(r, b, kat),
         's7_tarihsel_gecis': s7(r, b, kat),
         's8_uygulama_belirsizligi': s8(onc),
@@ -1443,6 +1459,7 @@ def denetle(root=ROOT, kulliyat=None, inceleme_yolu=None):
         'kesinlik_sozlugu': {'veriden': 'projenin kodla doğruladığı alan ya da elle yazılmış, kaynaklı tablo',
                              'kural': 'bu betikteki kural tabanlı çıkarım',
                              'model_okumasi': 'dil modeli okuması (ajan kararı ya da gerekçesi)',
+                             'insan_incelemesi': 'hukukçu incelemesi (inceleme/kayitlar.jsonl, rol=insan)',
                              'bilinmiyor': 'veri yok'},
         'kategori_tanimlari': {kod: {'ad': ad, 'yontem': YONTEMLER[kod]} for kod, ad in KATEGORILER},
         'sorular': dict(SORULAR),

@@ -57,7 +57,7 @@ Projenin bütün kayıtlarını (tarama 1.230 + hat öncesi 29 = 1.259) ortak mo
 | Alan | Açıklama |
 |---|---|
 | `kategoriler` | 17 sorun türünün her biri için bir durum değeri: `var`, `aday`, `yok`, `isaret_bulunmadi` ya da `tespit_edilemedi`. `isaret_bulunmadi`, yokluğun kanıtı değildir. |
-| `sorular.s1…s8` | Her soru için `cevap`, `dayanak` ve `kesinlik` (`veriden`, `kural`, `model_okumasi`, `bilinmiyor`). |
+| `sorular.s1…s8` | Her soru için `cevap`, `dayanak` ve `kesinlik` (`veriden`, `kural`, `model_okumasi`, `insan_incelemesi`, `bilinmiyor`). |
 | `oncelik` | Düzey (Kritik, Yüksek, Orta, Düşük, Tarihsel/geçiş hükmü, Belirsiz, Yanlış pozitif), uygulanan kural ve gerekçe. Bu bir inceleme önceliğidir, hukuki hüküm değildir. |
 
 Kategori tanımları ve öncelik kuralları dosyanın içinde `kategori_tanimlari` ve `oncelik_kurallari` alanlarında durur.

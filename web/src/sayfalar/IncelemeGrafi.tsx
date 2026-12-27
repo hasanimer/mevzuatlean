@@ -83,8 +83,8 @@ function KanunGrafi({ k }: { k: KayitAyrinti }) {
       icerik: <>{adBicim(k.hedef.ad) || k.hedef.serbest_metin}<p>{k.tur_ad}</p>{k.hedef_hukum?.metin}
         <SayfaDipnotlari notlar={k.hedef_hukum?.dipnotlar} belirsiz={k.hedef_hukum?.dipnotlar_belirsiz} />
         {k.hedef.id && k.hedef.tur !== 'khk' && <p><Link to={'/kanun/' + k.hedef.id}>Hedef kaydı aç</Link></p>}</> },
-    { baslik: 'Değişiklik ve yollama', ozet: k.mulga_eden || 'Yollama ' + yollamaDurumu(k.yollama_var),
-      icerik: <>{k.alinti_mulga}<p>Yollama {yollamaDurumu(k.yollama_var)}. {k.yollama?.hukum}</p>{k.yollama?.alinti}</> },
+    { baslik: 'Değişiklik ve yollama', ozet: k.mulga_eden || 'Yollama ' + yollamaDurumu(k.yollama_var, k.insan_dogrulama),
+      icerik: <>{k.alinti_mulga}<p>Yollama {yollamaDurumu(k.yollama_var, k.insan_dogrulama)}. {k.yollama?.hukum}</p>{k.yollama?.alinti}</> },
     { baslik: 'Dil modeli okuması', ozet: k.yz_okumasi ? 'Okuma kaydı var' : 'Ayrı okuma kaydı yok',
       icerik: <>{k.yz_okumasi?.karar_ad || etiket(HAT_ONCESI_DURUM, k.hat_oncesi_durum)}<p>{k.yz_okumasi?.gerekce || k.ozet}</p></> },
     ...incelemeler(teoremler, k.insan_dogrulama.durum, k.teorem_yok_nedeni, k.insan_dogrulama.gorus_ayriligi),

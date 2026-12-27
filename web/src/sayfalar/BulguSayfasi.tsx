@@ -18,6 +18,7 @@ import {
   YZ_KARAR,
   bulguKisaca,
   etiket,
+  hukukcuYollamaBuldu,
   kodlariCevir,
   olayYazi,
   yollamaDurumu,
@@ -313,14 +314,17 @@ export default function BulguSayfasi() {
         const insan = k.insan_dogrulama
         const hedefMaddeGosterim = k.hedef.madde_gosterim
         const karsilikSorusu = k.denetim?.sorular.find((x) => x.anahtar === 's6_karsilik_hukum') ?? null
-        const yollamali = k.yollama_var === true
+        const hukukcuBuldu = hukukcuYollamaBuldu(k.yollama_var, insan)
+        const yollamali = k.yollama_var === true || hukukcuBuldu
         const nitelik = /yollama/i.test(k.tur_ad)
           ? ''
           : k.yollama_var === true
             ? ' (kayıtta yollama hükmü var)'
-            : k.yollama_var === false
-              ? ' (yollama hükmü tespit edilemedi)'
-              : ''
+            : hukukcuBuldu
+              ? ' (yollama hükmünü hukukçu incelemesi buldu)'
+              : k.yollama_var === false
+                ? ' (yollama hükmü tespit edilemedi)'
+                : ''
         return (
           <article>
             <header className="space-y-6 mb-8">
@@ -346,7 +350,7 @@ export default function BulguSayfasi() {
               <dl className="grid gap-x-6 gap-y-4 grid-cols-2 md:grid-cols-5 border-t border-cizgi pt-4">
                 <Etiket ad="Sorun türü (aday)" deger={k.tur_ad} vurgulu={!yollamali} />
                 <Etiket ad="Biçimsel denetim (Lean)" deger={leanDegeri(k)} />
-                <Etiket ad="Genel yollama" deger={yollamaDurumu(k.yollama_var)} />
+                <Etiket ad="Genel yollama" deger={yollamaDurumu(k.yollama_var, insan)} />
                 <Etiket
                   ad="Yapay zekâ okuması"
                   deger={yz ? etiket(YZ_KARAR, yz.karar, yz.karar_ad) : k.hat_oncesi_durum ? etiket(HAT_ONCESI_DURUM, k.hat_oncesi_durum) : 'yok'}
@@ -455,8 +459,17 @@ export default function BulguSayfasi() {
                     </>
                   ) : (
                     <VeriYok>
-                      {k.yollama_var === false ? 'Bu atfı karşılayan bir yollama hükmü tespit edilemedi.' : 'Yollama hükmü kaydı yok.'}
+                      {hukukcuBuldu
+                        ? 'Otomatik taramada tespit edilemedi; hukukçu incelemesi bir yollama hükmü buldu.'
+                        : k.yollama_var === false
+                          ? 'Bu atfı karşılayan bir yollama hükmü tespit edilemedi.'
+                          : 'Yollama hükmü kaydı yok.'}
                     </VeriYok>
+                  )}
+                  {hukukcuBuldu && insan.not && (
+                    <p>
+                      <strong>Hukukçu incelemesinin gerekçesi:</strong> {insan.not}
+                    </p>
                   )}
                   {k.yollama_taramasi && (
                     <div>

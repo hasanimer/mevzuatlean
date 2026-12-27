@@ -322,6 +322,30 @@ def test_oncelik_yanlis_pozitif_yalniz_insandan():
     assert D.oncelik_belirle(r, kat, ayrilik)['duzey'] != 'Yanlış pozitif'
 
 
+def test_insan_yollama_bulursa_oncelik_ve_s5_degisir():
+    """ML-A1208: karar "Yollama bulundu" iken öncelik "Yüksek", s5 "tespit edilemedi" kalıyordu."""
+    b = baglam()
+    buldu = {'son_durum': 'Yollama bulundu', 'gorus_ayriligi': False}
+    yaptirimli = 'Bu Kanunun 2 nci maddesine aykırı davrananlar hapis cezası ile cezalandırılır'
+    for r, once in ((kayit(), 'Yüksek'), (kayit(alinti_atif=yaptirimli), 'Kritik')):
+        kat = _kat(r, b)
+        assert D.oncelik_belirle(r, kat, None)['duzey'] == once
+        o = D.oncelik_belirle(r, kat, buldu)
+        assert (o['duzey'], o['kural']) == ('Düşük', 'O7')
+        s = D.s5(r, b, kat, buldu)
+        assert s['cevap'].startswith('Var:') and s['kesinlik'] == 'insan_incelemesi'
+        # yapay zekâ kararı ve görüş ayrılığı hiçbir şeyi değiştirmez
+        for baska in ({'son_durum': 'İncelenmedi', 'gorus_ayriligi': False, 'yz_son_durum': 'Yollama bulundu'},
+                      {'son_durum': 'Yollama bulundu', 'gorus_ayriligi': True}):
+            assert D.oncelik_belirle(r, kat, baska)['duzey'] == once
+            assert D.s5(r, b, kat, baska) == D.s5(r, b, kat)
+    # tarama yollamayı zaten bulduysa eski kural geçerli kalır
+    r = kayit(karar='gercek_yollamali', yollama={'hukum': '9100 m.7', 'alinti': '.'})
+    kat = _kat(r, b)
+    assert D.oncelik_belirle(r, kat, buldu)['kural'] == 'O6'
+    assert D.s5(r, b, kat, buldu) == D.s5(r, b, kat)
+
+
 def test_hat_oncesi_kritik_olamaz():
     b = baglam()
     r = kayit(kume='hat_oncesi', kimlik='ML-H4', id=4, karar='bulgu', tur='Mülga kanuna atıf (yollama yok)',
