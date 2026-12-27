@@ -6,7 +6,7 @@ import { MemoryRouter } from 'react-router-dom'
 import { Rotalar } from '../App'
 import { sahteFetch } from './yardimci'
 import { kayitAyrinti, meta } from './ornekler'
-import { bulguKisaca, etiket, kodlariCevir, KESINLIK, olayYazi, yollamaDurumu } from '../lib/etiketler'
+import { bulguKisaca, etiket, hukukcuYollamaBuldu, kodlariCevir, KESINLIK, olayYazi, yollamaDurumu } from '../lib/etiketler'
 
 function ac(yol: string) {
   return render(
@@ -53,6 +53,28 @@ function gorunenMetin(kok: HTMLElement): string {
 }
 
 describe('bulgu sayfası anlaşılırlığı', () => {
+  it('taramanın bulamadığı yollamayı hukukçu bulduysa sayfa "tespit edilemedi" ile çelişmez', async () => {
+    const insan = { durum: 'Yollama bulundu', inceleyen: 'inceleyen-1', tarih: '2026-12-27', not: 'Örnek hüküm m. 8.', kaynak: null }
+    const k = { ...kayitAyrinti, yollama_var: false, yollama: null, insan_dogrulama: insan }
+    sahteFetch({ 'meta.json': meta(), 'kayit/ML-A1.json': k })
+    ac('/bulgu/ML-A1')
+    const kisaca = await screen.findByRole('region', { name: 'Kısaca' })
+    expect(kisaca.className).not.toContain('bordo')
+    expect(kisaca).toHaveTextContent('hukukçu incelemesi bir yollama hükmü buldu')
+    expect(kisaca).toHaveTextContent('Hukukçu incelemesi: Yollama bulundu.')
+    expect(screen.getByText('Örnek hüküm m. 8.')).toBeInTheDocument()
+    expect(kisaca).not.toHaveTextContent('böyle bir hükmün bulunmadığı')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('(yollama hükmünü hukukçu incelemesi buldu)')
+    expect(screen.getByText('hukukçu incelemesi buldu (taramada tespit edilemedi)')).toBeInTheDocument()
+  })
+
+  it('görüş ayrılığı varsa ya da karar başkaysa tarama sonucu olduğu gibi kalır', () => {
+    expect(hukukcuYollamaBuldu(false, { durum: 'Yollama bulundu', gorus_ayriligi: true })).toBe(false)
+    expect(hukukcuYollamaBuldu(false, { durum: 'Doğrulandı' })).toBe(false)
+    expect(hukukcuYollamaBuldu(true, { durum: 'Yollama bulundu' })).toBe(false)
+    expect(yollamaDurumu(false, { durum: 'Yollama bulundu', gorus_ayriligi: true })).toBe('tespit edilemedi')
+  })
+
   it('yollaması olan kayıtta "Kısaca" kutusu nötr renkte ve başlık nitelikli', async () => {
     sahteFetch({ 'meta.json': meta(), 'kayit/ML-A1.json': yollamali })
     ac('/bulgu/ML-A1')

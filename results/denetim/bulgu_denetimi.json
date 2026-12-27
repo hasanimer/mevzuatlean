@@ -2,7 +2,7 @@
  "aciklama": "Bulgu denetimi: her kayıt için 17 kategori, 8 soru ve gerekçeli inceleme önceliği. Kategoriler kural tabanlıdır; \"aday\" sonuçlar insan doğrulaması gerektirir. Öncelik hukuki kesinlik değildir. Dil modeli okuması insan doğrulaması sayılmaz; insan doğrulama durumu inceleme/kayitlar.jsonl dosyasından gelir. Yöntem: METHODOLOGY.md; sınırlılıklar: LIMITATIONS.md.",
  "uretim": {
   "betik": "scripts/denetim_motoru.py",
-  "commit": "39c75765259d2dfc7f0342dc9d30af6aee7ebc20",
+  "commit": "33d7b501987139092ce9112dbecd1a0f113a1b12",
   "kulliyat_var": true,
   "girdi_sha256": {
    "results/dogrulanan.json": "cb35de4d49cf51cb960a7a57a70b6762319b5d994fcdfe56b597957a438d7d5a",
@@ -28,6 +28,7 @@
   "veriden": "projenin kodla doğruladığı alan ya da elle yazılmış, kaynaklı tablo",
   "kural": "bu betikteki kural tabanlı çıkarım",
   "model_okumasi": "dil modeli okuması (ajan kararı ya da gerekçesi)",
+  "insan_incelemesi": "hukukçu incelemesi (inceleme/kayitlar.jsonl, rol=insan)",
   "bilinmiyor": "veri yok"
  },
  "kategori_tanimlari": {
@@ -125,6 +126,11 @@
    "kod": "O2",
    "duzey": "Tarihsel/geçiş hükmü",
    "kosul": "Geçiş hükmü kategorisi aday (kaynak geçici madde ya da gerekçede geçiş niteliği)."
+  },
+  {
+   "kod": "O7",
+   "duzey": "Düşük",
+   "kosul": "Yollama taramada tespit edilemedi; insan incelemesinin son durumu \"Yollama bulundu\" ve görüş ayrılığı yok (O3 ve O4'ten önce uygulanır)."
   },
   {
    "kod": "O3",
@@ -323,9 +329,9 @@
   },
   "oncelik": {
    "Kritik": 26,
-   "Yüksek": 94,
+   "Yüksek": 93,
    "Orta": 14,
-   "Düşük": 158,
+   "Düşük": 159,
    "Tarihsel/geçiş hükmü": 9,
    "Belirsiz": 22,
    "Yanlış pozitif": 4
@@ -351,9 +357,9 @@
    },
    "tarama_kabul": {
     "Kritik": 26,
-    "Yüksek": 79,
+    "Yüksek": 78,
     "Orta": 11,
-    "Düşük": 148,
+    "Düşük": 149,
     "Tarihsel/geçiş hükmü": 9,
     "Belirsiz": 0,
     "Yanlış pozitif": 4
@@ -40493,9 +40499,9 @@
      "kesinlik": "kural"
     },
     "s5_yollama": {
-     "cevap": "Yollama hükmü tespit edilemedi: kaldıran metin okundu, okunan metinde atıf cümlesi yok. Bu, yollama hükmünün bulunmadığının kanıtı değildir.",
-     "dayanak": "Kaldıran metin(ler) 703 okundu, atıf cümlesi bulunmadı. Başka kanunlardaki dağınık yollamalar aranmadı.",
-     "kesinlik": "kural"
+     "cevap": "Var: hukukçu incelemesi yollama hükmü buldu; otomatik taramada tespit edilememişti.",
+     "dayanak": "inceleme/kayitlar.jsonl; hüküm ve kaynak inceleme gerekçesindedir. Tarama: Kaldıran metin(ler) 703 okundu, atıf cümlesi bulunmadı. Başka kanunlardaki dağınık yollamalar aranmadı.",
+     "kesinlik": "insan_incelemesi"
     },
     "s6_karsilik_hukum": {
      "cevap": "Bilinmiyor: karşılık hüküm araştırılmadı.",
@@ -40508,16 +40514,16 @@
      "kesinlik": "kural"
     },
     "s8_uygulama_belirsizligi": {
-     "cevap": "yüksek",
-     "dayanak": "Öncelik kuralı: O4",
+     "cevap": "düşük",
+     "dayanak": "Öncelik kuralı: O7",
      "kesinlik": "kural"
     }
    },
    "oncelik": {
-    "duzey": "Yüksek",
-    "kural": "O4",
+    "duzey": "Düşük",
+    "kural": "O7",
     "gerekce": [
-     "Yollama hükmü tespit edilemedi."
+     "Taramada yollama hükmü tespit edilememişti; hukukçu incelemesi yollama hükmü buldu."
     ],
     "sinirlilik": [
      "Bu derecelendirme hukuki kesinlik değildir; inceleme sırasını belirlemek içindir."

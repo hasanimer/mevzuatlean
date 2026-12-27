@@ -26,6 +26,7 @@ export const KESINLIK: Sozluk = {
   model_okumasi: 'yapay zekâ (dil modeli) okuması',
   veriden: 'metinden kodla doğrulandı',
   kural: 'otomatik kural',
+  insan_incelemesi: 'hukukçu incelemesi',
   bilinmiyor: 'bilinmiyor',
 }
 
@@ -57,6 +58,7 @@ export const ONCELIK_KURAL: Sozluk = {
   O4: 'Yollama hükmü tespit edilemedi',
   O5: 'Yollama hükmü var, ancak karşılık hüküm belirlenemedi ya da yollama birden çok aşamalı olabilir',
   O6: 'Yollama hükmü var',
+  O7: 'Yollama hükmünü hukukçu incelemesi buldu; taramada tespit edilememişti',
 }
 
 // ---------------------------------------------------------------- okumalar
@@ -90,9 +92,17 @@ export const YOLLAMA_TARAMASI: Sozluk = {
 
 export const KALDIRMA_TURU: Sozluk = { mulga: 'mülga', iptal: 'iptal' }
 
+type InsanDurumu = { durum: string; gorus_ayriligi?: boolean | null }
+
+/** Tarama yollama bulamadı ama hukukçu incelemesinin son durumu "Yollama bulundu" mu? Görüş ayrılığı varsa sayılmaz (öncelik kuralı O7 ile aynı). */
+export function hukukcuYollamaBuldu(v: boolean | null | undefined, insan?: InsanDurumu | null): boolean {
+  return v !== true && insan?.durum === 'Yollama bulundu' && !insan.gorus_ayriligi
+}
+
 /** Genel yollama bilgisi: "tespit edilemedi" ile "yok" ayrımı korunur. */
-export function yollamaDurumu(v: boolean | null | undefined): string {
+export function yollamaDurumu(v: boolean | null | undefined, insan?: InsanDurumu | null): string {
   if (v === true) return 'var'
+  if (hukukcuYollamaBuldu(v, insan)) return 'hukukçu incelemesi buldu (taramada tespit edilemedi)'
   if (v === false) return 'tespit edilemedi'
   return 'belirsiz'
 }
@@ -181,7 +191,7 @@ export interface KisacaGirdi {
   yollama: { hukum: string | null; alinti?: string | null } | null
   oncelik: string | null
   denetim: { oncelik: { kural?: string } | null; sorular: { anahtar: string; cevap: string | null }[] } | null
-  insan_dogrulama: { durum: string }
+  insan_dogrulama: InsanDurumu
 }
 
 function ilkHarfKucuk(s: string): string {
@@ -211,7 +221,7 @@ const DURUM_CUMLESI: Record<string, string> = {
 
 /**
  * Bulgu sayfasının başındaki kısa açıklama. Yalnız kayıttaki alanlardan üretilir; olmayan bilgi eklenmez.
- * Dönen `yollamali`: kayıtta yollama hükmü işaretli mi (kutunun rengi buna göre nötr olur).
+ * Dönen `yollamali`: kayıtta yollama hükmü var mı, ya da hukukçu incelemesi buldu mu (kutunun rengi buna göre nötr olur).
  */
 export function bulguKisaca(k: KisacaGirdi): { cumleler: string[]; yollamali: boolean } {
   const c: string[] = []
@@ -245,6 +255,7 @@ export function bulguKisaca(k: KisacaGirdi): { cumleler: string[]; yollamali: bo
   }
   if (ikinci) c.push(ikinci)
 
+  const hukukcuBuldu = hukukcuYollamaBuldu(k.yollama_var, k.insan_dogrulama)
   const okuma = k.kume === 'tarama' ? 'yapay zekâ (dil modeli) okumasına' : 'ilk elle derlenen listeye'
   if (k.yollama_var === true) {
     const hukum = k.yollama?.hukum
@@ -252,6 +263,10 @@ export function bulguKisaca(k: KisacaGirdi): { cumleler: string[]; yollamali: bo
     const s6 = k.denetim?.sorular.find((q) => q.anahtar === 's6_karsilik_hukum')?.cevap
     if (s6) y += /^bilinmiyor/i.test(s6) ? ' Yeni karşılık hüküm araştırılmadı.' : ` Yeni karşılık hüküm: “${s6}”`
     c.push(y)
+  } else if (hukukcuBuldu) {
+    c.push(
+      'Otomatik taramada bu atfı karşılayan bir yollama hükmü tespit edilemedi; hukukçu incelemesi bir yollama hükmü buldu. Gerekçesi aşağıda, “Yollama hükmü” bölümündedir.',
+    )
   } else if (k.yollama_var === false) {
     c.push('Bu atfı karşılayan bir yollama hükmü tespit edilemedi; bu, böyle bir hükmün bulunmadığı anlamına gelmez.')
   } else if (k.kume !== 'tarama' && k.yollama?.alinti) {
@@ -274,7 +289,7 @@ export function bulguKisaca(k: KisacaGirdi): { cumleler: string[]; yollamali: bo
       ? 'Bu kayıt bir hukukçu tarafından incelenmedi; bu kutu kayıttaki verilerden otomatik olarak oluşturuldu.'
       : `Hukukçu incelemesi: ${k.insan_dogrulama.durum}. Bu kutu kayıttaki verilerden otomatik olarak oluşturuldu.`,
   )
-  return { cumleler: c, yollamali: k.yollama_var === true }
+  return { cumleler: c, yollamali: k.yollama_var === true || hukukcuBuldu }
 }
 
 export const YONETMELIK_HEDEF: Sozluk = {
