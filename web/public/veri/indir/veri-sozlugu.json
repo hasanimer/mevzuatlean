@@ -5,6 +5,7 @@
  "hedef": "Atıf yapılan kanun ve madde(ler). Kanun düzeyindeki atıflarda madde listesi boş olabilir.",
  "tur": "Tarama aday türü: hedef mülga, mülga kanuna atıf, hedef madde yok.",
  "sonuc": "Lean önermesinin sonucu: kanunMulga, maddeMulga, maddeYok; null ise teorem yok (teorem_yok_nedeni).",
+ "hedef_hukum": "Atıf yapılan hükmün metni. dipnotlar: basılı metinde sayfa altında duran notlar; metne katılmaz, aynı sayfadaki başka bir maddeyle ilgili olabilir. kaynak_hukum aynı yapıdadır.",
  "yollama_var": "Genel yollama hükmü (ör. \"atıflar ... yapılmış sayılır\") tespit edildi mi.",
  "yollama": "Yollama hükmü ve alıntısı (dil modeli okuması; alıntı külliyatta kodla aranmıştır).",
  "yollama_taramasi": "Yollamasız kayıtlarda kaldıran düzenlemelerin taranması (results/yollama_taramasi.json).",
