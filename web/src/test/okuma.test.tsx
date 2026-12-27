@@ -43,15 +43,19 @@ describe('madde okuma düzeni', () => {
 describe('sayfa altı dipnotları', () => {
   it('madde metninin dışında, uyarısıyla gösterilir; notu olmayan maddede bölüm açılmaz', async () => {
     const not = '(1) Bu fıkranın uygulanması ile ilgili olarak Bütçe Kanununa bakınız.'
-    const maddeler = metin657.maddeler.map((m) => (m.m === '210' ? { ...m, d: [not] } : m))
+    const maddeler = metin657.maddeler.map((m) => (m.m === '210' ? { ...m, d: ['(2) Bu maddenin notu.'], d_belirsiz: [not] } : m))
     sahteFetch({ ...DOSYALAR, 'metin/657.json': { ...metin657, maddeler } })
     render(<MemoryRouter initialEntries={['/kanun/657/m/210']}><Rotalar /></MemoryRouter>)
     const bolum = await screen.findByRole('group', { name: 'Sayfa altı dipnotları' })
     expect(within(bolum).getByText(not)).toBeInTheDocument()
-    expect(within(bolum).getByText(/başka bir maddeyle ilgili olabilir/)).toBeInTheDocument()
+    expect(within(bolum).getByText(/başka bir maddeyle ya da kanunun bütünüyle ilgili olabilir/)).toBeInTheDocument()
+    const kesin = screen.getByRole('group', { name: 'Dipnotlar' })
+    expect(kesin).toHaveTextContent('(2) Bu maddenin notu.')
+    expect(kesin).not.toHaveTextContent('başka bir maddeyle')
     expect(bolum.closest('.hukum-metni')).toBeNull()
     await userEvent.setup().click(within(screen.getByRole('navigation', { name: 'Bütün maddeler' })).getByRole('link', { name: /^m\. 209/ }))
     expect(screen.queryByRole('group', { name: 'Sayfa altı dipnotları' })).toBeNull()
+    expect(screen.queryByRole('group', { name: 'Dipnotlar' })).toBeNull()
   })
 })
 

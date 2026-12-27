@@ -130,8 +130,10 @@ export interface MaddeMetni {
   m: string
   b: string | null
   p: string[]
-  /** Basılı metinde sayfa altında duran, madde metninin arasına girmiş dipnotlar. */
+  /** Basılı metinde sayfa altında duran, işareti bu maddede geçen dipnotlar. */
   d?: string[]
+  /** Hangi maddeye ait olduğu belirlenemeyen sayfa altı dipnotları. */
+  d_belirsiz?: string[]
   mulga: boolean
 }
 
@@ -180,6 +182,7 @@ export interface Hukum {
   kisaltildi: boolean
   kaynak: string
   dipnotlar?: string[]
+  dipnotlar_belirsiz?: string[]
 }
 
 export interface ZamanOlayi {

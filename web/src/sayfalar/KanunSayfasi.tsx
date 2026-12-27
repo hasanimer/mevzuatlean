@@ -354,7 +354,7 @@ function MaddeGoruntuleyici({
           <div className="hukum-metni">
             {govde.length ? govde.map((p, j) => <p key={j}>{vurguluParagraf(p, kendi, kanun.no)}</p>) : <p className="text-soluk">Metin boş.</p>}
           </div>
-          <SayfaDipnotlari notlar={secili.d} />
+          <SayfaDipnotlari notlar={secili.d} belirsiz={secili.d_belirsiz} />
           {sonrakiBaslik.length > 0 && (
             <div className="text-sm text-soluk border-t border-cizgi mt-5 pt-3">
               <span>Sonraki bölümün başlığı (madde metnine dâhil değildir; ayrıştırıcı maddeye eklemiştir):</span>{' '}

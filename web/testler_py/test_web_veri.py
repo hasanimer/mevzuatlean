@@ -213,6 +213,21 @@ def test_sayfa_numarasi_metinden_atilir():
     assert dene('A.\n\n 1 \n\n 2 \n\n 3 \n\n B.') == ['A.', '1', '2', '3', 'B.']
 
 
+def test_eski_hukumler_bolumu_asil_metnin_yerine_gecmez():
+    ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
+    eski = ('\nTÜRK CEZA KANUNUNUN YÜRÜRLÜKTEN\nKALDIRILMIŞ HÜKÜMLERİ\n\n'
+            'Madde 2 – (1/3/1926 tarih ve 765 sayılı Kanunun hükmüdür.)\n\nİlk hâli.\n\n'
+            'Madde 9 – (1/3/1926 tarih ve 765 sayılı Kanunun hükmüdür.)\n\nİlk dokuz.\n\n'
+            'Madde 9 – (8/6/1933 tarih ve 2275 sayılı Kanunun Hükmüdür.)\n\nSon dokuz.\n\nTÜRK CEZA KANUNU\n')
+    esas = '\nMadde 1 – Bir.\n\nMadde 2 – (Değişik: 9/7/1953 - 6123/1 md.)\n\nSon hâli.\n\nMadde 3 – Üç.\n'
+    m = {x['m']: x['p'] for x in ayikla(eski + esas)}
+    assert list(m) == ['1', '2', '3']  # asıl metinde bulunmayan madde için eski hâli gösterilmez
+    assert m['2'][-1] == 'Son hâli.'
+    # Eski hükümler sondaysa ya da başlık yoksa ilk görülen geçerlidir.
+    assert {x['m']: x['p'] for x in ayikla(esas + eski)}['2'][-1] == 'Son hâli.'
+    assert {x['m']: x['p'] for x in ayikla(esas + '\nMadde 2 – İşlenemeyen hüküm.\n')}['2'][-1] == 'Son hâli.'
+
+
 def test_sayfa_alti_dipnotlari_ayrilir():
     ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
     s14, s15 = SAYFA_SONU.format(14), SAYFA_SONU.format(15)
@@ -221,13 +236,43 @@ def test_sayfa_alti_dipnotlari_ayrilir():
         return ayikla(f'\nMadde 1 – {govde}\n\nMadde 2 – Son hüküm.\n')[0]
 
     m = dene('Cümlenin başı\n\n ———————— \n\n (1) Birinci not.\n\n ( 2) İkinci not.' + s14 + 'cümlenin sonu.' + s15 + 'C.')
-    assert m['p'] == ['Cümlenin başı', 'cümlenin sonu.', 'C.'] and m['d'] == ['(1) Birinci not.', '( 2) İkinci not.']
+    assert m['p'] == ['Cümlenin başı', 'cümlenin sonu.', 'C.'] and m['d_belirsiz'] == ['(1) Birinci not.', '( 2) İkinci not.']
     # Notun ardından madde bendi sürüyorsa hiçbiri ayrılmaz.
     m = dene('A:\n\n ———————— \n\n (1) Not.\n\n d) Bent.' + s14 + 'e) Bent.' + s15 + 'C.')
-    assert m['p'] == ['A:', '————————', '(1) Not.', 'd) Bent.', 'e) Bent.', 'C.'] and 'd' not in m
+    assert m['p'] == ['A:', '————————', '(1) Not.', 'd) Bent.', 'e) Bent.', 'C.'] and not {'d', 'd_belirsiz'} & set(m)
     # Çizgi altındaki çizelge ve sayfa sonuna bağlanmayan not metinde kalır.
     m = dene('A.\n\n ———————— \n\n Kanun Tarihi' + s14 + 'B.' + s15 + 'C.\n\n ———————— \n\n (1) Not.')
-    assert m['p'] == ['A.', '————————', 'Kanun Tarihi', 'B.', 'C.', '————————', '(1) Not.'] and 'd' not in m
+    assert m['p'] == ['A.', '————————', 'Kanun Tarihi', 'B.', 'C.', '————————', '(1) Not.'] and not {'d', 'd_belirsiz'} & set(m)
+
+
+def test_dipnot_isaretinin_gectigi_maddeye_baglanir():
+    ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
+    s14, s15 = SAYFA_SONU.format(14), SAYFA_SONU.format(15)
+
+    def dene(govde, notlar):
+        return {x['m']: x for x in ayikla(f'{govde}\n\n ———————— \n\n {notlar}{s14}Sürer.{s15}\nMadde 9 – Son.\n')}
+
+    # İşaret m. 434'te; not sayfanın sonundaki m. 436'ya değil ona bağlanır, devam satırı notla birlikte gider.
+    m = dene('\nMadde 434 – Dava tecil olunur. (1)\n\nMadde 436 – Fuhuş hükmü.', '(1) Bu fıkranın\n\niptaline karar verilmiştir.')
+    assert m['434']['d'] == ['(1) Bu fıkranın', 'iptaline karar verilmiştir.'] and not {'d', 'd_belirsiz'} & set(m['436'])
+    assert m['434']['p'] == ['Dava tecil olunur. (1)'] and m['436']['p'] == ['Fuhuş hükmü.', 'Sürer.']
+    # Başlıktaki işaret başlığın altındaki maddeye aittir.
+    m = dene('\nMadde 1 – Bir.\n\nCeza hükümleri (1)\n\nMadde 2 – İki.\n\nMadde 3 – Üç.', '(1) Not.')
+    assert m['2']['b'] == 'Ceza hükümleri' and m['2']['d'] == ['(1) Not.'] and 'd' not in m['1']
+    m = dene('\nMadde 1 – Bir.\n\nSAĞ KALAN EŞ: (1)\n\nI. Hakkı :\n\nMadde 2 – İki.\n\nMadde 3 – Üç.', '(1) Not.')
+    assert m['2']['d'] == ['(1) Not.'] and 'd' not in m['1']
+    # Aynı numarayı iki not taşıyorsa hangisinin bu maddeye ait olduğu belli değildir.
+    m = dene('\nMadde 1 – Bir. (1)\n\nMadde 2 – İki.', '(1) Not.\n\n(1) Öteki not.')
+    assert m['1']['d_belirsiz'] == ['(1) Not.', '(1) Öteki not.'] and 'd' not in m['1']
+    # Kanunun adındaki işaret hiçbir maddeye ait değildir; not kaybolmaz.
+    m = dene('ÖRNEK KANUN (1)\n\nKanun Numarası : 1\n\nMadde 1 – Bir.\n\nMadde 2 – İki.', '(1) Bu Kanunun adı değişmiştir.')
+    assert m['2']['d_belirsiz'] == ['(1) Bu Kanunun adı değişmiştir.'] and 'd' not in m['1']
+    # İşaret iki maddede geçiyorsa, yalnız fıkra numarasıysa ya da hiç yoksa yeri belirsizdir.
+    for govde, birinci in (('\nMadde 1 – Bir. (1)\n\nMadde 2 – İki. (1)', ['(1) Not.']),
+                           ('\nMadde 1 – Bir.\n\n (1) Fıkra.\n\nMadde 2 – İki.', None)):
+        m = dene(govde, '(1) Not.')
+        assert m['2']['d_belirsiz'] == ['(1) Not.'] and m['1'].get('d_belirsiz') == birinci
+        assert 'd' not in m['1'] and 'd' not in m['2']
 
 
 @pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')

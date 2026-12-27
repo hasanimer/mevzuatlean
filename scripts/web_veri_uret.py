@@ -300,18 +300,73 @@ SAYFA_SONU = re.compile(r'(\n\n[ \t]*\n[ \t]*)?\n\n[ \t]*(\d{1,5})[ \t]*(?=\n\n)
 EK_SAYFA = re.compile(r'\n\n[ \t]*((\d{1,5})-\d{1,3}(?:[ \t]*\n[ \t]*(\d{1,5}))?)[ \t]*(?=\n\n)')
 AYRAC = re.compile(r'\n[ \t]*[_—–\-]{5,}[ \t]*(?=\n)')
 DIPNOT_BASI = re.compile(r'\(\s*(?:\d{1,2}|\*+)\s*\)')
-DIPNOT = '\ue000'  # sayfa altı dipnotu paragrafının geçici işareti; çıktıya yazılmaz
+DIPNOT, DIPNOT_BELIRSIZ = '\ue000', '\ue001'  # dipnot paragraflarının geçici işaretleri; çıktıya yazılmaz
+PARAGRAF_ARASI = re.compile(r'\n[ \t]*\n')
 
 
-def dipnot_isaretle(blok):
-    """Ayraç çizgisi ile sayfa numarası arasındaki metin sayfa altı dipnotuysa paragraflarını işaretler, değilse None."""
+def sayfa_dipnotlari(blok):
+    """Ayraç çizgisi ile sayfa numarası arasındaki metin dipnotsa [(işaret, [paragraf, …])], değilse None."""
     import parse  # noqa: E402
-    parcalar = [x for x in re.split(r'\n[ \t]*\n', blok) if bosluk(x)]
+    parcalar = [x.strip() for x in PARAGRAF_ARASI.split(blok) if bosluk(x)]
     if not parcalar or len(parcalar) > 12 or parse.HEAD.search(blok) or not DIPNOT_BASI.match(bosluk(parcalar[0])):
         return None
     if any(re.match(r'[a-zçğıöşü]\)', bosluk(x)) for x in parcalar):  # notun ardından madde bendi sürüyor
         return None
-    return '\n\n' + '\n\n'.join(DIPNOT + x.strip() for x in parcalar) + '\n\n'
+    notlar = []
+    for x in parcalar:
+        bas = DIPNOT_BASI.match(x)
+        if bas:
+            notlar.append((re.sub(r'[\s()]', '', bas.group()), [x]))
+        else:
+            notlar[-1][1].append(x)
+    return notlar
+
+
+def dipnot_yerleri(govde, isaret, bas_sayfa=False):
+    """Sayfada dipnot işaretinin geçtiği her madde için notun ekleneceği konum.
+
+    Bölüm ya da kenar başlığındaki işaret, başlığın altındaki ilk maddeye aittir. İlk maddeden önceki (kanunun adındaki) işaret
+    hiçbir maddeye ait değildir.
+    """
+    import parse  # noqa: E402
+    baslar = [m.start() + len(m.group()) - len(m.group().lstrip()) for m in parse.HEAD.finditer(govde)]
+    yerler = {}
+    for m in re.finditer(r'\(\s*' + re.escape(isaret) + r'\s*\)(?!\s*(?:sayılı|numaralı|[iıuü]?nc[iıuü]))', govde):
+        onceki = [x.end() for x in PARAGRAF_ARASI.finditer(govde, 0, m.start())]
+        if not govde[onceki[-1] if onceki else 0:m.start()].strip():
+            continue  # paragrafı açan "(1)" fıkra numarasıdır
+        ara = PARAGRAF_ARASI.search(govde, m.end())
+        son = ara.start() if ara else len(govde)
+        madde = sum(b <= m.start() for b in baslar)
+        ust = [govde[onceki[-1] if onceki else 0:son]]
+        ust += [x for x in PARAGRAF_ARASI.split(govde[son:baslar[madde]])] if madde < len(baslar) else ['.']
+        ust = [re.sub(r'(?:\s*\(\s*[\d*]+\s*\))+$', '', bosluk(x)) for x in ust if x.strip()]
+        if any(re.match(r'(Kanun Numarası|Kabul Tarihi)\b', x) for x in ust):
+            continue  # işaret kanunun adındadır, hiçbir maddeye ait değildir
+        if all(len(x) < 150 and not re.search(r'[.;,)]$', x) for x in ust):  # maddeye kadar yalnız başlıklar var
+            ara = PARAGRAF_ARASI.search(govde, baslar[madde])
+            son = ara.start() if ara else len(govde)
+            madde += 1
+        if madde or not bas_sayfa:
+            yerler[madde] = son
+    return list(yerler.values())
+
+
+def dipnotlari_yerlestir(govde, notlar, bas_sayfa=False):
+    """Notu işaretinin geçtiği maddeye ekler.
+
+    İşaret birden çok maddede geçiyorsa her birine, hiç bulunamazsa sayfanın sonuna DIPNOT_BELIRSIZ ile eklenir.
+    """
+    ekler = []
+    sayilar = Counter(isaret for isaret, _ in notlar)
+    for sira, (isaret, parcalar) in enumerate(notlar):
+        yerler = dipnot_yerleri(govde, isaret, bas_sayfa)
+        im = DIPNOT if len(yerler) == 1 and sayilar[isaret] == 1 else DIPNOT_BELIRSIZ
+        for yer in yerler or [len(govde)]:
+            ekler.append((yer, sira, '\n\n' + '\n\n'.join(im + x for x in parcalar) + '\n\n'))
+    for yer, _, metin in sorted(ekler, reverse=True):
+        govde = govde[:yer] + metin + govde[yer:]
+    return govde
 
 
 def sayfa_numarasiz(metin):
@@ -321,7 +376,7 @@ def sayfa_numarasiz(metin):
     Düzeni bozulmuş bir sayı yalnız komşu sayfa numarasını bir artırıyor ya da ondan bir eksikse atılır.
     Sonradan eklenen yaprakların numarası ('5294-2') yalnız ilk parçası bilinen bir sayfaysa atılır.
     Cetvel ve tablo değerleri bu koşullara uymaz, yerinde kalır; metinde tek bir aday varsa hiçbir şey atılmaz.
-    Sayfanın altındaki dipnotlar ayraç çizgisi ile sayfa numarası arasındadır; silinmez, DIPNOT ile işaretlenir.
+    Sayfanın altındaki dipnotlar ayraç çizgisi ile sayfa numarası arasındadır; silinmez, ait oldukları maddeye taşınır.
     """
     t = metin.replace('\r', '').replace('\xa0', ' ')
     adaylar = [(m.start(2), m.end(2), int(m.group(2)), bool(m.group(1))) for m in SAYFA_SONU.finditer(t)]
@@ -341,28 +396,52 @@ def sayfa_numarasiz(metin):
     for m in EK_SAYFA.finditer(t):
         if int(m.group(2)) in sayfalar and (not m.group(3) or int(m.group(3)) == int(m.group(2)) + 1):
             araliklar.append(m.span(1))
+    import parse  # noqa: E402
     araliklar.sort()
     parcalar, konum = [], 0
     for bas, son in araliklar:
         sayfa = t[konum:bas]
         ayraclar = list(AYRAC.finditer(sayfa))
-        notlar = dipnot_isaretle(sayfa[ayraclar[-1].end():]) if ayraclar else None
-        parcalar.append(sayfa if notlar is None else sayfa[:ayraclar[-1].start()] + notlar)
+        notlar = sayfa_dipnotlari(sayfa[ayraclar[-1].end():]) if ayraclar else None
+        parcalar.append(sayfa if notlar is None else dipnotlari_yerlestir(
+            sayfa[:ayraclar[-1].start()], notlar, not parse.HEAD.search(t[:konum])))
         konum = son
     return ''.join(parcalar) + t[konum:]
+
+
+ESKI_HUKUM_BASLIGI = re.compile(r'KALDIRILMIŞ\s+HÜKÜMLER')
+ESKI_HUKUM_NOTU = re.compile(r'\d{4}\s*(?:tarih|gün)[^()]{0,80}say[ıi]l[ıi][^()]{0,60}h[üu]\w{0,7}d[üu]r', re.I)
+
+
+def esas_metin_sirasi(metin, ms):
+    """Dosya kanunun değiştirilmiş eski hükümleriyle açılıyorsa asıl metnin ilk maddesinin sırası, yoksa 0.
+
+    Bu bölümdeki maddeler "(1/3/1926 tarih ve 765 sayılı Kanunun hükmüdür.)" gibi bir notla başlar; bölüm bitince
+    numaralar 1'den yeniden başlar.
+    """
+    if not ms or not ESKI_HUKUM_BASLIGI.search(metin[:min(1000, ms[0].start())]):
+        return 0
+    eski = [i for i, m in enumerate(ms) if ESKI_HUKUM_NOTU.search(metin[m.end():m.end() + 250])]
+    numara = [None if m.group(1) else re.sub(r'\s', '', m.group(2)) for m in ms]
+    for i in range(eski[-1] + 1 if eski else 0, len(ms) - 1):
+        if numara[i] == '1' and numara[i + 1] == '2':
+            return i
+    print('UYARI: eski hükümler bölümü var ama asıl metnin başı bulunamadı:', bosluk(metin[:80]), file=sys.stderr)
+    return 0
 
 
 def madde_ayikla(metin):
     """parse.py ile aynı başlık düzenli ifadesi; her madde için anahtar (m), başlık (b), paragraflar (p).
 
-    Metnin arasına giren sayfa altı dipnotları varsa ayrıca d alanında verilir.
+    Sayfa altı dipnotları varsa ayrıca verilir: işareti maddede geçenler d, hangi maddeye ait olduğu belirlenemeyenler
+    d_belirsiz alanında. Dosyanın başındaki eski hükümler bölümü atlanır; oradaki metin maddenin yerine geçmez.
     """
     sys.path.insert(0, os.path.join(ROOT, 'scripts'))
     import parse  # noqa: E402
     metin = sayfa_numarasiz(metin)
     ms = list(parse.HEAD.finditer(metin))
-    sonuc = []
-    gorulen = set()
+    esas = esas_metin_sirasi(metin, ms)
+    hepsi = []
     onceki_baslik = None
     for i, m in enumerate(ms):
         son = ms[i + 1].start() if i + 1 < len(ms) else len(metin)
@@ -371,8 +450,8 @@ def madde_ayikla(metin):
         num = re.sub(r'\s', '', m.group(2))
         anahtar = (on + ' ' if on else '') + num
         ham = ham_paragraflar(metin[m.end():son])
-        notlar = [bosluk(x.replace(DIPNOT, '')) for x in ham if DIPNOT in x]
-        ham = [x for x in ham if DIPNOT not in x]
+        ek = {ad: [bosluk(x.replace(im, '')) for x in ham if im in x] for ad, im in (('d', DIPNOT), ('d_belirsiz', DIPNOT_BELIRSIZ))}
+        ham = [x for x in ham if DIPNOT not in x and DIPNOT_BELIRSIZ not in x]
         p = [bosluk(x) for x in ham]
         # Sonraki maddenin kenar başlığı bu gövdenin sonunda kalır: kısa, noktasız son paragraf başlık sayılır.
         sonraki_baslik = None
@@ -383,11 +462,12 @@ def madde_ayikla(metin):
                 if aday and not re.search(r'[.;,]$', aday):  # 'mahkûm edilir. (1)' cümledir, başlık değil
                     p.pop()
                     sonraki_baslik = aday
-        if anahtar not in gorulen:  # parse.py gibi ilk görülen kazanır
-            gorulen.add(anahtar)
-            sonuc.append({'m': anahtar, 'b': onceki_baslik, 'p': p, **({'d': notlar} if notlar else {})})
+        hepsi.append({'m': anahtar, 'b': onceki_baslik, 'p': p, **{ad: x for ad, x in ek.items() if x}})
         onceki_baslik = sonraki_baslik
-    return sonuc
+    sonuc = {}
+    for x in hepsi[esas:]:  # parse.py gibi ilk görülen kazanır
+        sonuc.setdefault(x['m'], x)
+    return list(sonuc.values())
 
 
 def kulliyat_yukle(kan):
@@ -885,7 +965,7 @@ def main():
                 metin = '\n\n'.join(m['p'])
                 return {'madde': anahtar, 'baslik': m['b'], 'metin': metin[:sinir],
                         'kisaltildi': len(metin) > sinir, 'kaynak': os.path.relpath(yol, ROOT),
-                        **({'dipnotlar': m['d']} if m.get('d') else {})}
+                        **{ad: m[a] for ad, a in (('dipnotlar', 'd'), ('dipnotlar_belirsiz', 'd_belirsiz')) if m.get(a)}}
         return None
 
     _metin_onb = {}
@@ -1793,8 +1873,9 @@ def veri_sozlugu():
         'hedef': 'Atıf yapılan kanun ve madde(ler). Kanun düzeyindeki atıflarda madde listesi boş olabilir.',
         'tur': 'Tarama aday türü: hedef mülga, mülga kanuna atıf, hedef madde yok.',
         'sonuc': 'Lean önermesinin sonucu: kanunMulga, maddeMulga, maddeYok; null ise teorem yok (teorem_yok_nedeni).',
-        'hedef_hukum': 'Atıf yapılan hükmün metni. dipnotlar: basılı metinde sayfa altında duran notlar; metne katılmaz, '
-                       'aynı sayfadaki başka bir maddeyle ilgili olabilir. kaynak_hukum aynı yapıdadır.',
+        'hedef_hukum': 'Atıf yapılan hükmün metni. dipnotlar: basılı metinde sayfa altında duran, işareti '
+                       'bu maddede geçen notlar. dipnotlar_belirsiz: aynı sayfadaki başka bir maddeyle ilgili '
+                       'olabilecek notlar. kaynak_hukum aynı yapıdadır.',
         'yollama_var': 'Genel yollama hükmü (ör. "atıflar ... yapılmış sayılır") tespit edildi mi.',
         'yollama': 'Yollama hükmü ve alıntısı (dil modeli okuması; alıntı külliyatta kodla aranmıştır).',
         'yollama_taramasi': 'Yollamasız kayıtlarda kaldıran düzenlemelerin taranması (results/yollama_taramasi.json).',
