@@ -44,7 +44,7 @@ uv run --no-project --with pytest python -m pytest web/testler_py -q
 | `#/harita` | Kanunlar arası atıf ağı (tablo alternatifiyle) |
 | `#/kanun`, `#/kanun/<no>`, `#/kanun/<no>/m/<madde>` | Kanun kontrolü ve kanun sayfası. Desteklenen arama biçimleri: `657 m. 210`, `TBK 344`, `CMK 250`. |
 | `#/bulgu/<kimlik>` | Bulgu detayı (ör. `#/bulgu/ML-A29`) |
-| `#/karsilastirma` | Projeler arası karşılaştırma |
+| `#/cbk`, `#/cbk/<no>/m/<madde>` | Cumhurbaşkanlığı kararnameleri dizini ve madde sayfası |
 | `#/ek` | Ek okuma turu ve geniş tarama adayları (ana sayılara eklenmez) |
 | `#/indir` | Excel, CSV, JSON, SQLite, Lean dosyaları, veri sözlüğü, lisanslar |
 | `#/yontem` | Yöntem ve sınırlılıklar |
