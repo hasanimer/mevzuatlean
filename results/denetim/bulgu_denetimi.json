@@ -2,7 +2,7 @@
  "aciklama": "Bulgu denetimi: her kayıt için 17 kategori, 8 soru ve gerekçeli inceleme önceliği. Kategoriler kural tabanlıdır; \"aday\" sonuçlar insan doğrulaması gerektirir. Öncelik hukuki kesinlik değildir. Dil modeli okuması insan doğrulaması sayılmaz; insan doğrulama durumu inceleme/kayitlar.jsonl dosyasından gelir. Yöntem: METHODOLOGY.md; sınırlılıklar: LIMITATIONS.md.",
  "uretim": {
   "betik": "scripts/denetim_motoru.py",
-  "commit": "d3186a78fd37b00a4a1ef7da678561bc7baf37f7",
+  "commit": "39c75765259d2dfc7f0342dc9d30af6aee7ebc20",
   "kulliyat_var": true,
   "girdi_sha256": {
    "results/dogrulanan.json": "cb35de4d49cf51cb960a7a57a70b6762319b5d994fcdfe56b597957a438d7d5a",
@@ -323,12 +323,12 @@
   },
   "oncelik": {
    "Kritik": 26,
-   "Yüksek": 95,
+   "Yüksek": 94,
    "Orta": 14,
-   "Düşük": 160,
-   "Tarihsel/geçiş hükmü": 10,
+   "Düşük": 158,
+   "Tarihsel/geçiş hükmü": 9,
    "Belirsiz": 22,
-   "Yanlış pozitif": 0
+   "Yanlış pozitif": 4
   },
   "oncelik_kumeye_gore": {
    "hat_oncesi": {
@@ -351,18 +351,19 @@
    },
    "tarama_kabul": {
     "Kritik": 26,
-    "Yüksek": 80,
+    "Yüksek": 79,
     "Orta": 11,
-    "Düşük": 150,
-    "Tarihsel/geçiş hükmü": 10,
+    "Düşük": 148,
+    "Tarihsel/geçiş hükmü": 9,
     "Belirsiz": 0,
-    "Yanlış pozitif": 0
+    "Yanlış pozitif": 4
    }
   },
   "insan_durumu": {
-   "İncelenmedi": 303,
-   "Doğrulandı": 23,
-   "Yollama bulundu": 1
+   "İncelenmedi": 296,
+   "Doğrulandı": 25,
+   "Yollama bulundu": 2,
+   "Yanlış pozitif": 4
   },
   "yollamasiz_tarama": 112
  },
@@ -32377,10 +32378,12 @@
     ]
    },
    "insan_dogrulama": {
-    "son_durum": "İncelenmedi",
+    "son_durum": "Doğrulandı",
     "gorus_ayriligi": false,
-    "insan_kararlari": {},
-    "insan_inceleme_sayisi": 0,
+    "insan_kararlari": {
+     "inceleyen-1": "Doğrulandı"
+    },
+    "insan_inceleme_sayisi": 1,
     "yz_son_durum": null,
     "yz_inceleme_sayisi": 0
    }
@@ -38268,10 +38271,12 @@
     ]
    },
    "insan_dogrulama": {
-    "son_durum": "İncelenmedi",
+    "son_durum": "Doğrulandı",
     "gorus_ayriligi": false,
-    "insan_kararlari": {},
-    "insan_inceleme_sayisi": 0,
+    "insan_kararlari": {
+     "inceleyen-1": "Doğrulandı"
+    },
+    "insan_inceleme_sayisi": 1,
     "yz_son_durum": "Doğrulandı",
     "yz_inceleme_sayisi": 1
    }
@@ -40519,10 +40524,12 @@
     ]
    },
    "insan_dogrulama": {
-    "son_durum": "İncelenmedi",
+    "son_durum": "Yollama bulundu",
     "gorus_ayriligi": false,
-    "insan_kararlari": {},
-    "insan_inceleme_sayisi": 0,
+    "insan_kararlari": {
+     "inceleyen-1": "Yollama bulundu"
+    },
+    "insan_inceleme_sayisi": 1,
     "yz_son_durum": "Yollama bulundu",
     "yz_inceleme_sayisi": 1
    }
@@ -41071,26 +41078,28 @@
      "kesinlik": "kural"
     },
     "s8_uygulama_belirsizligi": {
-     "cevap": "yüksek",
-     "dayanak": "Öncelik kuralı: O4",
+     "cevap": "yok (insan incelemesi yanlış pozitif dedi)",
+     "dayanak": "Öncelik kuralı: O0",
      "kesinlik": "kural"
     }
    },
    "oncelik": {
-    "duzey": "Yüksek",
-    "kural": "O4",
+    "duzey": "Yanlış pozitif",
+    "kural": "O0",
     "gerekce": [
-     "Yollama hükmü tespit edilemedi."
+     "İnsan incelemesinin son durumu \"Yanlış pozitif\" ve görüş ayrılığı yok."
     ],
     "sinirlilik": [
      "Bu derecelendirme hukuki kesinlik değildir; inceleme sırasını belirlemek içindir."
     ]
    },
    "insan_dogrulama": {
-    "son_durum": "İncelenmedi",
+    "son_durum": "Yanlış pozitif",
     "gorus_ayriligi": false,
-    "insan_kararlari": {},
-    "insan_inceleme_sayisi": 0,
+    "insan_kararlari": {
+     "inceleyen-1": "Yanlış pozitif"
+    },
+    "insan_inceleme_sayisi": 1,
     "yz_son_durum": "Yanlış pozitif",
     "yz_inceleme_sayisi": 1
    }
@@ -44091,26 +44100,28 @@
      "kesinlik": "kural"
     },
     "s8_uygulama_belirsizligi": {
-     "cevap": "düşük",
-     "dayanak": "Öncelik kuralı: O6",
+     "cevap": "yok (insan incelemesi yanlış pozitif dedi)",
+     "dayanak": "Öncelik kuralı: O0",
      "kesinlik": "kural"
     }
    },
    "oncelik": {
-    "duzey": "Düşük",
-    "kural": "O6",
+    "duzey": "Yanlış pozitif",
+    "kural": "O0",
     "gerekce": [
-     "Yollama hükmü var."
+     "İnsan incelemesinin son durumu \"Yanlış pozitif\" ve görüş ayrılığı yok."
     ],
     "sinirlilik": [
      "Bu derecelendirme hukuki kesinlik değildir; inceleme sırasını belirlemek içindir."
     ]
    },
    "insan_dogrulama": {
-    "son_durum": "İncelenmedi",
+    "son_durum": "Yanlış pozitif",
     "gorus_ayriligi": false,
-    "insan_kararlari": {},
-    "insan_inceleme_sayisi": 0,
+    "insan_kararlari": {
+     "inceleyen-1": "Yanlış pozitif"
+    },
+    "insan_inceleme_sayisi": 1,
     "yz_son_durum": "Yanlış pozitif",
     "yz_inceleme_sayisi": 1
    }
@@ -44280,26 +44291,28 @@
      "kesinlik": "kural"
     },
     "s8_uygulama_belirsizligi": {
-     "cevap": "düşük",
-     "dayanak": "Öncelik kuralı: O6",
+     "cevap": "yok (insan incelemesi yanlış pozitif dedi)",
+     "dayanak": "Öncelik kuralı: O0",
      "kesinlik": "kural"
     }
    },
    "oncelik": {
-    "duzey": "Düşük",
-    "kural": "O6",
+    "duzey": "Yanlış pozitif",
+    "kural": "O0",
     "gerekce": [
-     "Yollama hükmü var."
+     "İnsan incelemesinin son durumu \"Yanlış pozitif\" ve görüş ayrılığı yok."
     ],
     "sinirlilik": [
      "Bu derecelendirme hukuki kesinlik değildir; inceleme sırasını belirlemek içindir."
     ]
    },
    "insan_dogrulama": {
-    "son_durum": "İncelenmedi",
+    "son_durum": "Yanlış pozitif",
     "gorus_ayriligi": false,
-    "insan_kararlari": {},
-    "insan_inceleme_sayisi": 0,
+    "insan_kararlari": {
+     "inceleyen-1": "Yanlış pozitif"
+    },
+    "insan_inceleme_sayisi": 1,
     "yz_son_durum": "Yanlış pozitif",
     "yz_inceleme_sayisi": 1
    }
@@ -44655,16 +44668,16 @@
      "kesinlik": "kural"
     },
     "s8_uygulama_belirsizligi": {
-     "cevap": "düşük olabilir (uygulama alanı daralmış olabilir)",
-     "dayanak": "Öncelik kuralı: O2",
+     "cevap": "yok (insan incelemesi yanlış pozitif dedi)",
+     "dayanak": "Öncelik kuralı: O0",
      "kesinlik": "kural"
     }
    },
    "oncelik": {
-    "duzey": "Tarihsel/geçiş hükmü",
-    "kural": "O2",
+    "duzey": "Yanlış pozitif",
+    "kural": "O0",
     "gerekce": [
-     "Kaynak hüküm geçici madde (GEÇICI 8). Model gerekçesi atfın tarihsel/geçiş niteliğine değiniyor."
+     "İnsan incelemesinin son durumu \"Yanlış pozitif\" ve görüş ayrılığı yok."
     ],
     "sinirlilik": [
      "Bu derecelendirme hukuki kesinlik değildir; inceleme sırasını belirlemek içindir.",
@@ -44672,10 +44685,12 @@
     ]
    },
    "insan_dogrulama": {
-    "son_durum": "İncelenmedi",
+    "son_durum": "Yanlış pozitif",
     "gorus_ayriligi": false,
-    "insan_kararlari": {},
-    "insan_inceleme_sayisi": 0,
+    "insan_kararlari": {
+     "inceleyen-1": "Yanlış pozitif"
+    },
+    "insan_inceleme_sayisi": 1,
     "yz_son_durum": "Yanlış pozitif",
     "yz_inceleme_sayisi": 1
    }

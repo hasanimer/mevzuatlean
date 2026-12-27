@@ -46,7 +46,7 @@ Projenin bütün kayıtlarını (tarama 1.230 + hat öncesi 29 = 1.259) ortak mo
 | `aym` | AYM iptal denetiminin sonucu |
 | `lean` | Teorem adı, sonuç (`kanunMulga`/`maddeMulga`/`maddeYok`) ya da `teorem_yok_nedeni` |
 | `dil_modeli_okumasi` | Karar ve gerekçe. İnsan doğrulaması değildir. |
-| `insan_dogrulama.durum` | Birleşik kayıtlarda her zaman `incelenmedi` yazar; inceleme sonuçları buraya aktarılmaz. Gerçek inceleme kayıtları `inceleme/kayitlar.jsonl` dosyasındadır (24 insan, 148 yapay zekâ incelemesi). |
+| `insan_dogrulama.durum` | Birleşik kayıtlarda her zaman `incelenmedi` yazar; inceleme sonuçları buraya aktarılmaz. Gerçek inceleme kayıtları `inceleme/kayitlar.jsonl` dosyasındadır (31 insan, 148 yapay zekâ incelemesi). |
 | `duzeltmeler[]` | Dönüşümde proje değerine yapılan düzeltmeler ve gerekçeleri |
 | `veri_surumu` | Git commit, külliyat manifest özeti, veri tarihi |
 

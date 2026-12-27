@@ -14,7 +14,7 @@ Durum: 28 Aralık 2026, `main` dalı.
 | Geniş tarama (doğrulanmamış adaylar) | Tamam | `results/genis/` |
 | Ek okuma: geniş taramadan 256 aday, ikinci okuyucuyla | Tamam | `results/ek_okuma/` |
 | Gelişmiş denetim motoru: 17 sorun türü, 8 soru, gerekçeli öncelik | Tamam | `results/denetim/`, [METHODOLOGY.md](METHODOLOGY.md) |
-| İnsan inceleme altyapısı: durumlar, kuyruk, form, tabakalı örneklem, güven aralıkları | Altyapı tamam. 24 insan incelemesi (tek hukukçu) ve 148 yapay zekâ incelemesi var; bağımsız ikinci inceleme yok | `inceleme/`, `scripts/inceleme.py` |
+| İnsan inceleme altyapısı: durumlar, kuyruk, form, tabakalı örneklem, güven aralıkları | Altyapı tamam. 31 insan incelemesi (tek hukukçu) ve 148 yapay zekâ incelemesi var; bağımsız ikinci inceleme yok | `inceleme/`, `scripts/inceleme.py` |
 | Genişletilmiş Lean modeli ve atıf ilişkisi teoremleri | Tamam | `MevzuatLean/Hukuk/`, [WHAT_LEAN_PROVES.md](WHAT_LEAN_PROVES.md) |
 | Negatif kontroller, golden testler, aksiyom denetimi, pytest | Tamam | `scripts/lean_negatif_kontrol.py`, `tests/` |
 | CI: Lean, Python, web, haftalık değişiklik kontrolü, statik site | Tamam. Lean, Python ve web denetimleri GitHub'da çalışıyor; haftalık kontrol zamanlanmış; Pages iş akışı yalnız elle başlatılır | `.github/workflows/` |
@@ -23,8 +23,8 @@ Durum: 28 Aralık 2026, `main` dalı.
 ## Öncelikli sonraki işler
 
 1. **İnsan incelemesi.**
-   - İlk iş, 112 yollamasız bulgunun bağımsız bir hukukçu tarafından incelenmesidir (`inceleme/kuyruk.json`, `inceleme/inceleme_formu.csv`). Hepsi bir kez incelendi, ama 96'sını yalnız yapay zekâ inceledi.
-   - Yapay zekâ incelemesinin "Yanlış pozitif" dediği 4 kayıt (ML-A173, ML-A174, ML-A183, ML-A1219) ile yollama bulduğu 1 yollamasız kayıt (ML-A1208) insan kararı bekliyor.
+   - İlk iş, 112 yollamasız bulgunun bağımsız bir hukukçu tarafından incelenmesidir (`inceleme/kuyruk.json`, `inceleme/inceleme_formu.csv`). Hepsi bir kez incelendi, ama 93'ünü yalnız yapay zekâ inceledi.
+   - Yapay zekâ incelemesinin "Yanlış pozitif" dediği 4 kayıt (ML-A173, ML-A174, ML-A183, ML-A1219) 28 Aralık 2026'da insan kararıyla da "Yanlış pozitif" oldu. Yollama bulduğu 1 yollamasız kayıt (ML-A1208) için insan kararı da "Yollama bulundu"dur; 9 sayılı CBK m. 8/1 atfı karşılıyor.
    - İnceleme yapılmadan kesinlik (precision) yayımlanmaz.
    - Pilot örneklem hazır: `inceleme/orneklemler/kesinlik_pilot_60.json`.
 2. **Duyarlılık (recall) için bağımsız bir bilinen-pozitif listesi.** Mevcut 38 çiftlik liste aynı süzgeçle ayarlandığı için yansız değildir.
