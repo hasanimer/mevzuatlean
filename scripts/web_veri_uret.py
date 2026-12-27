@@ -296,10 +296,46 @@ def baslik_dipnotsuz(ham):
     return bosluk(t).rstrip(':').strip() or None
 
 
+SAYFA_SONU = re.compile(r'(\n\n[ \t]*\n[ \t]*)?\n\n[ \t]*(\d{1,5})[ \t]*(?=\n\n)')
+EK_SAYFA = re.compile(r'\n\n[ \t]*((\d{1,5})-\d{1,3}(?:[ \t]*\n[ \t]*(\d{1,5}))?)[ \t]*(?=\n\n)')
+
+
+def sayfa_numarasiz(metin):
+    """Basılı külliyattan aktarılan metinlerde satır olarak kalan sayfa numaralarını atar.
+
+    Sayfa sonunun ham metinde kendine özgü bir boşluk düzeni vardır; bu düzendeki sayılar dosya boyunca artar.
+    Düzeni bozulmuş bir sayı yalnız komşu sayfa numarasını bir artırıyor ya da ondan bir eksikse atılır.
+    Sonradan eklenen yaprakların numarası ('5294-2') yalnız ilk parçası bilinen bir sayfaysa atılır.
+    Cetvel ve tablo değerleri bu koşullara uymaz, yerinde kalır; metinde tek bir aday varsa hiçbir şey atılmaz.
+    """
+    t = metin.replace('\r', '').replace('\xa0', ' ')
+    adaylar = [(m.start(2), m.end(2), int(m.group(2)), bool(m.group(1))) for m in SAYFA_SONU.finditer(t)]
+    kesin = [x for x in adaylar if x[3]]
+    if len(kesin) < 2:
+        return metin
+    sil = list(kesin)
+    for x in adaylar:
+        if not x[3]:
+            once = [k[2] for k in kesin if k[0] < x[0]][-1:]
+            sonra = [k[2] for k in kesin if k[0] > x[0]][:1]
+            if (once == [x[2] - 1] and (not sonra or sonra[0] > x[2])) or (sonra == [x[2] + 1] and (not once or once[0] < x[2])):
+                sil.append(x)
+    sayfalar = {x[2] for x in sil}
+    sayfalar.add(max(sayfalar) + 1)
+    araliklar = [x[:2] for x in sil]
+    for m in EK_SAYFA.finditer(t):
+        if int(m.group(2)) in sayfalar and (not m.group(3) or int(m.group(3)) == int(m.group(2)) + 1):
+            araliklar.append(m.span(1))
+    for bas, son in sorted(araliklar, reverse=True):
+        t = t[:bas] + t[son:]
+    return t
+
+
 def madde_ayikla(metin):
     """parse.py ile aynı başlık düzenli ifadesi; her madde için (anahtar, başlık, paragraflar)."""
     sys.path.insert(0, os.path.join(ROOT, 'scripts'))
     import parse  # noqa: E402
+    metin = sayfa_numarasiz(metin)
     ms = list(parse.HEAD.finditer(metin))
     sonuc = []
     gorulen = set()
@@ -315,12 +351,9 @@ def madde_ayikla(metin):
         sonraki_baslik = None
         if (p and i + 1 < len(ms) and len(p[-1]) < 100 and not re.search(r'[.;,]$', p[-1])
                 and not re.match(r'\(|\d+\s*[-–)]|[a-zçğıöşü]\)', p[-1]) and len(p) > 1):
-            if re.search(r'[^\W\d_]', p[-1]):
+            if re.search(r'[^\W\d_]', p[-1]):  # harfsiz satır ('% 45', '3600') tablo değeridir, gövdede kalır
                 p.pop()
                 sonraki_baslik = baslik_dipnotsuz(ham_paragraflar(metin[m.end():son])[-1])
-            elif re.search(r'\n\n[ \t]*\d{1,5}\s*$', metin[m.end():son].replace('\r', '').replace('\xa0', ' ')):
-                # Tamamen boş bir satırdan sonra gelen rakam sayfa numarasıdır; tablo değeri ('% 45', '3600') gövdede kalır.
-                p.pop()
         if anahtar not in gorulen:  # parse.py gibi ilk görülen kazanır
             gorulen.add(anahtar)
             sonuc.append({'m': anahtar, 'b': onceki_baslik, 'p': p})

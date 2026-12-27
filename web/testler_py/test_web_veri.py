@@ -172,20 +172,43 @@ def test_baslik_dipnotsuz():
         assert f(ham) == beklenen
 
 
+SAYFA_SONU = '\n\n  \n \n\n  {}  \n\n  \xa0  \n\n '
+
+
 def test_harfsiz_satir_baslik_sayilmaz():
     ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
 
-    def dene(ara):
-        return ayikla(f'\nMadde 1 – Birinci hüküm.\n\n fazlası{ara}Madde 2 – İkinci hüküm.\n')
+    def dene(ara, once='fazlası'):
+        return ayikla(f'\nMadde 1 – Birinci hüküm.\n\n {once}{ara}Madde 2 – İkinci hüküm.\n')
 
     for deger in ('% 45', '3600'):  # tablo satırı önceki maddede kalır
         bir, iki = dene(f'\n  \n   {deger}  \n  \n \n\n  \xa0  \n\n ')
         assert bir['p'][-1] == deger and iki['b'] is None
     for sayfa in ('38', '7490'):  # sayfa numarası atılır
-        bir, iki = dene(f'\n\n  \n \n\n  {sayfa}  \n\n  \xa0  \n\n ')
-        assert bir['p'][-1] == 'fazlası' and iki['b'] is None
+        sayfa = f'{SAYFA_SONU.format(sayfa)}{SAYFA_SONU.format(int(sayfa) + 1)}'
+        bir, iki = dene(sayfa, 'Son cümle.')
+        assert bir['p'][-1] == 'Son cümle.' and iki['b'] is None
+        bir, iki = dene(sayfa, 'Cenaze giderleri:')  # başlık sayfa sonundan önce kalmışsa tanınır
+        assert bir['p'] == ['Birinci hüküm.'] and iki['b'] == 'Cenaze giderleri'
     bir, iki = dene('\n\n Cenaze giderleri: \n\n ')
     assert bir['p'][-1] == 'fazlası' and iki['b'] == 'Cenaze giderleri'
+
+
+def test_sayfa_numarasi_metinden_atilir():
+    ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
+
+    def dene(govde):
+        return ayikla(f'\nMadde 1 – {govde}\n\nMadde 2 – Son hüküm.\n')[0]['p']
+
+    # Düzeni bozulmuş 13, izleyen sayfa numarası 14 olduğu için atılır; ilgisiz 60 ve tablo hücreleri kalır.
+    sayfa14, sayfa15 = SAYFA_SONU.format(14), SAYFA_SONU.format(15)
+    assert dene('A.\n\n  13  \n\n B.' + sayfa14 + 'C.\n\n 60 \n\n D.\n \n  15  \n \n E.' + sayfa15 + 'F.') == ['A.', 'B.', 'C.', '60', 'D.', '15', 'E.', 'F.']
+    # Eklenen yaprak: 15-1 ve 15-2 (ardından 16) atılır, sayfası bilinmeyen 40-2 kalır.
+    assert dene('A.' + sayfa14 + 'B.' + sayfa15 + 'C.\n\n 15-1 \n\n D.\n\n 15-2 \n 16 \n\n E.\n\n 40-2 \n\n F.') == ['A.', 'B.', 'C.', 'D.', 'E.', '40-2', 'F.']
+    # Tek aday sayfa numarası sayılmaz.
+    assert dene('A.' + SAYFA_SONU.format(3600) + 'B.') == ['A.', '3600', 'B.']
+    # Sayfa sonu düzeni hiç yoksa ardışık sayılar da metindir.
+    assert dene('A.\n\n 1 \n\n 2 \n\n 3 \n\n B.') == ['A.', '1', '2', '3', 'B.']
 
 
 @pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')
