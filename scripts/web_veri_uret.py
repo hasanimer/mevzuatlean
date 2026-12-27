@@ -274,12 +274,26 @@ def baslik_bilgisi(metin):
     return out
 
 
+def ham_paragraflar(govde):
+    """Boş olmayan paragraflar, satır içi boşlukları korunmuş olarak."""
+    t = govde.replace('\r', '').replace('\xa0', ' ')
+    return [p for p in re.split(r'\n[ \t]*\n', t) if bosluk(p)]
+
+
 def paragraflar(govde):
     """Ham madde gövdesini paragraflara ayırır; kelime kaydırmasından gelen satır sonlarını birleştirir."""
-    t = govde.replace('\r', '').replace('\xa0', ' ')
-    parcalar = re.split(r'\n[ \t]*\n', t)
-    out = [bosluk(p) for p in parcalar]
-    return [p for p in out if p]
+    return [bosluk(p) for p in ham_paragraflar(govde)]
+
+
+def baslik_dipnotsuz(ham):
+    """Kenar başlığından dipnot işaretlerini atar: 'Levhadan silme [28]', 'Bağlantılı sözleşme   2', 'Ceza hükümleri (1)'.
+
+    Çıplak rakam yalnız ham metinde başlıktan en az iki boşlukla ayrılmışsa dipnottur; '% 45' gibi asıl metin kalır.
+    """
+    t = re.sub(r'\s*\[\s*\d+\s*\]', '', ham.replace('\xa0', ' ')).rstrip()
+    t = re.sub(r'(?<=\S)(?:[ \t]{2,}\d{1,3})+$', '', t)
+    t = re.sub(r'(?<=\S)\s*\(\d{1,3}\)$', '', t)
+    return bosluk(t).rstrip(':').strip() or None
 
 
 def madde_ayikla(metin):
@@ -301,7 +315,8 @@ def madde_ayikla(metin):
         sonraki_baslik = None
         if (p and i + 1 < len(ms) and len(p[-1]) < 100 and not re.search(r'[.;,]$', p[-1])
                 and not re.match(r'\(|\d+\s*[-–)]|[a-zçğıöşü]\)', p[-1]) and len(p) > 1):
-            sonraki_baslik = p.pop().rstrip(':').strip()
+            p.pop()
+            sonraki_baslik = baslik_dipnotsuz(ham_paragraflar(metin[m.end():son])[-1])
         if anahtar not in gorulen:  # parse.py gibi ilk görülen kazanır
             gorulen.add(anahtar)
             sonuc.append({'m': anahtar, 'b': onceki_baslik, 'p': p})

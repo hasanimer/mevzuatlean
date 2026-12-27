@@ -156,6 +156,36 @@ def test_madde_metni_657_210(cikti):
     assert any('cenaze' in p.lower() for p in md['210']['p'])
 
 
+def test_baslik_dipnotsuz():
+    f = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['baslik_dipnotsuz']
+    for ham, beklenen in [
+        ('  II. Belirlenmesi   2       [3]          [4]      ', 'II. Belirlenmesi'),
+        ('   F)\nYürürlük tarihi:    10    12   ', 'F) Yürürlük tarihi'),
+        ('   Baro keseneği:       [22]      ', 'Baro keseneği'),
+        ('III. Hakimler ve Savcılar (…)   [102]   Kurulu', 'III. Hakimler ve Savcılar (…) Kurulu'),
+        ('   Ceza\nhükümleri  (1)   ', 'Ceza hükümleri'),
+        # Asıl metindeki sayılar kalır
+        ('    % 45  ', '% 45'),
+        ('1086 sayılı kanunun değiştirilen hükmü', '1086 sayılı kanunun değiştirilen hükmü'),
+        ('30 ve 31 inci maddeler hükmüne\nmuhalefet edenlerin cezası', '30 ve 31 inci maddeler hükmüne muhalefet edenlerin cezası'),
+    ]:
+        assert f(ham) == beklenen
+
+
+@pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')
+def test_basliklarda_dipnot_isareti_kalmaz(cikti):
+    isaret = re.compile(r'\[\s*\d+\s*\]|\(\d+\)$')
+    metin = os.path.join(cikti, 'metin')
+    for ad in os.listdir(metin):
+        for m in oku(metin, ad)['maddeler']:
+            assert not isaret.search(m['b'] or ''), (ad, m['m'], m['b'])
+    for k in oku(cikti, 'kayitlar.json'):
+        a = oku(cikti, f'kayit/{k["kimlik"]}.json')
+        for alan in ('kaynak_hukum', 'hedef_hukum'):
+            b = (a.get(alan) or {}).get('baslik') or ''
+            assert not isaret.search(b), (k['kimlik'], b)
+
+
 def test_lean_dizini_surume_bagli():
     betik = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))
     commit = 'a' * 40
