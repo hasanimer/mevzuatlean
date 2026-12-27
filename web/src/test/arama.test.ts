@@ -37,6 +37,13 @@ describe('arama ayrıştırıcısı: diğer biçimler', () => {
     expect(aramaAyristir('2547 m. 53/a')).toMatchObject({ kanunNo: '2547', madde: '53/A' })
     expect(maddeAnahtari('gecici', '4')).toBe('GEÇİCİ 4')
   })
+  it.each([
+    ['VUK mükerrer 298', '213', 'MÜKERRER 298'], ['VUK mükerrer madde 298', '213', 'MÜKERRER 298'], ['213 m. mükerrer 298', '213', 'MÜKERRER 298'],
+    ['213 mükerrer 298', '213', 'MÜKERRER 298'], ['VUK MÜKERRER 298', '213', 'MÜKERRER 298'], ['VUK mük. 298', '213', 'MÜKERRER 298'],
+    ['DMK ek geçici 9', '657', 'EK GEÇİCİ 9'], ['DMK EK GEÇİCİ MADDE 9', '657', 'EK GEÇİCİ 9'], ['İİK 308/ç', '2004', '308/Ç'], ['İİK 309/ı', '2004', '309/I'],
+  ])('mükerrer, ek geçici ve küçük harfli madde: %s', (girdi, kanunNo, madde) => {
+    expect(aramaAyristir(girdi)).toMatchObject({ tur: 'kanun', kanunNo, madde })
+  })
   it('kimlik ve metin', () => {
     expect(aramaAyristir('ML-A1029')).toEqual({ tur: 'kimlik', kimlik: 'ML-A1029' })
     expect(aramaAyristir('ml-h28')).toEqual({ tur: 'kimlik', kimlik: 'ML-H28' })

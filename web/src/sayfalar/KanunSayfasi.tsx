@@ -5,13 +5,14 @@ import { guvenliKimlik, useVeri, useYenilenebilirVeri } from '../lib/veri'
 import type { KanunAyrinti, KanunMetni, KanunOzet, KayitOzet, KenarSatiri } from '../lib/tipler'
 import { VeriYok, Yukleniyor, Yuklemeli } from '../bilesenler/Durum'
 import SayfaDipnotlari from '../bilesenler/SayfaDipnotlari'
+import AyniNumaralilar, { MaddeNotu } from '../bilesenler/MaddeEkleri'
 import TeoremBaglantisi from '../bilesenler/TeoremBaglantisi'
 import MaddeListesi, { OkumaCubugu } from '../bilesenler/MaddeListesi'
 import KayitTablosu, { AtifSayimiNotu, KANUN_DURUMU, KANUN_DURUMU_ACIKLAMA, yollamaYazi } from '../bilesenler/KayitTablosu'
-import { adBicim, maddeEtiketi, sayiBicim, tarihBicim } from '../lib/bicim'
+import { adBicim, ISLENEMEYEN, maddeEtiketi, maddeEtiketiCumle, maddeSayisi, sayiBicim, tarihBicim } from '../lib/bicim'
 import { alanAdi } from '../lib/alanlar'
 import { atifVurgula } from '../lib/vurgu'
-import { maddeAnahtari } from '../lib/arama'
+import { maddeGirdisiCoz } from '../lib/cbk'
 import { AYM_KARAR, etiket } from '../lib/etiketler'
 
 interface KanunTeorem {
@@ -265,17 +266,16 @@ function MaddeGoruntuleyici({
 
   function gonder(e: FormEvent) {
     e.preventDefault()
-    const m = /^\s*(?:m\.?\s*|madde\s+)?((?:ek|geçici|gecici)\s+)?(\d{1,4}(?:\s*\/\s*[a-zçğıöşü])?)(\s*\/\s*\d+)?\s*$/i.exec(girdi)
-    if (!m) {
-      setUyari({ metin: 'Madde numarasını 210, 14/A, ek 3 veya geçici 2 biçiminde girin.' })
+    const c = maddeGirdisiCoz(girdi)
+    if (!c) {
+      setUyari({ metin: 'Madde numarasını 210, 14/A, ek 3, geçici 2 veya mükerrer 298 biçiminde girin.' })
       return
     }
-    const anahtar = maddeAnahtari(m[1], m[2])
-    if (m[3]) {
-      setUyari({ metin: 'Fıkra seçimi desteklenmiyor. Maddenin tamamını açabilirsiniz.', onerilen: anahtar })
+    if ('fikra' in c) {
+      setUyari({ metin: 'Fıkra seçimi desteklenmiyor. Maddenin tamamını açabilirsiniz.', onerilen: c.fikra })
       return
     }
-    maddeyeGit(anahtar)
+    maddeyeGit(c.anahtar)
   }
 
   const yol = (m: string) => `/kanun/${kanun.id}/m/${encodeURIComponent(m)}`
@@ -319,8 +319,8 @@ function MaddeGoruntuleyici({
   const kapsamNotu = (
     <p className="text-sm text-soluk mt-2 mb-0">
       {metin.veri.kismi
-        ? `Web paketinde ${sayiBicim(maddeler.length)} madde var (${sayiBicim(metin.veri.toplam_madde) ?? '?'} başlıktan yalnız kayıtlarda geçenler).`
-        : `${sayiBicim(maddeler.length)} madde başlığı ayrıştırıldı.`}
+        ? `Web paketinde ${sayiBicim(maddeSayisi(maddeler))} madde var (${sayiBicim(metin.veri.toplam_madde) ?? '?'} başlıktan yalnız kayıtlarda geçenler).`
+        : `${sayiBicim(maddeSayisi(maddeler))} madde ayrıştırıldı.`}
       {maddeler.some((m) => m.mulga) && ' Mülga maddeler üstü çizili gösterilir.'}
     </p>
   )
@@ -340,7 +340,7 @@ function MaddeGoruntuleyici({
         <p role="alert" className="text-bordo mt-0 mb-6 max-w-[42rem]">
           {metin.veri.kismi
             ? `${maddeEtiketi(madde)} bu kanunun web paketindeki maddeler arasında yok (paket yalnız kayıtlarda geçen maddeleri içerir). Tam metin için resmî kaynağa bakın.`
-            : `${maddeEtiketi(madde)} bu kanunun ayrıştırılmış metninde bulunamadı. Madde mülga olup metinden çıkarılmış ya da ayrıştırıcı başlığı tanımamış olabilir (mükerrer ve aralıklı başlıklar ayrıştırılmaz).`}
+            : `${maddeEtiketi(madde)} bu kanunun ayrıştırılmış metninde bulunamadı. Madde mülga olup metinden çıkarılmış ya da ayrıştırıcı başlığı tanımamış olabilir.`}
         </p>
       )}
       {secili && (
@@ -351,6 +351,7 @@ function MaddeGoruntuleyici({
             {secili.b && <span className="font-normal"> · {secili.b}</span>}
             {secili.mulga && <> <span className="mulga-rozet">mülga</span></>}
           </h3>
+          <MaddeNotu m={secili.m} ortak={secili.ortak} />
           <div className="hukum-metni">
             {govde.length ? govde.map((p, j) => <p key={j}>{vurguluParagraf(p, kendi, kanun.no)}</p>) : <p className="text-soluk">Metin boş.</p>}
           </div>
@@ -361,7 +362,13 @@ function MaddeGoruntuleyici({
               {sonrakiBaslik.join(' · ')}
             </div>
           )}
-          {kayitDurumu === 'mevcut' ? (
+          <AyniNumaralilar m={secili.m} liste={secili.ayni} govde={(x) => (
+            <>
+              <div className="hukum-metni">{x.p.map((p, j) => <p key={j}>{vurguluParagraf(p, kendi, kanun.no)}</p>)}</div>
+              <SayfaDipnotlari notlar={x.d} belirsiz={x.d_belirsiz} />
+            </>
+          )} />
+          {secili.m === ISLENEMEYEN ? null : kayitDurumu === 'mevcut' ? (
             <MaddeAtiflari madde={secili.m} kendi={kendi} gelen={gelen} />
           ) : (
             <p className="mt-4 mb-0 text-sm text-soluk">
@@ -465,7 +472,7 @@ export default function KanunSayfasi() {
     if (kanun.durum !== 'mevcut') return
     const k = kanun.veri
     document.title = madde
-      ? `${k.no} sayılı Kanun ${maddeEtiketi(madde).replace(/^(Ek|Geçici) /, (x) => x.toLocaleLowerCase('tr'))} · MevzuatLean`
+      ? `${k.no} sayılı Kanun ${maddeEtiketiCumle(madde)} · MevzuatLean`
       : `${k.no} sayılı ${k.ad ? adBicim(k.ad) : 'düzenleme'} · MevzuatLean`
   }, [kanun, madde])
 

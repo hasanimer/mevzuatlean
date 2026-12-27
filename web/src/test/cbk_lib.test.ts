@@ -12,6 +12,9 @@ describe('maddeGirdisiCoz', () => {
     expect(maddeGirdisiCoz('ek 3')).toEqual({ anahtar: 'EK 3' })
     expect(maddeGirdisiCoz('geçici 2')).toEqual({ anahtar: 'GEÇİCİ 2' })
     expect(maddeGirdisiCoz('gecici 2')).toEqual({ anahtar: 'GEÇİCİ 2' })
+    expect(maddeGirdisiCoz('mükerrer 298')).toEqual({ anahtar: 'MÜKERRER 298' })
+    expect(maddeGirdisiCoz('ek geçici madde 7')).toEqual({ anahtar: 'EK GEÇİCİ 7' })
+    expect(maddeGirdisiCoz('792/aa')).toEqual({ anahtar: '792/AA' })
     // Sitede 'm. 339/İ' diye gösterilen anahtar ve resmî metinden kopyalanan büyük harfli önek.
     expect(maddeGirdisiCoz('339/İ')).toEqual({ anahtar: '339/İ' })
     expect(maddeGirdisiCoz('m. 792/İ')).toEqual({ anahtar: '792/İ' })
@@ -51,6 +54,9 @@ describe('maddeEtiketiCumle', () => {
     expect(maddeEtiketiCumle('4/A')).toBe('m. 4/A')
     expect(maddeEtiketiCumle(null)).toBe('')
     expect(maddeEtiketi('GEÇİCİ 3')).toBe('Geçici m. 3')
+    expect(maddeEtiketi('MÜKERRER 298')).toBe('Mükerrer m. 298')
+    expect(maddeEtiketiCumle('EK GEÇİCİ 7')).toBe('ek geçici m. 7')
+    expect(maddeEtiketiCumle('İŞLENEMEYEN')).toBe('işlenemeyen hükümler')
   })
 })
 
@@ -73,6 +79,7 @@ describe('cbkAra', () => {
     expect(cbkAra('17', liste).map((x) => x.no)).toEqual(['17'])
     expect(cbkAra('CBK 1 m. 4/A', liste)[0].yol).toBe('/cbk/1/m/4%2FA')
     expect(cbkAra('CBK 1 geçici 3', liste)[0].madde).toBe('GEÇİCİ 3')
+    expect(cbkAra('CBK 1 geçici madde 3', liste)[0].madde).toBe('GEÇİCİ 3')
     expect(cbkAra('CBK 1 m. 339/İ', liste)[0].yol).toBe('/cbk/1/m/339%2F%C4%B0')
     expect(cbkAra('CBK 1 GEÇİCİ 3', liste)[0].madde).toBe('GEÇİCİ 3')
     expect(cbkAra('teskilati', liste)[0].no).toBe('1')

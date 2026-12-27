@@ -1,4 +1,4 @@
-import { katla, maddeAnahtari } from './arama'
+import { katla, MADDE_NUMARASI, MADDE_ONEKI, maddeAnahtari } from './arama'
 import { maddeEtiketiCumle } from './bicim'
 
 export interface Cbk {
@@ -24,13 +24,14 @@ export function cbkYolu(no: string, madde?: string | null) {
   return '/cbk/' + no + (madde ? '/m/' + encodeURIComponent(madde) : '')
 }
 
+const GIRDI = new RegExp(`^\\s*(?:m\\.?\\s*|madde\\s+)?((?:${MADDE_ONEKI})\\s+(?:m\\.?\\s*|madde\\s+)?)?(${MADDE_NUMARASI})(\\s*\\/\\s*\\d+)?\\s*$`, 'i')
+
 /**
- * "Maddeye git" girdisini çözer (KanunSayfasi'ndaki formla aynı düzenli ifade).
- * '5', '14/A', 'ek 3', 'geçici 2' -> { anahtar }; fıkra girilirse ('5/2') -> { fikra: anahtar }; geçersizse null.
+ * "Maddeye git" girdisini çözer; kanun ve kararname sayfaları ortak kullanır.
+ * '5', '14/A', 'ek 3', 'geçici 2', 'mükerrer 298' -> { anahtar }; fıkra girilirse ('5/2') -> { fikra: anahtar }; geçersizse null.
  */
 export function maddeGirdisiCoz(girdi: string): { anahtar: string } | { fikra: string } | null {
-  // i bayrağı u olmadan 'İ'/'i' ve 'Ç'/'ç' gibi Türkçe harf çiftlerini eşlemez; büyük harfler açıkça yazılır (arama.ts MADDE_SONU).
-  const m = /^\s*(?:m\.?\s*|madde\s+)?((?:ek|geçici|gecici|GEÇİCİ)\s+)?(\d{1,4}(?:\s*\/\s*[a-zçğıöşüA-ZÇĞİÖŞÜ])?)(\s*\/\s*\d+)?\s*$/i.exec(girdi)
+  const m = GIRDI.exec(girdi)
   if (!m) return null
   const anahtar = maddeAnahtari(m[1], m[2])
   return m[3] ? { fikra: anahtar } : { anahtar }
@@ -59,6 +60,8 @@ export function hedefEtiketi(t: CbkHedef): string | null {
   return t.hedef_madde ? `${bas} ${maddeEtiketiCumle(t.hedef_madde)}` : bas
 }
 
+const CBK_MADDE = new RegExp(`^(\\d+)(?:\\s+(?:(?:m|madde)\\.?\\s*)?(?:(${MADDE_ONEKI})\\s*(?:(?:m|madde)\\.?\\s*)?)?(${MADDE_NUMARASI}))?$`, 'i')
+
 export function cbkAra(q: string, liste: Cbk[]) {
   const ham = q.trim()
   const s = ham.replace(/^cbk\s*[-:]?\s*/i, '')
@@ -66,7 +69,7 @@ export function cbkAra(q: string, liste: Cbk[]) {
   const onekli = s !== ham
   const yil = !onekli && /^(19|20)\d{2}$/.test(s)
   const rgSayi = !onekli && /^\d{5}$/.test(s)
-  const m = yil || rgSayi ? null : /^(\d+)(?:\s+(?:(?:m|madde)\.?\s*)?(?:(ek|geçici|gecici|GEÇİCİ)\s*)?(\d+(?:\/[a-zçğıöşüA-ZÇĞİÖŞÜ])?))?$/i.exec(s)
+  const m = yil || rgSayi ? null : CBK_MADDE.exec(s)
   const madde = m?.[3] ? maddeAnahtari(m[2], m[3]) : null
   const kelimeler = s.split(/\s+/).map(katla)
   const uyar = (x: Cbk) =>

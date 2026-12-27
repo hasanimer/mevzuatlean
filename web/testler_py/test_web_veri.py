@@ -290,6 +290,91 @@ def test_dipnot_isaretinin_gectigi_maddeye_baglanir():
         assert 'd' not in m['1'] and 'd' not in m['2']
 
 
+def test_her_madde_kendi_basligiyla_ayrilir():
+    betik = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))
+    ayikla = betik['madde_ayikla']
+
+    def anahtarlar(metin):
+        return [x['m'] for x in ayikla(metin)]
+
+    m = ayikla('\nMadde 298 – Bir.\n\n Yeniden değerleme:\n\n Mükerrer\nMadde 298 – (Mülga: 1/1/2001-1/1 md.)\n\nMadde 299 – İki.\n')
+    assert [x['m'] for x in m] == ['298', 'MÜKERRER 298', '299']
+    assert m[0]['p'] == ['Bir.'] and m[1]['b'] == 'Yeniden değerleme'
+    assert anahtarlar('\nMadde 1 – A.\n\n Ek\nGeçici Madde 1 – B.\n\nGecici Madde 5- C.\n\n Muvakkat Madde 1 – D.\n\n G    eçici Madde 6 - E.\n'
+                      '\nGEÇİCİ MADDE l8 – F.\n\nMadde 4l7 – G.\n') == ['1', 'EK GEÇİCİ 1', 'GEÇİCİ 5', 'MUVAKKAT 1', 'GEÇİCİ 6', 'GEÇİCİ 18', '417']
+    assert anahtarlar('\nMadde 308/ç   -  A.\n\nMadde 309/ı- B.\n\nMADDE 792/AA- C.\n\nMADDE 16A- D.\n\nMadde 3 [2] [4] – E.\n\nMADDE 5 ‒ F.\n'
+                      ) == ['308/Ç', '309/I', '792/AA', '16/A', '3', '5']
+    assert anahtarlar('\nMadde l   -  A.\n\nMADDE l/A - B.\n\nMadda 2 – C.\n\nM    adde\n3 – D.\n\nGeçici Maddde 1- E.\n\nMadde – 635 :  F.\n'
+                      ) == ['1', '1/A', '2', '3', 'GEÇİCİ 1', '635']
+    # Kenar başlığıyla aynı satırdaki madde.
+    m = ayikla('\nMADDE 131- Bir.     \xa0      Karşı dava      MADDE 132-    (1)   Karşı dava açılabilir.    (2) Süre.\nMADDE 133- Üç.\n')
+    assert [(x['m'], x['b'], x['p']) for x in m][1] == ('132', 'Karşı dava', ['(1) Karşı dava açılabilir.', '(2) Süre.'])
+    # Cümle içindeki madde anması ve tırnaklı değişiklik metni başlık değildir.
+    assert anahtarlar('\nMadde 1 – A.\n\n“MADDE 5- (1) Yeni metin.”\n\n suçlar (madde 12) ve\nmadde 13 uygulanır.\n\nMadde 2 – B.\n') == ['1', '2']
+
+
+def test_ortak_ve_cizgisiz_basliklar():
+    ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
+
+    def dene(baslik, sonra='Madde 9 – Son.'):
+        return {x['m']: x for x in ayikla(f'\nMadde 1 – Bir.\n\n {baslik}\n\n{sonra}\n')}
+
+    for baslik, beklenen in [('Madde 2 ila 4 - (Mülga: 1/1/2001-1/1 md.)', ['2', '3', '4']), ('Madde 2, 3 ve 5 – (Mülga.)', ['2', '3', '5']),
+                             ('Madde\n2 – 4 – (Mülga: 1/1/2001-1/1 md.)', ['2', '3', '4']), ('Ek Madde 5 – 7 (Mülga: 1/1/2001)', ['EK 5', 'EK 6', 'EK 7']),
+                             ('MADDE 2- 3- 4- (Mülga: 1/1/2001)', ['2', '3', '4']), ('Madde (3 - 5) – (Mülga.)', ['3', '4', '5']),
+                             ('MADDE 2 ilâ4 – (Mülga.)', ['2', '3', '4']), ('Madde 5 -– 6 – (Mülga: 1/1/2001)', ['5', '6'])]:
+        m = dene(baslik)
+        assert list(m) == ['1', *beklenen, '9'], baslik
+        assert all(m[x]['p'][0].startswith('(Mülga') and m[x]['ortak'] for x in beklenen)
+    # Kendi başlığı olan madde ortak metni almaz; '8 – 1 -' ve '3 – 2003 - 2004 yılında' aralık değildir.
+    m = dene('Madde 2 – 4 – (Mülga: 1/1/2001-1/1 md.)', 'Madde 3 – (Yeniden düzenleme) Üç.')
+    assert m['3']['p'] == ['(Yeniden düzenleme) Üç.'] and 'ortak' not in m['3'] and 'ortak' in m['2']
+    assert list(dene('Madde 8 – 1 - Sefer hâli.')) == ['1', '8', '9']
+    m = dene('Madde 72 – 1 - (Mülga: 1/1/2001-1/1 md.)\n\n2 - İkinci fıkra.')
+    assert m['72']['p'] == ['1 - (Mülga: 1/1/2001-1/1 md.)', '2 - İkinci fıkra.'] and 'ortak' not in m['72']
+    m = dene('Geçici Madde 3- 2003-2004 öğretim yılında.')
+    assert m['GEÇİCİ 3']['p'] == ['2003-2004 öğretim yılında.']
+    # Çizgisi unutulmuş başlık yalnız numara boşluğunu tam dolduruyorsa ya da mülga notu izliyorsa tanınır.
+    assert dene('MADDE 2  İşyerinin tamamı.', 'Madde 3 – Son.')['2']['p'] == ['İşyerinin tamamı.']
+    assert dene('Madde 2 (Mülga: 1/1/2001-1/1 md.)')['2']['p'] == ['(Mülga: 1/1/2001-1/1 md.)']
+    assert '2' not in dene('MADDE 2  İşyerinin tamamı.') and '7' not in dene('MADDE 7  İşyerinin tamamı.', 'Madde 8 – Son.')
+
+
+def test_ayni_numara_ve_islenemeyen_hukumler():
+    ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
+    metin = ('\nMadde 1 – Bir.\n\nGEÇİCİ MADDE 79- (Ek: 5/12/2019) A.\n\nMadde 2 – İki.\n\nGEÇİCİ MADDE 79- (Ek: 6/12/2019) B.\n\nMadde 3 – Üç.\n\n')
+    m = {x['m']: x for x in ayikla(metin)}
+    assert list(m) == ['1', 'GEÇİCİ 79', '2', '3'] and m['GEÇİCİ 79']['p'] == ['(Ek: 5/12/2019) A.']
+    assert m['GEÇİCİ 79']['ayni'] == [{'sonra': '2', 'yer': '2', 'b': None, 'p': ['(Ek: 6/12/2019) B.']}]
+    kuyruk = ' 23/6/1965 TARİHLİ VE 634 SAYILI ANA KANUNA\nİŞLENEMEYEN GEÇİCİ MADDELER:\n\n1) 2814 sayılı Kanun:\n\nGeçici Madde 3 – Başka kanun.\n'
+    m = {x['m']: x for x in ayikla(metin + kuyruk)}
+    assert 'GEÇİCİ 3' not in m and m['3']['p'] == ['Üç.']
+    assert m['İŞLENEMEYEN']['p'][-1] == 'Geçici Madde 3 – Başka kanun.'
+    # Bölümden cümle içinde söz edilmesi bölümü başlatmaz.
+    assert 'İŞLENEMEYEN' not in {x['m'] for x in ayikla('\nMadde 1 – Bir.\n\n(5 sayılı Kanuna işlenemeyen hükümler bölümünde korunmaktadır.)\n\nMadde 2 – İki.\n')}
+
+
+def test_yeni_maddede_mulga_isareti():
+    mulga = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['mulga_madde_mi']
+    for p, beklenen in [
+        (['(Ek: 1/1/1965-538/15 md.) (Mülga:24/11/2021-7343/32 md.)', 'Taşınmaz tahliye ve teslimi:', '1 – Borçlunun elinde ise:'], True),
+        (['(20/2/1979 - 2182/1 md. ile gelen Ek Geçici 1 inci md. hükmü olup madde numarası teselsül ettirilmiştir.; Mülga: 13/2/2011-6111/117 md.)'], True),
+        (['(Bu Kanuna göre kurulan mahkemelerin göreve başladıkları tarihten itibaren mülgadır.)'], True),
+        (['(Mülga: 1/1/1980-1/1 md.; Yeniden düzenleme: 1/1/2016-6728/22 md.)', 'Vergi incelemesine başlanmadan önce'], False),
+        (['(Ek: 1/1/2001-1/1 md.)', '(1) (Mülga: 1/1/2005-1/1 md.)', '(2) Yürürlükteki fıkra.'], False),
+        (['(Mülga: 31/7/1970 – 1323/19 md.).', 'İKİNCİ BÖLÜM', 'Cihazlar', '(Ek: 2/7/2005-5392/2 md.)'], True),
+        (['(Ek: 1/1/1970 - 1327/90 md.; Mülga; 15/5/1975 - 1897/2 md.)'], True), (['(Ek: 1/1/1989 – 3593/7 md.; mülga: 6/5/1993 – 3909/2 md.) 2'], True),
+        (['(Mülga: 1/1/2001-1/1 md.)', 'Yürürlükteki cümle.'], False), (['Metin.'], False), ([], False)]:
+        assert mulga({'p': p}) is beklenen, p
+
+
+def test_madde_anahtari_onekleri():
+    betik = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))
+    for ham, anahtar, gosterim in [('Mükerrer 298', 'MÜKERRER 298', 'Mükerrer 298'), ('EK GEÇİCİ 7', 'EK GEÇİCİ 7', 'Ek Geçici 7'),
+                                   ('Geçici 2', 'GEÇİCİ 2', 'Geçici 2'), ('EK 5', 'EK 5', 'Ek 5'), ('14 / A', '14/A', '14 / A')]:
+        assert (betik['madde_anahtari'](ham), betik['madde_gosterim'](ham)) == (anahtar, gosterim)
+
+
 @pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')
 def test_basliklarda_dipnot_isareti_kalmaz(cikti):
     isaret = re.compile(r'\[\s*\d+\s*\]|\(\d+\)$')
@@ -376,7 +461,7 @@ def test_cbk_dizini(cikti):
     for x in liste:
         with gzip.open(os.path.join(cikti, 'cbk', x['no'] + '.json.gz'), 'rt', encoding='utf-8') as f:
             veri = json.load(f)
-        assert len({m['m'] for m in veri['maddeler']}) == x['adet']
+        assert len({m['m'] for m in veri['maddeler']} - {'İŞLENEMEYEN'}) == x['adet']
         assert len(veri['ilgili']) == x['ilgili']
         if x['no'] == '1':
             assert '254' in veri['ilgili']['kky-352545']['dayanak']

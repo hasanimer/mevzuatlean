@@ -133,7 +133,7 @@ def test_metin_politikasi_ve_boyut(varsayilan):
             assert 0 < len(m['maddeler']) <= m['toplam_madde']
     assert toplam < 12e6, f'madde metinleri {toplam / 1e6:.1f} MB'
     paket = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(varsayilan) for f in fs)
-    assert paket < 30e6, f'web paketi {paket / 1e6:.1f} MB'
+    assert paket < 32e6, f'web paketi {paket / 1e6:.1f} MB'
     # her kaydın kaynak maddesi paketteki metin dosyasında bulunur (metin dosyası varsa)
     for k in oku(varsayilan, 'kayitlar.json'):
         a = oku(varsayilan, f'kayit/{k["kimlik"]}.json')

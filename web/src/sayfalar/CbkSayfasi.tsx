@@ -4,10 +4,11 @@ import { VeriYok, Yukleniyor, Yuklemeli } from '../bilesenler/Durum'
 import MaddeListesi, { OkumaCubugu } from '../bilesenler/MaddeListesi'
 import TeoremBaglantisi from '../bilesenler/TeoremBaglantisi'
 import { katla } from '../lib/arama'
-import { adBicim, maddeEtiketi, maddeEtiketiCumle, sayiBicim, tarihBicim } from '../lib/bicim'
+import { adBicim, ISLENEMEYEN, maddeEtiketi, maddeEtiketiCumle, maddeSayisi, sayiBicim, tarihBicim } from '../lib/bicim'
 import { cbkAra, cbkBaslikAra, cbkYolu, hedefEtiketi, hedefYolu, maddeGirdisiCoz, type Cbk, type CbkHedef } from '../lib/cbk'
 import { baslikTemiz, dipnotIsaretle, maddeAyir, paragrafTuru, type MaddeParcalari, type Mulga, type ParagrafTuru } from '../lib/cbkMetin'
 import { useVeri } from '../lib/veri'
+import AyniNumaralilar, { MaddeNotu } from '../bilesenler/MaddeEkleri'
 import { useDizin } from '../lib/yonetmelik'
 
 interface Teorem extends CbkHedef {
@@ -25,6 +26,9 @@ interface Madde {
   p: string[]
   /** Veri tarafında henüz üretilmiyor; varsa düzenli ifade sonucunun önüne geçer. */
   mulga?: Mulga
+  ortak?: string
+  /** Aynı numarayı taşıyan sonraki maddeler (her bölümün kendi geçici maddesi vardır). */
+  ayni?: { sonra: string | null; yer: string; b: string | null; p: string[] }[]
 }
 
 interface IlgiliKayit {
@@ -150,7 +154,7 @@ function MaddeFormu({ no, maddeler, madde }: { no: string; maddeler: Madde[]; ma
         {maddeEtiketi(onerilen)} metnini aç
       </button>}
     </div>}
-    <p className="text-sm text-soluk mt-2 mb-0">{sayiBicim(maddeler.length)} madde ayrıştırıldı.</p>
+    <p className="text-sm text-soluk mt-2 mb-0">{sayiBicim(maddeSayisi(maddeler))} madde ayrıştırıldı.</p>
   </form>
 }
 
@@ -387,8 +391,14 @@ function vurgulu(p: string, araliklar: Aralik[]): ReactNode[] {
 }
 
 function maddeParcala(m: Madde, kanitlar: Teorem[]) {
-  const ayrim: MaddeParcalari = maddeAyir(m.p)
   const metinde = new Set<number>()
+  const parcala = (p: string[]) => parcalaMetin(p, kanitlar, metinde)
+  const ilk = parcala(m.p)
+  return { ...ilk, mulga: m.mulga ?? ilk.mulga, metinde, ayni: m.ayni?.map(x => ({ ...x, ...parcala(x.p) })) }
+}
+
+function parcalaMetin(p: string[], kanitlar: Teorem[], metinde: Set<number>) {
+  const ayrim: MaddeParcalari = maddeAyir(p)
   const paragraflar = ayrim.govde.map(p => {
     const araliklar: Aralik[] = []
     kanitlar.forEach((t, j) => {
@@ -403,7 +413,22 @@ function maddeParcala(m: Madde, kanitlar: Teorem[]) {
     araliklar.sort((a, b) => a.bas - b.bas)
     return { p, tur: paragrafTuru(p), araliklar }
   })
-  return { ...ayrim, mulga: m.mulga ?? ayrim.mulga, paragraflar, metinde }
+  return { ...ayrim, paragraflar }
+}
+
+function HukumMetni({ paragraflar }: Pick<ReturnType<typeof parcalaMetin>, 'paragraflar'>) {
+  return <div className="hukum-metni">
+    {paragraflar.length
+      ? paragraflar.map((x, j) => <p key={j} className={PARAGRAF_SINIFI[x.tur]}>{vurgulu(x.p, x.araliklar)}</p>)
+      : <p className="text-soluk">Metin boş.</p>}
+  </div>
+}
+
+function SonrakiBolum({ baslik }: { baslik: string[] | null }) {
+  return baslik && <div className="text-sm text-soluk border-t border-cizgi mt-5 pt-3">
+    <span>Sonraki bölümün başlığı (madde metnine dâhil değildir; ayrıştırıcı maddeye eklemiştir):</span>{' '}
+    {bolumBasligi(baslik)}
+  </div>
 }
 
 function MaddeKarti({ m, parcalar, baslik }: {
@@ -421,15 +446,14 @@ function MaddeKarti({ m, parcalar, baslik }: {
       {b && <span className="font-normal"> · {b}</span>}
       {mulga && <> <span className="mulga-rozet">{mulga === 'iptal' ? 'AYM iptali' : 'mülga'}</span></>}
     </h2>
-    <div className="hukum-metni">
-      {paragraflar.length
-        ? paragraflar.map((x, j) => <p key={j} className={PARAGRAF_SINIFI[x.tur]}>{vurgulu(x.p, x.araliklar)}</p>)
-        : <p className="text-soluk">Metin boş.</p>}
-    </div>
-    {sonrakiBolum && <div className="text-sm text-soluk border-t border-cizgi mt-5 pt-3">
-      <span>Sonraki bölümün başlığı (madde metnine dâhil değildir; ayrıştırıcı maddeye eklemiştir):</span>{' '}
-      {bolumBasligi(sonrakiBolum)}
-    </div>}
+    <MaddeNotu m={m.m} ortak={m.ortak} />
+    <HukumMetni paragraflar={paragraflar} />
+    <SonrakiBolum baslik={sonrakiBolum} />
+    <AyniNumaralilar m={m.m} liste={parcalar.ayni} Baslik="h3" govde={x => <>
+      <HukumMetni paragraflar={x.paragraflar} />
+      {x.dipnotlar.map((p, j) => <p key={j} className="text-sm text-soluk">{p}</p>)}
+      <SonrakiBolum baslik={x.sonrakiBolum} />
+    </>} />
     {dipnotlar.length > 0 && <details className="text-sm text-soluk mt-2" onToggle={e => dipnotAc(e.currentTarget.open)}>
       <summary className="cursor-pointer">Kararnamenin dipnotları ({sayiBicim(dipnotlar.length)})</summary>
       {dipnotAcik && <>
@@ -480,6 +504,12 @@ function MaddeDizini({ veri, no }: { veri: Metin; no: string }) {
     const kanitSayi = new Map<string, number>()
     for (const t of veri.teoremler ?? []) kanitSayi.set(t.madde, (kanitSayi.get(t.madde) ?? 0) + 1)
     const ayrimlar = new Map(maddeler.map(x => [x.m, maddeAyir(x.p)]))
+    // Aynı numaralı geçici madde listede ilkinin altındadır; ardından gelen bölümün başlığı asıl yerinden okunur.
+    for (const y of maddeler.flatMap(x => x.ayni ?? [])) {
+      const once = ayrimlar.get(y.yer)
+      const sonrakiBolum = maddeAyir(y.p).sonrakiBolum
+      if (once && sonrakiBolum) ayrimlar.set(y.yer, { ...once, sonrakiBolum })
+    }
     return { yonSayi, kanitSayi, ayrimlar }
   }, [veri, maddeler])
 
@@ -504,7 +534,7 @@ function MaddeDizini({ veri, no }: { veri: Metin; no: string }) {
     for (const x of maddeler) {
       if (uyar(x)) {
         grup.maddeler.push(x)
-        gosterilen++
+        if (x.m !== ISLENEMEYEN) gosterilen++
       }
       const sonraki = ayrimlar.get(x.m)?.sonrakiBolum
       if (sonraki) {
@@ -542,7 +572,7 @@ function MaddeDizini({ veri, no }: { veri: Metin; no: string }) {
   </div>), [gruplar, ayrimlar, yonSayi, kanitSayi, no])
 
   return <section aria-labelledby="cbk-maddeler" className="bolum bolum-ana">
-    <h2 id="cbk-maddeler">Maddeler ({sayiBicim(maddeler.length)})</h2>
+    <h2 id="cbk-maddeler">Maddeler ({sayiBicim(maddeSayisi(maddeler))})</h2>
     <div className="flex flex-wrap gap-x-6 gap-y-3 items-end text-sm [&_input[type=checkbox]]:mr-1.5">
       <div>
         <label htmlFor="cbk-baslik-suz" className="block font-semibold mb-1.5">Başlıkta ara</label>
@@ -557,7 +587,7 @@ function MaddeDizini({ veri, no }: { veri: Metin; no: string }) {
     </div>
     {uzun
       ? <details open={acik} onToggle={e => setAcik(e.currentTarget.open)} className="mt-2">
-        <summary className="cursor-pointer">Bütün maddeleri göster ({sayiBicim(maddeler.length)})</summary>
+        <summary className="cursor-pointer">Bütün maddeleri göster ({sayiBicim(maddeSayisi(maddeler))})</summary>
         {acik && liste}
       </details>
       : liste}
@@ -608,7 +638,7 @@ function Detay({ belge, madde }: { belge: Cbk; madde?: string }) {
         const k = v.teoremler?.length ?? 0
         const y = Object.keys(ilgili).length
         const ozet = birlestir([
-          maddeler.length > 0 && `${sayiBicim(maddeler.length)} madde`,
+          maddeler.length > 0 && `${sayiBicim(maddeSayisi(maddeler))} madde`,
           k > 0 && `${sayiBicim(k)} doğrulanmış atıf`,
           y > 0 && `${sayiBicim(y)} ilgili yönetmelik`,
         ])

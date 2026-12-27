@@ -21,17 +21,31 @@ export function zamanBicim(s: string | null | undefined): string | null {
   return d.toLocaleString('tr-TR', { dateStyle: 'long', timeStyle: 'short' })
 }
 
-/** Madde anahtarını okunur yazar: 'EK 3' -> 'Ek m. 3', 'GEÇİCİ 2' -> 'Geçici m. 2', '210' -> 'm. 210'. */
-export function maddeEtiketi(anahtar: string | null | undefined): string {
-  if (!anahtar) return ''
-  const m = /^(EK|GEÇİCİ|GEÇICI)\s+(.+)$/i.exec(anahtar)
-  if (m) return `${m[1].toUpperCase().startsWith('EK') ? 'Ek' : 'Geçici'} m. ${m[2]}`
-  return `m. ${anahtar}`
+/** Kanunun sonundaki, değişiklik yapan başka kanunlara ait hükümler bölümünün anahtarı (madde değildir, sayılmaz). */
+export const ISLENEMEYEN = 'İŞLENEMEYEN'
+
+const ONEK_ADI: Record<string, string> = {
+  EK: 'Ek', GEÇİCİ: 'Geçici', GEÇICI: 'Geçici', 'EK GEÇİCİ': 'Ek geçici', MÜKERRER: 'Mükerrer', MUVAKKAT: 'Muvakkat',
 }
 
-/** maddeEtiketi'nin cümle içi biçimi: ek ve geçici maddeler küçük harfle ('EK 3' -> 'ek m. 3'). */
+/** Madde anahtarını okunur yazar: 'EK 3' -> 'Ek m. 3', 'MÜKERRER 298' -> 'Mükerrer m. 298', '210' -> 'm. 210'. */
+export function maddeEtiketi(anahtar: string | null | undefined): string {
+  if (!anahtar) return ''
+  if (anahtar === ISLENEMEYEN) return 'İşlenemeyen hükümler'
+  const m = /^(\D+?)\s+(\d.*)$/.exec(anahtar)
+  const onek = m && ONEK_ADI[m[1].toLocaleUpperCase('tr')]
+  return m && onek ? `${onek} m. ${m[2]}` : `m. ${anahtar}`
+}
+
+/** maddeEtiketi'nin cümle içi biçimi: öneki küçük harfle yazar ('EK 3' -> 'ek m. 3'). */
 export function maddeEtiketiCumle(anahtar: string | null | undefined): string {
-  return maddeEtiketi(anahtar).replace(/^(Ek|Geçici) /, (x) => x.toLocaleLowerCase('tr'))
+  const e = maddeEtiketi(anahtar)
+  return e.charAt(0).toLocaleLowerCase('tr') + e.slice(1)
+}
+
+/** Listedeki madde sayısı; işlenemeyen hükümler bölümü madde sayılmaz. */
+export function maddeSayisi(maddeler: { m: string }[]): number {
+  return maddeler.filter((x) => x.m !== ISLENEMEYEN).length
 }
 
 export function baytBicim(n: number): string {

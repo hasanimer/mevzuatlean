@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { maddeEtiketi, sayiBicim } from '../lib/bicim'
+import { maddeEtiketi, maddeSayisi, sayiBicim } from '../lib/bicim'
 
 export interface ListeMaddesi {
   m: string
@@ -40,11 +40,11 @@ export default function MaddeListesi({ maddeler, secili, yol, baslik, form, not 
         aria-controls="madde-listesi"
         onClick={() => setAcik((a) => !a)}
       >
-        {baslik} ({sayiBicim(maddeler.length)})
+        {baslik} ({sayiBicim(maddeSayisi(maddeler))})
         <span aria-hidden="true">{acik ? '−' : '+'}</span>
       </button>
       <h2 id="madde-listesi-baslik" className="text-base mt-4 mb-2 dar-gizle">
-        {baslik} ({sayiBicim(maddeler.length)})
+        {baslik} ({sayiBicim(maddeSayisi(maddeler))})
       </h2>
       <nav id="madde-listesi" aria-label={baslik} className={acik ? 'contents' : 'liste-kapali'}>
         <ol ref={liste} className="madde-listesi">

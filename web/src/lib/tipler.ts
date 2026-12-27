@@ -134,7 +134,19 @@ export interface MaddeMetni {
   d?: string[]
   /** Hangi maddeye ait olduğu belirlenemeyen sayfa altı dipnotları. */
   d_belirsiz?: string[]
+  /** Birden çok maddenin ortak başlığı, resmî metindeki yazımıyla ('7 ila 10'). */
+  ortak?: string
+  /** Aynı numarayı taşıyan sonraki maddeler. */
+  ayni?: AyniNumarali[]
   mulga: boolean
+}
+
+export interface AyniNumarali extends Omit<MaddeMetni, 'm' | 'ayni' | 'mulga'> {
+  /** Resmî metinde bu maddeden hemen önce gelen maddenin anahtarı. */
+  sonra: string | null
+  /** Ondan önceki, listede kendi kaydı olan son madde. */
+  yer: string
+  mulga?: unknown
 }
 
 export interface KanunMetni {

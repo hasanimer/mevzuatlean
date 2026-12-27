@@ -16,7 +16,7 @@ export function atifVurgula(metin: string, kanunNo: string | null, maddeler: str
     .filter((x): x is string => Boolean(x))
   for (const n of numaralar) {
     const re = new RegExp(
-      `(?:\\b(?:ek|geçici|EK|GEÇİCİ|Ek|Geçici)\\s+)?\\b${kacis(n)}(?:\\s*/\\s*[A-ZÇĞİÖŞÜ])?\\s*['’]?\\s*(?:inci|ıncı|nci|ncı|uncu|üncü|ncu|ncü|ünci|\\.)?\\s*(?:ve\\s+\\d+\\s*(?:inci|ıncı|nci|ncı|uncu|üncü)?\\s*)?madde\\w*`,
+      `(?:\\b(?:ek|geçici|mükerrer|EK|GEÇİCİ|MÜKERRER|Ek|Geçici|Mükerrer)\\s+)?\\b${kacis(n)}(?:\\s*/\\s*[A-ZÇĞİÖŞÜ])?\\s*['’]?\\s*(?:inci|ıncı|nci|ncı|uncu|üncü|ncu|ncü|ünci|\\.)?\\s*(?:ve\\s+\\d+\\s*(?:inci|ıncı|nci|ncı|uncu|üncü)?\\s*)?madde\\w*`,
       'g',
     )
     let m: RegExpExecArray | null

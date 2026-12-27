@@ -221,24 +221,31 @@ def tarih_iso(s):
         return None
 
 
+MADDE_ONEKI = re.compile(r'^(EK\s+GEÇ[İI]C[İI]|GEÇ[İI]C[İI]|EK|MÜKERRER|MUVAKKAT)\s+(.+)$')
+
+
 def madde_gosterim(m):
     if m is None or m == '':
         return None
     m = str(m).strip()
-    mm = re.match(r'^(GEÇİCİ|GEÇICI|EK)\s+(.+)$', m.upper())
+    mm = MADDE_ONEKI.match(tr_ust(m))
     if mm:
-        return ('Geçici ' if mm.group(1).startswith('GE') else 'Ek ') + m.split(None, 1)[1]
+        on = madde_anahtari(m).rsplit(' ', 1)[0]
+        ad = {'EK': 'Ek', 'GEÇİCİ': 'Geçici', 'EK GEÇİCİ': 'Ek Geçici', 'MÜKERRER': 'Mükerrer', 'MUVAKKAT': 'Muvakkat'}[on]
+        return ad + ' ' + m[mm.start(2):]
     return m
 
 
 def madde_anahtari(m):
-    """Arayüzde kullanılan madde anahtarı: '210', '14/A', 'EK 3', 'GEÇİCİ 2' (parse.py anahtarlarıyla aynı)."""
+    """Arayüzde kullanılan madde anahtarı: '210', '14/A', 'EK 3', 'GEÇİCİ 2', 'MÜKERRER 298', 'EK GEÇİCİ 1'."""
     if m is None:
         return None
     m = str(m).strip()
-    mm = re.match(r'^(GEÇİCİ|GEÇICI|EK)\s+(.+)$', m.upper())
+    mm = MADDE_ONEKI.match(tr_ust(m))
     if mm:
-        return ('GEÇİCİ ' if mm.group(1).startswith('GE') else 'EK ') + mm.group(2).replace(' ', '')
+        on = re.sub(r'\s+', ' ', mm.group(1))
+        on = 'EK GEÇİCİ' if on.startswith('EK G') else 'GEÇİCİ' if on.startswith('GE') else on
+        return on + ' ' + mm.group(2).replace(' ', '')
     return m.replace(' ', '')
 
 
@@ -314,11 +321,109 @@ DIPNOT, DIPNOT_BELIRSIZ = '\ue000', '\ue001'  # dipnot paragraflarının geçici
 PARAGRAF_ARASI = re.compile(r'\n[ \t]*\n')
 
 
+# Madde başlığı. parse.HEAD'in tanıdığı her başlığı tanır; onun atladığı biçimleri de ayırır: mükerrer, ek geçici ve muvakkat
+# maddeler, küçük ya da çift harfli ekler (308/ç, 792/AA), ortak başlıklar (7 ila 10; 60, 61, 62; 56 – 62; 23- 24- 25-;
+# (3 - 5)), numaradan sonra dipnot işareti ([2]), farklı tireler ve kaynaktaki yazım hataları (Gecici, GEÇİÇİ, G eçici, Madda,
+# Maddde, M adde, MADDE l8, Madde 4l7, 'Madde – 635 :'). parse.py'yi atıf taraması ve Lean üretimi kullandığı için kural oraya
+# değil buraya yazılmıştır.
+_BOS = r'[ \t\xa0]*'
+_TIRE = '[-–—‒−‐]'
+_ONEK = (r'(?:[Ee][Kk]\s+)?G' + _BOS + r'(?:EÇİCİ|EÇICI|EÇİÇİ|eçici|ecici)|[Ee][Kk]|MÜKERRER|[Mm]ükerrer|MUVAKKAT|[Mm]uvakkat')
+_NUMARA = (r'(?:\d+(?:l\d+)?|l\d+|l(?=\W|$))(?:\s*/\s*[A-Za-zÇĞİÖŞÜçğıöşü]{1,2}(?!\w)|[A-Z](?=\s*' + _TIRE + r'|$)|[a-zçğıöşü](?=\s|$|' + _TIRE + '))?')
+_MADDE = r'[Mm]' + _BOS + r'[Aa][Dd]{2,3}[EeAa]'
+_ILA = r'(?:il[aâ]|İL[AÂ])'
+_ORTAK = r'(?:\s*(?:,|' + _TIRE + r'?\s*\b' + _ILA + r'(?=\s|\d)|\bve\b)\s*(?:' + _MADDE + r'\s+)?' + _NUMARA + ')*'
+_ARALIK = r'(?:\s*' + _TIRE + r'{1,2}\s*' + _NUMARA + ')+'
+_BASLIK = r'(?m)^\s*(?:(?P<onek>' + _ONEK + r')\s+)?' + _MADDE
+MADDE_BASI = re.compile(
+    _BASLIK + r'(?:'
+    r'\s+(?P<aralik>' + _NUMARA + _ARALIK + r')(?=\s*' + _TIRE + r'?\s*\(|\s*' + _TIRE + r')(?:\s*' + _TIRE + r')?'  # 56 – 62 – (Mülga
+    r'|\s*\((?P<ayrac>\d+\s*(?:' + _TIRE + '|' + _ILA + r')\s*\d+)\s*\)\s*' + _TIRE +  # (3 - 5) –
+    r'|\s*(?P<no>' + _NUMARA + _ORTAK + r')\xad?\s*(?:(?:\[\d+\]|\(\d\))\s*)*\.?\s*' + _TIRE +
+    r'|\s+' + _TIRE + r'\s*(?P<ters>' + _NUMARA + r')\s*(?::|(?=\())'  # Madde – 635 :
+    r')')
+# Kaynakta çizgisi unutulmuş başlık ('MADDE 428  İşyerinin …', 'Madde 87 (Mülga: …)'); yalnız madde_basliklari sınayarak kullanır.
+CIZGISIZ = re.compile(_BASLIK + r'\s+(?P<no>' + _NUMARA + ')' + _BOS + r'(?:\(\s*(?=Mülga)|(?:\[\d+\]\s*)+(?=\(1\))|(?<=\s)(?=[A-ZÇĞİÖŞÜ][a-zçğıöşü]))')
+# Kenar başlığı ile madde aynı satırdaysa ('Uygulanacak hükümler      MADDE 135-') satırın parçaları ayrı paragraf yapılır.
+SATIR_ICI_BASLIK = re.compile(r'(?m)^(?=[^\n]*\S[ \t\xa0]{4,}(?:MADDE|Madde)[ \t]+\d+[ \t]*[-–])[^\n]*$')
+ISLENEMEYEN = 'İŞLENEMEYEN'  # kanunun sonundaki, başka kanunlara ait hükümler bölümünün anahtarı
+
+
+def madde_anahtarlari(on, numara):
+    """Başlıktaki önek ve numaranın madde anahtarları; ortak başlıkta ('7 ila 10', '60, 61, 62') birden çok."""
+    on = re.sub(r'\s+', ' ', tr_ust(on or '')).strip()
+    on = 'EK GEÇİCİ' if re.match(r'EK G', on) else 'GEÇİCİ' if on.startswith('G') else on
+    num = [re.sub(r'(?<=\d)(?=[^\W\d]+$)', '/', re.sub(r'\s', '', tr_ust(re.sub(r'^(\d*)l', r'\g<1>1', x))))
+           for x in re.findall(_NUMARA, numara)]
+    if len(num) == 2 and re.search(_ILA + r'|\d\S*\s*' + _TIRE, numara):
+        a, b = (int(re.match(r'\d+', x).group()) for x in num)
+        if a < b and num[0].isdigit():  # '1-13/E': 1, 2, …, 13 ve 13/E
+            num = [str(i) for i in range(a, b + 1)] + ([] if num[1].isdigit() else [num[1]])
+    return [(on + ' ' if on else '') + x for x in num]
+
+
+def aralik_mi(aralik, devam):
+    """'56 – 62 – (Mülga' ve '23- 24- 25- (' ortak başlıktır; '8 – 1 - Sefer' ve '3- 2003-2004 yılında' değildir."""
+    sayilar = [int(x) for x in re.findall(r'(?<![\d/])\d+', re.sub(r'(?<!\w)l(?=\d|\W)', '1', aralik))]
+    ardisik = all(b == a + 1 for a, b in zip(sayilar, sayilar[1:]))
+    return len(sayilar) > 1 and (ardisik or (len(sayilar) == 2 and sayilar[0] < sayilar[1] and devam.lstrip().startswith('(')))
+
+
+def madde_basliklari(metin):
+    """Metindeki madde başlıkları, sırayla: (başlangıç, bitiş, anahtarlar, başlıktaki numara yazımı)."""
+    ms = []
+    for m in MADDE_BASI.finditer(metin):
+        on, n, son = m['onek'], m['aralik'] or m['ayrac'] or m['no'] or m['ters'], m.end()
+        if m['aralik'] and not aralik_mi(n, metin[son:son + 40]):  # yalnız ilk numara başlığa, gerisi metne aittir
+            n = re.match(_NUMARA, n).group()
+            son = m.start('aralik') + re.match(re.escape(n) + r'\s*' + _TIRE, m['aralik']).end()
+        ms.append((m.start(), son, madde_anahtarlari(on, n), bosluk(n)))
+    if not ms:
+        return ms
+    var = {a for x in ms for a in x[2]}
+    for m in CIZGISIZ.finditer(metin):
+        a = madde_anahtarlari(m['onek'], m['no'])[0]
+        onceki = [x for x in ms if x[0] < m.start()]
+        if a in var or not onceki or len(onceki) == len(ms):
+            continue
+        # Numara, önceki maddenin bir fazlası olmalı; notsuz başlıkta sonraki madde de bir fazlası olmalı.
+        n = re.match(r'(.*?)(\d+)$', a)
+        if not n or onceki[-1][2][-1] != f'{n[1]}{int(n[2]) - 1}':
+            continue
+        if not re.search(r'[(\]]\s*$', m.group()) and ms[len(onceki)][2][0] != f'{n[1]}{int(n[2]) + 1}':
+            continue
+        son = m.end() - 1 if m.group().endswith('(') else m.end()
+        ms.append((m.start(), son, [a], m['no']))
+        ms.sort()
+    return ms
+
+
+BOLUM_SATIRI = re.compile(r'(?m)^[ \t\xa0]*\d{1,2}/\d{1,2}/\d{4}\s+TARİH(?:Lİ)?\s+VE\s+\d+\s+SAYILI\s+(?:ANA\s+)?KANUNA\s+İŞLENEM[Eİ]YEN')
+
+
+def islenemeyen_baslangici(metin, bas):
+    """Kanunun sonuna eklenen 'N SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER' bölümünün başı; yoksa metnin sonu.
+
+    Bu bölümdeki 'Geçici Madde 1 –' gibi başlıklar değişiklik yapan kanunların kendi maddeleridir, bu kanunun maddesi değildir.
+    """
+    # Bölümün adı iki paragrafa bölünmüş olabilir: '… SAYILI ANA KANUNA' / 'İŞLENEMEYEN HÜKÜMLER:'.
+    satir = BOLUM_SATIRI.search(metin, bas)  # başlık önceki notun altına boş satırsız yazılmış olabilir
+    onceki = (bas, '')
+    for m in re.finditer(r'\S(?:.*\S)?(?:[ \t\xa0]*\n[ \t\xa0]*\S.*)*', metin[bas:]):
+        x = tr_ust(bosluk(m.group()[:400]))
+        if re.search(r'İŞLENEM[Eİ]YEN|DERCEDİLEMEYEN', x):
+            for yer, ad in ((bas + m.start(), x), (onceki[0], onceki[1] + ' ' + x)):
+                ad = re.match(r'.*?(?:İŞLENEM[Eİ]YEN|DERCEDİLEMEYEN)', ad).group()
+                if len(ad) < 200 and '(' not in ad and re.search(r'SAYILI .*(?:KANUN\w*A|KARARNAME\w*) ', ad):
+                    return min(yer, satir.start()) if satir else yer
+        onceki = (bas + m.start(), x)
+    return satir.start() if satir else len(metin)
+
+
 def sayfa_dipnotlari(blok):
     """Ayraç çizgisi ile sayfa numarası arasındaki metin dipnotsa [(işaret, [paragraf, …])], değilse None."""
-    import parse  # noqa: E402
     parcalar = [x.strip() for x in PARAGRAF_ARASI.split(blok) if bosluk(x)]
-    if not parcalar or len(parcalar) > 12 or parse.HEAD.search(blok) or not DIPNOT_BASI.match(bosluk(parcalar[0])):
+    if not parcalar or len(parcalar) > 12 or madde_basliklari(blok) or not DIPNOT_BASI.match(bosluk(parcalar[0])):
         return None
     if any(re.match(r'[a-zçğıöşü]\)', bosluk(x)) for x in parcalar):  # notun ardından madde bendi sürüyor
         return None
@@ -338,8 +443,7 @@ def dipnot_yerleri(govde, isaret, bas_sayfa=False):
     Bölüm ya da kenar başlığındaki işaret, başlığın altındaki ilk maddeye aittir. İlk maddeden önceki (kanunun adındaki) işaret
     hiçbir maddeye ait değildir.
     """
-    import parse  # noqa: E402
-    baslar = [m.start() + len(m.group()) - len(m.group().lstrip()) for m in parse.HEAD.finditer(govde)]
+    baslar = [x[1] - len(govde[x[0]:x[1]].lstrip()) for x in madde_basliklari(govde)]
     yerler = {}
     for m in re.finditer(r'\(\s*' + re.escape(isaret) + r'\s*\)(?!\s*(?:sayılı|numaralı|[iıuü]?nc[iıuü]))', govde):
         onceki = [x.end() for x in PARAGRAF_ARASI.finditer(govde, 0, m.start())]
@@ -406,7 +510,6 @@ def sayfa_numarasiz(metin):
     for m in EK_SAYFA.finditer(t):
         if int(m.group(2)) in sayfalar and (not m.group(3) or int(m.group(3)) == int(m.group(2)) + 1):
             araliklar.append(m.span(1))
-    import parse  # noqa: E402
     araliklar.sort()
     parcalar, konum = [], 0
     for bas, son in araliklar:
@@ -414,7 +517,7 @@ def sayfa_numarasiz(metin):
         ayraclar = list(AYRAC.finditer(sayfa))
         notlar = sayfa_dipnotlari(sayfa[ayraclar[-1].end():]) if ayraclar else None
         parcalar.append(sayfa if notlar is None else dipnotlari_yerlestir(
-            sayfa[:ayraclar[-1].start()], notlar, not parse.HEAD.search(t[:konum])))
+            sayfa[:ayraclar[-1].start()], notlar, not madde_basliklari(t[:konum])))
         konum = son
     return ''.join(parcalar) + t[konum:]
 
@@ -429,10 +532,10 @@ def esas_metin_sirasi(metin, ms):
     Bu bölümdeki maddeler "(1/3/1926 tarih ve 765 sayılı Kanunun hükmüdür.)" gibi bir notla başlar; bölüm bitince
     numaralar 1'den yeniden başlar.
     """
-    if not ms or not ESKI_HUKUM_BASLIGI.search(metin[:min(1000, ms[0].start())]):
+    if not ms or not ESKI_HUKUM_BASLIGI.search(metin[:min(1000, ms[0][0])]):
         return 0
-    eski = [i for i, m in enumerate(ms) if ESKI_HUKUM_NOTU.search(metin[m.end():m.end() + 250])]
-    numara = [None if m.group(1) else re.sub(r'\s', '', m.group(2)) for m in ms]
+    eski = [i for i, m in enumerate(ms) if ESKI_HUKUM_NOTU.search(metin[m[1]:m[1] + 250])]
+    numara = [m[2][0] for m in ms]
     for i in range(eski[-1] + 1 if eski else 0, len(ms) - 1):
         if numara[i] == '1' and numara[i + 1] == '2':
             return i
@@ -441,25 +544,26 @@ def esas_metin_sirasi(metin, ms):
 
 
 def madde_ayikla(metin):
-    """parse.py ile aynı başlık düzenli ifadesi; her madde için anahtar (m), başlık (b), paragraflar (p).
+    """Metni maddelere ayırır; her madde için anahtar (m), başlık (b), paragraflar (p).
 
-    Sayfa altı dipnotları varsa ayrıca verilir: işareti maddede geçenler d, hangi maddeye ait olduğu belirlenemeyenler
-    d_belirsiz alanında. Dosyanın başındaki eski hükümler bölümü atlanır; oradaki metin maddenin yerine geçmez.
+    Yalnız varsa eklenen alanlar:
+    - ortak: birden çok maddenin ortak başlığı ('7 ila 10'); maddelerin her biri aynı metinle verilir.
+    - d, d_belirsiz: sayfa altı dipnotları (işareti maddede geçenler; hangi maddeye ait olduğu belirlenemeyenler).
+    - ayni: aynı numarayı taşıyan sonraki maddeler; sonra: kendinden önceki madde, yer: ondan önceki son asıl kayıt.
+    Dosyanın başındaki eski hükümler bölümü atlanır. Sondaki işlenemeyen hükümler tek kayıt olur (m = ISLENEMEYEN).
     """
-    sys.path.insert(0, os.path.join(ROOT, 'scripts'))
-    import parse  # noqa: E402
-    metin = sayfa_numarasiz(metin)
-    ms = list(parse.HEAD.finditer(metin))
+    metin = SATIR_ICI_BASLIK.sub(lambda m: re.sub(r'(?<=\S)[ \t\xa0]{4,}(?=\S)', '\n\n', m.group()), sayfa_numarasiz(metin))
+    ms = madde_basliklari(metin)
+    if not ms:
+        return []
+    kuyruk = islenemeyen_baslangici(metin, ms[0][1])
+    ms = [x for x in ms if x[0] < kuyruk]
     esas = esas_metin_sirasi(metin, ms)
     hepsi = []
     onceki_baslik = None
-    for i, m in enumerate(ms):
-        son = ms[i + 1].start() if i + 1 < len(ms) else len(metin)
-        on = (m.group(1) or '').strip().upper()
-        on = 'GEÇİCİ' if on.startswith('GE') else on
-        num = re.sub(r'\s', '', m.group(2))
-        anahtar = (on + ' ' if on else '') + num
-        ham = ham_paragraflar(metin[m.end():son])
+    for i, (_, bas, anahtarlar, yazim) in enumerate(ms):
+        son = ms[i + 1][0] if i + 1 < len(ms) else kuyruk
+        ham = ham_paragraflar(metin[bas:son])
         ek = {ad: [bosluk(x.replace(im, '')) for x in ham if im in x] for ad, im in (('d', DIPNOT), ('d_belirsiz', DIPNOT_BELIRSIZ))}
         ham = [x for x in ham if DIPNOT not in x and DIPNOT_BELIRSIZ not in x]
         p = [bosluk(x) for x in ham]
@@ -472,12 +576,37 @@ def madde_ayikla(metin):
                 if aday and not re.search(r'[.;,]$', aday):  # 'mahkûm edilir. (1)' cümledir, başlık değil
                     p.pop()
                     sonraki_baslik = aday
-        hepsi.append({'m': anahtar, 'b': onceki_baslik, 'p': p, **{ad: x for ad, x in ek.items() if x}})
+        if len(anahtarlar) > 1:
+            ek['ortak'] = yazim
+        hepsi.append((anahtarlar, {'b': onceki_baslik, 'p': p, **{ad: x for ad, x in ek.items() if x}}))
         onceki_baslik = sonraki_baslik
+    hepsi = hepsi[esas:]
+    tekler = {a[0] for a, _ in hepsi if len(a) == 1}
     sonuc = {}
-    for x in hepsi[esas:]:  # parse.py gibi ilk görülen kazanır
-        sonuc.setdefault(x['m'], x)
+    onceki = None
+    for anahtarlar, x in hepsi:  # ilk görülen asıl kayıttır; aynı numaralı sonraki maddeler onun altında verilir
+        yeni = [a for a in anahtarlar if a not in sonuc and (len(anahtarlar) == 1 or a not in tekler)]
+        for a in yeni:
+            sonuc[a] = {'m': a, **x}
+        if not yeni and anahtarlar[0] in sonuc:
+            sonuc[anahtarlar[0]].setdefault('ayni', []).append({'sonra': onceki, 'yer': next(reversed(sonuc)), **x})
+        onceki = anahtarlar[-1]
+    if kuyruk < len(metin):
+        sonuc[ISLENEMEYEN] = {'m': ISLENEMEYEN, 'b': None, 'p': paragraflar(metin[kuyruk:])}
     return list(sonuc.values())
+
+
+def mulga_madde_mi(x):
+    """parse.py'nin ayırmadığı maddeler için: gövde yalnız kaldırma notundan (ve sonda kalan başlıklardan) mı oluşuyor?"""
+    p = list(x['p'])
+    notlar = []
+    while p and re.match(r'\(.*\)[.\s\d\[\]()]*$|(?:Mülga|İptal)\s*:', p[0]) and not re.match(r'\(\d+\)', p[0]):
+        notlar.append(p.pop(0))
+    # Kalanlar sonraki maddenin ya da bölümün başlığıysa (ve başlığın notuysa) cümle ya da fıkra değildir.
+    if not notlar or any(len(y) > 300 or re.search(r'[.;,]$', y) or re.match(r'\(\d+\)', y) for y in p):
+        return False
+    islemler = re.findall(r'\b([Mm]ülga|[İi]ptal|[Yy]eniden\s+\w+|[Dd]eğişik|mülgadır)\b\s*(?=[:;.]|\d)', ' '.join(notlar))
+    return bool(islemler) and islemler[-1] in ('Mülga', 'mülga', 'İptal', 'iptal', 'mülgadır')
 
 
 def kulliyat_yukle(kan):
@@ -664,9 +793,17 @@ def cbk_verisi(cikti):
         liste.append({
             'no': no, 'ad': ad, 'tarih': tarih, 'sayi': x['rg_sayi'],
             'url': mevzuat_url(no, x['tertip'], x['tur_id']),
-            'adet': len(maddeler), 'ilgili': len(ilgili[no]), 'teorem': len(teoremler[no]),
+            'adet': sum(m['m'] != ISLENEMEYEN for m in maddeler), 'ilgili': len(ilgili[no]), 'teorem': len(teoremler[no]),
         })
         basliklar.extend([no, m['m'], re.sub(r'\s*\[\d+\]', '', m['b']).strip()] for m in maddeler if m.get('b'))
+        for t in teoremler[no]:
+            # Tarama parse.py ile yapıldı; orada bir önceki maddenin içinde kalmış hüküm burada kendi maddesindedir.
+            var = [any(t.get('alinti') and t['alinti'] in p for y in [m, *m.get('ayni', [])] for p in y['p']) for m in maddeler]
+            sira = next((i for i, m in enumerate(maddeler) if m['m'] == t['madde']), -1)
+            if any(var) and not (sira >= 0 and var[sira]) and (sira >= 0 or sum(var) == 1):
+                sonraki = next((i for i in range(sira + 1, len(maddeler)) if var[i]), None)
+                if sonraki is not None:
+                    t['madde'] = maddeler[sonraki]['m']
         veri = {'maddeler': maddeler, 'ilgili': ilgili[no], 'teoremler': teoremler[no],
                 'disarida_sayi': disarida[no], 'veri_gunu': lean.get('veri_gunu')}
         with open(os.path.join(cikti, 'cbk', no + '.json.gz'), 'wb') as f:
@@ -904,12 +1041,25 @@ def main():
                               rg_sayi='631–635', dustur='3. tertip, 8. cilt, s. 866')
         return d
 
+    _metin_onb = {}
+
+    def madde_metin_onbellek(yol):
+        if yol not in _metin_onb:
+            _metin_onb[yol] = madde_ayikla(open(yol, encoding='utf-8', errors='ignore').read())
+        return _metin_onb[yol]
+
     # Madde sayıları ve mülga maddeler
     mulga_maddeler = {}
     for kimlik, arts in corpus.items():
         d = kanunlar[kimlik]
-        d['madde_sayisi'] = len(arts)
-        mm = [k for k, (_, rep) in arts.items() if rep]
+        maddeler = [x for x in madde_metin_onbellek(os.path.join(CORPUS, f'{kimlik}.txt')) if x['m'] != ISLENEMEYEN]
+        d['madde_sayisi'] = len(maddeler)
+        # parse.py'nin de ayırdığı maddede taramanın kararı geçerlidir.
+        tarama = {}
+        for k, (_, rep) in arts.items():
+            tarama.setdefault(madde_anahtari(k), rep)  # parse.py 'GEÇICI 4' yazar
+        mm = [x['m'] for x in maddeler
+              if (tarama[x['m']] if x['m'] in tarama and 'ortak' not in x else mulga_madde_mi(x))]
         d['mulga_madde_sayisi'] = len(mm)
         mulga_maddeler[kimlik] = mm
 
@@ -977,13 +1127,6 @@ def main():
                         'kisaltildi': len(metin) > sinir, 'kaynak': os.path.relpath(yol, ROOT),
                         **{ad: m[a] for ad, a in (('dipnotlar', 'd'), ('dipnotlar_belirsiz', 'd_belirsiz')) if m.get(a)}}
         return None
-
-    _metin_onb = {}
-
-    def madde_metin_onbellek(yol):
-        if yol not in _metin_onb:
-            _metin_onb[yol] = madde_ayikla(open(yol, encoding='utf-8', errors='ignore').read())
-        return _metin_onb[yol]
 
     def zaman_cizelgesi(kaynak_id, hedef_id, alinti_mulga, mulga_eden, ek=None):
         olaylar = list(ek or [])  # önce birleşik kayıt/zaman.json olayları: aynı günlü ilga olayında onlar kalır
@@ -1276,13 +1419,15 @@ def main():
         if not secili:
             continue
         veri = {'id': kimlik, 'kaynak': os.path.relpath(yol, ROOT), 'kismi': kismi,
-                'toplam_madde': len(maddeler), 'maddeler': [{**m, 'mulga': m['m'] in mm} for m in secili]}
+                'toplam_madde': sum(m['m'] != ISLENEMEYEN for m in maddeler), 'maddeler': [{**m, 'mulga': m['m'] in mm,
+                                                                     **({'ayni': [{**x, 'mulga': mulga_madde_mi(x)} for x in m['ayni']]} if m.get('ayni') else {})}
+                                                                    for m in secili]}
         yaz(cikti, f'metin/{kimlik}.json', veri)
         metin_bayt += os.path.getsize(os.path.join(cikti, f'metin/{kimlik}.json'))
         kanunlar[kimlik]['metin'] = True
         kanunlar[kimlik]['metin_kismi'] = kismi
         if kanunlar[kimlik]['madde_sayisi'] is None:
-            kanunlar[kimlik]['madde_sayisi'] = len(maddeler)
+            kanunlar[kimlik]['madde_sayisi'] = veri['toplam_madde']
 
     # --- Kayıt ayrıntı dosyaları ---------------------------------------------------------------------------
     for k in kayitlar:

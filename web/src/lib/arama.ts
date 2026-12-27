@@ -28,19 +28,27 @@ export type AramaSonucu =
   | { tur: 'fikra'; oneri: string }
   | { tur: 'bos' }
 
-/** Madde anahtarını veri dosyalarındaki biçime getirir: '210', '14/A', 'EK 3', 'GEÇİCİ 2'. */
+/** Madde numarası girdisinin öneki ve numarası. i bayrağı 'İ'/'i' ve 'I'/'ı' çiftlerini eşlemez; büyük harfli yazım açıkça verilir. */
+export const MADDE_ONEKI = '(?:ek\\s+)?(?:geçici|gecici|GEÇİCİ)|ek|mükerrer|mukerrer|mük\\.?|muvakkat'
+export const MADDE_NUMARASI = '\\d{1,4}(?:\\s*\\/\\s*[a-zçğıöşüA-ZÇĞİÖŞÜ]{1,2})?'
+
+/** Madde anahtarını veri dosyalarındaki biçime getirir: '210', '14/A', 'EK 3', 'GEÇİCİ 2', 'MÜKERRER 298', 'EK GEÇİCİ 1'. */
 export function maddeAnahtari(onek: string | null | undefined, numara: string): string {
   const n = numara.replace(/\s+/g, '').toLocaleUpperCase('tr')
   const o = (onek || '').trim().toLocaleLowerCase('tr')
+  if (/^ek\s+ge/.test(o)) return `EK GEÇİCİ ${n}`
   if (o.startsWith('ek')) return `EK ${n}`
+  if (o.startsWith('mük') || o.startsWith('muk')) return `MÜKERRER ${n}`
+  if (o.startsWith('muv')) return `MUVAKKAT ${n}`
   if (o.startsWith('geç') || o.startsWith('gec')) return `GEÇİCİ ${n}`
   return n
 }
 
-const MADDE_SONU =
-  /^(.+?)[\s,;]+(?:m|md|mad|madde|maddesi)\.?\s*((?:ek|geçici|gecici)\s+)?(\d{1,4}(?:\s*\/\s*[a-zçğıöşüA-ZÇĞİÖŞÜ])?)\s*\.?$/i
+// Önek "madde" sözcüğünden önce de gelebilir: "VUK mükerrer madde 298".
+const MADDE_SONU = new RegExp(
+  `^(.+?)[\\s,;]+(?:(?:m|md|mad|madde|maddesi)\\.?\\s*((?:${MADDE_ONEKI})\\s+)?|((?:${MADDE_ONEKI})\\s+)(?:m|md|mad|madde)\\.?\\s*)(${MADDE_NUMARASI})\\s*\\.?$`, 'i')
 const NUMARA_BAS = /^(\d{1,4})(?:\s*sayılı(?:\s+kanun\w*)?)?$/i
-const SON_NUMARA = /^(.*?)[\s,]+((?:ek|geçici|gecici)\s+)?(\d{1,4}(?:\s*\/\s*[a-zçğıöşüA-ZÇĞİÖŞÜ])?)$/i
+const SON_NUMARA = new RegExp(`^(.*?)[\\s,]+((?:${MADDE_ONEKI})\\s+)?(${MADDE_NUMARASI})$`, 'i')
 
 function kanunBas(bas: string): { no: string; kisaltma: string | null } | null {
   const b = bas.trim()
@@ -53,14 +61,14 @@ function kanunBas(bas: string): { no: string; kisaltma: string | null } | null {
 
 function maddeAramasi(s: string): AramaSonucu | null {
   const isaret = MADDE_SONU.exec(s)
-  const son = isaret ?? SON_NUMARA.exec(s)
+  const son = isaret ? [isaret[0], isaret[1], isaret[2] ?? isaret[3], isaret[4]] : SON_NUMARA.exec(s)
   if (!son) return null
   const [, bas, onek, numara] = son
   const madde = maddeAnahtari(onek, numara)
   const k = kanunBas(bas)
   if (!k) return { tur: 'metin', metin: bas, madde }
-  // “657 210” gibi iki sayıyı madde araması sayma.
-  if (!isaret && !k.kisaltma) return null
+  // “657 210” gibi iki sayıyı madde araması sayma; “213 mükerrer 298” açıktır.
+  if (!isaret && !k.kisaltma && !onek) return null
   return { tur: 'kanun', kanunNo: k.no, madde, kisaltma: k.kisaltma }
 }
 
