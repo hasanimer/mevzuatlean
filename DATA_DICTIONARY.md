@@ -83,6 +83,19 @@ Bu katman ana bulgu sayısına (277) eklenmez.
 
 Kimlik → teorem adı, dosya, satır, önerme (Türkçe), kaynaktan çıkarılan veri, modelin varsayımları ve kanıt dışında kalanlar. Ayrıca toplam teorem, benzersiz önerme, benzersiz atıf, benzersiz hedef ve teoremli bulgu sayıları. Ayrıntı için [WHAT_LEAN_PROVES.md](WHAT_LEAN_PROVES.md).
 
+## Ortak biçim: `formalisation.json`, `results/faults.*`, `results/summary.json`
+
+Ana kanun taramasının bulgularını, başka ülkelerin projeleriyle karşılaştırılabilsin diye [awesome-formal-law ortak biçiminde](https://github.com/lexifina/awesome-formal-law/blob/main/STANDARDS.md) (taslak 0.1) sunar. Üreten betik: `scripts/ortak_bicim.py`.
+
+| Dosya | Açıklama |
+|---|---|
+| `formalisation.json` | Projenin künyesi: ülke, kapsam, veri tarihi, kaynak, Lean sürümü, lisans. |
+| `results/faults.csv`, `results/faults.jsonl` | Yollaması bulunamayan ve ikinci incelemede doğrulanan bulgular. |
+| `results/faults_excluded.csv` | Kabul edilen öbür bulgular. `exclusion_reason`: `redirect_clause` (yollama var), `false_positive`, `redirect_found`. |
+| `results/summary.json` | Sayımlar ve uyarılar. |
+
+`basis` bütün bulgularda `reading` değerini alır, çünkü yollama bulunmadığı yargısı okumaya dayanır. Lean'in kanıtladığı kısım `target_status_basis` ve `lean_decl` alanlarındadır. `review_by` değeri `ai` ise kayıt insan incelemesinden geçmemiştir.
+
 ## `inceleme/`
 
 - **`kayitlar.jsonl`** (yalnız ekleme yapılır): her satır bir inceleme kararıdır. Alanlar: `kimlik`, `inceleyen` (takma ad, kişisel veri yok), `tarih`, `durum`, `gerekce`, `kaynak`, `rol`. `durum` şunlardan biridir: İncelenmedi, Doğrulandı, Yanlış pozitif, Yollama bulundu, Ek araştırma gerekli, Görüş ayrılığı var. `rol` `insan` ya da `yz` olur; yz kararı insan incelemesi sayılmaz.
