@@ -29,12 +29,12 @@ Her katman bir öncekinin dosya çıktısını okur. Ara sonuçların hepsi `res
                      └──────────────────┬───────────────────────────┘
                  ┌──────────────────────┼─────────────────────────────────┐
      ┌───────────▼──────────┐ ┌─────────▼──────────────┐ ┌────────────────▼─────────────┐
-     │ Lean 4               │ │ Birleşik model,        │ │ Denetim motoru, inceleme       │
-     │ gen_lean, gen_zaman, │ │                        │ │ denetim_motoru.py              │
-     │ dogrulanan_uret,     │ │ ortak_model.py         │ │ inceleme.py                    │
-     │ gen_hukuk.py         │ │ birlesik_veri.py       │ │ ──> results/denetim/           │
+     │ Lean 4               │ │ Birleşik model         │ │ Denetim motoru, inceleme       │
+     │ gen_lean, gen_zaman, │ │ ortak_model.py         │ │ denetim_motoru.py              │
+     │ dogrulanan_uret,     │ │ birlesik_veri.py       │ │ inceleme.py                    │
+     │ gen_hukuk.py         │ │ ──> results/birlesik/  │ │ ──> results/denetim/           │
      │ ──> MevzuatLean/Gen/ │ │                        │ │     inceleme/                  │
-     │ lake build,          │ │ ──> results/birlesik/  │ └────────────────┬─────────────┘
+     │ lake build,          │ │                        │ └────────────────┬─────────────┘
      │ AksiyomDenetimi,     │ │                        │                  │
      │ lean_negatif_kontrol │ └─────────┬──────────────┘                  │
      └───────────┬──────────┘           │                                 │

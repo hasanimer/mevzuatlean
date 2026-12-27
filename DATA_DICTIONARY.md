@@ -1,12 +1,12 @@
 # Veri sözlüğü
 
-Bu belge, projenin ürettiği başlıca veri dosyalarının alanlarını açıklar. Bütün dosyalar UTF-8 JSON'dur. Bilinmeyen değer `null` olarak yazılır; `null` "yok" anlamına gelmez.
+Bu belge, projenin ürettiği başlıca veri dosyalarının alanlarını açıklar. Dosyalar UTF-8 kodludur; çoğu JSON, bir bölümü JSONL ya da CSV biçimindedir. Bilinmeyen değer `null` olarak yazılır; `null` "yok" anlamına gelmez.
 
 ## Kimlikler
 
 | Önek | Anlamı | Kaynağı |
 |---|---|---|
-| `ML-A<n>` | Tam kanun taramasının adayı. `n`, aday kimliğidir (`results/adaylar_tum/v2/v3.json`, 0–1193). | `scripts/tarama_v2.py` |
+| `ML-A<n>` | Tam kanun taramasının adayı. `n`, aday kimliğidir (`results/adaylar_tum/v2/v3.json`, 0–1229). | `scripts/tarama_v2.py` |
 | `ML-H<n>` | Hat öncesi bulgu (1–29). | `results/bulgular.json` |
 | `ML-G<n>` | Kanun dışı norm türlerinden (KHK, CBK, yönetmelik, tüzük) çıkarılan aday. Doğrulanmamıştır. | `scripts/genis_tarama.py` |
 | `G<n>` | Ek okuma turundaki adaylar; geniş taramadan gelir. | `scripts/ek_okuma.py` |
@@ -46,7 +46,7 @@ Projenin bütün kayıtlarını (tarama 1.230 + hat öncesi 29 = 1.259) ortak mo
 | `aym` | AYM iptal denetiminin sonucu |
 | `lean` | Teorem adı, sonuç (`kanunMulga`/`maddeMulga`/`maddeYok`) ya da `teorem_yok_nedeni` |
 | `dil_modeli_okumasi` | Karar ve gerekçe. İnsan doğrulaması değildir. |
-| `insan_dogrulama.durum` | `incelenmedi` (bütün kayıtlarda) |
+| `insan_dogrulama.durum` | Birleşik kayıtlarda her zaman `incelenmedi` yazar; inceleme sonuçları buraya aktarılmaz. Gerçek inceleme kayıtları `inceleme/kayitlar.jsonl` dosyasındadır (24 insan, 148 yapay zekâ incelemesi). |
 | `duzeltmeler[]` | Dönüşümde proje değerine yapılan düzeltmeler ve gerekçeleri |
 | `veri_surumu` | Git commit, külliyat manifest özeti, veri tarihi |
 

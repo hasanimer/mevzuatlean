@@ -35,4 +35,4 @@ python3 scripts/inceleme.py durum
 python3 scripts/inceleme.py olc --orneklem kesinlik_pilot_60
 ```
 
-Yeterli insan kararı yoksa `olc` sayı üretmez (`yetersiz veri: n=0`).
+Yeterli insan kararı yoksa `olc` sayı üretmez (`yetersiz veri: n=<karar sayısı>`).

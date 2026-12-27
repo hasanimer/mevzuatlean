@@ -2,7 +2,7 @@
 
 Bu belge `MevzuatLean.Hukuk` (genişletilmiş model) ve onun ürettiği bulgu teoremleri içindir. Sayılar ilk kez 12 Aralık 2026'da, `platform/genisletme` dalının commit edilmemiş çalışma ağacında (taban commit `70d29cf`) aşağıdaki komutlarla alındı; 13 Aralık 2026'da aynı komutlarla yeniden alındı (bulgu kümesi 259'dan 277'ye çıktıktan sonra). Bölüm 4'teki rastgele 10 teoremin elle karşılaştırması ilk tarihtedir. Hiçbir sayı elle yazılmadı; her birinin komutu yanında verilir.
 
-Kısa cevap: Lean, **Python'un külliyattan çıkarıp Lean'e veri olarak yazdığı kayıtlar üzerinde**, modelin tanımladığı hesabın belirli bir sonuç verdiğini kanıtlar. Verinin metne uygunluğunu, atfın gerçekten o hükmü kastettiğini, yollamanın hukuki etkisini ve bulgunun hukuki önemini kanıtlamaz. Hiçbir kayıt insan eliyle incelenmedi; dil modeli (ajan) okumaları insan doğrulaması değildir.
+Kısa cevap: Lean, **Python'un külliyattan çıkarıp Lean'e veri olarak yazdığı kayıtlar üzerinde**, modelin tanımladığı hesabın belirli bir sonuç verdiğini kanıtlar. Verinin metne uygunluğunu, atfın gerçekten o hükmü kastettiğini, yollamanın hukuki etkisini ve bulgunun hukuki önemini kanıtlamaz. 327 kaydın yalnız 24'ü tek bir hukukçu tarafından incelendi ([LIMITATIONS.md](LIMITATIONS.md), bölüm 1); dil modeli (ajan) okumaları insan doğrulaması değildir.
 
 ## 1. Dört katman
 
@@ -12,11 +12,11 @@ Kısa cevap: Lean, **Python'un külliyattan çıkarıp Lean'e veri olarak yazdı
 
 | Veri | Nereden | Lean'deki karşılığı |
 |---|---|---|
-| Kaynak hükmün atıf listesi | Kaynak madde gövdesinden düzenli ifadelerle (`atiflari_cikar`; `scan.py` kuralının ek/geçici/mükerrer önekini ve norm türünü koruyan biçimi) | `KaynakHukum` (216 kaynak hüküm) |
+| Kaynak hükmün atıf listesi | Kaynak madde gövdesinden düzenli ifadelerle (`atiflari_cikar`; `scan.py` kuralının ek/geçici/mükerrer önekini ve norm türünü koruyan biçimi) | `KaynakHukum` (228 kaynak hüküm) |
 | Madde durumu (yürürlükte / mülga / iptal) | Güncel metindeki nottan (`scan.isrep`, yalnız nottan oluşan gövde, aralık başlıkları "Madde 1 ilâ 96 – (Mülga: …)") | `MaddeKaydi.olaylar` (`yrr`, `mlg`, `ipt`) |
 | Bütünüyle mülga norm | Ajan kaydındaki kaldıran hüküm alıntısı (kodla külliyatta aranmış) ya da hat öncesi için elle okunmuş tablo (`HAT_MULGA`) | `NormVerisi.olaylar = [giriş, ilga]` |
 | Madde dizini tamlığı | `parse.py` başlık ayrıştırması; yalnız 1 normda (5237) tam dizin verildi | `NormVerisi.tamListe` |
-| Yollama kaydı | Ajan kaydı (`yollama.hukum`) ya da hat öncesi bulgu metninden elle (`HAT_YOLLAMA`) | `Veritabani.yollamalar` (76 kayıt) |
+| Yollama kaydı | Ajan kaydı (`yollama.hukum`) ya da hat öncesi bulgu metninden elle (`HAT_YOLLAMA`) | `Veritabani.yollamalar` (79 kayıt) |
 | Hat öncesi kaynak-hedef çiftleri | `results/bulgular.json` serbest metninden elle yazılmış tablo (`HAT_ONCESI`) | `_ciftler` |
 
 Bu katmandaki her hata (yanlış ayrıştırma, kaçırılan başlık, yanlış okunan yollama) teoreme aynen geçer; Lean onu yakalamaz.
@@ -50,10 +50,10 @@ Kanıt yöntemi her teoremde `decide +kernel`'dir: Lean çekirdeği, veriden bu 
 
 ### 1.3 Modelin varsayımları
 
-- Bütün olaylar tarihsizdir (`none`) ve veri gününden (`veriGunu = 20261211`) önce gerçekleşmiş sayılır. Bulgu teoremleri yalnız veri günü içindir; geçmiş bir gün için model `bilinmiyor` verir (negatif kontrol `tarih_kaydir`: 274 bulgu teoreminin 274'ü bir gün öncesi için reddedilir).
+- Bütün olaylar tarihsizdir (`none`) ve veri gününden (`veriGunu = 20261211`) önce gerçekleşmiş sayılır. Bulgu teoremleri yalnız veri günü içindir; geçmiş bir gün için model `bilinmiyor` verir (negatif kontrol `tarih_kaydir`: 291 bulgu teoreminin 291'i bir gün öncesi için reddedilir).
 - Olay listesi kronolojik sıradadır; Lean bu sırayı denetlemez.
 - `kaldirmaninIptali` olayı, kaldırılan hükmü yeniden yürürlüğe sokar. Bu hukuken tartışmalı bir sonuçtur; model yalnız bu varsayım altında hesap yapar. Üretilmiş veride bu olay hiç kullanılmadı (hat öncesi bulgu 28 bu yüzden teoremsizdir).
-- Norm listesi ve yollama listesi tam değildir (`normListesiTam = false`, `yollamaListesiTam = false`). Madde dizini yalnız 5237'de tamdır; öteki 180 normda yalnız gereken maddeler veridedir ve bulunamayan madde `bilinmiyor` sayılır.
+- Norm listesi ve yollama listesi tam değildir (`normListesiTam = false`, `yollamaListesiTam = false`). Madde dizini yalnız 5237'de tamdır; öteki 189 normda yalnız gereken maddeler veridedir ve bulunamayan madde `bilinmiyor` sayılır.
 - Norm kimliği tür + numaradır; tertip verilmedi (`none`, her tertiple eşleşir).
 - Fıkra ve bent modelde ifade edilebilir (`HukumYolu.fikra`, `bent`), ama üretilmiş veride hiç kullanılmadı: bütün atıflar madde ya da norm düzeyindedir.
 - Yollamanın `yeni` karşılığı her kayıtta `none`dır (metinden çıkarılmadı). Yollama türü (`genel`/`belirtilmedi`) alıntıdaki "yapılmış sayılır" kalıbına göre seçilir.
@@ -101,7 +101,7 @@ Teoremsiz 14 kayıt (`teorem_yok_nedeni` alanı): 9 ML-A "aday hedefi yanlış �
 
 ### Aksiyomlar
 
-- `git grep -nwE "sorry|admit|native_decide|axiom" -- "*.lean"` boş döner. **Uyarı:** yeni dosyalar henüz git'e eklenmediği için `git grep` onları taramaz; aynı desen `grep -rnwE` ile `MevzuatLean/` ve `scripts/*.lean` üzerinde ayrıca çalıştırıldı, sonuç yine boş. `tests/test_lean.py::test_yasak_sozcuk_yok` dosya sisteminden tarar.
+- `git grep -nwE "sorry|admit|native_decide|axiom" -- "*.lean"` boş döner. `git grep` yalnız git'e eklenmiş dosyaları tarar; `tests/test_lean.py::test_yasak_sozcuk_yok` dosya sisteminden tarar.
 - `YASAK 0`: hiçbir `Mevzuat.Hukuk` sabiti `sorryAx`, `Lean.ofReduceBool` (native_decide), `Lean.trustCompiler` ya da projeye özgü bir aksiyoma dayanmaz.
 - Kaynakta yazılmış 326 teoremin aksiyom dağılımı (ayrı bir `collectAxioms` betiğiyle sayıldı): 292 üretilmiş teorem `[propext]`; genel teoremlerden 24'ü `[propext]`, 8'i `[propext, Quot.sound]`, 1'i aksiyomsuz; veri teoremi aksiyomsuz. Bunlar Lean'in standart aksiyomlarıdır. **Eski modelden farkı:** eski modelin 392 proje teoremi hiçbir aksiyoma dayanmaz; yeni model `propext` kullanır (`decide` için gereken `Decidable` örnekleri ve `simp` üzerinden).
 - `scripts/tutarlilik.py` eski modelin `TEOREM …` satırını ve genişletilmiş model, CBK ve yönetmelik kitaplıklarının `*_TEOREM … YASAK` satırlarını okur (13 Aralık 2026'dan beri); CI'daki "Aksiyom denetimi" adımı ve `tests/test_lean.py::test_aksiyom_denetimi` aynı denetimi yapar.
@@ -116,6 +116,8 @@ Teoremsiz 14 kayıt (`teorem_yok_nedeni` alanı): 9 ML-A "aday hedefi yanlış �
 Bu sayılar bilinçli olarak ayrı verildi: "teorem sayısı" bulgu kaydı sayısını, "benzersiz önerme" ise gerçekten farklı iddia sayısını gösterir. Bunun dışında yapay çoğaltma görülmedi; her teorem tek bir bulgu kimliğine bağlıdır (`results/lean_teoremleri.json`, `kimlik` → `teorem`, `dosya`, `satir`).
 
 ## 4. Çürütme denemesi (12 Aralık 2026; negatif kontroller 13 Aralık 2026'da yeniden çalıştırıldı)
+
+Tablodaki sonuçlar o tarihlerin kaydıdır; iş ve test sayıları depo büyüdükçe değişir. Güncel sonucu komut verir. `corpus/` olmadan negatif kontrol betiği veri bozma adımlarını atlar ve 3 kontrol çalıştırır.
 
 | Denetim | Komut | Sonuç |
 |---|---|---|

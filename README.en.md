@@ -30,7 +30,7 @@ Of the accepted findings, 112 have no redirect clause found, and for 165 a gener
 2. **Extract.** Python parses articles and extracts article citations. Citations whose target is marked repealed, or cannot be found, become candidates.
 3. **Classify.** A language model reads the source and target text of each candidate and classifies it.
 4. **Accept by code.** A candidate is accepted only if code finds the citation sentence and the repeal note verbatim in the source text (and the redirect clause, if one is claimed).
-5. **Check in Lean.** For each accepted finding, Lean 4 evaluates the result function on the modeled data with `decide +kernel`. A false claim does not compile.
+5. **Check in Lean.** For each finding the scan model can express (260 of 277), Lean 4 evaluates the result function on the modeled data with `decide +kernel`. A false claim does not compile. The other 17 findings are listed without a scan theorem.
 
 ## A 30-second example: ML-A257
 

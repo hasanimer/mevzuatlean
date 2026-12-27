@@ -46,7 +46,7 @@ Bu katmanların sonuçları ana taramanın sayılarına eklenmez.
 - **Yönetmelikler** ([veri](results/yonetmelik/), [web arayüzü](web/README.md)). 12 Aralık 2026 envanterindeki 4.406 kaydın 4.401 metnine erişildi. 4.278 metin ayrıştırıldı. 1.925 aday ve 55 dil modeli bulgusu ayrı gösterilir. İki okumada görüş ayrılığı bulunan iki kayıt için teorem üretilmedi. 53 teorem yalnızca modellenen ilişkileri doğrular.
 - **Ek okuma turu**: KHK, Cumhurbaşkanlığı kararnamesi, yönetmelik ve tüzüklerden çıkan 256 aday okundu; kodla kanıt denetiminden geçen ve iki okuyucunun gerçek dediği 81 kayıt `results/ek_okuma/` altındadır, ana sayılara eklenmez.
 - **Genişletilmiş Lean modeli** ([WHAT_LEAN_PROVES.md](WHAT_LEAN_PROVES.md)): ek, geçici ve mükerrer madde, Türkçe harfli ekler, fıkra/bent yolu, yürürlük aralığı, ilga, iptal, yollama ve geçiş hükmü; bulgu başına kaynak atıf ilişkisini de içeren teoremler; negatif kontroller ve aksiyom denetimi.
-- **Denetim motoru ve insan inceleme altyapısı** ([METHODOLOGY.md](METHODOLOGY.md), [`inceleme/`](inceleme)): 17 sorun türü, 8 soru, gerekçeli öncelik. 13 Aralık 2026'da 24 tarama bulgusu (16 yollamasız, 8 yollamalı) tek bir hukukçu tarafından incelendi (23 Doğrulandı, 1 Yollama bulundu; kanıtı ve öneriyi Claude hazırladı, 8'inde karar Claude'un önerisinin onayıdır). 148 tarama bulgusu (yollamasızların kalan 96'sı ve 52 yollamalı) yapay zekâ incelemesidir (`rol: yz`) ve insan incelemesi sayılmaz; diğer kayıtlar incelenmedi.
+- **Denetim motoru ve insan inceleme altyapısı** ([METHODOLOGY.md](METHODOLOGY.md), [`inceleme/`](inceleme)): 17 sorun türü, 8 soru, gerekçeli öncelik. 13 Aralık 2026'da 24 tarama bulgusu (16 yollamasız, 8 yollamalı) tek bir hukukçu tarafından incelendi (23 Doğrulandı, 1 Yollama bulundu; kanıtı ve öneriyi Claude hazırladı, 8'inde karar Claude'un önerisinin onayıdır). 148 tarama bulgusu (yollamasızların kalan 96'sı ve 52 yollamalı) yapay zekâ incelemesidir (`rol: yz`) ve insan incelemesi sayılmaz. Bu incelemede 4 kayıt "Yanlış pozitif" işaretlendi, ama insan kararı olmadığı için bulgu sayısından düşülmedi; diğer kayıtlar incelenmedi.
 </details>
 
 <a id="hat"></a>
@@ -55,7 +55,7 @@ Bu katmanların sonuçları ana taramanın sayılarına eklenmez.
 
 [[hat|Hat: kanun metninden Lean teoremine, her adımın sayısı]]
 
-{{kanun}} kanun metni mevzuat.gov.tr'den indirildi ({{kanun_numara}} kanun numarası ve numarası çakışan {{cakisan_indirilen}} eski kanun; Anayasa bunların içindedir); {{okunabilen}} tanesi okunabildi ({{okunamayan}} kanunun sayfası siteden boş geldi, [liste](results/okunamayan_kanunlar.json); bunların {{tbmm_bulundu}} tanesinin özgün metni TBMM'den alındı, [results/tbmm_kanunlar.json](results/tbmm_kanunlar.json)). Python {{atif}} madde atfını çıkarır, hedefi mülga ya da var olmayan olanları aday yapar. Bir dil modeli her adayı kaynak ve hedef metnini okuyarak sınıflandırır. **Kabulü kod yapar:** atıf cümlesi, mülgalık kaydı ve varsa yollama metni kanun metninde birebir bulunmalıdır. Kabul edilen her bulgu için bir Lean teoremi üretilir.
+{{kanun}} kanun metni mevzuat.gov.tr'den indirildi ({{kanun_numara}} kanun numarası ve numarası çakışan {{cakisan_indirilen}} eski kanun; Anayasa bunların içindedir); {{okunabilen}} tanesi okunabildi ({{okunamayan}} kanunun sayfası siteden boş geldi, [liste](results/okunamayan_kanunlar.json); bunların {{tbmm_bulundu}} tanesinin özgün metni TBMM'den alındı, [results/tbmm_kanunlar.json](results/tbmm_kanunlar.json)). Python {{atif}} madde atfını çıkarır, hedefi mülga ya da var olmayan olanları aday yapar. Bir dil modeli her adayı kaynak ve hedef metnini okuyarak sınıflandırır. **Kabulü kod yapar:** atıf cümlesi, mülgalık kaydı ve varsa yollama metni kanun metninde birebir bulunmalıdır. Modelin ifade edebildiği bulgular için birer Lean teoremi üretilir: {{bulgu}} bulgunun {{teorem}} tanesi. Kalan {{teoremsiz}} bulgu teoremsiz listelenir.
 
 ## Ne bulundu
 
@@ -184,7 +184,7 @@ Hattan önce, {{ho_dolu}} kanunda (ceza kanunları, TTK, İİK, SPK, Bankacılı
 [[rozetler|Lean 4.36.0, {{teorem}} teorem, sorry yok, {{bulgu}} bulgu, {{okunabilen}} kanun]]
 
 
-**Gereksinimler.** Lean için [elan](https://github.com/leanprover/elan) (sürüm `lean-toolchain` dosyasında; dış Lean paketi yok). Betikler için Python 3.9 ya da üstü; ek Python paketi yalnız Excel için gerekir (`openpyxl`). Ağ ve PDF adımları ayrıca `curl` ile poppler (`pdftotext`, `pdftoppm`) ister; OCR adımı macOS Vision ya da tesseract kullanır.
+**Gereksinimler.** Lean için [elan](https://github.com/leanprover/elan) (sürüm `lean-toolchain` dosyasında; dış Lean paketi yok). Betikler için Python 3.11 ya da üstü; ek Python paketi yalnız Excel için gerekir (`openpyxl`). Ağ ve PDF adımları ayrıca `curl` ile poppler (`pdftotext`, `pdftoppm`) ister; OCR adımı macOS Vision ya da tesseract kullanır.
 
 **Depoyu klonlayan herkes (külliyat gerekmez):**
 
@@ -226,7 +226,7 @@ Yalnızca kamuya açık mevzuat metinleri işlenir. Veri kümesi müvekkil veris
 Akademik kullanım için bilinmesi gerekenler; ayrıntısı [docs/YONTEM.md](docs/YONTEM.md) dosyasındadır.
 
 - **Sınıflandırmayı bir dil modeli yaptı.** {{okunan}} adayı Claude okudu (`{{ak_ajan_model}}`; {{ak_arac}} ana oturumu ve {{ak_ajan}} alt ajan). Her ajana verilen görev metni, model ve süre [results/dogrulama/ajan_kayitlari.json](results/dogrulama/ajan_kayitlari.json) dosyasındadır; tam oturum dökümleri depoda değildir. Betikler, Lean modeli ve belgeler de yazarın yönlendirmesiyle dil modeli tarafından yazıldı.
-- **Bağımsız insan denetimi yoktur.** Ne taramadan gelen {{bulgu}} bulgu ne de hat öncesi {{katman1_bulgu}} bulgu yazar tarafından kanun metninden sistematik olarak okundu. İnsan eliyle doğrulanmış bir küme yoktur.
+- **Bağımsız insan denetimi yoktur.** Ne taramadan gelen {{bulgu}} bulgu ne de hat öncesi {{katman1_bulgu}} bulgu yazar tarafından kanun metninden sistematik olarak okundu. Yalnız 24 tarama bulgusunu, Claude'un hazırladığı kanıt üzerinden, tek bir hukukçu inceledi; bağımsız ikinci inceleme yapılmadı.
 - **Kod neyi denetler.** Alıntıların kanun metninde (boşluk ve dipnot imi farkı dışında) birebir bulunduğunu, madde sonuçlarının ayrıştırmayla tuttuğunu ve sayıların tutarlı olduğunu. Okumanın doğruluğunu denetlemez.
 - **Duyarlılık ölçüldü, kesinlik ölçülmedi.** Bilinen {{cift}} çiftin {{yuzde_dogrulanan}} kadarı bulguya ulaşıyor; {{bulgu}} bulgunun kaçının doğru olduğu bağımsız bir örneklemle ölçülmedi. Duyarlılık ölçümü de bağımsız bir sınama kümesine dayanmaz: süzgeç aynı bulgularla ayarlandı ve o bulgular da dil modeli okumasıdır.
 - **Ajan kararları yeniden üretilemez,** dosyada dondurulmuştur. Teoremler ve tutarlılık denetimi depodan, tarama ve kabul adımı külliyatla yeniden üretilir; külliyat depoda değildir.
@@ -252,7 +252,7 @@ En ağır üçü: liste bir alt sınırdır, yalnız madde düzeyi görülür ve
 ### Modelin ifade edemedikleri
 
 - Lean teoremi, külliyattaki mülgalık işaretini kanıtlar; atıf cümlesinin doğru okunduğunu ya da yollama hükmünün hedefi gerçekten karşıladığını kanıtlamaz. Bunlar ajan okumasıdır, alıntıları kodla doğrulanmıştır.
-- Ek, geçici ve mükerrer maddeler modelde ifade edilemez; bunlara giden atıflar kabul edilir ama teoremsizdir.
+- Ana tarama modeli ek, geçici ve mükerrer maddeleri ifade edemez; bunlara giden atıflar kabul edilir ama bu modelde teoremsizdir. Genişletilmiş model bu maddeleri ifade eder ([WHAT_LEAN_PROVES.md](WHAT_LEAN_PROVES.md)).
 - Aynı numaralı farklı kanunlar (3392: 1938 ve 1987, 4749: 1945 ve 2002, 6326: 1954 ve 2012) hedefi yanlış çözebilir; böyle kayıtlar teoremsiz bırakıldı.
 
 ### Veri kaynağı
