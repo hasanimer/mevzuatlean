@@ -111,6 +111,19 @@ describe('sayaçlar uydurma üretmez', () => {
     expect(screen.getByText('1 kayıt insan incelemesinden geçti.')).toBeVisible()
   })
 
+  it.each([[0, /insan incelemesi başlamadı/], [24, /yalnız 24 kayıt insan incelemesinden geçti/]])(
+    'yöntem sayfası insan incelemesini sayaçtan yazar: %i',
+    async (deger, metin) => {
+      sahteFetch({ 'meta.json': meta({ sayaclar: { ...meta().sayaclar, insan_incelemesi: { deger } } }) })
+      render(
+        <MemoryRouter initialEntries={['/yontem']}>
+          <Rotalar />
+        </MemoryRouter>,
+      )
+      expect(await screen.findByText(metin)).toBeInTheDocument()
+    },
+  )
+
   it('ana sayfa: ham kodlar düz Türkçe, geliştirici dökümü kapalı ayrıntıda, örnek bulgu veriden', async () => {
     sahteFetch({
       'meta.json': meta({

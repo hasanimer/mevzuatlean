@@ -80,6 +80,7 @@ function KanunSayilari({ m }: { m: MetaEk }) {
 export default function Yontem() {
   const meta = useVeri<Meta>('meta.json')
   const m = meta.durum === 'mevcut' ? (meta.veri as MetaEk) : null
+  const insan = m?.sayaclar.insan_incelemesi?.deger
   return (
     <article className="space-y-10 max-w-[46rem]">
       <header>
@@ -152,7 +153,14 @@ export default function Yontem() {
           </li>
           <li>Anayasa Mahkemesi iptalleri yalnız dipnot sinyaliyle denetlendi; karar metinleri okunmadı.</li>
           <li>Aynı numaralı kanunlarda sayıyla yapılan atıf yeni seriye çözülür; KHK ile aynı numaralı kanunlar karışabilir.</li>
-          <li>Kesinlik (doğru bulgu oranı) bağımsız örneklemle ölçülmedi; insan incelemesi başlamadı.</li>
+          <li>
+            Kesinlik (doğru bulgu oranı) bağımsız örneklemle ölçülmedi
+            {insan === 0
+              ? '; insan incelemesi başlamadı.'
+              : insan
+                ? `; şimdiye kadar yalnız ${sayiBicim(insan)} kayıt insan incelemesinden geçti.`
+                : '.'}
+          </li>
           <li>Hukuk alanı ataması otomatiktir: {m?.alan_yontemi ?? 'kanun adındaki anahtar sözcüklere göre.'}</li>
           <li>Kanun ağı kanunlar arasındaki numaralı atıfları gösterir. Yönetmelik ağı ayrı bir taramaya dayanır.
             Bu ağda diğer yönetmeliklere, kanunlara, KHK ve CBK’lere yapılan atıflar ile kanunlardan gelen doğrudan atıflar yer alır.
