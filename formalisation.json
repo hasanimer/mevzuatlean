@@ -1,0 +1,27 @@
+{
+  "jurisdiction": "TR",
+  "scope": [
+    "statutes",
+    "regulations"
+  ],
+  "as_of": "2026-12-11",
+  "sources": [
+    {
+      "url": "https://www.mevzuat.gov.tr/",
+      "retrieved": "2026-12-11",
+      "sha256": "55f7adeb4dff2a5a5e2b230fd690b39c56122f3ffa1cc2f2f271873835ea2d4d",
+      "files": 1137,
+      "manifest": "results/korpus_manifest.json",
+      "note": "sha256 is the digest of the corpus manifest, which records a hash for every file. Retrieved on 10-11 December 2026; some texts come from the Official Gazette and the parliament archive, as listed in the manifest."
+    }
+  ],
+  "levels": [
+    "references"
+  ],
+  "prover": "lean 4.36.0",
+  "results": "results/",
+  "licence": {
+    "code": "MIT",
+    "data": "CC-BY-4.0"
+  }
+}

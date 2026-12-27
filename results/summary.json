@@ -1,0 +1,39 @@
+{
+  "standard": "https://github.com/lexifina/awesome-formal-law/blob/main/STANDARDS.md",
+  "standard_version": "draft 0.1",
+  "as_of": "2026-12-11",
+  "coverage": "Main scan of Turkish statutes only. Other layers of the repository (regulations, presidential decrees, the 29 earlier findings) are not in these files.",
+  "faults": 109,
+  "by_family": {
+    "reference": 109
+  },
+  "by_kind": {
+    "refToInactive": 109
+  },
+  "by_basis": {
+    "reading": 109
+  },
+  "by_target_status_basis": {
+    "not_proved": 2,
+    "proved": 107
+  },
+  "by_reviewer": {
+    "ai": 93,
+    "human": 16
+  },
+  "accepted_findings": 277,
+  "excluded": 168,
+  "excluded_by_reason": {
+    "false_positive": 2,
+    "redirect_clause": 165,
+    "redirect_found": 1
+  },
+  "redirect_clause_but_review_upheld": 8,
+  "precision": null,
+  "recall": null,
+  "notes": [
+    "basis is \"reading\" for every fault: that no redirect clause exists is a reading, not a theorem. target_status_basis = \"proved\" means Lean checked, from the recorded data, that the target is inactive.",
+    "The first reading was made by a language model. review_by shows who made the second one; \"ai\" is not a human check, and the two readings may share errors.",
+    "Precision is not reported: the random sample has not been fully checked by hand."
+  ]
+}
