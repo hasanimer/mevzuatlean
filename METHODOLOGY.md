@@ -87,7 +87,7 @@ Her kayıt için cevap, dayanak ve kesinlik düzeyi yazılır.
 | O5 | Orta | Yollama var; ama model gerekçesine göre karşılık hüküm belirlenemedi ya da `yollama_zinciri` aday. |
 | O6 | Düşük | Yollama var ve O5 koşulları yok. |
 
-Dağılım (327 kayıt): Kritik 26, Yüksek 95, Orta 14, Düşük 160, Tarihsel/geçiş hükmü 10, Belirsiz 22, Yanlış pozitif 0. Yollamasız 112 tarama bulgusunun 26'sı Kritik, 80'i Yüksek, 6'sı Tarihsel/geçiş hükmüdür.
+Dağılım (327 kayıt): Kritik 26, Yüksek 94, Orta 14, Düşük 158, Tarihsel/geçiş hükmü 9, Belirsiz 22, Yanlış pozitif 4. Yollamasız 112 tarama bulgusunun 26'sı Kritik, 79'u Yüksek, 5'i Tarihsel/geçiş hükmü, 2'si Yanlış pozitiftir.
 
 Kritik kayıtların gerekçesi sözcük eşleşmesidir; hepsi aynı ağırlıkta değildir. 26 kaydın çoğunda atfı yapan hüküm bir suç ya da idari para cezası tanımlar ya da bir ceza hükmüne gönderme yapar (ör. ML-A608, ML-A868, ML-A253-257). Bazılarında yaptırım disiplin cezasıdır (ML-A588, ML-A583: Yüksek Haysiyet Divanına seçilme koşulu) ya da vergi cezalarının uzlaşmaya konu olmasıdır (ML-A736); bunlarda "suç ve cezada kanunilik" gerekçesi zayıftır. ML-A740'ta Kritik düzeyi hedefin ceza muhakemesi kanunu (3005) olmasından gelir. 13 Aralık 2026'da eklenen altı Kritik kayıttan dördü Askerî Ceza Kanununun mülga maddelerine (ML-A1202-1205), ikisi mülga 3005 sayılı Kanuna (ML-A1224, ML-A1225) gider.
 
@@ -95,9 +95,9 @@ Kritik kayıtların gerekçesi sözcük eşleşmesidir; hepsi aynı ağırlıkta
 
 - **Veri:** `inceleme/kayitlar.jsonl`, yalnız sona ekleme yapılır; satır silinmez, değiştirilmez. Fikir değişikliği yeni bir satırla kaydedilir. Her satır: `kimlik`, `inceleyen` (takma ad; ad-soyad, e-posta gibi kişisel veri yazılmaz), `tarih`, `durum`, `gerekce`, `kaynak` (okunan resmî kaynak: Resmî Gazete künyesi, mevzuat.gov.tr bağlantısı), `rol`.
 - **Rol:** `insan` ya da `yz`. Yapay zekâ incelemesi `yz` ile işaretlenir; son durumda, kuyrukta, örneklem ölçümünde ve öncelikte insan sayılmaz, yalnız ayrı bir alanda raporlanır.
-- **Durumlar:** İncelenmedi, Doğrulandı, Yanlış pozitif, Yollama bulundu, Ek araştırma gerekli, Görüş ayrılığı var. Her kayıt "İncelenmedi" olarak başlar. 13 Aralık 2026 itibarıyla 24 insan incelemesi (tek inceleyici; 16 yollamasız, 8 yollamalı tarama bulgusu) ve 148 yapay zekâ incelemesi (`rol: yz`; 96 yollamasız, 52 yollamalı) vardır; yollamasız 112 bulgunun hepsi en az bir kez incelenmiştir; ayrıntı LIMITATIONS.md'dedir.
+- **Durumlar:** İncelenmedi, Doğrulandı, Yanlış pozitif, Yollama bulundu, Ek araştırma gerekli, Görüş ayrılığı var. Her kayıt "İncelenmedi" olarak başlar. 28 Aralık 2026 itibarıyla 31 insan incelemesi (tek inceleyici; 19 yollamasız, 12 yollamalı tarama bulgusu) ve 148 yapay zekâ incelemesi (`rol: yz`; 96 yollamasız, 52 yollamalı) vardır; yollamasız 112 bulgunun hepsi en az bir kez incelenmiştir; ayrıntı LIMITATIONS.md'dedir.
 - **Son durum ve görüş ayrılığı:** Her insan inceleyenin son kaydı alınır. İki ya da daha çok insanın son kararı (Doğrulandı, Yanlış pozitif, Yollama bulundu) birbirinden farklıysa son durum "Görüş ayrılığı var" olur. Aksi hâlde en son insan kaydı geçerlidir.
-- **Kuyruk:** İnsanca çözülmemiş (Doğrulandı, Yanlış pozitif ya da Yollama bulundu dışındaki) kayıtlar; sıra: önce yollamasız tarama bulguları (112), sonra öncelik düzeyi (Kritik, Yüksek, Belirsiz, Orta, Tarihsel/geçiş, Düşük), sonra küme ve numara. Şu an kuyruk uzunluğu 303'tür.
+- **Kuyruk:** İnsanca çözülmemiş (Doğrulandı, Yanlış pozitif ya da Yollama bulundu dışındaki) kayıtlar; sıra: önce yollamasız tarama bulguları (112), sonra öncelik düzeyi (Kritik, Yüksek, Belirsiz, Orta, Tarihsel/geçiş, Düşük), sonra küme ve numara. Şu an kuyruk uzunluğu 296'dır.
 - **Form:** `inceleme/inceleme_formu.csv` (UTF-8, Excel uyumlu BOM): kuyruk sırasıyla kaynak, hedef, atıf cümlesi, mülgalık notu, kaldıran işlem, yollama durumu, dil modeli gerekçesi (açıkça "yz" etiketli) ve boş karar sütunları. Doldurulan form `python3 scripts/inceleme.py formdan` ile kayıtlara eklenir; bir satır hatalıysa hiçbir satır eklenmez.
 - **Karar için asgari koşul:** Doğrulandı, Yanlış pozitif ve Yollama bulundu kararlarında okunan kaynak yazılmalıdır.
 

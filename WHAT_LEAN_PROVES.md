@@ -2,7 +2,7 @@
 
 Bu belge `MevzuatLean.Hukuk` (genişletilmiş model) ve onun ürettiği bulgu teoremleri içindir. Sayılar ilk kez 12 Aralık 2026'da, `platform/genisletme` dalının commit edilmemiş çalışma ağacında (taban commit `70d29cf`) aşağıdaki komutlarla alındı; 13 Aralık 2026'da aynı komutlarla yeniden alındı (bulgu kümesi 259'dan 277'ye çıktıktan sonra). Bölüm 4'teki rastgele 10 teoremin elle karşılaştırması ilk tarihtedir. Hiçbir sayı elle yazılmadı; her birinin komutu yanında verilir.
 
-Kısa cevap: Lean, **Python'un külliyattan çıkarıp Lean'e veri olarak yazdığı kayıtlar üzerinde**, modelin tanımladığı hesabın belirli bir sonuç verdiğini kanıtlar. Verinin metne uygunluğunu, atfın gerçekten o hükmü kastettiğini, yollamanın hukuki etkisini ve bulgunun hukuki önemini kanıtlamaz. 327 kaydın yalnız 24'ü tek bir hukukçu tarafından incelendi ([LIMITATIONS.md](LIMITATIONS.md), bölüm 1); dil modeli (ajan) okumaları insan doğrulaması değildir.
+Kısa cevap: Lean, **Python'un külliyattan çıkarıp Lean'e veri olarak yazdığı kayıtlar üzerinde**, modelin tanımladığı hesabın belirli bir sonuç verdiğini kanıtlar. Verinin metne uygunluğunu, atfın gerçekten o hükmü kastettiğini, yollamanın hukuki etkisini ve bulgunun hukuki önemini kanıtlamaz. 327 kaydın yalnız 31'i tek bir hukukçu tarafından incelendi ([LIMITATIONS.md](LIMITATIONS.md), bölüm 1); dil modeli (ajan) okumaları insan doğrulaması değildir.
 
 ## 1. Dört katman
 
@@ -66,7 +66,7 @@ Kanıt yöntemi her teoremde `decide +kernel`'dir: Lean çekirdeği, veriden bu 
 - Kayıtlı yollama yoksa yollama bulunmadığı (kanıtlanmış değil, bkz. 1.2-b).
 - Anayasa Mahkemesi iptallerinin ve kaldırmanın iptalinin hukuki etkisi; yürürlük ve kabul tarihleri.
 - Bulgunun hukuki önemi, düzeltme gereği ve öncelik.
-- `results/lean_teoremleri.json` içinde her kayıtta `insan_dogrulamasi = "incelenmedi"` yazar; bu alan inceleme kayıtlarından okunmaz. İnsan incelemeleri `inceleme/kayitlar.jsonl` dosyasındadır (13 Aralık 2026 itibarıyla 24 kayıt) ve teoremlerin kapsamını değiştirmez.
+- `results/lean_teoremleri.json` içinde her kayıtta `insan_dogrulamasi = "incelenmedi"` yazar; bu alan inceleme kayıtlarından okunmaz. İnsan incelemeleri `inceleme/kayitlar.jsonl` dosyasındadır (28 Aralık 2026 itibarıyla 31 kayıt) ve teoremlerin kapsamını değiştirmez.
 
 ## 2. Sayılar (ayrı ayrı, komut çıktısından)
 
@@ -132,7 +132,7 @@ Tablodaki sonuçlar o tarihlerin kaydıdır; iş ve test sayıları depo büyüd
 Negatif kontrollerin her biri, bozulmuş veriyle yeniden üretilen `HukukVeri` ile değiştirilmemiş teorem dosyasını birlikte derler ve hedeflenen teoremin reddedildiğini denetler. Hata iletilerinin `decide` ret iletisi olduğu (sözdizimi hatası olmadığı) ayrıca elle bakılarak doğrulandı (`mulga_bayragi_cevir`, `kaynak_atif_sil`, `yollama_ekle`):
 
 - değiştirilmemiş kontrol derlenir;
-- hedef madde mülga → yürürlükte; hedef madde silindi (→ bilinmiyor); tam dizine olmayan madde eklendi; tam dizin bayrağı kaldırıldı; norm bütünüyle mülga sayılmadı; sahte genel yollama eklendi; bütün yollamalar silindi (163 teorem reddedildi); kaynak atıf listesinden hedef silindi: hepsinde hedef teorem reddedildi;
+- hedef madde mülga → yürürlükte; hedef madde silindi (→ bilinmiyor); tam dizine olmayan madde eklendi; tam dizin bayrağı kaldırıldı; norm bütünüyle mülga sayılmadı; sahte genel yollama eklendi; bütün yollamalar silindi (28 Aralık 2026'daki çalıştırmada 166 teorem reddedildi); kaynak atıf listesinden hedef silindi: hepsinde hedef teorem reddedildi;
 - değerlendirme günü bir gün geri alındı: 291 bulgu teoreminin 291'i reddedildi;
 - elle yazılmış 5 yanlış iddia (tam dizinde olmayan madde yürürlükte; veride olmayan norm kopuk; tam olmayan listede "yollama yok"; geçmiş günde tarihsiz veriden "yok"; etkin kopukluk "evet") reddedildi, doğru karşılıkları derlendi.
 
@@ -154,7 +154,7 @@ Negatif kontrollerin her biri, bozulmuş veriyle yeniden üretilen `HukukVeri` i
 
 - **Teoremler veriye göre totolojiktir.** Beklenen değer ve veri aynı Python çıkarımından gelir; teorem yalnız "bu veri üzerinde model bu sonucu verir" der. Negatif kontroller teoremlerin veriye duyarlı olduğunu gösterir, verinin doğru olduğunu göstermez.
 - **12 çiftte atıf ilişkisi teoreme girmedi:** 11 çiftte (ML-H5: 5271 m. 128, 133, 135, 248 → 4389; ML-H6: aynı maddeler → 4926; ML-H10: 2559 m. 14 → 765; ML-H15: 5846 m. 36, 83 → 5680) kaynak metin hedefe numarayla değil adla ("Bankalar Kanunu", "Kaçakçılıkla Mücadele Kanunu", "Ceza Kanunu", "Basın Kanunu") atıf yapar ve çıkarıcının ad sözlüğünde bu adlar yoktur. ML-H16'nın kaynağı yönetmeliktir ve külliyatta yoktur. Bu teoremler yalnız hedefin durumunu ve yollama kaydını kanıtlar.
-- **Çelişki:** ML-A1090'da (4046 m. 22 → 5434 ek m. 73) ajan hedefin 5510 m. 106 listesiyle mülga olduğunu kaydetmiş, ama güncel metinde ek m. 73'te mülga notu yoktur. Model bunu bulgu teoremi saymaz; `celiski_ml_a1090` hedefin güncel metinde yürürlükte göründüğünü kanıtlar. Hangisinin doğru olduğu insan incelemesi ister.
+- **Çelişki:** ML-A1090'da (4046 m. 22 → 5434 ek m. 73) ajan hedefin 5510 m. 106 listesiyle mülga olduğunu kaydetmiş, ama güncel metinde ek m. 73'te mülga notu yoktur. Model bunu bulgu teoremi saymaz; `celiski_ml_a1090` hedefin güncel metinde yürürlükte göründüğünü kanıtlar. İnsan incelemesinde (28 Aralık 2026) kayıt "Doğrulandı": 5510 m. 106/8 5434'ün ek 72 ilâ ek 76 ncı maddelerini yürürlükten kaldırmıştır; eksik olan, güncel metindeki mülga notudur. Teorem değişmedi, çünkü model güncel metni okur.
 - Tam madde dizini yalnız 5237'de verildi; öteki normlarda "madde yok" iddiası yapılmaz. Bir dizin ancak düz madde numaraları 1'den en büyüğe kadar boşluksuzsa tam sayılır (`gen_hukuk.dizin_kesintisiz`).
 - Üretilmiş veride tarih yoktur; zamana bağlı sonuçlar (ör. ertelenmiş iptal) yalnız genel teoremlerde ve oyuncak örneklerde (`Ornekler.lean`, `tests/lean/altin_model.json`) sınanır.
 - Başka bir projenin verisi bu modelde kullanılmadı; yeni model bağımsız bir doğrulama kaynağı değildir, aynı külliyat ve aynı ajan kayıtları üzerinde ikinci bir hesaptır.

@@ -4,7 +4,7 @@ Bu klasör bulguların insan eliyle denetlenmesi içindir. Yöntem: [METHODOLOGY
 
 | Dosya | İçerik |
 |---|---|
-| `kayitlar.jsonl` | İnceleme kararları. Yalnız sona satır eklenir; satır silinmez, değiştirilmez. 13 Aralık 2026 itibarıyla 172 satır: 24 insan (`rol: insan`) ve 148 yapay zekâ (`rol: yz`) incelemesi; yz satırları hiçbir sayımda insan sayılmaz. |
+| `kayitlar.jsonl` | İnceleme kararları. Yalnız sona satır eklenir; satır silinmez, değiştirilmez. 28 Aralık 2026 itibarıyla 179 satır: 31 insan (`rol: insan`) ve 148 yapay zekâ (`rol: yz`) incelemesi; yz satırları hiçbir sayımda insan sayılmaz. |
 | `kuyruk.json` | İnceleme sırası (`scripts/inceleme.py kuyruk --yaz`). |
 | `inceleme_formu.csv` | Hukukçunun doldurabileceği form (`scripts/inceleme.py form`). |
 | `orneklemler/<ad>.json` | Sabit tohumlu örneklemler (`scripts/inceleme.py orneklem`). Oluşturulduktan sonra değiştirilmez. |
