@@ -46,6 +46,22 @@ def tr_yuzde(x, basamak=1):
     return f'%{x:.{basamak}f}'.replace('.', ',')
 
 
+def en_say(n):
+    return f'{n:,}'
+
+
+def en_yuzde(x, basamak=1):
+    return f'{x:.{basamak}f}%'
+
+
+def lean_surum():
+    """lean-toolchain dosyasındaki sürüm (ör. 'leanprover/lean4:v4.36.0' → '4.36.0')."""
+    p = os.path.join(ROOT, 'lean-toolchain')
+    if not os.path.exists(p):
+        return 'unknown'
+    return open(p, encoding='utf-8').read().strip().rsplit(':', 1)[-1].lstrip('v')
+
+
 class Svg:
     def __init__(self, w, h, tema):
         self.w, self.h, self.t = w, h, TEMALAR[tema]
@@ -226,7 +242,7 @@ def veri():
                   an_bulgu=ac['gercek_yollamasiz'] + ac['gercek_yollamali'], an_belirsiz=ac['belirsiz'], an_sahte=ac['sahte'])
     mp = os.path.join(R, 'korpus_manifest.json')
     km = json.load(open(mp)) if os.path.exists(mp) else {}
-    kor = dict(korpus_ozeti=km.get('ozet_sha256', '')[:16], korpus_dosya=tr_say(km.get('dosya_sayisi', 0)),
+    kor = dict(korpus_ozeti=km.get('ozet_sha256', '')[:16], korpus_dosya=km.get('dosya_sayisi', 0),
                korpus_mb=round(km.get('toplam_bayt', 0) / 1e6))
     nap = os.path.join(R, 'numarasiz_atif_arama.json')
     na = {}
@@ -548,12 +564,17 @@ def okunamayan_etiket(kabul, yt):
 
 
 def readme(S, ad='README'):
-    """docs/<ad>.sablon.md şablonunu sayılarla doldurur (README ve docs/YONTEM.md aynı sayıları kullanır)."""
+    """docs/<ad>.sablon.md şablonunu sayılarla doldurur (README ve docs/YONTEM.md aynı sayıları kullanır).
+
+    ad 'README.en' ise sayılar İngilizce biçimde yazılır (15,618; 52%); öteki şablonlar Türkçe biçimdedir (15.618; %52).
+    """
     sablon = open(os.path.join(ROOT, 'docs', ad + '.sablon.md'), encoding='utf-8').read()
+    ingilizce = ad == 'README.en'
+    say, yuzde = (en_say, en_yuzde) if ingilizce else (tr_say, tr_yuzde)
     o = S['olc']
     deger = dict(
-        kanun=tr_say(S['kanun']), okunabilen=tr_say(S['okunabilen']), okunamayan=S['okunamayan'], atif=tr_say(S['atif']),
-        ham=tr_say(S['ham']), okunan=tr_say(S['okunan']), sahte=S['sahte'], yollamali=S['yollamali'],
+        kanun=say(S['kanun']), okunabilen=say(S['okunabilen']), okunamayan=S['okunamayan'], atif=say(S['atif']),
+        ham=say(S['ham']), okunan=say(S['okunan']), sahte=S['sahte'], yollamali=S['yollamali'],
         yollamasiz=S['yollamasiz'], belirsiz=S['belirsiz'], bulgu=S['bulgu'], teorem=S['teorem'], teoremsiz=S['teoremsiz'],
         kaynak_kanun=S['kaynak_kanun'], hedef_kanun=S['hedef_kanun'], yol_okundu_yok=S['yol_okundu_yok'],
         yol_aym=S['yol_aym'], yol_okunamadi=S['yol_okunamadi'], yol_incelendi=S['yol_incelendi'],
@@ -562,11 +583,12 @@ def readme(S, ad='README'):
                              'orada arama kaynak kanunla sınırlıdır' if S['yol_okunamadi']
                              else '; kaldıran metni hiçbir kaynaktan alınamayan kayıt kalmadı'),
         cift=o['cift'], cift_bulgu=o['bulgu'], cift_aday=o['aday'], cift_dogrulanan=o['dogrulanan'],
-        yuzde_aday=tr_yuzde(100 * o['aday'] / o['cift'], 0), yuzde_dogrulanan=tr_yuzde(100 * o['dogrulanan'] / o['cift'], 0),
+        yuzde_aday=yuzde(100 * o['aday'] / o['cift'], 0), yuzde_dogrulanan=yuzde(100 * o['dogrulanan'] / o['cift'], 0),
         bulgu_aday=o['bulgu_aday'], bulgu_dogrulanan=o['bulgu_dogrulanan'],
         son_tur_aday=S['son_tur_aday'], yeni_tur_aday=S['yeni_tur_aday'], bulgu_cift=S['bulgu_cift'], bulgu_yinelenen=S['bulgu'] - S['bulgu_cift'], teorem_onerme=S['teorem_onerme'],
-        teorem_hedef_kanun=S['teorem_hedef_kanun'], kanun_numara=tr_say(S['kanun'] - S['cakisma']['cakisan_indirilen']),
-        sonuc_kanun=S['sonuc']['kanunMulga'], sonuc_madde=S['sonuc']['maddeMulga'], sonuc_yok=S['sonuc']['maddeYok'])
+        teorem_hedef_kanun=S['teorem_hedef_kanun'], kanun_numara=say(S['kanun'] - S['cakisma']['cakisan_indirilen']),
+        sonuc_kanun=S['sonuc']['kanunMulga'], sonuc_madde=S['sonuc']['maddeMulga'], sonuc_yok=S['sonuc']['maddeYok'],
+        lean_surum=lean_surum())
     deger.update(S['katman1'])
     deger.update(S['kayit'])
     deger.update(S['cakisma'])
@@ -574,13 +596,21 @@ def readme(S, ad='README'):
     deger.update(S['an'])
     deger.update(S['dk'])
     deger.update(S['kor'])
+    deger['korpus_dosya'] = say(S['kor']['korpus_dosya'])
+    if ingilizce:
+        # Ham tamsayılar da İngilizce binlik ayırıcıyla yazılır (bool tamsayı sayılmaz).
+        deger = {k: en_say(v) if isinstance(v, int) and not isinstance(v, bool) else v for k, v in deger.items()}
     for k, v in deger.items():
         sablon = sablon.replace('{{' + k + '}}', str(v))
     sablon = re.sub(r'\[\[(\w+)\|([^\]]+)\]\]', lambda m: resim(m.group(1), m.group(2)), sablon)
     kalan = re.findall(r'\{\{(\w+)\}\}', sablon)
     if kalan:
         raise SystemExit(f'Doldurulmayan alanlar: {sorted(set(kalan))}')
-    açık = f'<!-- Bu dosya docs/{ad}.sablon.md dosyasından scripts/grafik_uret.py ile üretilir; elle düzenlemeyin. -->\n'
+    if ingilizce:
+        açık = (f'<!-- Generated from docs/{ad}.sablon.md by scripts/grafik_uret.py; do not edit by hand. '
+                'Numbers come from the files in results/. -->\n')
+    else:
+        açık = f'<!-- Bu dosya docs/{ad}.sablon.md dosyasından scripts/grafik_uret.py ile üretilir; elle düzenlemeyin. -->\n'
     return açık + sablon
 
 
@@ -594,6 +624,9 @@ def main():
     if os.path.exists(os.path.join(ROOT, 'docs', 'README.sablon.md')):
         open(os.path.join(ROOT, 'README.md'), 'w', encoding='utf-8').write(readme(S))
         print('README.md yazıldı')
+    if os.path.exists(os.path.join(ROOT, 'docs', 'README.en.sablon.md')):
+        open(os.path.join(ROOT, 'README.en.md'), 'w', encoding='utf-8').write(readme(S, 'README.en'))
+        print('README.en.md yazıldı')
     if os.path.exists(os.path.join(ROOT, 'docs', 'YONTEM.sablon.md')):
         open(os.path.join(ROOT, 'docs', 'YONTEM.md'), 'w', encoding='utf-8').write(readme(S, 'YONTEM'))
         print('docs/YONTEM.md yazıldı')

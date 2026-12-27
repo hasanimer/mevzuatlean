@@ -2,7 +2,7 @@
 
 # [![MevzuatLean — Türk mevzuatında atıf ve yürürlük denetimi](docs/img/mevzuatlean-kapak.svg)](https://mevzuat.hasanimer.com/)
 
-**[Platformu aç ↗](https://mevzuat.hasanimer.com/)**　·　[Mevzuat haritası](https://mevzuat.hasanimer.com/#/harita)　·　[Veri indir](https://mevzuat.hasanimer.com/#/indir)　·　[Çalıştırma](#çalıştırma)
+**[Platformu aç ↗](https://mevzuat.hasanimer.com/)**　·　[Mevzuat haritası](https://mevzuat.hasanimer.com/#/harita)　·　[Veri indir](https://mevzuat.hasanimer.com/#/indir)　·　[Çalıştırma](#çalıştırma)　·　[English ↗](README.en.md)
 
 </div>
 
