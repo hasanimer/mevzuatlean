@@ -315,8 +315,12 @@ def madde_ayikla(metin):
         sonraki_baslik = None
         if (p and i + 1 < len(ms) and len(p[-1]) < 100 and not re.search(r'[.;,]$', p[-1])
                 and not re.match(r'\(|\d+\s*[-–)]|[a-zçğıöşü]\)', p[-1]) and len(p) > 1):
-            p.pop()
-            sonraki_baslik = baslik_dipnotsuz(ham_paragraflar(metin[m.end():son])[-1])
+            if re.search(r'[^\W\d_]', p[-1]):
+                p.pop()
+                sonraki_baslik = baslik_dipnotsuz(ham_paragraflar(metin[m.end():son])[-1])
+            elif re.search(r'\n\n[ \t]*\d{1,5}\s*$', metin[m.end():son].replace('\r', '').replace('\xa0', ' ')):
+                # Tamamen boş bir satırdan sonra gelen rakam sayfa numarasıdır; tablo değeri ('% 45', '3600') gövdede kalır.
+                p.pop()
         if anahtar not in gorulen:  # parse.py gibi ilk görülen kazanır
             gorulen.add(anahtar)
             sonuc.append({'m': anahtar, 'b': onceki_baslik, 'p': p})

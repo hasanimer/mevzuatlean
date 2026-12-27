@@ -172,6 +172,22 @@ def test_baslik_dipnotsuz():
         assert f(ham) == beklenen
 
 
+def test_harfsiz_satir_baslik_sayilmaz():
+    ayikla = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['madde_ayikla']
+
+    def dene(ara):
+        return ayikla(f'\nMadde 1 – Birinci hüküm.\n\n fazlası{ara}Madde 2 – İkinci hüküm.\n')
+
+    for deger in ('% 45', '3600'):  # tablo satırı önceki maddede kalır
+        bir, iki = dene(f'\n  \n   {deger}  \n  \n \n\n  \xa0  \n\n ')
+        assert bir['p'][-1] == deger and iki['b'] is None
+    for sayfa in ('38', '7490'):  # sayfa numarası atılır
+        bir, iki = dene(f'\n\n  \n \n\n  {sayfa}  \n\n  \xa0  \n\n ')
+        assert bir['p'][-1] == 'fazlası' and iki['b'] is None
+    bir, iki = dene('\n\n Cenaze giderleri: \n\n ')
+    assert bir['p'][-1] == 'fazlası' and iki['b'] == 'Cenaze giderleri'
+
+
 @pytest.mark.skipif(not KULLIYAT, reason='corpus/ yok')
 def test_basliklarda_dipnot_isareti_kalmaz(cikti):
     isaret = re.compile(r'\[\s*\d+\s*\]|\(\d+\)$')
