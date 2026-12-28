@@ -60,17 +60,28 @@ def tum_metin():
     return _hepsi
 
 
-_tbmm_durum = None
+_tbmm_kayit = None
+
+
+def _tbmm(no):
+    global _tbmm_kayit
+    if _tbmm_kayit is None:
+        yol = os.path.join(ROOT, 'results', 'tbmm_kanunlar.json')
+        _tbmm_kayit = json.load(open(yol)) if os.path.exists(yol) else {}
+    return _tbmm_kayit.get(str(no)) or {}
 
 
 def tbmm_dogru(no):
     """corpus/tbmm/<no>.txt yalnız TBMM araması 'bulundu' dediyse güvenilir. Dizinde 'eslesmedi' kayıtlarının
-    eski (numarası çakışan, başka seriye ait) dosyaları kalmış olabilir; onlar kanıt sayılmaz."""
-    global _tbmm_durum
-    if _tbmm_durum is None:
-        yol = os.path.join(ROOT, 'results', 'tbmm_kanunlar.json')
-        _tbmm_durum = {n: v.get('durum') for n, v in json.load(open(yol)).items()} if os.path.exists(yol) else {}
-    return _tbmm_durum.get(str(no)) == 'bulundu'
+    eski (numarası çakışan, başka seriye ait) dosyaları kalmış olabilir; onlar kanıt sayılmaz. Türkçe verisi olmadan OCR
+    edilen metin (ocr.uyari) da sayılmaz: 'atıf' gibi Türkçe harfli sözcükler o metinde aranamaz."""
+    k = _tbmm(no)
+    return k.get('durum') == 'bulundu' and not (k.get('ocr') or {}).get('uyari')
+
+
+def tbmm_ocr(no):
+    """Metin PDF'in metin katmanından değil, bizim OCR okumamızdan mı geldi?"""
+    return 'ocr' in _tbmm(no)
 
 
 def hicbirinde_var(alinti):

@@ -1,16 +1,16 @@
 {
 "veri_tarihi": "10-11 Aralık 2026",
-"uretim_zamani": "2026-12-11 13:40",
-"dosya_sayisi": 1137,
-"toplam_bayt": 99947405,
-"ozet_sha256": "55f7adeb4dff2a5a5e2b230fd690b39c56122f3ffa1cc2f2f271873835ea2d4d",
+"uretim_zamani": "2026-12-28 03:15",
+"dosya_sayisi": 1138,
+"toplam_bayt": 100058745,
+"ozet_sha256": "7c31548637f1f316be2e85e37c9f6ad57b509e3c06778b5b0f92b31a5b81d2fd",
 "dizinler": {
 "(kök)": {
 "dosya": 915,
 "aciklama": "mevzuat.gov.tr kanun metni (MevzuatFihristDetayIframe) ve indirme listeleri (_kanunlar.json, _mulga*.json)"
 },
 "kaldiran": {
-"dosya": 5,
+"dosya": 6,
 "aciklama": "kaldıran kanun metinleri (mevzuat.gov.tr; 6771 için Resmî Gazete)"
 },
 "khk": {
@@ -3699,6 +3699,10 @@
 "bayt": 27702,
 "sha256": "506c606e25525aa4f6ac29884b97b7b0634b1706bdc1c11566aa43f82241e04f"
 },
+"kaldiran/6455.txt": {
+"bayt": 109790,
+"sha256": "18808faf9bae9bd738764e412a3a4d0edcd8bbd7f0ff68adedc0c3289d51569b"
+},
 "kaldiran/6771.txt": {
 "bayt": 37818,
 "sha256": "8b240aa0d42a28f00f652f77bd989e47a7cf092eafea36822c7b9b208edb341c"
@@ -4516,8 +4520,8 @@
 "sha256": "9105a0b877d6e995462f0c16286979785934007517cb1d8f2df448726b90e632"
 },
 "tbmm/7397.txt": {
-"bayt": 41106,
-"sha256": "f2eb73d1cef7c623a7b0f89a96753995e59cd836d72db26aa9e8551c0aa188b0"
+"bayt": 42656,
+"sha256": "1dc7226e662813c6a49c35cf873e96c3dbb68186aed80ceba25a7577e45aff8d"
 },
 "tbmm/7397_c042.pdf": {
 "bayt": 1111801,

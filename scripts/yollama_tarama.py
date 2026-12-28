@@ -62,6 +62,8 @@ def _etiket(yol):
             return 'T.C. Sağlık Bakanlığı sitesi (saglik.gov.tr)'
     except OSError:
         pass
+    if dizin == 'tbmm' and D.tbmm_ocr(os.path.basename(yol)[:-4]):
+        return 'TBMM özgün metin (taranmış PDF; OCR)'
     return _ETIKET.get(dizin, _ETIKET['corpus'])
 
 

@@ -9,8 +9,8 @@
     {
       "url": "https://www.mevzuat.gov.tr/",
       "retrieved": "2026-12-11",
-      "sha256": "55f7adeb4dff2a5a5e2b230fd690b39c56122f3ffa1cc2f2f271873835ea2d4d",
-      "files": 1137,
+      "sha256": "7c31548637f1f316be2e85e37c9f6ad57b509e3c06778b5b0f92b31a5b81d2fd",
+      "files": 1138,
       "manifest": "results/korpus_manifest.json",
       "note": "sha256 is the digest of the corpus manifest, which records a hash for every file. Retrieved on 10-11 December 2026; some texts come from the Official Gazette and the parliament archive, as listed in the manifest."
     }

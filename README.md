@@ -299,7 +299,7 @@ En ağır üçü: liste bir alt sınırdır, yalnız madde düzeyi görülür ve
   title  = {MevzuatLean: Türk kanunlarında mülga hükümlere kalmış atıfların {Lean} 4 ile kanıtlı denetimi},
   year   = {2026},
   url    = {https://github.com/hasanimer/mevzuatlean},
-  note   = {Veri tarihi: 10-11 Aralık 2026; külliyat özeti: 55f7adeb4dff2a5a; commit: <karma>}
+  note   = {Veri tarihi: 10-11 Aralık 2026; külliyat özeti: 7c31548637f1f316; commit: <karma>}
 }
 ```
 
@@ -313,7 +313,7 @@ En ağır üçü: liste bir alt sınırdır, yalnız madde düzeyi görülür ve
 | 1.230 okunan aday ve kararları | [results/dogrulama/](results/dogrulama) (`cikti_*.json`) |
 | Duyarlılık (%58 aday, %55 doğrulanan) | `python3 scripts/duyarlilik.py` |
 
-**Veri sürümü.** Bütün sayılar tek bir külliyat anlık görüntüsüne dayanır: mevzuat.gov.tr (10-11 Aralık 2026) ile TBMM, Resmî Gazete ve T.C. Sağlık Bakanlığı sitesinden tamamlayıcı metinler. Külliyat depoda yoktur; [results/korpus_manifest.json](results/korpus_manifest.json) her dosyanın sha256 değerini ve tek bir özet değerini içerir (1.137 dosya, 100 MB, özet 55f7adeb4dff2a5a...). Mevzuat değiştiği için külliyatı yeniden indirmek aynı sayıları vermez; `python3 scripts/korpus_manifest.py --dogrula` yerel külliyatın bu anlık görüntüyle aynı olup olmadığını söyler.
+**Veri sürümü.** Bütün sayılar tek bir külliyat anlık görüntüsüne dayanır: mevzuat.gov.tr (10-11 Aralık 2026) ile TBMM, Resmî Gazete ve T.C. Sağlık Bakanlığı sitesinden tamamlayıcı metinler. Külliyat depoda yoktur; [results/korpus_manifest.json](results/korpus_manifest.json) her dosyanın sha256 değerini ve tek bir özet değerini içerir (1.138 dosya, 100 MB, özet 7c31548637f1f316...). Mevzuat değiştiği için külliyatı yeniden indirmek aynı sayıları vermez; `python3 scripts/korpus_manifest.py --dogrula` yerel külliyatın bu anlık görüntüyle aynı olup olmadığını söyler.
 
 **Tutarlılık denetimi.** `python3 scripts/tutarlilik.py` makaleye girecek sayıların dosyalarla uyumunu denetler (salt okunur, birkaç saniye): her adayın kararı var mı, bulgu ve teorem sayıları kayıtlarla, README'yle, rozetle ve Excel'le aynı mı, alıntılar külliyatta birebir var mı, her madde sonucu ayrıştırmadan yeniden türetilince aynı mı, Lean'deki madde ağaçları ayrıştırmayla aynı mı, külliyat manifestle aynı mı, kaldıran metin kaynaklarının kayıtları ([results/resmi_kaynak.json](results/resmi_kaynak.json), [results/tbmm_khk.json](results/tbmm_khk.json)) birbiriyle, yollama taramasıyla ve külliyat dosyalarıyla tutarlı mı. Aynı betik [scripts/AksiyomDenetimi.lean](scripts/AksiyomDenetimi.lean) ile depodaki bütün Lean teoremlerinin aksiyomlarını sınar: hiçbiri `sorryAx` ya da `Lean.ofReduceBool` (`native_decide`) kullanmaz; eski modelde yalnız Lean'in yapılar için kendiliğinden ürettiği `injEq` eşitlikleri `propext` kullanır. Genişletilmiş model, CBK ve yönetmelik teoremleri Lean'in standart aksiyomlarına (`propext`, `Quot.sound`, `Classical.choice`) dayanabilir; bunların dışında aksiyom kullanılmaz. Başarısız bir denetimde çıkış kodu 1'dir. Denetim bulguların iç tutarlılığını ve külliyata uygunluğunu sınar; kanun metninin doğru okunduğunu ya da yollama hükmünün hedefi gerçekten karşıladığını sınamaz (bkz. [Sınırlar](#sınırlar)).
 

@@ -67,7 +67,7 @@ Tam liste: [README, Sınırlar](../README.md#sınırlar).
 
 ## 6. Düzeltme kaydı
 
-Bulguları, kararları ya da yayımlanan sayıları değiştiren düzeltmeler (11-13 Aralık 2026; `git show <karma>` ayrıntıyı verir):
+Bulguları, kararları, yayımlanan sayıları ya da dayanak metinleri değiştiren düzeltmeler (11-28 Aralık 2026; `git show <karma>` ayrıntıyı verir):
 
 | Commit | Düzeltme |
 |---|---|
@@ -82,6 +82,7 @@ Bulguları, kararları ya da yayımlanan sayıları değiştiren düzeltmeler (1
 | AYM iptali denetimi | Hat öncesi bulgu 28 (1136 m. 31) belirsiz sayıldı; teoremi kaldırıldı ve duyarlılık ölçümünden çıkarıldı. Taramadan gelen bulguların hiçbiri değişmedi. |
 | PR #9 (13 Aralık) | Aralık başlığıyla mülga 31 kayıt `maddeYok` yerine `maddeMulga` sonucunu aldı; ek okumada kaldırma ifadesi içermeyen 17 kayıt kabulden düştü; bulgu sayısı değişmedi. |
 | 36 yeni aday (13 Aralık) | Ayrıştırma düzeltmesinin bulduğu 36 aday okundu; 18'i kodla kabul edildi ve ana kümeye eklendi (259 → 277). |
+| 7397 metni (28 Aralık) | TBMM'deki PDF'i baştan sona görüntü olan 7397 sayılı Kanun, Türkçe verisi olmayan OCR ile okunmuştu; 'atıf' sözcüğü o metinde aranamıyordu. Metin Türkçe OCR ile yenilendi, ikinci bir OCR motoruyla karşılaştırıldı, kaldırma ve geçiş hükümleri sayfa görüntüsünden Claude tarafından okundu: yollama yine bulunmadı, ML-A219 ve bulgu sayısı değişmedi. Külliyat özeti yenilendi; manifestte eksik kalan 6455 sayılı Kanun metni de eklendi. |
 
 Sayılar commit'ten commit'e değişir. Bir yazıda kullanılan her sayı, alındığı commit'in karmasıyla birlikte verilmelidir.
 

@@ -90,7 +90,7 @@
   "kaynak": "https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc012/kanuntbmmc012/kanuntbmmc01202279.pdf",
   "tur": "pdf",
   "kabul": null,
-  "yil": null,
+  "yil": 1933,
   "madde_sayisi": 0,
   "benzerlik": 1.0,
   "ad": "ÖDÜNÇ PARA VERME İŞLERİ KANUNU"
@@ -104,8 +104,8 @@
   ],
   "kaynak": "https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc012/kanuntbmmc012/kanuntbmmc01202308.pdf",
   "tur": "pdf",
-  "kabul": "12/6/1233",
-  "yil": 1233,
+  "kabul": null,
+  "yil": null,
   "madde_sayisi": 4,
   "benzerlik": 0.88,
   "ad": "ŞİRKETLERİN MÜRURU ZAMANA UĞRAYAN KUPON, TAHVİLAT VE HİSSE SENEDİ BEDELLERİNİN HAZİNEYE İNTİKALİ HAKKINDA KANUN"
@@ -182,7 +182,7 @@
   "kaynak": "https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc025/kanuntbmmc025/kanuntbmmc02504471.pdf",
   "tur": "pdf",
   "kabul": null,
-  "yil": null,
+  "yil": 1943,
   "madde_sayisi": 3,
   "benzerlik": 1.0,
   "ad": "ORDU MOTÖRLÜ SİLAH VE VASITALARINDA KULLANILACAK ÜCRETLİ SİVİL MAKİNİST VE ŞOFÖRLERE ER MELBUSATI VE TEÇHİZATI VERİLMESİNE DAİR KANUN"
@@ -197,7 +197,7 @@
   "kaynak": "https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc033/kanuntbmmc033/kanuntbmmc03305795.pdf",
   "tur": "pdf",
   "kabul": null,
-  "yil": null,
+  "yil": 1951,
   "madde_sayisi": 3,
   "benzerlik": 1.0,
   "ad": "REFAH VAPURUNDA ÖLEN ASKERİ ŞAHISLARIN ŞEHİT, DUL VE YETİMLERİNİN DE ŞEHİT VE DUL VE YETİMİ SAYILMASI HAKKINDA KANUN"
@@ -650,7 +650,10 @@
   "yil": 2018,
   "madde_sayisi": 125,
   "benzerlik": 0,
-  "ad": null
+  "ad": null,
+  "metinsiz_sayfa": [
+   47
+  ]
  },
  "7099": {
   "no": "7099",
@@ -698,7 +701,11 @@
   "yil": 2018,
   "madde_sayisi": 65,
   "benzerlik": 0,
-  "ad": null
+  "ad": null,
+  "metinsiz_sayfa": [
+   22,
+   23
+  ]
  },
  "7349": {
   "no": "7349",
@@ -723,8 +730,58 @@
   "tur": "pdf",
   "kabul": null,
   "yil": null,
-  "madde_sayisi": 60,
+  "madde_sayisi": 65,
   "benzerlik": 0,
-  "ad": null
+  "ad": null,
+  "ocr": {
+   "motor": "Apple Vision (tr-TR)",
+   "surum": "Apple Vision revision 3; macOS Version 27.0.1 (Build 26A434)",
+   "dpi": 300
+  },
+  "capraz_sinama": {
+   "ikinci_motor": "tesseract (-l eng)",
+   "ikinci_surum": "tesseract 5.5.3",
+   "aciklama": "iki OCR motorunun metni karşılaştırıldı: kaldırma maddelerindeki dört haneli sayılar ve (boşluğa, Türkçe harfe duyarsız) yollama kalıplarının sayısı [birinci, ikinci]",
+   "sonuc": "ayni",
+   "kaldirma_maddeleri": {
+    "64": [
+     "1927",
+     "1149",
+     "1938",
+     "3392",
+     "1927",
+     "1173",
+     "1956",
+     "6762"
+    ]
+   },
+   "yollama_kalibi": {
+    "atıf": [
+     0,
+     0
+    ],
+    "yapılmış sayılır/olur": [
+     0,
+     0
+    ],
+    "yollama": [
+     0,
+     0
+    ],
+    "yerine (bu kanun/uygulanır/geçer/kaim)": [
+     0,
+     0
+    ]
+   },
+   "yollama_kalibi_sonuc": "yok"
+  },
+  "elle_dogrulama": {
+   "pdf_sha256": "c3873d21158137220ffc284d64069118c0a96c62a81e915c0c2753246d0ccd27",
+   "tarih": "2026-12-28",
+   "okuyan": "Claude (dil modeli); insan doğrulaması değildir",
+   "yontem": "PDF sayfa 14 ve 15 (Kanunlar Dergisi c. 42 s. 61-62; m. 60-66 ve Muvakkat Madde 1-4) görüntüden okundu; PDF sayfa 1-13 yalnız iki OCR motorunun metninde arandı.",
+   "sayfa_61": "MADDE 64: 25 Haziran 1927 tarih ve 1149 sayılı Kanun, 20 Mayıs 1938 tarih ve 3392 sayılı Kanun, 26 Haziran 1927 tarih ve 1173 sayılı Kanun hükümleri ile 29 Haziran 1956 tarih ve 6762 sayılı Türk Ticaret Kanununun 42 nci maddesinin son fıkrası meriyetten kaldırılmıştır.",
+   "sonuc": "Mülga hükümler, intikal hükümleri ve meriyet hükümleri içinde, kaldırılan kanunlara yapılan atıfları başka bir hükme aktaran (yollama) cümle yok."
+  }
  }
 }
