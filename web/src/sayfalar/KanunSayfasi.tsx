@@ -616,13 +616,15 @@ export default function KanunSayfasi() {
                     ))}
                   </ul>
                   <p className="text-xs text-soluk">
-                    Mülgalık, madde metnindeki “(Mülga …)” notlarından otomatik olarak çıkarılır; yalnız bütünüyle mülga maddeler
-                    listelenir, mülga fıkra ve bentler gösterilmez.
+                    Mülgalık, madde metnindeki “(Mülga …)” ve “(İptal …)” notlarından otomatik olarak çıkarılır; yalnız bütünüyle
+                    kaldırılan ya da iptal edilen maddeler listelenir, mülga fıkra ve bentler gösterilmez.
+                    {k.durum === 'mulga' && ' Kanunun kendisi de mülgadır; liste, kanun kaldırılmadan önce çıkarılan maddeleri gösterir.'}
                   </p>
                   <details className="text-xs text-soluk">
                     <summary className="cursor-pointer">Teknik ayrıntı</summary>
                     <p className="m-0 mt-1">
-                      Mülga işareti, ayrıştırıcının <code>scan.isrep</code> işlevinin madde notlarından yaptığı çıkarımdır.
+                      İşareti <code>web_veri_uret.py</code> içindeki <code>mulga_madde_mi</code> işlevi maddenin kendi metninden okur.
+                      Bulgular ve atıf taraması ayrı bir işlev (<code>scan.isrep</code>) kullanır.
                     </p>
                   </details>
                 </>

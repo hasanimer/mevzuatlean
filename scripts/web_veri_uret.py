@@ -324,13 +324,13 @@ PARAGRAF_ARASI = re.compile(r'\n[ \t]*\n')
 # Madde başlığı. parse.HEAD'in tanıdığı her başlığı tanır; onun atladığı biçimleri de ayırır: mükerrer, ek geçici ve muvakkat
 # maddeler, küçük ya da çift harfli ekler (308/ç, 792/AA), ortak başlıklar (7 ila 10; 60, 61, 62; 56 – 62; 23- 24- 25-;
 # (3 - 5)), numaradan sonra dipnot işareti ([2]), farklı tireler ve kaynaktaki yazım hataları (Gecici, GEÇİÇİ, G eçici, Madda,
-# Maddde, M adde, MADDE l8, Madde 4l7, 'Madde – 635 :'). parse.py'yi atıf taraması ve Lean üretimi kullandığı için kural oraya
+# Maddde, M adde, adde, MADDE l8, Madde 4l7, 'Madde – 635 :'). parse.py'yi atıf taraması ve Lean üretimi kullandığı için kural oraya
 # değil buraya yazılmıştır.
 _BOS = r'[ \t\xa0]*'
 _TIRE = '[-–—‒−‐]'
 _ONEK = (r'(?:[Ee][Kk]\s+)?G' + _BOS + r'(?:EÇİCİ|EÇICI|EÇİÇİ|eçici|ecici)|[Ee][Kk]|MÜKERRER|[Mm]ükerrer|MUVAKKAT|[Mm]uvakkat')
 _NUMARA = (r'(?:\d+(?:l\d+)?|l\d+|l(?=\W|$))(?:\s*/\s*[A-Za-zÇĞİÖŞÜçğıöşü]{1,2}(?!\w)|[A-Z](?=\s*' + _TIRE + r'|$)|[a-zçğıöşü](?=\s|$|' + _TIRE + '))?')
-_MADDE = r'[Mm]' + _BOS + r'[Aa][Dd]{2,3}[EeAa]'
+_MADDE = r'(?:[Mm]' + _BOS + r')?[Aa][Dd]{2,3}[EeAa]'
 _ILA = r'(?:il[aâ]|İL[AÂ])'
 _ORTAK = r'(?:\s*(?:,|' + _TIRE + r'?\s*\b' + _ILA + r'(?=\s|\d)|\bve\b)\s*(?:' + _MADDE + r'\s+)?' + _NUMARA + ')*'
 _ARALIK = r'(?:\s*' + _TIRE + r'{1,2}\s*' + _NUMARA + ')+'
@@ -596,17 +596,66 @@ def madde_ayikla(metin):
     return list(sonuc.values())
 
 
+# Değişiklik notu: '(Mülga: ...)', '(Ek: ...; Mülga: ...)', '(İptal birinci fıkra: ...)', '(Birinci fıkra mülga: ...)'. İç içe ayraç olabilir.
+NOT_AYRACI = re.compile(r'\((?:[^()]|\((?:[^()]|\([^()]*\))*\))*\)')
+ISLEM = re.compile(r'(?:^|[;.,¸(]\s*|\b(?:fıkra|cümle|bent|madde)\s+)(?:başlığı\s+ile\s+birlikte\s+)?'
+                   r'(m[üu]lga|iptal|e\s?k|değişik|yeniden\s+düzenle\w+|ihya)\b|\b(teselsül|ile\s+gelen)\b|\b(mülga)dır\.?$')
+TAM_KALDIRMA = re.compile(r'(?:^|[;.,¸]\s*)(?:m[üu]lga|iptal)(?:\s+madde)?\s*(?:[:–-]|anayasa|\d)[^;]*'
+                          r'(?:;\s*(?:aynen|değiştirilerek)\s+kabul[^;]*)*$')  # maddenin tamamı, bir fıkrası değil
+FIKRA_IMI = re.compile(r'^(?:\(?\d+\s*[.)-]|\(?[a-zçğıöşü]{1,2}\s*\)|[-–.\s])+', re.I)
+
+
 def mulga_madde_mi(x):
-    """parse.py'nin ayırmadığı maddeler için: gövde yalnız kaldırma notundan (ve sonda kalan başlıklardan) mı oluşuyor?"""
-    p = list(x['p'])
+    """Maddenin yürürlükte hükmü kalmamış mı? Madde yalnız değişiklik notlarıyla başlıyor, bunların sonuncusu kaldırma ya da
+    iptal ise ve ardından yalnız sonraki bölümün başlıkları geliyorsa evet. Tek cümle ya da fıkra bile kalmışsa hayır.
+    Başka kanunu kaldıran hükümler ('... yürürlükten kaldırılmıştır.') ve yerine işlenmiş maddeler not değil hükümdür.
+
+    Maddenin tamamını kaldıran nottan sonra numarasız ve notsuz bir metin duruyorsa bu, resmî metinde silinmemiş eski
+    hükümdür; madde yine mülgadır (4566 m. 14: 7078 m. 189 maddeyi bütünüyle kaldırdı)."""
     notlar = []
-    while p and re.match(r'\(.*\)[.\s\d\[\]()]*$|(?:Mülga|İptal)\s*:', p[0]) and not re.match(r'\(\d+\)', p[0]):
-        notlar.append(p.pop(0))
-    # Kalanlar sonraki maddenin ya da bölümün başlığıysa (ve başlığın notuysa) cümle ya da fıkra değildir.
-    if not notlar or any(len(y) > 300 or re.search(r'[.;,]$', y) or re.match(r'\(\d+\)', y) for y in p):
+
+    def not_mu(m):
+        ic = m.group()[1:-1].replace('İ', 'i').replace('I', 'ı').lower().strip()
+        if re.fullmatch(r'[.…\s]*', ic):
+            return '…'  # '(…)': metinden çıkarılmış ibare
+        bulunan = ISLEM.findall(ic)
+        if not bulunan:
+            return m.group()
+        notlar.append((''.join(bulunan[-1]), bool(TAM_KALDIRMA.search(ic))))
+        return ''
+
+    son, tam = None, False
+    kalan = []
+    for y in x['p']:
+        if re.fullmatch(r'[_—–-]{5,}', y):  # bundan sonrası sayfa altı dipnotudur
+            break
+        y = re.sub(r'\[\d+\]|(?<=;)\s*\((?=\s*[Mm]ülga)', '', y).strip()
+        if re.fullmatch(r'\([^()]+|(?:Mülga|İptal)\s*:[^()]*', y):  # kaynakta kapanmamış ya da unutulmuş ayraç
+            y = '(' + y.lstrip('(') + ')'
+        elif y.count(')') > y.count('('):  # açılışı unutulmuş ayraç: '(Değişik: ...) İptal: ...)' (2876 m. 5)
+            y = re.sub(r'(?<=\))(\s*)(?=(?:Mülga|İptal)\s*:)', r'\1(', y, count=1)
+        adet = len(notlar)
+        z = NOT_AYRACI.sub(not_mu, y).strip()
+        metin = FIKRA_IMI.sub('', z).strip()
+        if kalan or re.search(r'[^\W\d_]', metin):
+            tam = tam and metin == z and len(notlar) == adet
+            kalan.append(metin)
+        elif len(notlar) > adet:
+            son, tam = notlar[-1]
+    if son not in ('mülga', 'mulga', 'iptal'):
         return False
-    islemler = re.findall(r'\b([Mm]ülga|[İi]ptal|[Yy]eniden\s+\w+|[Dd]eğişik|mülgadır)\b\s*(?=[:;.]|\d)', ' '.join(notlar))
-    return bool(islemler) and islemler[-1] in ('Mülga', 'mülga', 'İptal', 'iptal', 'mülgadır')
+    # Başlık cümle değildir: nokta ya da noktalı virgülle bitmez (virgülle biten satır alttaki satırda sürer).
+    kalan = [y for y in kalan if y]
+    if tam or not kalan:
+        return True
+    # Tek fıkrayı kaldıran nottan sonra noktasız bitmiş bir hüküm de gelebilir: yüklemle biten satır başlık değildir.
+    return (all(len(y) <= 300 and not re.search(r'[.;]$|(?:[dt][ıiuü]r|(?<!l)[ae]r|[ıiuü]r|m[ae]z)$', y) for y in kalan)
+            and not kalan[-1].endswith(','))
+
+
+def mulga_listesi(maddeler):
+    """Bütünüyle mülga madde numaraları. Aynı numarayı taşıyan maddelerden biri yürürlükteyse numara listeye girmez."""
+    return [x['m'] for x in maddeler if x['m'] != ISLENEMEYEN and all(map(mulga_madde_mi, [x, *x.get('ayni', [])]))]
 
 
 def kulliyat_yukle(kan):
@@ -1050,16 +1099,12 @@ def main():
 
     # Madde sayıları ve mülga maddeler
     mulga_maddeler = {}
-    for kimlik, arts in corpus.items():
+    for kimlik in corpus:
         d = kanunlar[kimlik]
         maddeler = [x for x in madde_metin_onbellek(os.path.join(CORPUS, f'{kimlik}.txt')) if x['m'] != ISLENEMEYEN]
         d['madde_sayisi'] = len(maddeler)
-        # parse.py'nin de ayırdığı maddede taramanın kararı geçerlidir.
-        tarama = {}
-        for k, (_, rep) in arts.items():
-            tarama.setdefault(madde_anahtari(k), rep)  # parse.py 'GEÇICI 4' yazar
-        mm = [x['m'] for x in maddeler
-              if (tarama[x['m']] if x['m'] in tarama and 'ortak' not in x else mulga_madde_mi(x))]
+        # İşaret maddenin kendi metninden okunur; scan.isrep gövdeyi ilk boşlukta kestiği için burada kullanılmaz.
+        mm = mulga_listesi(maddeler)
         d['mulga_madde_sayisi'] = len(mm)
         mulga_maddeler[kimlik] = mm
 
@@ -1413,13 +1458,15 @@ def main():
         maddeler = madde_metin_onbellek(yol)
         if not maddeler:
             continue
-        mm = set(mulga_maddeler.get(kimlik, []))
+        if kimlik not in mulga_maddeler:  # mülga kanun: kanun kalkmadan önce kaldırılmış maddeleri
+            mulga_maddeler[kimlik] = mulga_listesi(maddeler)
+            kanunlar[kimlik]['mulga_madde_sayisi'] = len(mulga_maddeler[kimlik])
         kismi = kimlik not in metin_tam
         secili = [m for m in maddeler if m['m'] in metin_kismi[kimlik]] if kismi else maddeler
         if not secili:
             continue
         veri = {'id': kimlik, 'kaynak': os.path.relpath(yol, ROOT), 'kismi': kismi,
-                'toplam_madde': sum(m['m'] != ISLENEMEYEN for m in maddeler), 'maddeler': [{**m, 'mulga': m['m'] in mm,
+                'toplam_madde': sum(m['m'] != ISLENEMEYEN for m in maddeler), 'maddeler': [{**m, 'mulga': mulga_madde_mi(m),
                                                                      **({'ayni': [{**x, 'mulga': mulga_madde_mi(x)} for x in m['ayni']]} if m.get('ayni') else {})}
                                                                     for m in secili]}
         yaz(cikti, f'metin/{kimlik}.json', veri)

@@ -6,7 +6,11 @@ export interface ListeMaddesi {
   m: string
   b: string | null
   mulga?: unknown
+  /** Aynı numaralı öbür maddeler; biri yürürlükteyse numara üstü çizili gösterilmez. */
+  ayni?: { mulga?: unknown }[]
 }
+
+const mulgaMi = (x: ListeMaddesi) => Boolean(x.mulga) && (x.ayni ?? []).every((y) => y.mulga)
 
 /**
  * Okuma sayfasının madde sütunu: numara formu ve başlıklı madde listesi. Geniş ekranda metnin yanında durur;
@@ -50,9 +54,9 @@ export default function MaddeListesi({ maddeler, secili, yol, baslik, form, not 
         <ol ref={liste} className="madde-listesi">
           {maddeler.map((x) => (
             <li key={x.m}>
-              <Link to={yol(x.m)} className={x.mulga ? 'mulga' : undefined} aria-current={x.m === secili ? 'true' : undefined}>
+              <Link to={yol(x.m)} className={mulgaMi(x) ? 'mulga' : undefined} aria-current={x.m === secili ? 'true' : undefined}>
                 <span>{maddeEtiketi(x.m)}</span>
-                <span>{x.b}{x.mulga ? <span className="sr-only"> (mülga)</span> : null}</span>
+                <span>{x.b}{mulgaMi(x) ? <span className="sr-only"> (mülga)</span> : null}</span>
               </Link>
             </li>
           ))}

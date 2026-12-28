@@ -364,7 +364,7 @@ def test_yeni_maddede_mulga_isareti():
         (['(Ek: 1/1/2001-1/1 md.)', '(1) (Mülga: 1/1/2005-1/1 md.)', '(2) Yürürlükteki fıkra.'], False),
         (['(Mülga: 31/7/1970 – 1323/19 md.).', 'İKİNCİ BÖLÜM', 'Cihazlar', '(Ek: 2/7/2005-5392/2 md.)'], True),
         (['(Ek: 1/1/1970 - 1327/90 md.; Mülga; 15/5/1975 - 1897/2 md.)'], True), (['(Ek: 1/1/1989 – 3593/7 md.; mülga: 6/5/1993 – 3909/2 md.) 2'], True),
-        (['(Mülga: 1/1/2001-1/1 md.)', 'Yürürlükteki cümle.'], False), (['Metin.'], False), ([], False)]:
+        (['(Mülga: 1/1/2001-1/1 md.)', '(2) Yürürlükteki fıkra.'], False), (['Metin.'], False), ([], False)]:
         assert mulga({'p': p}) is beklenen, p
 
 
@@ -498,3 +498,55 @@ def test_cbk_ek_alanlar(cikti):
     basliklar = oku(cikti, 'cbk/basliklar.json')
     assert basliklar and all(len(b) == 3 and b[2] and not re.search(r'\[\d+\]', b[2]) for b in basliklar)
     assert {b[0] for b in basliklar} <= {x['no'] for x in liste}
+
+
+@pytest.mark.parametrize('beklenen, p', [
+    # 213 m. 370, 7086 m. 4: kaldırıldıktan sonra yeniden düzenlenmiş
+    (False, ['(Mülga: 30/12/1980-2365/89 md.; Yeniden düzenleme: 15/7/2016-6728/22 md.) (Değişik:5/12/2019-7194/25 md.)', 'a ) İzaha davet edilebilir.']),
+    (False, ['(İptal madde: Anayasa Mahkemesinin 24/6/2021 tarihli Kararı ile.) (Yeniden Düzenleme:16/11/2022-7421/23 md.)', '(1) Dava açılabilir.']),
+    # 6102 geçici m. 13, 5737 m. 36, 6569 m. 12: yalnız bir cümlesi ya da fıkrası kaldırılmış
+    (False, ['(Ek:16/4/2020-7244/12 md.)', '(1) (İptal cümle: Anayasa Mahkemesinin 1/6/2023 tarihli Kararı ile.) Bu hüküm uygulanmaz.']),
+    (False, ['(Mülga: 2/7/2018/KHK/703/102 md.)', '(Mülga birinci cümle: 2/7/2018/KHK/703/102 md.) Genel Müdürlük hizmet satın alabilir.']),
+    (False, ['(1) (Mülga: 2/7/2018/KHK/703/101 md.)', '(2) (Mülga: 2/7/2018/KHK/703/101 md.)', '(3) Personel istihdam edilebilir.']),
+    (False, ['Kadrolar şunlardır:', 'a) Başkanlık,', 'b) (Mülga: 29/5/2009-5902/25 md.)']),
+    (False, ['Ceza, fiili yapmış olan hakkında hükmolunur', '(İkinci fıkra mülga: 29/6/1956-6763/42 md.)']),
+    # Başka kanunu kaldıran hüküm ve yerine işlenmiş madde
+    (False, ['(1) 29/6/1956 tarihli ve 6762 sayılı Türk Ticaret Kanunu yürürlükten kaldırılmıştır.']),
+    (False, ['(1) (14/7/1965 tarihli ve 657 sayılı Kanun ile ilgili olup yerine işlenmiştir.)', '(2) (Mülga:1/7/2022-7417/21 md.)']),
+    # Ekleme ya da değişiklik notundan sonra kaldırılmış (506 ek m. 24, 5434 ek m. 54, 5510 ek m. 20, 5902 m. 7/A)
+    (True, ['(6/3/1981 - 2422/17 md. ile gelen Ek 5 inci md. hükmü olup, madde numarası teselsül ettirilmiştir.; Mülga: 31/5/2006-5510/106 md. )']),
+    (True, ['(7/5/1986 – 3284/18 md.ile gelen Ek 5 inci madde hükmü olup madde numarası teselsül ettirilmiştir; iptal: An. Mah. 2/12/1986)']),
+    (True, ['(Ek:21/12/2021-7346/24 md.) (İptal Madde: Anayasa Mahkemesinin 14/3/2024 Tarihli Kararı ile.)']),
+    (True, ['(Ek:24/10/2011-KHK-661/86 md.; (Mülga: 2/7/2018 – KHK-703/62 md.)']),
+    # Bütün fıkraları kaldırılmış
+    (True, ['(1) (Mülga: 2/7/2018-KHK-702/8 md.)', '(2) (Mülga:5/3/2022-7381/27 md.)']),
+    # Ardından yalnız başlık geliyor (6102 m. 469, 6458 m. 105, 926 m. 95, 4059 m. 6)
+    (True, ['(Mülga: 26/6/2012-6335/43 md.)', 'c) Esas sözleşmenin uygun duruma getirilmesi']),
+    (True, ['(Mülga: 2/7/2018-KHK-703/71 md.)', 'ÜÇÜNCÜ BÖLÜM', 'Merkez, Taşra ve Yurt Dışı Teşkilatı,', 'Hizmet Birimleri']),
+    (True, ['(Mülga: 7/7/1971 – 1424/34 md.)', 'YEDİNCİ BÖLÜM', '1 – Savaş takdirnamesi alanlar:']),
+    (True, ['(Mülga: 2/7/2018-KHK-703/16 md.)', 'Yurt Dışı Teşkilatına Atanma, (…) [11]']),
+    # 4566 m. 14: madde bütünüyle kaldırılmış, eski cümle metinde kalmış
+    (True, ['(Mülga: 15/8/2017-KHK-694/203 md.; Aynen kabul: 1/2/2018-7078/189 md.)', 'Seçilen asıl üyeler bu Kurula başkanlık eder.']),
+    # Noktasız biten yürürlükteki hüküm başlık sanılmaz
+    (False, ['(Mülga birinci fıkra: 2/7/2018-KHK-703/64 md.)', 'Yönetim Kurulu beş üyeden oluşur']),
+    # Yazım: ayraç kapanmamış, açılmamış (2876 m. 5) ya da hiç yok; '... mülgadır.)'
+    (True, ['(Değişik: 26/8/1993 - KHK - 519/2 md.) İptal: Anayasa Mahkemesinin 25/11/1993 tarihli Kararı ile.)']),
+    (True, ['Mülga: 1/1/2001-1/1 md.']),
+    (True, ['(Mülga: 16/1/1939 - 3560/9 md.']),
+    (True, ['(2577 sayılı Kanunun 63 üncü maddesi gereğince vergi mahkemelerinin göreve başladıkları tarihten itibaren mülgadır.)']),
+])
+def test_mulga_isareti_metinden_okunur(beklenen, p):
+    assert runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))['mulga_madde_mi']({'p': p}) is beklenen
+
+
+def test_mulga_listesi_ayni_numara_ve_eksik_harf():
+    betik = runpy.run_path(os.path.join(KOK, 'scripts', 'web_veri_uret.py'))
+    mulga, yururlukte = {'p': ['(Mülga: 1/1/2001-1/1 md.)']}, {'p': ['Yürürlükteki hüküm.']}
+    assert betik['mulga_listesi']([
+        {'m': '1', **mulga}, {'m': '2', **yururlukte},
+        {'m': 'GEÇİCİ 13', **mulga, 'ayni': [yururlukte]},  # 2942 geçici m. 13
+        {'m': 'GEÇİCİ 14', **mulga, 'ayni': [mulga]},
+    ]) == ['1', 'GEÇİCİ 14']
+    # 3146 m. 34: kaynakta 'Madde' sözcüğünün ilk harfi düşmüş
+    ayrilan = betik['madde_ayikla']('Madde 33 – (Mülga: 2/7/2018-KHK-703/4 md.)\n\nBakanlığın yetkisi\n\nadde 34 – (Mülga: 2/7/2018-KHK-703/4 md.)\n\nMadde 35 – Metin.\n')
+    assert [(x['m'], x['b']) for x in ayrilan] == [('33', None), ('34', 'Bakanlığın yetkisi'), ('35', None)]
