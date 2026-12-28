@@ -6,7 +6,7 @@
 | `gen_lean.py`, `gen_zaman.py` | 29 hat öncesi bulgunun Lean dosyalarını, sonuç JSON'unu ve zaman teoremlerini üretir. |
 | `tarama_tum.py`, `tarama_v2.py` | 903 kanunun tamamını indirir ve tarar. v1 aday listesi elemelidir ve donmuştur; v2 her adaya etiket yazar, eleme politikası ayrıdır. `degistiren_mi` değiştiren kanunları adından seçer; KHK'yi kabul eden kanunlar (metni KHK'nin özgün hükümleridir) bu etiketi almaz. |
 | `t3_cakisma.py` | Numarası iki kanunda ortak olan (1960 öncesi ve sonrası) eski kanunların ikinci sürümünü indirir. |
-| `tbmm.py`, `mevzuat_metin.py` | mevzuat.gov.tr sayfası boş döndüğünde ikinci kaynaktan metin alır: TBMM Kanunlar Dergisi (özgün metin) ve mevzuat.gov.tr'nin Word/PDF adresi. |
+| `tbmm.py`, `mevzuat_metin.py` | mevzuat.gov.tr sayfası boş döndüğünde ikinci kaynaktan metin alır: TBMM Kanunlar Dergisi (özgün metin) ve mevzuat.gov.tr'nin Word/PDF adresi. TBMM PDF'inde metin katmanı yoksa `ocr.py` ile okur, tek tek görüntü sayfaları `metinsiz_sayfa` alanında bildirir (`tbmm.py --yenile`: ağsız denetim). |
 | `dogrulanan_uret.py`, `kanit_kontrol.py` | Ajan kararlarını kodla kabul eder (alıntıları külliyatta birebir arar), Lean teoremlerini üretir. `kanit_kontrol.py` ajanların bitirmeden koşturduğu öz-kontroldür. |
 | `yollama_tarama.py` | Yollamasız bulgular için kaldıran kanun ya da KHK metnini okur, atıf cümlelerini çıkarır. |
 | `duyarlilik.py` | Hat öncesi bulunmuş atıf çiftlerinin hangi aşamada kaybolduğunu ölçer. |

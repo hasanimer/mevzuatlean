@@ -14,16 +14,21 @@ cümlelerini görmek için kullanılır; birleştirilmiş (güncel) metnin yerin
 Çıktı: corpus/tbmm/<no>.txt (git dışı), results/tbmm_kanunlar.json
 Çalıştırma: python3 scripts/tbmm.py            (okunamayan 24 kanun)
             python3 scripts/tbmm.py 7073 6385   (verilen numaralar; yıl ipucu için 7073:2018)
+            python3 scripts/tbmm.py --yenile    (ağsız: künye ve sayfa denetimi; metin katmanı olmayan PDF'i Türkçe OCR ile okur)
 """
 import concurrent.futures as cf
+import hashlib
 import html
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import unicodedata
 import urllib.request
+
+import ocr  # scripts/ocr.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, 'corpus', 'tbmm')
@@ -36,15 +41,21 @@ ELLE = {n: v['url'] for n, v in json.load(open(_KAYNAK)).items()} if os.path.exi
 UA = {'User-Agent': 'Mozilla/5.0'}
 
 
-def _ocr_dil():
-    try:
-        diller = subprocess.run(['tesseract', '--list-langs'], capture_output=True, text=True).stdout.split()
-    except FileNotFoundError:
-        return 'eng'
-    return 'tur' if 'tur' in diller else 'eng'  # Türkçe veri yoksa İngilizce: yalnızca sayı ve anahtar sözcük için yeter
+# OCR ile okunan belgede belirleyici ifadelerin sayfa görüntüsünden okunması (betikle üretilmez). PDF'in sha256'sı tutmazsa kayda girmez.
+ELLE_DOGRULAMA = {'7397': dict(
+    pdf_sha256='c3873d21158137220ffc284d64069118c0a96c62a81e915c0c2753246d0ccd27',
+    tarih='2026-12-28', okuyan='Claude (dil modeli); insan doğrulaması değildir',
+    yontem='PDF sayfa 14 ve 15 (Kanunlar Dergisi c. 42 s. 61-62; m. 60-66 ve Muvakkat Madde 1-4) görüntüden okundu; '
+           'PDF sayfa 1-13 yalnız iki OCR motorunun metninde arandı.',
+    sayfa_61='MADDE 64: 25 Haziran 1927 tarih ve 1149 sayılı Kanun, 20 Mayıs 1938 tarih ve 3392 sayılı Kanun, 26 Haziran 1927 tarih ve '
+             '1173 sayılı Kanun hükümleri ile 29 Haziran 1956 tarih ve 6762 sayılı Türk Ticaret Kanununun 42 nci maddesinin son fıkrası '
+             'meriyetten kaldırılmıştır.',
+    sonuc='Mülga hükümler, intikal hükümleri ve meriyet hükümleri içinde, kaldırılan kanunlara yapılan atıfları başka bir hükme '
+          'aktaran (yollama) cümle yok.')}
 
 
-OCR_DIL = _ocr_dil()
+def pdf_yolu(n, c):
+    return os.path.join(DIR, f'{n}_c{int(c):03d}.pdf')
 
 
 def pdf_url(n, c):
@@ -64,29 +75,79 @@ def ciltler(n, isci=8):
         return sorted(c for c in ex.map(lambda c: var_mi(n, c), CILT) if c)
 
 
-def ocr(pdf):
-    """Metin katmanı yoksa (ya da bozuksa) tesseract ile oku."""
-    stem = pdf[:-4]
-    subprocess.run(['pdftoppm', '-r', '200', '-png', pdf, stem], capture_output=True)
-    out = []
-    import glob
-    for p in sorted(glob.glob(stem + '-*.png')):
-        r = subprocess.run(['tesseract', p, '-', '-l', OCR_DIL], capture_output=True, text=True)
-        out.append(r.stdout)
-        os.remove(p)
-    return '\n'.join(out)
+METINSIZ_SINIR = 40  # sayfada bundan az (boşluksuz) karakter varsa metin katmanı yok sayılır: yalnız sayfa başlığı ya da hiç
+
+
+def metinsiz_sayfalar(katman):
+    """pdftotext çıktısında ('\\f' ile ayrılmış sayfalar) metni olmayan sayfaların numaraları (1'den başlar)."""
+    sayfalar = katman.split('\f')
+    if sayfalar and not sayfalar[-1].strip():
+        sayfalar.pop()  # pdftotext son sayfadan sonra da '\f' yazar
+    return [i for i, s in enumerate(sayfalar, 1) if len(re.sub(r'\s+', '', s)) < METINSIZ_SINIR]
+
+
+_SADE = str.maketrans('ıİiîşŞğĞüÜöÖçÇâÂûÛ', 'iiiissgguuooccaauu')
+YOLLAMA_KALIPLARI = {'atıf': r'(?<!oper)atif', 'yapılmış sayılır/olur': r'yapilmis(?:sayil|olur)', 'yollama': r'yollama',
+                     'yerine (bu kanun/uygulanır/geçer/kaim)': r'yerine(?:bu|isbu|uygulan|gecer|kaim)'}
+
+
+def _kat(t):
+    """Boşluksuz, küçük ve Türkçe harfleri sadeleştirilmiş metin: 'tur' verisi olmayan tesseract çıktısı da aranabilsin."""
+    return re.sub(r'\s+', '', re.sub(r'[-\u00ad]\s*\n\s*', '', t)).translate(_SADE).lower()
+
+
+def kaldirma_maddeleri(t):
+    """'... kaldırılmıştır' diyen maddelerdeki dört haneli sayılar (kanun numarası ve yıl): {madde: [sayılar]}."""
+    out = {}
+    for m in re.finditer(r'MADDE\s+(\d+)\s*[.\s]*[-–—](.*?)(?=MADDE\s+\d+\s*[.\s]*[-–—]|\Z)', t, re.S):
+        if 'kaldirilmis' in _kat(m.group(2)):
+            govde = re.split(r'(?i)kald\S{0,6}lm\S{0,3}t\S?r', m.group(2))[0]
+            out[m.group(1)] = re.findall(r'(?<!\d)\d{4}(?!\d)', govde)
+    return out
+
+
+def ocr_capraz(birinci, ikinci):
+    """İki OCR motorunun metnini karşılaştırır: kaldırma maddelerindeki sayılar aynı mı, yollama kalıbı ikisinde de yok mu."""
+    a, b = kaldirma_maddeleri(birinci), kaldirma_maddeleri(ikinci)
+    ka, kb = _kat(birinci), _kat(ikinci)
+    sayac = {ad: [len(re.findall(rx, ka)), len(re.findall(rx, kb))] for ad, rx in YOLLAMA_KALIPLARI.items()}
+    return dict(aciklama='iki OCR motorunun metni karşılaştırıldı: kaldırma maddelerindeki dört haneli sayılar ve (boşluğa, Türkçe harfe '
+                         'duyarsız) yollama kalıplarının sayısı [birinci, ikinci]',
+                sonuc='ayni' if a and a == b else 'FARKLI', kaldirma_maddeleri=a if a == b else [a, b], yollama_kalibi=sayac,
+                yollama_kalibi_sonuc='yok' if not any(map(any, sayac.values())) else 'VAR: elle bakılmalı')
+
+
+def pdf_oku(pdf):
+    """(metin, bilgi). Metin katmanı yoksa bütün belge scripts/ocr.py ile okunur (Türkçe: macOS Vision ya da tesseract 'tur') ve
+    bilgi['ocr'] motoru yazar; yalnız kimi sayfalar görüntüyse o sayfalar bilgi['metinsiz_sayfa'] ile bildirilir (metne girmez)."""
+    t = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True).stdout
+    if len(re.sub(r'\s+', '', t)) >= 200:
+        eksik = metinsiz_sayfalar(t)
+        if eksik:
+            print(f'UYARI: {os.path.basename(pdf)}: metni alınamayan görüntü sayfa: {", ".join(map(str, eksik))}', file=sys.stderr)
+        return t, (dict(metinsiz_sayfa=eksik) if eksik else {})
+    b = subprocess.run(['pdfinfo', pdf], capture_output=True, text=True).stdout
+    son = int(re.search(r'^Pages:\s+(\d+)', b, re.M).group(1))
+    sayfalar, bilgi = ocr.sayfalari_oku(pdf, 1, son)
+    metin, sonuc = '\n'.join(sayfalar), dict(ocr=bilgi)
+    if bilgi.get('uyari'):
+        print(f'UYARI: {os.path.basename(pdf)}: {bilgi["uyari"]}', file=sys.stderr)
+    if bilgi['motor'].startswith('Apple Vision') and shutil.which('tesseract'):  # ikinci, bağımsız motor
+        ikinci, b2 = ocr.sayfalari_oku(pdf, 1, son, motor='tesseract')
+        sonuc['capraz_sinama'] = dict(ikinci_motor=b2['motor'], ikinci_surum=b2['surum'], **ocr_capraz(metin, '\n'.join(ikinci)))
+    elle = ELLE_DOGRULAMA.get(os.path.basename(pdf).split('_')[0])
+    if elle and hashlib.sha256(open(pdf, 'rb').read()).hexdigest() == elle['pdf_sha256']:
+        sonuc['elle_dogrulama'] = elle
+    return metin, sonuc
 
 
 def pdf_metin(n, c):
     os.makedirs(DIR, exist_ok=True)
-    pdf = os.path.join(DIR, f'{n}_c{c:03d}.pdf')
+    pdf = pdf_yolu(n, c)
     if not os.path.exists(pdf):
         b = urllib.request.urlopen(urllib.request.Request(pdf_url(n, c), headers=UA), timeout=90).read()
         open(pdf, 'wb').write(b)
-    t = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True).stdout
-    if len(re.sub(r'\s+', '', t)) < 200:
-        t = ocr(pdf)
-    return t
+    return pdf_oku(pdf)
 
 
 def htm_metin(url):
@@ -147,8 +208,8 @@ def getir(n, ad=None, yil=None):
     cs = ciltler(n)
     adaylar = []
     for c in cs:
-        t = pdf_metin(n, c)
-        adaylar.append(dict(c=c, t=t, benz=benzerlik(ad or '', t), **kunye(t)))
+        t, bilgi = pdf_metin(n, c)
+        adaylar.append(dict(c=c, t=t, bilgi=bilgi, benz=benzerlik(ad or '', t), **kunye(t)))
     if not adaylar:
         return dict(no=n, durum='bulunamadi', ciltler=[])
     if yil:  # yıl ipucu varsa, kabul yılı doğrulanamayan belge (eski/yeni seri karışıklığı) kabul edilmez
@@ -165,16 +226,25 @@ def getir(n, ad=None, yil=None):
     s = adaylar[0]
     belirsiz = len(adaylar) > 1 and adaylar[1]['benz'] >= s['benz'] and not yil
     return dict(no=n, durum='belirsiz' if belirsiz else 'bulundu', cilt=s['c'], ciltler=cs, kaynak=pdf_url(n, s['c']), tur='pdf',
-                kabul=s['kabul'], yil=s['yil'], madde_sayisi=s['madde_sayisi'], benzerlik=round(s['benz'], 2), metin=s['t'])
+                kabul=s['kabul'], yil=s['yil'], madde_sayisi=s['madde_sayisi'], benzerlik=round(s['benz'], 2), metin=s['t'], **s['bilgi'])
 
 
 def yenile():
-    """Ağ kullanmadan: indirilmiş metinlerden künyeyi (kabul tarihi, madde sayısı) yeniden hesaplar."""
+    """Ağ kullanmadan: indirilmiş metinlerden künyeyi (kabul tarihi, madde sayısı) ve PDF'lerin sayfa denetimini yeniden hesaplar.
+    Metin katmanı olmayan PDF, Türkçe okunduğu kayıtlı değilse yeniden okunur ve metin dosyası yenilenir."""
     cikti = os.path.join(ROOT, 'results', 'tbmm_kanunlar.json')
     veri = json.load(open(cikti))
     for n, r in veri.items():
         p = os.path.join(DIR, f'{n}.txt')
-        if os.path.exists(p):
+        pdf = pdf_yolu(n, r['cilt']) if r.get('durum') == 'bulundu' and r.get('tur') == 'pdf' else None
+        if pdf and os.path.exists(pdf) and ('ocr' not in r or r['ocr'].get('uyari')):
+            metin, bilgi = pdf_oku(pdf)
+            for a in ('ocr', 'metinsiz_sayfa', 'capraz_sinama', 'elle_dogrulama'):
+                r.pop(a, None)
+            r.update(bilgi)
+            if 'ocr' in bilgi:
+                open(p, 'w', encoding='utf-8').write(metin)
+        if r.get('durum') == 'bulundu' and os.path.exists(p):  # 'eslesmedi' dosyası başka serinin belgesi olabilir
             r.update(kunye(open(p, encoding='utf-8', errors='ignore').read()))
     json.dump(veri, open(cikti, 'w'), ensure_ascii=False, indent=1)
     print(len(veri), 'kayıt yenilendi')

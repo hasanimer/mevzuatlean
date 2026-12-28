@@ -189,14 +189,16 @@ def kaynak_denetimi():
             f'{len(rk)} kaynak; sorunlu: {sorunlu}')
     sabit = sorted(a for a, k in RK.KAYNAK.items() if k.get('sha256') and rk.get(a, {}).get('sha256') != k['sha256'])
     kontrol('Kaynaklar: taranmış PDF kaynaklarının sha256 değeri sabitlenmiş değerle aynı', not sabit, str(sabit))
+    tb = json.load(open(os.path.join(R, 'tbmm_kanunlar.json')))
+    ocr_kaydi = {no: rk.get(f'kaldiran/{no}') or tb.get(no) or {} for v in yt.values() for no in v.get('kaynaklar', {})}
     ocr_no = sorted({no for v in yt.values() for no, et in v.get('kaynaklar', {}).items() if 'OCR' in et})
-    eksik = [no for no in ocr_no if not (rk.get(f'kaldiran/{no}', {}).get('capraz_sinama', {}).get('sonuc') == 'ayni'
-                                         and rk[f'kaldiran/{no}'].get('elle_dogrulama'))]
+    eksik = [no for no in ocr_no if not (ocr_kaydi[no].get('capraz_sinama', {}).get('sonuc') == 'ayni'
+                                         and ocr_kaydi[no].get('elle_dogrulama'))]
     kontrol('Kaynaklar: OCR ile okunan her kaldıran metnin çapraz sınaması "ayni" ve elle doğrulama kaydı var', not eksik,
             f'OCR ile okunan: {ocr_no}; eksik: {eksik}')
     celiski = [(i, no) for i, v in yt.items() for no, et in v.get('kaynaklar', {}).items()
                if 'OCR' in et and v['durum'] == 'okundu_atif_yok'
-               and rk.get(f'kaldiran/{no}', {}).get('capraz_sinama', {}).get('yollama_kalibi_sonuc') != 'yok']
+               and ocr_kaydi[no].get('capraz_sinama', {}).get('yollama_kalibi_sonuc') != 'yok']
     kontrol('Kaynaklar: OCR metninde yollama kalıbı bulunan kaynak için "atıf yok" denmemiş', not celiski, str(celiski))
     if len(glob.glob(os.path.join(ROOT, 'corpus', '*.txt'))) >= 100:
         fark = []

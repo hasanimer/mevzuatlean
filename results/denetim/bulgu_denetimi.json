@@ -2,12 +2,12 @@
  "aciklama": "Bulgu denetimi: her kayıt için 17 kategori, 8 soru ve gerekçeli inceleme önceliği. Kategoriler kural tabanlıdır; \"aday\" sonuçlar insan doğrulaması gerektirir. Öncelik hukuki kesinlik değildir. Dil modeli okuması insan doğrulaması sayılmaz; insan doğrulama durumu inceleme/kayitlar.jsonl dosyasından gelir. Yöntem: METHODOLOGY.md; sınırlılıklar: LIMITATIONS.md.",
  "uretim": {
   "betik": "scripts/denetim_motoru.py",
-  "commit": "33d7b501987139092ce9112dbecd1a0f113a1b12",
+  "commit": "734272049ae3a929611dec655f5ae649be53ce7e",
   "kulliyat_var": true,
   "girdi_sha256": {
    "results/dogrulanan.json": "cb35de4d49cf51cb960a7a57a70b6762319b5d994fcdfe56b597957a438d7d5a",
    "results/bulgular.json": "cca6ea153c852924cb95e9366025d3b6204745a619d3117e52dd92bff3188c03",
-   "results/yollama_taramasi.json": "12d6355900da4faee59d66feee765bd37f232cbe63456b751a64316694098e00",
+   "results/yollama_taramasi.json": "611554769e0b5d03e150f0812332985b4acde0951e1e3b3ba2c711a36ffe1d0a",
    "results/yollama_notlari.json": "f72c3078c49ff48a2485c0e39caab3822ea6665a257434fc7a67c0b97232828f",
    "results/aym_iptal_denetimi.json": "22d9b260d3d92f0d97dd4d99001487286163ebf4cd2e9b0f099d2d5543d6a56c",
    "results/aym_iptal_okuma.json": "2e372f53e1fb5ed2a54bf62fe0e080bc799c9b688008d8a5b4c58daedf0310b7",

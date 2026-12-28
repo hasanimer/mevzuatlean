@@ -68,7 +68,7 @@ Tam liste: [README, Sınırlar](../README.md#sınırlar).
 
 ## 6. Düzeltme kaydı
 
-Bulguları, kararları ya da yayımlanan sayıları değiştiren düzeltmeler (11-13 Aralık 2026; `git show <karma>` ayrıntıyı verir):
+Bulguları, kararları, yayımlanan sayıları ya da dayanak metinleri değiştiren düzeltmeler (11-28 Aralık 2026; `git show <karma>` ayrıntıyı verir):
 
 | Commit | Düzeltme |
 |---|---|
@@ -83,6 +83,7 @@ Bulguları, kararları ya da yayımlanan sayıları değiştiren düzeltmeler (1
 | AYM iptali denetimi | Hat öncesi bulgu 28 (1136 m. 31) belirsiz sayıldı; teoremi kaldırıldı ve duyarlılık ölçümünden çıkarıldı. Taramadan gelen bulguların hiçbiri değişmedi. |
 | PR #9 (13 Aralık) | Aralık başlığıyla mülga 31 kayıt `maddeYok` yerine `maddeMulga` sonucunu aldı; ek okumada kaldırma ifadesi içermeyen 17 kayıt kabulden düştü; bulgu sayısı değişmedi. |
 | 36 yeni aday (13 Aralık) | Ayrıştırma düzeltmesinin bulduğu 36 aday okundu; 18'i kodla kabul edildi ve ana kümeye eklendi (259 → 277). |
+| 7397 metni (28 Aralık) | TBMM'deki PDF'i baştan sona görüntü olan 7397 sayılı Kanun, Türkçe verisi olmayan OCR ile okunmuştu; 'atıf' sözcüğü o metinde aranamıyordu. Metin Türkçe OCR ile yenilendi, ikinci bir OCR motoruyla karşılaştırıldı, kaldırma ve geçiş hükümleri sayfa görüntüsünden Claude tarafından okundu: yollama yine bulunmadı, ML-A219 ve bulgu sayısı değişmedi. Külliyat özeti yenilendi; manifestte eksik kalan 6455 sayılı Kanun metni de eklendi. |
 
 Sayılar commit'ten commit'e değişir. Bir yazıda kullanılan her sayı, alındığı commit'in karmasıyla birlikte verilmelidir.
 
@@ -94,7 +95,7 @@ Sayılar commit'ten commit'e değişir. Bir yazıda kullanılan her sayı, alın
 | B. Külliyatla | Aday listesi, kabul adımı, alıntı denetimleri, madde sonuçları | A + külliyat anlık görüntüsü (depoda yok) |
 | C. Yeniden üretilemez | Ajan kararları (dil modeli belirlenimci değildir; kararlar dosyada dondurulmuştur) ve mevzuat.gov.tr'nin 10-11 Aralık 2026'daki hâli | — |
 
-- **Külliyat depoda değildir.** Kamuya açık resmî metinlerden oluşur (1.137 dosya); depoda yalnız sha256 manifesti vardır (özet `55f7adeb4dff2a5a`). Anlık görüntü henüz kalıcı bir arşive konmamıştır. Metinler yeniden indirilirse mevzuat değiştiği için aynı sayılar çıkmaz; `python3 scripts/korpus_manifest.py --dogrula` farkı gösterir.
+- **Külliyat depoda değildir.** Kamuya açık resmî metinlerden oluşur (1.138 dosya); depoda yalnız sha256 manifesti vardır (özet `7c31548637f1f316`). Anlık görüntü henüz kalıcı bir arşive konmamıştır. Metinler yeniden indirilirse mevzuat değiştiği için aynı sayılar çıkmaz; `python3 scripts/korpus_manifest.py --dogrula` farkı gösterir.
 - **Ajan adımı yinelenirse** kararlar değişebilir. Yinelemek isteyen için talimat ve aday listeleri depodadır; ajanın okuduğu kanun metinleri ise külliyattadır, yani yineleme külliyat anlık görüntüsünü de gerektirir. Sonuçların bu depodakilerle karşılaştırılması bir uyum ölçümü verir. Böyle bir ölçüm yapılmamıştır.
 - **Sürüm.** Henüz sürüm etiketi ve kalıcı tanımlayıcı (DOI) yoktur.
 
@@ -104,7 +105,7 @@ Sayılar commit'ten commit'e değişir. Bir yazıda kullanılan her sayı, alın
 - 277 bulguyu "dil modeliyle sınıflandırılmış, alıntıları kodla doğrulanmış" diye niteleyin; "insan eliyle doğrulanmış" demeyin. Bu nitelik hat öncesi 28 bulgu için de geçerli değildir.
 - Tek bir bulguya dayanacaksanız atıf cümlesini, mülgalık notunu ve varsa iptal dipnotunu Resmî Gazete ya da mevzuat.gov.tr'den kendiniz okuyun.
 - "Lean ile kanıtlandı" ifadesini bölüm 3'teki sınırla birlikte kullanın.
-- Commit karmasını ve külliyat özetini (`55f7adeb4dff2a5a`) yazın.
+- Commit karmasını ve külliyat özetini (`7c31548637f1f316`) yazın.
 
 Bu çalışma bir deneydir, hukuki görüş değildir.
 

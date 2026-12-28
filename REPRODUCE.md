@@ -35,7 +35,7 @@ Külliyat depoda olmadığından ona dayanan testler bu adımda atlanır; pytest
 
 ## 2. Külliyatı edinmek
 
-Kanun metinleri depoya konmaz (5846 sayılı Kanunun 31 inci maddesine göre serbesttirler, ama boyutları büyüktür). Bunun yerine her dosyanın sha256 değeri `results/korpus_manifest.json` içinde sabitlenmiştir. Bu proje 10-11 Aralık 2026 anlık görüntüsünü kullanır (özet `55f7adeb…`).
+Kanun metinleri depoya konmaz (5846 sayılı Kanunun 31 inci maddesine göre serbesttirler, ama boyutları büyüktür). Bunun yerine her dosyanın sha256 değeri `results/korpus_manifest.json` içinde sabitlenmiştir. Bu proje 10-11 Aralık 2026 anlık görüntüsünü kullanır (özet `7c315486…`).
 
 ```bash
 python3 scripts/tarama_tum.py liste
@@ -54,6 +54,8 @@ python3 scripts/korpus_manifest.py --dogrula
 ```
 
 **Uyarı:** `tarama_tum.py`'yi argümansız çalıştırmayın. Argümansız çağrı donmuş v1 aday listesini (`results/adaylar_tum.json`) yeniden yazar.
+
+TBMM PDF'lerinden metin katmanı olmayan (7397 sayılı Kanun) OCR ile okunur. OCR çıktısı motora ve sürümüne göre değişir (macOS Vision'da işletim sistemi sürümüne göre); bu yüzden `tbmm/7397.txt` başka bir bilgisayarda manifestle uyuşmayabilir. Kullanılan motor ve sürüm `results/tbmm_kanunlar.json` içindedir.
 
 mevzuat.gov.tr metinleri güncellendikçe yeni indirme manifestle uyuşmayabilir. Uyuşmazlık `--dogrula` çıktısında dosya dosya görünür. Bire bir aynı külliyat ancak arşivlenmiş bir kopyadan elde edilebilir. Arşivleme (DOI) henüz yapılmadı; bkz. [ROADMAP.md](ROADMAP.md).
 
