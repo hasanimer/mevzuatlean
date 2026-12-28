@@ -572,12 +572,25 @@ def _kesinlik_kayit(r):
     return 'kural' if r['kume'] == 'tarama_belirsiz' else 'model_okumasi'
 
 
+def etiketi_mulga(r):
+    """Taramanın "hedef madde yok" dediği, ama mülgalık alıntısı doğrudan hedef kanunun bu maddesiyle ilgili olan kayıt mı?
+
+    Tarama 'ek 24', 'geçici 19' gibi hedefleri düz numara (24, 19) diye çözdüğü için maddeyi bulamaz; madde vardır ve mülgadır.
+    Alıntı başka bir kanunla ilgiliyse hedef kanun yanlış çözülmüştür (ör. 6326, 3392); o kayıtların türü burada düzeltilmez."""
+    return (r.get('tur') == 'hedef madde yok' and not r.get('sonuc') and bool(r.get('alinti_mulga'))
+            and str(r.get('alinti_mulga_kanun')) == str(r.get('hedef_kanun')))
+
+
 def k_mulga_madde(r, b):
     if r['kume'] == 'hat_oncesi':
         t = _hat_tur(r)
         if 'hedef madde mülga' in t:
             return S('aday', 'model_okumasi', f"Hat öncesi tür: '{r['tur']}' (dil modeli okuması).")
         return S('yok', 'model_okumasi', f"Hat öncesi tür: '{r['tur']}'.")
+    if etiketi_mulga(r):
+        return S('var' if r['kume'] == 'tarama_kabul' else 'aday', 'model_okumasi',
+                 "Tarama türü 'hedef madde yok', ama madde hedef kanunda var ve kaldırılmış: mülgalık alıntısı kodla külliyatta "
+                 'bulundu (tarama ek ya da geçici maddeyi düz numara diye aradığı için eski modelde teoremi yok).')
     if r.get('sonuc') == 'maddeMulga' or r.get('tur') == 'hedef mülga':
         if r['kume'] == 'tarama_kabul':
             ek = '' if r.get('sonuc') else ' (teoremsiz kayıt: ' + (r.get('teorem_yok_nedeni') or '') + ')'
@@ -733,6 +746,9 @@ def k_olmayan_madde(r, b):
         return S('yok', 'model_okumasi', f"Hat öncesi tür: '{r['tur']}'.")
     # Sonuç varsa tarama türüne üstündür: "hedef madde yok" diye aday olup aralık başlığıyla mülga bulunan madde (506 m. 140)
     # olmayan madde değildir.
+    # Ek, geçici ya da mükerrer maddeyi tarama düz numara diye aramış ve mülgalık notu bulunmuşsa da değildir (506 ek m. 24).
+    if etiketi_mulga(r):
+        return S('yok', 'model_okumasi', 'Hedef madde var ve mülga (tarama ek/geçici maddeyi düz numara diye aramış).')
     if r.get('sonuc') == 'maddeYok' or (not r.get('sonuc') and r.get('tur') == 'hedef madde yok'):
         bosluk = madde_boslugu(b, r['hedef_kanun'], r.get('hedef_madde'))
         if bosluk:
@@ -1039,7 +1055,9 @@ def k_yollama_zinciri(r, b):
 
 
 YONTEMLER = {
-    'mulga_madde': "Tarama: tür 'hedef mülga' ya da Lean sonucu maddeMulga (kabulde 'var', belirsizde 'aday'). "
+    'mulga_madde': "Tarama: tür 'hedef mülga' ya da Lean sonucu maddeMulga (kabulde 'var', belirsizde 'aday'). Tür 'hedef madde "
+                   "yok' olsa da mülgalık alıntısı hedef kanunun kendi maddesiyle ilgiliyse (tarama ek/geçici maddeyi düz numara "
+                   "diye aramış) yine bu kategoridir. "
                    "Hat öncesi: tür metninde 'Hedef madde mülga' (model okuması, 'aday').",
     'mulga_kanun': "Tarama: tür 'mülga kanuna atıf' ya da Lean sonucu kanunMulga. Hat öncesi: tür metni.",
     'mulga_fikra': 'Atıf cümlesinden hedef maddeye bağlı fıkra numarası kuralla çıkarılır; hedef madde külliyatta '
@@ -1047,7 +1065,7 @@ YONTEMLER = {
                    'ya da yoksa kategori dışıdır. Numarasız fıkralı eski metinlerde tespit edilemez.',
     'mulga_bent': 'Fıkra kuralıyla aynı; bent harfi "(x) bendi" kalıbından çıkarılır, "x)" ile başlayan bent '
                   '"(Mülga" notuyla başlıyor mu bakılır.',
-    'olmayan_madde': "Tarama: tür 'hedef madde yok' ya da Lean sonucu maddeYok. Hedef numara külliyattaki düz madde "
+    'olmayan_madde': "Tarama: tür 'hedef madde yok' ya da Lean sonucu maddeYok; mülga bulunan maddeler hariç. Hedef numara külliyattaki düz madde "
                      "numaralarında en az 3 numaralık bir boşluğun içindeyse (kısmi metin işareti) 'aday'a indirilir.",
     'olmayan_fikra_bent': 'Hedef madde yürürlükte ve fıkraları numaralıysa atıf yapılan fıkra numarası en büyük '
                           'numarayı aşıyor mu; bent harfi bent listesinde var mı.',

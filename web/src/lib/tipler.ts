@@ -239,6 +239,8 @@ export interface KayitAyrinti {
   sonuc_ad: string | null
   hukuk_hedef_durumu?: string | null
   hukuk_hedef_durumu_ad?: string | null
+  /** Taramanın "madde yok" dediği ama mülga bulunan hedef: notu maddenin metninde mi, yalnız kaldıran hükümde mi? */
+  mulga_notu_yeri?: 'metin' | 'kaldiran' | null
   teorem_yok_nedeni: string | null
   yollama_var: boolean | null
   yollama: { hukum: string | null; alinti: string | null } | null

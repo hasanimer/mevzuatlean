@@ -4,6 +4,7 @@
     uv run --no-project --with pytest python -m pytest web/testler_py -q
 Betik geçici bir dizine üretim yapar; web/public/veri'ye dokunmaz. corpus/ yoksa külliyata bağlı denetimler atlanır.
 """
+import csv
 import json
 import os
 import re
@@ -550,3 +551,26 @@ def test_mulga_listesi_ayni_numara_ve_eksik_harf():
     # 3146 m. 34: kaynakta 'Madde' sözcüğünün ilk harfi düşmüş
     ayrilan = betik['madde_ayikla']('Madde 33 – (Mülga: 2/7/2018-KHK-703/4 md.)\n\nBakanlığın yetkisi\n\nadde 34 – (Mülga: 2/7/2018-KHK-703/4 md.)\n\nMadde 35 – Metin.\n')
     assert [(x['m'], x['b']) for x in ayrilan] == [('33', None), ('34', 'Bakanlığın yetkisi'), ('35', None)]
+
+
+def test_madde_yok_denen_mulga_hedefler(cikti):
+    kayit = {k: json.load(open(os.path.join(cikti, 'kayit', k + '.json'), encoding='utf-8')) for k in
+             ('ML-A151', 'ML-A183', 'ML-A1029', 'ML-A1089', 'ML-A1090', 'ML-A1096', 'ML-A219', 'ML-A226')}
+    for k in ('ML-A151', 'ML-A183', 'ML-A1029', 'ML-A1089', 'ML-A1090', 'ML-A1096'):
+        assert kayit[k]['tur'] == 'hedef madde yok' and kayit[k]['tur_ad'] == 'Mülga maddeye atıf', k
+    # 5434 ek m. 73'ün notu metinde değil, kaldıran hükümdedir (düz m. 73 ise mülgadır; karıştırılmamalı).
+    assert {k for k, x in kayit.items() if x['mulga_notu_yeri'] == 'metin'} == {'ML-A151', 'ML-A183', 'ML-A1029', 'ML-A1089', 'ML-A1096'}
+    assert kayit['ML-A1090']['mulga_notu_yeri'] == 'kaldiran'
+    # Kayıttaki değer hedef maddenin kendi metniyle uyuşur (külliyat varsa).
+    for k, x in kayit.items():
+        kanun = json.load(open(os.path.join(cikti, 'kanun', x['hedef']['id'] + '.json'), encoding='utf-8'))
+        if x['mulga_notu_yeri'] and kanun['mulga_maddeler']:
+            assert (x['mulga_notu_yeri'] == 'metin') == set(x['hedef']['maddeler']).issubset(kanun['mulga_maddeler']), k
+    for k in ('ML-A219', 'ML-A226'):  # hedef kanunu yanlış çözülmüş kayıt; gerçekten olmayan madde
+        assert kayit[k]['tur_ad'] == 'Var olmayan maddeye atıf' and kayit[k]['mulga_notu_yeri'] is None, k
+    with open(os.path.join(cikti, 'indir', 'mevzuatlean-kayitlar.csv'), encoding='utf-8-sig', newline='') as f:
+        satir = {r['kimlik']: r for r in csv.DictReader(f)}
+    with sqlite3.connect(os.path.join(cikti, 'indir', 'mevzuatlean.sqlite')) as db:
+        sql = dict(db.execute('SELECT kimlik, tur_ad FROM kayit'))
+    for k, x in kayit.items():
+        assert satir[k]['tur_ad'] == sql[k] == x['tur_ad'] and satir[k]['tur'] == x['tur'], k

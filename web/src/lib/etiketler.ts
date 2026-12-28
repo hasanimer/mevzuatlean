@@ -184,6 +184,7 @@ export interface KisacaGirdi {
   tur: string
   sonuc: string | null
   hukuk_hedef_durumu?: string | null
+  mulga_notu_yeri?: 'metin' | 'kaldiran' | null
   mulga_eden: string | null
   kaldirma?: { kaldiran_duzenleme?: string | null; kaldirma_turu?: string | null; kaldirma_tarihi?: string | null } | null
   zaman_cizelgesi: { tarih: string; rol: string }[]
@@ -199,13 +200,14 @@ function ilkHarfKucuk(s: string): string {
 }
 
 /** Hedefin durumunu kayıttaki alanlardan sınıflandırır; tahmin yapmaz, eşleşme yoksa null. */
-export function hedefDurumu(k: Pick<KisacaGirdi, 'tur' | 'sonuc' | 'hukuk_hedef_durumu' | 'kaldirma'>): 'iptal' | 'kanun_mulga' | 'yok' | 'madde_mulga' | null {
+export function hedefDurumu(k: Pick<KisacaGirdi, 'tur' | 'sonuc' | 'hukuk_hedef_durumu' | 'mulga_notu_yeri' | 'kaldirma'>): 'iptal' | 'kanun_mulga' | 'yok' | 'madde_mulga' | null {
   const tur = k.tur.toLocaleLowerCase('tr')
   if (k.kaldirma?.kaldirma_turu === 'iptal' || k.hukuk_hedef_durumu === 'iptal' || tur.includes('iptal')) return 'iptal'
   // Lean sonucu tarama türüne üstündür ("hedef madde yok" adayı aralık başlığıyla mülga bulunabilir: 506 m. 140).
   if (k.sonuc === 'kanunMulga') return 'kanun_mulga'
   if (k.sonuc === 'maddeYok') return 'yok'
-  if (k.sonuc === 'maddeMulga') return 'madde_mulga'
+  // Taramanın düz numara diye arayıp bulamadığı ek/geçici madde: hedef var ve mülga (506 ek m. 24).
+  if (k.sonuc === 'maddeMulga' || k.mulga_notu_yeri) return 'madde_mulga'
   if (tur.includes('mülga kanun')) return 'kanun_mulga'
   if (k.hukuk_hedef_durumu === 'yok' || tur.includes('madde yok')) return 'yok'
   if (k.hukuk_hedef_durumu === 'mulga' || tur.includes('mülga')) return 'madde_mulga'
@@ -236,8 +238,9 @@ export function bulguKisaca(k: KisacaGirdi): { cumleler: string[]; yollamali: bo
   const durum = hedefDurumu(k)
   // Eski model ek/geçici/harfli maddeyi tanımadığı için "bulunamadı" der; genişletilmiş model aynı maddeyi mülga
   // buluyorsa iki sonuç birlikte yazılır (hangisinin doğru olduğu burada seçilmez).
-  let ikinci =
-    (k.sonuc === 'maddeYok' || (!k.sonuc && k.tur.toLocaleLowerCase('tr').includes('madde yok'))) && k.hukuk_hedef_durumu === 'mulga'
+  let ikinci = k.mulga_notu_yeri === 'kaldiran'
+    ? 'Kaldıran hükme göre atıf yapılan madde yürürlükten kaldırılmıştır (mülga); hedef kanunun birleştirilmiş metnine bu maddenin mülga notu işlenmemiştir.'
+    : !k.mulga_notu_yeri && (k.sonuc === 'maddeYok' || (!k.sonuc && k.tur.toLocaleLowerCase('tr').includes('madde yok'))) && k.hukuk_hedef_durumu === 'mulga'
       ? 'Taramada atıf yapılan madde, hedef kanunun ayrıştırılmış metninde bulunamadı; ek, geçici, mükerrer ve harfli maddeleri de tanıyan genişletilmiş modele göre ise madde yürürlükten kaldırılmıştır (mülga).'
       : durum
         ? DURUM_CUMLESI[durum]

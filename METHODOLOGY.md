@@ -42,11 +42,11 @@ Kategoriler birbirini dışlamaz; her kayıt 17 kategorinin her biri için ayrı
 
 | Kod | Kategori | Yöntem |
 |---|---|---|
-| `mulga_madde` | Mülga maddeye atıf | Tarama türü `hedef mülga` ya da Lean sonucu `maddeMulga`. Kabulde `var`, belirsizde `aday`; hat öncesinde tür metni (model okuması). |
+| `mulga_madde` | Mülga maddeye atıf | Tarama türü `hedef mülga` ya da Lean sonucu `maddeMulga`. Tür `hedef madde yok` olsa da mülgalık alıntısı hedef kanunun kendi maddesiyle ilgiliyse (tarama ek ya da geçici maddeyi düz numara diye aramış) yine bu kategoridir. Kabulde `var`, belirsizde `aday`; hat öncesinde tür metni (model okuması). |
 | `mulga_kanun` | Tamamen yürürlükten kaldırılmış kanuna atıf | Tarama türü `mülga kanuna atıf` ya da Lean sonucu `kanunMulga`. |
 | `mulga_fikra` | Mülga fıkraya atıf (madde yürürlükte) | Atıf cümlesinden hedef maddeye bağlı fıkra numarası çıkarılır ("4 üncü maddesinin birinci fıkrası", "son fıkrası", "(3) numaralı fıkrası"). Hedef madde külliyatta yürürlükteyse numaralı fıkra "(Mülga" notuyla başlıyor mu bakılır. Madde ya da kanun bütünüyle mülga ise kategori dışıdır. Fıkraları numarasız (eski) metinlerde tespit edilemez; tek bir "(1)" işareti numaralı yapı sayılmaz. |
 | `mulga_bent` | Mülga bende atıf | Aynı kural; bent harfi "(p) bendi" kalıbından çıkarılır, "p)" ile başlayan bent aranır. |
-| `olmayan_madde` | Mevcut olmayan maddeye atıf | Tarama türü `hedef madde yok` ya da Lean sonucu `maddeYok`. Hedef numara, külliyattaki düz madde numaralarında en az 3 numaralık bir boşluğun içindeyse `aday`a indirilir (kısmi metin işareti; bkz. LIMITATIONS.md). |
+| `olmayan_madde` | Mevcut olmayan maddeye atıf | Tarama türü `hedef madde yok` ya da Lean sonucu `maddeYok`; mülga bulunan maddeler hariç. Hedef numara, külliyattaki düz madde numaralarında en az 3 numaralık bir boşluğun içindeyse `aday`a indirilir (kısmi metin işareti; bkz. LIMITATIONS.md). |
 | `olmayan_fikra_bent` | Mevcut olmayan fıkra ya da bende atıf | Hedef madde yürürlükte ve fıkraları numaralıysa atıf yapılan numara en büyük numarayı aşıyor mu; bent harfi listede var mı. |
 | `aym_iptal_hukum` | AYM tarafından iptal edilen hükme atıf | Hedefin kaldırılış notu "(İptal: Anayasa Mahkemesinin ...)", `mulga_eden` bir AYM kararı ya da yollama taramasında durum `aym_iptali`. |
 | `kaldirma_sonradan_iptal` | Kaldırma işlemi sonradan iptal edilen hükme atıf | `results/aym_iptal_okuma.json` (dipnot sinyalli 47 kaydın dil modeli okuması) ve `aym_iptal_denetimi.json`. Okumalardan biri `iptal_kapsaminda` ya da `belirsiz` ise `aday`; ikisi de `kapsam_disi` ise `yok` (model okuması); sinyal yoksa `isaret_bulunmadi`. Belirsiz kayıtlar bu denetimde taranmadığı için `tespit_edilemedi` (regresyon dizisinde işaretlenenler hariç). |

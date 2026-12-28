@@ -388,3 +388,25 @@ def test_gercek_veri_butunlugu(tmp_path):
     kabul = [x for x in k if x['kume'] == 'tarama_kabul']
     assert sum(x['kategoriler']['mulga_kanun']['durum'] == 'var' for x in kabul) >= 113
     assert sum(x['kategoriler']['yollamali_eski_kanun']['durum'] == 'var' for x in kabul) == 165
+
+
+def test_madde_yok_denen_mulga_ek_madde():
+    """506 ek m. 24 gibi: tarama 'ek 24'ü düz 24 diye arayıp bulamamış, ama hedef kanundaki mülga notu bulunmuş."""
+    b = baglam()
+    ek = dict(hedef_kanun='9003', hedef_madde='5', sonuc=None, tur='hedef madde yok', teorem_yok_nedeni='ek madde',
+              alinti_mulga='Ek Madde 5 – (Mülga: 1/1/2001-1/1 md.)')
+    r = kayit(**ek, alinti_mulga_kanun='9003')
+    assert D.k_mulga_madde(r, b)['durum'] == 'var' and D.k_olmayan_madde(r, b)['durum'] == 'yok'
+    # Alıntı başka kanunla ilgiliyse hedef kanun yanlış çözülmüştür: tür değişmez.
+    r = kayit(**ek, alinti_mulga_kanun='9001')
+    assert D.k_mulga_madde(r, b)['durum'] == 'yok' and D.k_olmayan_madde(r, b)['durum'] in ('var', 'aday')
+    # Lean sonucu maddeYok ise madde gerçekten yoktur.
+    r = kayit(**{**ek, 'sonuc': 'maddeYok'}, alinti_mulga_kanun='9003')
+    assert not D.etiketi_mulga(r) and D.k_olmayan_madde(r, b)['durum'] in ('var', 'aday')
+
+
+def test_madde_yok_denen_mulga_kayitlar_belli():
+    import json
+    import os
+    kabul = json.load(open(os.path.join(D.ROOT, 'results', 'dogrulanan.json'), encoding='utf-8'))['kabul']
+    assert sorted(r['id'] for r in kabul if D.etiketi_mulga(r)) == [151, 183, 1029, 1089, 1090, 1096]

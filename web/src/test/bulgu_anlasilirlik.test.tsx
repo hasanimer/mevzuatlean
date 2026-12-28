@@ -199,12 +199,22 @@ describe('Kısaca: hat öncesi kayıtta yollama notu', () => {
     expect(yollamali).toBe(false)
   })
   it('eski model "yok", genişletilmiş model "mülga" diyorsa ikisini birlikte yazar', () => {
-    // Gerekçe: ML-A1029 gibi 31 kayıtta Kısaca yalnız "bulunamadı" diyordu; genişletilmiş model maddeyi mülga buluyor.
+    // Türü henüz düzeltilmemiş kayıtlar için: genişletilmiş model maddeyi mülga buluyorsa Kısaca yalnız "bulunamadı" demez.
     const { cumleler } = bulguKisaca({ ...temel, sonuc: 'maddeYok', hukuk_hedef_durumu: 'mulga', yollama: null } as never)
     expect(cumleler.join(' ')).toContain('genişletilmiş modele göre ise madde yürürlükten kaldırılmıştır (mülga)')
     // Eski model önerme üretmemişse (sonuc boş) tarama türü "hedef madde yok" esas alınır.
     const ikinci = bulguKisaca({ ...temel, tur: 'hedef madde yok', sonuc: null, hukuk_hedef_durumu: 'mulga', yollama: null } as never)
     expect(ikinci.cumleler.join(' ')).toContain('genişletilmiş modele göre ise madde yürürlükten kaldırılmıştır (mülga)')
+  })
+  it('taramanın bulamadığı mülga ek maddede "bulunamadı" demez; notun nerede olduğunu söyler', () => {
+    const girdi = { ...temel, tur: 'hedef madde yok', sonuc: null, yollama: null }
+    const metinde = bulguKisaca({ ...girdi, hukuk_hedef_durumu: 'mulga', mulga_notu_yeri: 'metin' } as never).cumleler.join(' ')
+    expect(metinde).toContain('Kanun metnindeki nota göre atıf yapılan madde yürürlükten kaldırılmıştır (mülga).')
+    expect(metinde).not.toContain('bulunamadı')
+    // 5434 ek m. 73: kaldıran hüküm maddeyi sayıyor, birleştirilmiş metinde not yok (ML-A1090).
+    const kaldiranda = bulguKisaca({ ...girdi, hukuk_hedef_durumu: null, mulga_notu_yeri: 'kaldiran' } as never).cumleler.join(' ')
+    expect(kaldiranda).toContain('birleştirilmiş metnine bu maddenin mülga notu işlenmemiştir')
+    expect(kaldiranda).not.toContain('bulunamadı')
   })
   it('not da yoksa "belirlenemedi" der', () => {
     const { cumleler } = bulguKisaca({ ...temel, yollama: null } as never)

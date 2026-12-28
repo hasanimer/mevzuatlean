@@ -32,6 +32,9 @@ import subprocess
 import sys
 from collections import Counter, defaultdict
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from denetim_motoru import etiketi_mulga  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, 'results')
 CORPUS = os.path.join(ROOT, 'corpus')
@@ -1214,7 +1217,12 @@ def main():
             'hedef': {**hedef, 'maddeler': [madde_anahtari(h) for h in hedef_maddeler],
                       'madde_gosterim': ', '.join(madde_gosterim(h) for h in hedef_maddeler) or None},
             # Sonuç tarama türüne üstündür: "hedef madde yok" adayı aralık başlığıyla mülga bulunduysa mülga maddedir.
-            'tur': x['tur'], 'tur_ad': TUR_ADLARI['hedef mülga'] if x.get('sonuc') == 'maddeMulga' else TUR_ADLARI.get(x['tur'], x['tur']),
+            # Ek/geçici maddeyi düz numara diye arayıp bulamadığı, ama mülgalık notu bulunan maddelerde de öyledir (506 ek m. 24).
+            'tur': x['tur'], 'tur_ad': (TUR_ADLARI['hedef mülga'] if x.get('sonuc') == 'maddeMulga' or etiketi_mulga(x)
+                                        else TUR_ADLARI.get(x['tur'], x['tur'])),
+# 'metin': alıntı maddenin kendi başlığıyla başlıyor; 'kaldiran': not maddenin metninde yok, kaldıran hükümde (5434 ek m. 73).
+            'mulga_notu_yeri': (None if not etiketi_mulga(x) else
+                                'metin' if re.match(r'(?:Ek|Geçici|Mükerrer)\s+Madde\s+\d', x['alinti_mulga'], re.I) else 'kaldiran'),
             'sonuc': x.get('sonuc'), 'sonuc_ad': SONUC_ADLARI.get(x.get('sonuc'), x.get('sonuc')),
             'teorem_yok_nedeni': x.get('teorem_yok_nedeni'),
             'yollama_var': x['karar'] == 'gercek_yollamali',
@@ -1815,7 +1823,7 @@ def main():
                                                     'lisans': 'CC BY 4.0', 'kayitlar': tam})
     csv_alanlar = ['kimlik', 'kume', 'kaynak_no', 'kaynak_ad', 'kaynak_madde', 'hedef_no', 'hedef_ad', 'hedef_madde',
                    'tur', 'lean_sonucu', 'yollama_var', 'yollama_hukmu', 'mulga_eden', 'yz_karari', 'oncelik',
-                   'teoremler', 'insan_dogrulama', 'alan', 'alinti_atif']
+                   'teoremler', 'insan_dogrulama', 'alan', 'alinti_atif', 'tur_ad']
     with open(os.path.join(indir, 'mevzuatlean-kayitlar.csv'), 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f)
         w.writerow(csv_alanlar)
@@ -1825,7 +1833,7 @@ def main():
                         k['hedef'].get('madde_gosterim'), k['tur'], k['sonuc'], {True: 'evet', False: 'hayır'}.get(k['yollama_var'], 'bilinmiyor'),
                         (k['yollama'] or {}).get('hukum'), k['mulga_eden'], (k['yz_okumasi'] or {}).get('karar'),
                         k['oncelik'], ' '.join(t['ad'] for t in k['teoremler']), k['insan_dogrulama']['durum'],
-                        ALAN_ADLARI.get(k['alan']), k['alinti_atif']])
+                        ALAN_ADLARI.get(k['alan']), k['alinti_atif'], k['tur_ad']])
     with open(os.path.join(indir, 'kanun-agi-kenarlar.csv'), 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f)
         w.writerow(['kaynak', 'hedef', 'atif_sayisi', 'sorunlu_kayit_sayisi'])
@@ -1841,7 +1849,7 @@ def main():
         CREATE TABLE kayit (kimlik TEXT PRIMARY KEY, kume TEXT, kaynak_id TEXT, kaynak_madde TEXT, hedef_id TEXT,
             hedef_madde TEXT, tur TEXT, lean_sonucu TEXT, yollama_var INTEGER, yollama_hukmu TEXT, yollama_alinti TEXT,
             mulga_eden TEXT, alinti_atif TEXT, alinti_mulga TEXT, yz_karari TEXT, yz_gerekcesi TEXT, oncelik TEXT,
-            insan_dogrulama TEXT, ozet TEXT);
+            insan_dogrulama TEXT, ozet TEXT, tur_ad TEXT);
         CREATE TABLE teorem (kimlik TEXT, ad TEXT, tur TEXT, dosya TEXT, satir INTEGER, onerme TEXT, url TEXT);
         CREATE TABLE kenar (kaynak_id TEXT, hedef_id TEXT, atif_sayisi INTEGER, sorunlu_kayit_sayisi INTEGER);
         CREATE TABLE atif (kaynak_id TEXT, kaynak_madde TEXT, hedef_id TEXT, maddeler TEXT, bicim TEXT);
@@ -1851,12 +1859,12 @@ def main():
         (d['id'], d['no'], d['tertip'], d['ad'], d['durum'], ALAN_ADLARI.get(d['alan']), d['kunye'].get('kabul_tarihi'),
          d['kunye'].get('rg_tarihi'), d['kunye'].get('rg_sayi'), d['madde_sayisi'], d['mulga_madde_sayisi'],
          d['giden'], d['gelen'], d['ic_atif'], d['url']) for d in kanunlar.values()])
-    db.executemany('INSERT INTO kayit VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)', [
+    db.executemany('INSERT INTO kayit VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)', [
         (k['kimlik'], k['kume'], k['kaynak'].get('id'), k['kaynak'].get('madde_gosterim'), k['hedef'].get('id'),
          k['hedef'].get('madde_gosterim'), k['tur'], k['sonuc'], None if k['yollama_var'] is None else int(k['yollama_var']),
          (k['yollama'] or {}).get('hukum'), (k['yollama'] or {}).get('alinti'), k['mulga_eden'], k['alinti_atif'],
          k['alinti_mulga'], (k['yz_okumasi'] or {}).get('karar'), (k['yz_okumasi'] or {}).get('gerekce'),
-         k['oncelik'], k['insan_dogrulama']['durum'], k['ozet']) for k in tam])
+         k['oncelik'], k['insan_dogrulama']['durum'], k['ozet'], k['tur_ad']) for k in tam])
     db.executemany('INSERT INTO teorem VALUES (?,?,?,?,?,?,?)', [
         (k['kimlik'], t['ad'], t.get('tur'), t.get('dosya'), t.get('satir'), t.get('onerme'), t.get('url'))
         for k in tam for t in k['teoremler']])
@@ -2073,7 +2081,11 @@ def veri_sozlugu():
         'kume': 'tarama ya da hat_oncesi.',
         'kaynak': 'Atfı yapan kanun ve madde. madde anahtarı: "210", "14/A", "EK 3", "GEÇİCİ 2".',
         'hedef': 'Atıf yapılan kanun ve madde(ler). Kanun düzeyindeki atıflarda madde listesi boş olabilir.',
-        'tur': 'Tarama aday türü: hedef mülga, mülga kanuna atıf, hedef madde yok.',
+        'tur': 'Tarama aday türü: hedef mülga, mülga kanuna atıf, hedef madde yok. Ham değerdir.',
+        'tur_ad': 'Sorun türünün adı. Taramadan sonra mülga olduğu anlaşılan maddelerde düzeltilmiştir; tur ile çelişirse bu esastır.',
+        'mulga_notu_yeri': 'Taramanın "hedef madde yok" dediği ama mülga bulunan ek/geçici maddelerde: metin (mülga notu maddenin '
+                           'kendi metninde) ya da kaldiran (maddenin metninde not yok; kaldıran hüküm maddeyi sayıyor). '
+                           'Öbür kayıtlarda null. Yalnız JSON dosyasındadır.',
         'sonuc': 'Lean önermesinin sonucu: kanunMulga, maddeMulga, maddeYok; null ise teorem yok (teorem_yok_nedeni).',
         'hedef_hukum': 'Atıf yapılan hükmün metni. dipnotlar: basılı metinde sayfa altında duran, işareti '
                        'bu maddede geçen notlar. dipnotlar_belirsiz: aynı sayfadaki başka bir maddeyle ilgili '

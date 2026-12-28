@@ -436,7 +436,7 @@ export default function BulguSayfasi() {
                   madde={hedefMaddeGosterim}
                   hukum={k.hedef_hukum}
                   bos={
-                    k.tur === 'hedef madde yok'
+                    k.tur === 'hedef madde yok' && !k.mulga_notu_yeri
                       ? 'Hedef madde ayrıştırılmış metinde yok (sorunun kendisi bu olabilir).'
                       : 'Hedef hükmün metni külliyatta bulunamadı (mülga kanunun metni indirilmemiş ya da kanun düzeyinde atıf).'
                   }
