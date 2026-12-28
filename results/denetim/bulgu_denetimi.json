@@ -2,7 +2,7 @@
  "aciklama": "Bulgu denetimi: her kayıt için 17 kategori, 8 soru ve gerekçeli inceleme önceliği. Kategoriler kural tabanlıdır; \"aday\" sonuçlar insan doğrulaması gerektirir. Öncelik hukuki kesinlik değildir. Dil modeli okuması insan doğrulaması sayılmaz; insan doğrulama durumu inceleme/kayitlar.jsonl dosyasından gelir. Yöntem: METHODOLOGY.md; sınırlılıklar: LIMITATIONS.md.",
  "uretim": {
   "betik": "scripts/denetim_motoru.py",
-  "commit": "734272049ae3a929611dec655f5ae649be53ce7e",
+  "commit": "21c9edc9e8892755d4eaba8780b7337d820ffcc1",
   "kulliyat_var": true,
   "girdi_sha256": {
    "results/dogrulanan.json": "cb35de4d49cf51cb960a7a57a70b6762319b5d994fcdfe56b597957a438d7d5a",
@@ -34,7 +34,7 @@
  "kategori_tanimlari": {
   "mulga_madde": {
    "ad": "Mülga maddeye atıf",
-   "yontem": "Tarama: tür 'hedef mülga' ya da Lean sonucu maddeMulga (kabulde 'var', belirsizde 'aday'). Hat öncesi: tür metninde 'Hedef madde mülga' (model okuması, 'aday')."
+   "yontem": "Tarama: tür 'hedef mülga' ya da Lean sonucu maddeMulga (kabulde 'var', belirsizde 'aday'). Tür 'hedef madde yok' olsa da mülgalık alıntısı hedef kanunun kendi maddesiyle ilgiliyse (tarama ek/geçici maddeyi düz numara diye aramış) yine bu kategoridir. Hat öncesi: tür metninde 'Hedef madde mülga' (model okuması, 'aday')."
   },
   "mulga_kanun": {
    "ad": "Tamamen yürürlükten kaldırılmış kanuna atıf",
@@ -50,7 +50,7 @@
   },
   "olmayan_madde": {
    "ad": "Mevcut olmayan maddeye atıf",
-   "yontem": "Tarama: tür 'hedef madde yok' ya da Lean sonucu maddeYok. Hedef numara külliyattaki düz madde numaralarında en az 3 numaralık bir boşluğun içindeyse (kısmi metin işareti) 'aday'a indirilir."
+   "yontem": "Tarama: tür 'hedef madde yok' ya da Lean sonucu maddeYok; mülga bulunan maddeler hariç. Hedef numara külliyattaki düz madde numaralarında en az 3 numaralık bir boşluğun içindeyse (kısmi metin işareti) 'aday'a indirilir."
   },
   "olmayan_fikra_bent": {
    "ad": "Mevcut olmayan fıkra ya da bende atıf",
@@ -175,12 +175,12 @@
   "kategori": {
    "mulga_madde": {
     "ad": "Mülga maddeye atıf",
-    "var": 134,
+    "var": 140,
     "aday": 24,
-    "yok": 169,
+    "yok": 163,
     "isaret_bulunmadi": 0,
     "tespit_edilemedi": 0,
-    "tespit_edilen": 158
+    "tespit_edilen": 164
    },
    "mulga_kanun": {
     "ad": "Tamamen yürürlükten kaldırılmış kanuna atıf",
@@ -212,11 +212,11 @@
    "olmayan_madde": {
     "ad": "Mevcut olmayan maddeye atıf",
     "var": 22,
-    "aday": 13,
-    "yok": 292,
+    "aday": 7,
+    "yok": 298,
     "isaret_bulunmadi": 0,
     "tespit_edilemedi": 0,
-    "tespit_edilen": 35
+    "tespit_edilen": 29
    },
    "olmayan_fikra_bent": {
     "ad": "Mevcut olmayan fıkra ya da bende atıf",
@@ -29217,9 +29217,9 @@
    },
    "kategoriler": {
     "mulga_madde": {
-     "durum": "yok",
-     "kesinlik": "veriden",
-     "dayanak": "Kayıt türü 'hedef madde yok', sonuç 'None'."
+     "durum": "var",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Tarama türü 'hedef madde yok', ama madde hedef kanunda var ve kaldırılmış: mülgalık alıntısı kodla külliyatta bulundu (tarama ek ya da geçici maddeyi düz numara diye aradığı için eski modelde teoremi yok)."
     },
     "mulga_kanun": {
      "durum": "yok",
@@ -29237,9 +29237,9 @@
      "dayanak": "506 m. 24: madde külliyatta ayrıştırılamadı."
     },
     "olmayan_madde": {
-     "durum": "aday",
-     "kesinlik": "kural",
-     "dayanak": "506.txt: düz madde numaraları 0 ile 97 arasında kesintili (96 numara yok); m. 24 bu boşlukta. Madde mülga olup metinden çıkarılmış olabilir; \"madde yok\" sonucu ayrıştırma/kısmi metin kaynaklı olabilir."
+     "durum": "yok",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Hedef madde var ve mülga (tarama ek/geçici maddeyi düz numara diye aramış)."
     },
     "olmayan_fikra_bent": {
      "durum": "tespit_edilemedi",
@@ -32055,9 +32055,9 @@
    },
    "kategoriler": {
     "mulga_madde": {
-     "durum": "yok",
-     "kesinlik": "veriden",
-     "dayanak": "Kayıt türü 'hedef madde yok', sonuç 'None'."
+     "durum": "var",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Tarama türü 'hedef madde yok', ama madde hedef kanunda var ve kaldırılmış: mülgalık alıntısı kodla külliyatta bulundu (tarama ek ya da geçici maddeyi düz numara diye aradığı için eski modelde teoremi yok)."
     },
     "mulga_kanun": {
      "durum": "yok",
@@ -32075,9 +32075,9 @@
      "dayanak": "5434 m. 68: madde külliyatta ayrıştırılamadı."
     },
     "olmayan_madde": {
-     "durum": "aday",
-     "kesinlik": "kural",
-     "dayanak": "5434.txt: düz madde numaraları 66 ile 72 arasında kesintili (5 numara yok); m. 68 bu boşlukta. Madde mülga olup metinden çıkarılmış olabilir; \"madde yok\" sonucu ayrıştırma/kısmi metin kaynaklı olabilir."
+     "durum": "yok",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Hedef madde var ve mülga (tarama ek/geçici maddeyi düz numara diye aramış)."
     },
     "olmayan_fikra_bent": {
      "durum": "tespit_edilemedi",
@@ -32245,9 +32245,9 @@
    },
    "kategoriler": {
     "mulga_madde": {
-     "durum": "yok",
-     "kesinlik": "veriden",
-     "dayanak": "Kayıt türü 'hedef madde yok', sonuç 'None'."
+     "durum": "var",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Tarama türü 'hedef madde yok', ama madde hedef kanunda var ve kaldırılmış: mülgalık alıntısı kodla külliyatta bulundu (tarama ek ya da geçici maddeyi düz numara diye aradığı için eski modelde teoremi yok)."
     },
     "mulga_kanun": {
      "durum": "yok",
@@ -32265,9 +32265,9 @@
      "dayanak": "5434 m. 73: madde külliyatta ayrıştırılamadı."
     },
     "olmayan_madde": {
-     "durum": "aday",
-     "kesinlik": "kural",
-     "dayanak": "5434.txt: düz madde numaraları 72 ile 81 arasında kesintili (8 numara yok); m. 73 bu boşlukta. Madde mülga olup metinden çıkarılmış olabilir; \"madde yok\" sonucu ayrıştırma/kısmi metin kaynaklı olabilir."
+     "durum": "yok",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Hedef madde var ve mülga (tarama ek/geçici maddeyi düz numara diye aramış)."
     },
     "olmayan_fikra_bent": {
      "durum": "tespit_edilemedi",
@@ -33004,9 +33004,9 @@
    },
    "kategoriler": {
     "mulga_madde": {
-     "durum": "yok",
-     "kesinlik": "veriden",
-     "dayanak": "Kayıt türü 'hedef madde yok', sonuç 'None'."
+     "durum": "var",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Tarama türü 'hedef madde yok', ama madde hedef kanunda var ve kaldırılmış: mülgalık alıntısı kodla külliyatta bulundu (tarama ek ya da geçici maddeyi düz numara diye aradığı için eski modelde teoremi yok)."
     },
     "mulga_kanun": {
      "durum": "yok",
@@ -33024,9 +33024,9 @@
      "dayanak": "5434 m. 68: madde külliyatta ayrıştırılamadı."
     },
     "olmayan_madde": {
-     "durum": "aday",
-     "kesinlik": "kural",
-     "dayanak": "5434.txt: düz madde numaraları 66 ile 72 arasında kesintili (5 numara yok); m. 68 bu boşlukta. Madde mülga olup metinden çıkarılmış olabilir; \"madde yok\" sonucu ayrıştırma/kısmi metin kaynaklı olabilir."
+     "durum": "yok",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Hedef madde var ve mülga (tarama ek/geçici maddeyi düz numara diye aramış)."
     },
     "olmayan_fikra_bent": {
      "durum": "tespit_edilemedi",
@@ -42660,9 +42660,9 @@
    },
    "kategoriler": {
     "mulga_madde": {
-     "durum": "yok",
-     "kesinlik": "veriden",
-     "dayanak": "Kayıt türü 'hedef madde yok', sonuç 'None'."
+     "durum": "var",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Tarama türü 'hedef madde yok', ama madde hedef kanunda var ve kaldırılmış: mülgalık alıntısı kodla külliyatta bulundu (tarama ek ya da geçici maddeyi düz numara diye aradığı için eski modelde teoremi yok)."
     },
     "mulga_kanun": {
      "durum": "yok",
@@ -42680,9 +42680,9 @@
      "dayanak": "1479 m. 19: madde külliyatta ayrıştırılamadı."
     },
     "olmayan_madde": {
-     "durum": "aday",
-     "kesinlik": "kural",
-     "dayanak": "1479.txt: düz madde numaraları 0 ile 60 arasında kesintili (59 numara yok); m. 19 bu boşlukta. Madde mülga olup metinden çıkarılmış olabilir; \"madde yok\" sonucu ayrıştırma/kısmi metin kaynaklı olabilir."
+     "durum": "yok",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Hedef madde var ve mülga (tarama ek/geçici maddeyi düz numara diye aramış)."
     },
     "olmayan_fikra_bent": {
      "durum": "tespit_edilemedi",
@@ -44552,9 +44552,9 @@
    },
    "kategoriler": {
     "mulga_madde": {
-     "durum": "yok",
-     "kesinlik": "veriden",
-     "dayanak": "Kayıt türü 'hedef madde yok', sonuç 'None'."
+     "durum": "var",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Tarama türü 'hedef madde yok', ama madde hedef kanunda var ve kaldırılmış: mülgalık alıntısı kodla külliyatta bulundu (tarama ek ya da geçici maddeyi düz numara diye aradığı için eski modelde teoremi yok)."
     },
     "mulga_kanun": {
      "durum": "yok",
@@ -44572,9 +44572,9 @@
      "dayanak": "4502 m. 6: madde külliyatta ayrıştırılamadı."
     },
     "olmayan_madde": {
-     "durum": "aday",
-     "kesinlik": "kural",
-     "dayanak": "4502.txt: düz madde numaraları 0 ile 23 arasında kesintili (22 numara yok); m. 6 bu boşlukta. Madde mülga olup metinden çıkarılmış olabilir; \"madde yok\" sonucu ayrıştırma/kısmi metin kaynaklı olabilir."
+     "durum": "yok",
+     "kesinlik": "model_okumasi",
+     "dayanak": "Hedef madde var ve mülga (tarama ek/geçici maddeyi düz numara diye aramış)."
     },
     "olmayan_fikra_bent": {
      "durum": "tespit_edilemedi",
